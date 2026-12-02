@@ -28,6 +28,8 @@ parser.add_argument("--heading_sequence", default="0.0,0.2,-0.2,0.0")
 parser.add_argument("--output_dir", default=None)
 parser.add_argument("--seed", type=int, default=42)
 parser.add_argument("--disable_fabric", action="store_true")
+parser.add_argument("--ground-static-friction", type=float, default=None)
+parser.add_argument("--ground-dynamic-friction", type=float, default=None)
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 
@@ -122,6 +124,12 @@ def _write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
 
 def main() -> None:
     profile = _build_profile()
+    ground_friction = (args_cli.ground_static_friction, args_cli.ground_dynamic_friction)
+    if any(value is not None for value in ground_friction):
+        if any(value is None or not math.isfinite(value) or value <= 0 for value in ground_friction):
+            raise ValueError("Both ground friction coefficients must be positive and finite.")
+        if ground_friction[1] > ground_friction[0]:
+            raise ValueError("Dynamic ground friction must not exceed static ground friction.")
     env_cfg = parse_env_cfg(
         args_cli.task,
         device=args_cli.device,
@@ -142,6 +150,10 @@ def main() -> None:
     }
     pose_range = env_cfg.events.reset_base.params["pose_range"]
     pose_range.update({"x": (0.0, 0.0), "y": (0.0, 0.0), "yaw": (0.0, 0.0)})
+    if ground_friction[0] is not None:
+        material = env_cfg.scene.terrain.physics_material
+        material.static_friction, material.dynamic_friction = ground_friction
+        env_cfg.sim.physics_material = material
 
     env = gym.make(args_cli.task, cfg=env_cfg)
     base_env = env.unwrapped
@@ -416,6 +428,8 @@ def main() -> None:
             "action_offset": action_offset,
             "robot_usd_path": str(robot_usd_path),
             "robot_usd_sha256": _sha256(robot_usd_path),
+            "ground_static_friction": float(env_cfg.scene.terrain.physics_material.static_friction),
+            "ground_dynamic_friction": float(env_cfg.scene.terrain.physics_material.dynamic_friction),
             "model_config": str(config_snapshots["model"]),
             "model_config_source": str(DEFAULT_NOMINAL_MODEL_CONFIG_PATH),
             "model_config_sha256": _sha256(DEFAULT_NOMINAL_MODEL_CONFIG_PATH),

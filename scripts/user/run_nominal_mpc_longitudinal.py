@@ -47,7 +47,7 @@ def cases(phase):
     ]
 
 
-def provenance(root):
+def provenance(root, ground_friction):
     target = root / "provenance"
     target.mkdir()
     paths = list(BASE.rglob("*.py")) + list((BASE / "mpc/config").glob("*.json"))
@@ -79,13 +79,14 @@ def provenance(root):
         "diff_from_experiment": capture(["git", "diff", "--stat", "db77845751351fe789582db36f7beafec3aaf9a7"]),
         "gpu": capture(["nvidia-smi", "--query-gpu=name,driver_version,memory.total", "--format=csv"]),
         "files_sha256": records,
+        "ground_friction": ground_friction,
         "historical_identification_usd_hash": None,
         "trend_rule": "At 0.8 m/s, extend if absolute last-2s OLS slope >0.01 m/s^2 or last-1s vs previous-1s mean difference >0.02 m/s.",
         "cross_machine_status": "local_only",
     })
 
 
-def run_case(root, phase, case):
+def run_case(root, phase, case, ground_friction):
     name, speeds, duration, segment, seed = case
     parent = root / phase
     parent.mkdir(exist_ok=True)
@@ -98,6 +99,8 @@ def run_case(root, phase, case):
                "--speed", str(speeds[0]), "--speed_sequence", ",".join(map(str, speeds)),
                "--heading", "0", "--duration", str(duration), "--segment_duration", str(segment),
                "--seed", str(seed), "--output_dir", str(output)]
+    if ground_friction is not None:
+        command += ["--ground-static-friction", str(ground_friction[0]), "--ground-dynamic-friction", str(ground_friction[1])]
     write_json(parent / f"{name}.launch.json", {"argv": command, "shell": shlex.join(command), "case": case})
     print(f"START {phase}/{name}: {duration}s, {speeds}", flush=True)
     start = time.perf_counter()
@@ -140,20 +143,28 @@ def main():
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--phase", choices=("smoke", "formal", "supplement"), required=True)
     parser.add_argument("--case-json", type=Path, help="Supplement cases: [id, speeds, duration, segment, seed]")
+    parser.add_argument("--ground-static-friction", type=float, default=None)
+    parser.add_argument("--ground-dynamic-friction", type=float, default=None)
     args = parser.parse_args()
+    ground_friction = (args.ground_static_friction, args.ground_dynamic_friction)
+    if (ground_friction[0] is None) != (ground_friction[1] is None):
+        parser.error("Specify both ground friction coefficients.")
+    ground_friction = None if ground_friction[0] is None else ground_friction
     root = args.root.expanduser().resolve()
     if not root.exists():
         root.mkdir(parents=True)
-        provenance(root)
+        provenance(root, ground_friction)
     elif not (root / "provenance/inventory.json").is_file():
         raise RuntimeError("Existing root has no experiment provenance")
     inventory = json.loads((root / "provenance/inventory.json").read_text())
+    if inventory.get("ground_friction") != (list(ground_friction) if ground_friction is not None else None):
+        raise RuntimeError("Ground friction differs from the experiment-root protocol")
     for name, expected in inventory["files_sha256"].items():
         if digest(REPO / name) != expected:
             raise RuntimeError(f"Frozen source changed since experiment start: {name}")
     selected = json.loads(args.case_json.read_text()) if args.phase == "supplement" else cases(args.phase)
     for case in selected:
-        run_case(root, args.phase, case)
+        run_case(root, args.phase, case, ground_friction)
 
 
 if __name__ == "__main__":

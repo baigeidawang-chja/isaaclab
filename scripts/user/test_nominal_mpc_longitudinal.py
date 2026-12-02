@@ -100,6 +100,19 @@ class MetricsTest(unittest.TestCase):
         self.assertAlmostEqual(metrics["stop_tail_path_length_m"], .001)
         self.assertIsNone(metrics["actual_crossing_time_s"])
 
+    def test_final_window_band_occupancy_and_outside_runs(self):
+        frame = fixture()
+        frame.loc[140:142, "actual_body_vx_m_s"] = 0.36
+        frame.loc[145:149, "actual_body_vx_m_s"] = 0.36
+        frame.loc[155, "actual_body_vx_m_s"] = 0.35
+        metrics = stage_metrics(frame, None, 160, -1.2, 1.23)
+        self.assertEqual(metrics["steady_samples"], 20)
+        self.assertEqual(metrics["final_1s_in_band_samples"], 12)
+        self.assertAlmostEqual(metrics["final_1s_in_band_fraction"], 0.6)
+        self.assertAlmostEqual(metrics["final_1s_longest_out_of_band_s"], 0.25)
+        self.assertAlmostEqual(metrics["stage_longest_out_of_band_s"], 0.25)
+
+
 
 if __name__ == "__main__":
     unittest.main()

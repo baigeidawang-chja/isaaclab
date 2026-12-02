@@ -39,6 +39,19 @@ def confirmed_crossing(frame, column, sign, time_column):
     return None
 
 
+def longest_out_of_band_s(in_band, dt_s):
+    longest = current = 0
+    for inside in in_band:
+        current = 0 if inside else current + 1
+        longest = max(longest, current)
+    return longest * dt_s
+
+
+def final_window_band_metrics(tail, target_m_s, dt_s):
+    inside = np.abs(tail.actual_body_vx_m_s.to_numpy() - target_m_s) <= 0.05
+    return int(inside.sum()), float(inside.mean()), longest_out_of_band_s(inside, dt_s)
+
+
 def stage_metrics(frame, previous_speed, expected_samples, nominal_min, nominal_max):
     frame = frame.copy()
     v = float(frame.desired_speed_m_s.iloc[0])
@@ -62,6 +75,15 @@ def stage_metrics(frame, previous_speed, expected_samples, nominal_min, nominal_
         speed_rate_limit_fraction=float((np.abs(frame.executed_speed_m_s - frame.previous_executed_speed_m_s) >= 0.1 - 1e-6).mean()),
         speed_rate_limit_max_delta_m_s=float(np.abs(frame.executed_speed_m_s - frame.previous_executed_speed_m_s).max()),
     )
+    dt_s = float(frame.step_dt_s.iloc[0])
+    tail_in, tail_fraction, tail_out_s = final_window_band_metrics(tail, v, dt_s)
+    result.update(
+        final_1s_in_band_samples=tail_in,
+        final_1s_in_band_fraction=tail_fraction,
+        final_1s_longest_out_of_band_s=tail_out_s,
+        stage_longest_out_of_band_s=longest_out_of_band_s(np.abs(e) <= 0.05, dt_s),
+    )
+
     tail_count = 0
     for error in e[::-1]:
         if abs(error) > 0.05:
