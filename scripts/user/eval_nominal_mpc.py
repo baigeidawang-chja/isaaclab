@@ -14,7 +14,7 @@ DEFAULT_OUTPUT_ROOT = Path(
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--task", default="Isaac-TractionProtect-CommandFollow-Car4WD-v0")
-parser.add_argument("--profile", choices=("fixed", "speed_step", "heading_step", "joint_step"), default="fixed")
+parser.add_argument("--profile", choices=("fixed", "speed_step", "heading_step", "joint_step", "heading_ramp"), default="fixed")
 parser.add_argument("--duration", type=float, default=2.0)
 parser.add_argument("--segment_duration", type=float, default=2.0)
 parser.add_argument("--speed", type=float, default=0.6)
@@ -35,6 +35,10 @@ parser.add_argument("--patch-start-x", type=float, default=3.0)
 parser.add_argument("--patch-length", type=float, default=2.0)
 parser.add_argument("--patch-half-width", type=float, default=2.0)
 parser.add_argument("--initial-x", type=float, default=0.0)
+parser.add_argument("--heading-rate", type=float, default=0.2)
+parser.add_argument("--turn-start", type=float, default=4.5)
+parser.add_argument("--turn-duration", type=float, default=2.0)
+parser.add_argument("--log-wheel-ground", action="store_true")
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 
@@ -70,6 +74,7 @@ from isaaclab_tasks.user.traction_protective_control.mpc import (
 )
 from isaaclab_tasks.utils import parse_env_cfg
 from isaaclab_tasks.user.traction_protective_control.evaluation.run_journal import RunJournal
+from isaaclab_tasks.user.traction_protective_control.evaluation.heading_ramp import heading_ramp
 
 
 STEERING_JOINTS = {
@@ -109,6 +114,11 @@ def _parse_sequence(text: str) -> list[float]:
 def _build_profile() -> list[tuple[float, float]]:
     speeds = _parse_sequence(args_cli.speed_sequence)
     headings = _parse_sequence(args_cli.heading_sequence)
+    if args_cli.profile == "heading_ramp":
+        final, _ = heading_ramp(args_cli.duration, args_cli.heading, args_cli.heading_rate, args_cli.turn_start, args_cli.turn_duration)
+        if args_cli.turn_start + args_cli.turn_duration > args_cli.duration:
+            raise ValueError("The evaluation must include the entire heading ramp.")
+        return [(args_cli.speed, args_cli.heading), (args_cli.speed, final)]
     if args_cli.profile == "fixed":
         return [(args_cli.speed, args_cli.heading)]
     if args_cli.profile == "speed_step":
@@ -191,6 +201,13 @@ def main() -> None:
     scene_audit = base_env.scene.terrain.audit(robot, WHEEL_JOINTS) if args_cli.local_patch else None
     if scene_audit:
         (output_dir / "scene_audit.json").write_text(json.dumps(scene_audit, indent=2))
+    wheel_kinematics = None
+    if args_cli.log_wheel_ground:
+        if scene_audit is None:
+            raise ValueError("--log-wheel-ground requires the local patch scene audit.")
+        from isaaclab_tasks.user.traction_protective_control.evaluation.wheel_kinematics import WheelKinematics
+        wheel_kinematics = WheelKinematics(robot, WHEEL_JOINTS, scene_audit)
+        (output_dir / "wheel_kinematics_audit.json").write_text(json.dumps(wheel_kinematics.records, indent=2))
     steering_constraints = load_steering_constraints()
     controller = NominalMPC()
     lower, upper = controller.config.reference_speed_bounds
@@ -267,6 +284,9 @@ def main() -> None:
         for step in range(total_steps):
             stage_index = min(step // segment_steps, len(profile) - 1)
             desired_speed, desired_heading = profile[stage_index]
+            if args_cli.profile == "heading_ramp":
+                desired_heading, stage_index = heading_ramp(step * step_dt, args_cli.heading, args_cli.heading_rate, args_cli.turn_start, args_cli.turn_duration)
+                desired_speed = args_cli.speed
             with torch.inference_mode():
                 planner_command.command[0, 0] = desired_speed
                 planner_command.command[0, 1] = desired_heading
@@ -399,6 +419,10 @@ def main() -> None:
                     row[f"imu_acceleration_{axis}_m_s2"] = value
                 for axis, value in zip("xyz", imu.ang_vel_b[0].detach().cpu().tolist()):
                     row[f"imu_angular_velocity_{axis}_rad_s"] = value
+            if wheel_kinematics is not None:
+                row.update(wheel_kinematics.sample())
+                for component, value in zip("wxyz", robot.data.root_quat_w[0].detach().cpu().tolist()):
+                    row[f"actual_body_quaternion_{component}"] = value
             rows.append(row)
             predictions.append(
                 {
@@ -430,6 +454,13 @@ def main() -> None:
             destination.write_bytes(source.read_bytes())
             config_snapshots[name] = destination
         metadata = {
+            "heading_ramp": ({"start_s": args_cli.turn_start, "duration_s": args_cli.turn_duration,
+                              "rate_rad_s": args_cli.heading_rate, "initial_heading_rad": args_cli.heading,
+                              "final_heading_rad": profile[-1][1], "reference_time": "command_time_s; ZOH over each step",
+                              "controller_preview": "current heading only; no future ramp or reference-rate feedforward",
+                              "stage_semantics": "0 before, 1 ramp, 2 final hold; commands list contains endpoints"}
+                             if args_cli.profile == "heading_ramp" else None),
+            "wheel_ground_logging": args_cli.log_wheel_ground,
             "local_patch_condition": args_cli.local_patch,
             "local_patch_scene_audit": scene_audit,
             "schema_version": 2,
