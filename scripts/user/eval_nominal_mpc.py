@@ -30,6 +30,11 @@ parser.add_argument("--seed", type=int, default=42)
 parser.add_argument("--disable_fabric", action="store_true")
 parser.add_argument("--ground-static-friction", type=float, default=None)
 parser.add_argument("--ground-dynamic-friction", type=float, default=None)
+parser.add_argument("--local-patch", choices=("control", "low"), default=None)
+parser.add_argument("--patch-start-x", type=float, default=3.0)
+parser.add_argument("--patch-length", type=float, default=2.0)
+parser.add_argument("--patch-half-width", type=float, default=2.0)
+parser.add_argument("--initial-x", type=float, default=0.0)
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 
@@ -45,6 +50,7 @@ import inspect
 import sys
 import json
 import math
+import traceback
 from typing import Any
 
 import gymnasium as gym
@@ -63,6 +69,7 @@ from isaaclab_tasks.user.traction_protective_control.mpc import (
     load_steering_constraints,
 )
 from isaaclab_tasks.utils import parse_env_cfg
+from isaaclab_tasks.user.traction_protective_control.evaluation.run_journal import RunJournal
 
 
 STEERING_JOINTS = {
@@ -124,6 +131,11 @@ def _write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
 
 def main() -> None:
     profile = _build_profile()
+    output_dir = (Path(args_cli.output_dir).expanduser().resolve() if args_cli.output_dir
+                  else DEFAULT_OUTPUT_ROOT / args_cli.profile / datetime.now().strftime("%Y%m%d_%H%M%S"))
+    output_dir.mkdir(parents=True, exist_ok=False)
+    (output_dir / "invocation.json").write_text(json.dumps({"argv": sys.argv, "arguments": vars(args_cli)}, indent=2))
+    journal = RunJournal(output_dir)
     ground_friction = (args_cli.ground_static_friction, args_cli.ground_dynamic_friction)
     if any(value is not None for value in ground_friction):
         if any(value is None or not math.isfinite(value) or value <= 0 for value in ground_friction):
@@ -150,10 +162,23 @@ def main() -> None:
     }
     pose_range = env_cfg.events.reset_base.params["pose_range"]
     pose_range.update({"x": (0.0, 0.0), "y": (0.0, 0.0), "yaw": (0.0, 0.0)})
+    pose_range["x"] = (args_cli.initial_x, args_cli.initial_x)
     if ground_friction[0] is not None:
         material = env_cfg.scene.terrain.physics_material
         material.static_friction, material.dynamic_friction = ground_friction
         env_cfg.sim.physics_material = material
+
+    if args_cli.local_patch:
+        if ground_friction[0] is not None:
+            raise ValueError("Local patch and global friction overrides cannot be combined.")
+        from isaaclab_tasks.user.traction_protective_control.evaluation.local_patch import LocalPatchTerrainCfg
+        original = env_cfg.scene.terrain
+        env_cfg.scene.terrain = LocalPatchTerrainCfg(
+            prim_path=original.prim_path, collision_group=original.collision_group,
+            physics_material=original.physics_material, visual_material=original.visual_material,
+            patch_condition=args_cli.local_patch, patch_start_x=args_cli.patch_start_x,
+            patch_length=args_cli.patch_length, patch_half_width=args_cli.patch_half_width,
+        )
 
     env = gym.make(args_cli.task, cfg=env_cfg)
     base_env = env.unwrapped
@@ -163,6 +188,9 @@ def main() -> None:
     planner_command = base_env.command_manager.get_term("planner_command")
     steering_ids = _joint_ids(robot, STEERING_JOINTS)
     wheel_ids = _joint_ids(robot, WHEEL_JOINTS)
+    scene_audit = base_env.scene.terrain.audit(robot, WHEEL_JOINTS) if args_cli.local_patch else None
+    if scene_audit:
+        (output_dir / "scene_audit.json").write_text(json.dumps(scene_audit, indent=2))
     steering_constraints = load_steering_constraints()
     controller = NominalMPC()
     lower, upper = controller.config.reference_speed_bounds
@@ -229,6 +257,12 @@ def main() -> None:
             "joint_vel_rad_s": robot.data.joint_vel[0].detach().cpu().tolist(),
             "executed_action": action_term.processed_actions[0].detach().cpu().tolist(),
         }
+
+        (output_dir / "initial_state.json").write_text(json.dumps(initial_state, indent=2))
+        (output_dir / "environment_config.json").write_text(json.dumps(base_env.cfg.to_dict(), indent=2, default=str))
+        for name, source in (("model", DEFAULT_NOMINAL_MODEL_CONFIG_PATH),
+                             ("mpc", DEFAULT_OSQP_MPC_CONFIG_PATH), ("steering", DEFAULT_STEERING_CONFIG_PATH)):
+            (output_dir / f"{name}_config.json").write_bytes(source.read_bytes())
 
         for step in range(total_steps):
             stage_index = min(step // segment_steps, len(profile) - 1)
@@ -355,6 +389,16 @@ def main() -> None:
                 row[f"actual_wheel_speed_{wheel}_rad_s"] = float(robot.data.joint_vel[0, joint_id].item())
                 row[f"computed_wheel_torque_{wheel}_nm"] = float(robot.data.computed_torque[0, joint_id].item())
                 row[f"applied_wheel_torque_{wheel}_nm"] = float(robot.data.applied_torque[0, joint_id].item())
+            if scene_audit:
+                for wheel, body in scene_audit["wheel_bodies"].items():
+                    position = robot.data.body_pos_w[0, body["id"]].detach().cpu().tolist()
+                    for axis, value in zip("xyz", position):
+                        row[f"wheel_center_{wheel}_{axis}_m"] = value
+                imu = base_env.scene["imu"].data
+                for axis, value in zip("xyz", imu.lin_acc_b[0].detach().cpu().tolist()):
+                    row[f"imu_acceleration_{axis}_m_s2"] = value
+                for axis, value in zip("xyz", imu.ang_vel_b[0].detach().cpu().tolist()):
+                    row[f"imu_angular_velocity_{axis}_rad_s"] = value
             rows.append(row)
             predictions.append(
                 {
@@ -364,18 +408,13 @@ def main() -> None:
                     "predicted_controls": result.predicted_controls.tolist(),
                 }
             )
+            journal.append(row, predictions[-1])
             if terminated_value or truncated_value:
                 break
 
         if rows and not rows[-1]["termination_reason"]:
             rows[-1]["termination_reason"] = "evaluation_horizon"
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        output_dir = (
-            Path(args_cli.output_dir).expanduser().resolve()
-            if args_cli.output_dir
-            else DEFAULT_OUTPUT_ROOT / args_cli.profile / timestamp
-        )
-        output_dir.mkdir(parents=True, exist_ok=False)
+        journal.flush()
         _write_csv(output_dir / "steps.csv", rows)
         with (output_dir / "predictions.jsonl").open("w", encoding="utf-8") as file:
             for prediction in predictions:
@@ -391,6 +430,8 @@ def main() -> None:
             destination.write_bytes(source.read_bytes())
             config_snapshots[name] = destination
         metadata = {
+            "local_patch_condition": args_cli.local_patch,
+            "local_patch_scene_audit": scene_audit,
             "schema_version": 2,
             "argv": sys.argv,
             "duration_s": args_cli.duration,
@@ -461,6 +502,12 @@ def main() -> None:
         print(f"[INFO] MPC step CSV: {output_dir / 'steps.csv'}")
         print(f"[INFO] MPC predictions: {output_dir / 'predictions.jsonl'}")
         print(f"[INFO] MPC metadata: {output_dir / 'metadata.json'}")
+    except BaseException:
+        journal.flush()
+        (output_dir / "error.txt").write_text(traceback.format_exc())
+        traceback.print_exc()
+        sys.stderr.flush()
+        raise
     finally:
         env.close()
 
@@ -468,6 +515,10 @@ def main() -> None:
 if __name__ == "__main__":
     try:
         main()
+    except BaseException:
+        traceback.print_exc()
+        sys.stderr.flush()
+        raise
     finally:
         sys.stdout.flush()
         simulation_app.close()
