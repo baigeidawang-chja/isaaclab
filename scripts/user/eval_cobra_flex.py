@@ -1,0 +1,164 @@
+"""Independent Cobra Flex command replay in real Isaac Sim; no policy or Ackermann MPC."""
+
+import argparse
+from pathlib import Path
+from isaaclab.app import AppLauncher
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--output-dir", type=Path, required=True)
+parser.add_argument("--official-sources", type=Path, required=True)
+parser.add_argument("--scenario", choices=("air", "acc", "turn"), required=True)
+parser.add_argument("--wheel", choices=("front_left", "front_right", "rear_left", "rear_right"), default="front_left")
+parser.add_argument("--variant", choices=("nominal", "kp_x2", "inertia_half", "torque_half", "response_x2", "torque_x2"), default="nominal")
+parser.add_argument("--physics-dt", type=float, choices=(.01, .005), default=.01)
+parser.add_argument("--turn-hold-s", type=float, default=4., help="Explicit supplemental turn hold; same seven commands.")
+AppLauncher.add_app_launcher_args(parser)
+args = parser.parse_args()
+app = AppLauncher(args).app
+
+import importlib.metadata
+import json
+import subprocess
+import sys
+import traceback
+import numpy as np
+import torch
+from isaaclab.scene import InteractiveScene
+from isaaclab.sim import SimulationCfg, SimulationContext
+from isaacsim.core.utils.stage import get_current_stage
+from pxr import PhysxSchema
+from isaaclab_tasks.user.traction_protective_control.cobra_flex.config import scene_config, load_config
+from isaaclab_tasks.user.traction_protective_control.cobra_flex.protocol import WHEELS, encode_wheels, decode_command, velocity_command
+from isaaclab_tasks.user.traction_protective_control.cobra_flex.recording import CobraRecorder
+
+
+def main():
+    out = args.output_dir.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    (out / "invocation.json").write_text(json.dumps(sys.argv, indent=2))
+    p = load_config(args.variant, args.physics_dt)
+    (out / "config.json").write_text(json.dumps(p, indent=2))
+    criteria_source = Path(__file__).resolve().parents[2] / "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json"
+    (out / "criteria.json").write_bytes(criteria_source.read_bytes())
+    criteria = json.loads(criteria_source.read_text())
+    torch.manual_seed(42)
+    np.random.seed(42)
+    sim = SimulationContext(SimulationCfg(dt=args.physics_dt, device=args.device, render_interval=round(.05/args.physics_dt)))
+    sim.set_camera_view([.6, -.9, .55], [0., 0., .08])
+    scene_cfg = scene_config(p, args.official_sources / "ros2/ugv_description/meshes", args.scenario == "air")
+    scene = InteractiveScene(scene_cfg)
+    recorder = None
+    try:
+        sim.reset()
+        robot = scene["robot"]
+        (out / "scene_config.json").write_text(json.dumps(scene_cfg.to_dict(), indent=2, default=str))
+        root = robot.data.default_root_state.clone()
+        robot.write_root_pose_to_sim(root[:, :7])
+        robot.write_root_velocity_to_sim(root[:, 7:])
+        robot.write_joint_state_to_sim(robot.data.default_joint_pos.clone(), robot.data.default_joint_vel.clone())
+        scene.reset()
+        sim.forward()
+        recorder = CobraRecorder(scene, sim, p, out, args.scenario == "air")
+        view = robot.root_physx_view
+        audit = {"fixed_base": robot.is_fixed_base, "body_names": robot.body_names, "joint_names": robot.joint_names,
+                 "mass_sum_kg": float(view.get_masses().sum()), "wheels": {},
+                 "actual_joint_stiffness": view.get_dof_stiffnesses()[0].cpu().tolist(),
+                 "actual_joint_damping": view.get_dof_dampings()[0].cpu().tolist(),
+                 "suspension_drive_schema": True,
+                 "scene": "infinite high-traction plane, no seams or local material patch"}
+        stage = get_current_stage()
+        for w, jid in recorder.joints.items():
+            bid = recorder.bodies[w]
+            audit["wheels"][w] = {"joint_name": robot.joint_names[jid], "joint_id": jid, "body_id": bid,
+                "initial_center_w_m": robot.data.body_pos_w[0, bid].cpu().tolist(),
+                "joint_axis_body": [0., 1., 0.], "forward_sign": 1,
+                "inertia_kg_m2": view.get_inertias()[0, bid].cpu().tolist(),
+                "armature_kg_m2": float(view.get_dof_armatures()[0, jid]),
+                "solver_velocity_limit_rad_s": float(view.get_dof_max_velocities()[0, jid]),
+                "solver_effort_limit_nm": float(view.get_dof_max_forces()[0, jid]),
+                "max_angular_velocity_deg_s": PhysxSchema.PhysxRigidBodyAPI(stage.GetPrimAtPath(f"/World/envs/env_0/Cobra/{w}_wheel")).GetMaxAngularVelocityAttr().Get()}
+        (out / "asset_audit.json").write_text(json.dumps(audit, indent=2))
+        stage.GetRootLayer().Export(str(out / "scene.usda"))
+        control_dt, dt = .05, args.physics_dt
+        decimation = round(control_dt / dt)
+        zero = torch.zeros((1, 4), device=robot.device)
+        robot.set_joint_velocity_target(zero, joint_ids=list(recorder.joints.values()))
+        with torch.inference_mode():
+            for k in range(-round(p["simulation"]["settle_s"]/dt), 0):
+                recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
+                sim.step(render=False); scene.update(dt)
+                recorder.after_physics(k, k//decimation, k%decimation, -1, dt, settling=True)
+            # Keep settled spring/contact positions; initialize commands and actuator memory for each run.
+            velocity = torch.zeros_like(robot.data.joint_vel)
+            robot.write_joint_state_to_sim(robot.data.joint_pos.clone(), velocity)
+            robot.write_root_velocity_to_sim(torch.zeros_like(robot.data.root_vel_w))
+            scene.reset(); sim.forward()
+            recorder.initial_angles = dict(recorder.unwrapped_angles)
+            (out / "initial_state.json").write_text(json.dumps({"root": robot.data.root_state_w[0].cpu().tolist(),
+                                                               "joint_pos": robot.data.joint_pos[0].cpu().tolist(),
+                                                               "joint_vel": robot.data.joint_vel[0].cpu().tolist()}))
+            duration = 7*args.turn_hold_s if args.scenario == "turn" else criteria[args.scenario]["duration_s"]
+            if args.turn_hold_s <= 0:
+                raise ValueError("Turn hold must be positive")
+            for step in range(round(duration / control_dt)):
+                t = step * control_dt
+                if args.scenario == "air":
+                    index = min(int(t / 4), 4)
+                    speeds = dict.fromkeys(WHEELS, 0.)
+                    speeds[args.wheel] = criteria["air"]["sequence_rad_s"][index]
+                    packet = encode_wheels(speeds)
+                    ref_v, ref_yaw = 0., 0.
+                elif args.scenario == "acc":
+                    index = int(t >= 6.)
+                    ref_v, ref_yaw = [.20, .35][index], 0.
+                    packet = velocity_command(ref_v, ref_yaw, p["geometry"]["wheel_radius_m"], p["geometry"]["effective_track_m"])
+                else:
+                    index = min(int(t / args.turn_hold_s), 6)
+                    ref_v, ref_yaw = criteria["turn"]["commands_v_yaw"][index]
+                    packet = velocity_command(ref_v, ref_yaw, p["geometry"]["wheel_radius_m"], p["geometry"]["effective_track_m"])
+                decoded = decode_command(packet)
+                target = torch.tensor([[decoded[w] for w in WHEELS]], dtype=torch.float32, device=robot.device)
+                robot.set_joint_velocity_target(target, joint_ids=list(recorder.joints.values()))
+                for substep in range(decimation):
+                    recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
+                    sim.step(render=not args.headless and substep == decimation-1); scene.update(dt)
+                    recorder.after_physics(step*decimation+substep, step, substep, index, dt)
+                recorder.after_control(step, index, ref_v, ref_yaw, packet, control_dt)
+            recorder.flush()
+        metadata = {"task": "CobraFlex-Independent-SpeedServo-v1", "scenario": args.scenario,
+                    "variant": args.variant, "excited_wheel": args.wheel if args.scenario == "air" else None,
+                    "steps": recorder.control.count, "physics_steps": recorder.physics.count//4,
+                    "settling_steps": recorder.settling.count//4, "duration_s": duration,
+                    "physics_dt_s": dt, "control_dt_s": control_dt, "decimation": decimation,
+                    "turn_hold_s": args.turn_hold_s if args.scenario == "turn" else None,
+                    "termination_reason": "evaluation_horizon", "automatic_resets": 0,
+                    "mpc_used": False, "policy_used": False, "hardware_validated": False,
+                    "iq_source": "unavailable; no current state or torque/Kt proxy",
+                    "minimum_clearance_bound_m": recorder.min_clearance,
+                    "maximum_contact_force_n": recorder.max_contact,
+                    "maximum_root_displacement_m": recorder.max_root_displacement,
+                    "feedback_timing": p["feedback"]["timing_model"],
+                    "runtime": {"python": sys.executable, "versions": {n: importlib.metadata.version(n) for n in ("isaaclab", "torch", "numpy")},
+                                "isaac_sim": (Path(__file__).resolve().parents[2]/"_isaac_sim/VERSION").read_text().strip()},
+                    "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()}
+        (out / "metadata.json").write_text(json.dumps(metadata, indent=2))
+        print(f"COMPLETE {out}: {metadata['steps']} control steps, {metadata['physics_steps']} physics steps", flush=True)
+    except BaseException:
+        (out / "error.txt").write_text(traceback.format_exc())
+        traceback.print_exc(); sys.stderr.flush()
+        raise
+    finally:
+        if recorder is not None:
+            recorder.close()
+        sim.stop()
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except BaseException:
+        traceback.print_exc(); sys.stderr.flush()
+        raise
+    finally:
+        sys.stdout.flush()
+        app.close()
