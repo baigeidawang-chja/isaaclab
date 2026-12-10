@@ -22,7 +22,7 @@ class TimedWheelFeedback:
             raise ValueError("Nonfinite simulated feedback")
         current = (timestamp, speeds.copy(), model_currents.copy())
         packets = []
-        poll = (self.sequence+1)*self.cfg["slot_s"]
+        poll = self.cfg.get("phase_offset_s", 0.)+(self.sequence+1)*self.cfg["slot_s"]
         while poll <= timestamp+1e-10:
             sample = current if abs(timestamp-poll) <= 1e-10 else self.previous
             if sample is None or sample[0] > poll+1e-10:
@@ -38,7 +38,7 @@ class TimedWheelFeedback:
             packets.append(packet)
             self.pending.append(packet)
             self.sequence += 1
-            poll = (self.sequence+1)*self.cfg["slot_s"]
+            poll = self.cfg.get("phase_offset_s", 0.)+(self.sequence+1)*self.cfg["slot_s"]
         self.previous = current
         return packets
 

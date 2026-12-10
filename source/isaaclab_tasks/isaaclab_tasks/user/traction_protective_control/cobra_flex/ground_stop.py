@@ -100,7 +100,7 @@ class GroundRecorder(CobraRecorder):
         for stream in (self.truth, self.deploy, self.candidate): stream.close()
 
 
-def runtime_audit(robot, recorder, source, expected_wheel_materials=None):
+def runtime_audit(robot, recorder, source, expected_wheel_materials=None, expected_ground_materials=None):
     view, stage = robot.root_physx_view, get_current_stage()
     if robot.is_fixed_base or robot.num_bodies != 5 or robot.num_joints != 4:
         raise RuntimeError("Expected free-base five-body four-joint articulation")
@@ -134,6 +134,8 @@ def runtime_audit(robot, recorder, source, expected_wheel_materials=None):
                      "dynamic_friction": api.GetDynamicFrictionAttr().Get(),
                      "combine": PhysxSchema.PhysxMaterialAPI(mat.GetPrim()).GetFrictionCombineModeAttr().Get()}
             expected = [.8, .6]
+            if expected_ground_materials is not None and root == "/World/ground":
+                expected = expected_ground_materials[str(prim.GetPath())]
             if expected_wheel_materials is not None:
                 for wheel, mapping in MAPPING.items():
                     if str(prim.GetPath()).startswith(f"/World/envs/env_0/Cobra/{mapping['body']}/"):
@@ -156,9 +158,19 @@ def run(args):
     module = Path(__file__).parent
     repo = module.parents[5]
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
-    axle_scene = args.scenario == "axle_traction"
-    if axle_scene:
+    axle_scene = args.scenario in ("axle_traction", "axle_probe")
+    probe, strip, seal = None, None, None
+    if args.scenario == "long_strip":
+        from . import long_strip
+        strip = long_strip.settings()
+        (out/"long_strip.json").write_bytes((module/"long_strip.json").read_bytes())
+    if args.scenario == "axle_probe":
+        from . import axle_probe
+        probe = axle_probe.settings()
+        (out/"probe_criteria.json").write_bytes((module/"axle_probe.json").read_bytes())
+    if axle_scene or strip:
         from . import axle_traction
+    if axle_scene:
         (out/"axle_traction_criteria.json").write_bytes((module/"axle_traction.json").read_bytes())
     (out/"criteria.json").write_text(json.dumps(criteria, indent=2))
     (out/"invocation.json").write_text(json.dumps(sys.argv, indent=2))
@@ -179,6 +191,9 @@ def run(args):
     (out/"tracked_changes.patch").write_bytes(subprocess.check_output(["git","diff","--","AGENTS.md","agent/objectives.md","scripts/user/eval_cobra_flex.py",str(module.relative_to(repo))],cwd=repo))
     recorder, sim = None, None
     try:
+        if strip and (args.strip_condition != "A" or args.dry_seal is not None):
+            seal = long_strip.validate_seal(args.dry_seal, strip)
+            (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
         source = audit_source(args.five_body_usd)
         if source["usd_sha256"] != criteria["usd_sha256"]:
             raise RuntimeError("USD differs from the frozen single-wheel experiment")
@@ -191,35 +206,52 @@ def run(args):
                           "total_mass_kg": source["mass_sum_kg"], "source": "supplied_USD_not_procedural_asset"},
              "observation_timing": criteria["feedback"], "current_status": criteria["current_status"]}
         (out/"config.json").write_text(json.dumps(p,indent=2))
-        if axle_scene:
+        if axle_scene or strip:
             reference_audit = axle_traction.reference_check(p, source, args.actuator_reference)
             (out/"reference_audit.json").write_text(json.dumps(reference_audit, indent=2))
         dt, control_dt = args.physics_dt, criteria["control_dt_s"]
         decimation = round(control_dt/dt)
         stages = criteria["smoke_stages_s"] if args.ground_smoke else criteria["formal_stages_s"]
+        if probe:
+            stages = [s["duration_s"] for s in probe["stages"]]
+        if strip:
+            stages = [s["duration_s"] for s in strip["stages"]]
         boundaries = np.cumsum([0.]+stages)
         events = [{"time_s": float(t), "name": name} for t,name in zip(boundaries, ["stationary_command","straight_command","stop_command","evaluation_end"])]
+        if probe:
+            events = [{"time_s": float(t), "name": name} for t, name in zip(boundaries, [s["name"] for s in probe["stages"]]+["evaluation_end"])]
+        if strip:
+            events = [{"time_s": float(t), "name": name} for t, name in zip(boundaries, [s["name"] for s in strip["stages"]]+["evaluation_end"])]
         (out/"events.json").write_text(json.dumps(events,indent=2))
         torch.manual_seed(criteria["seed"]); np.random.seed(criteria["seed"])
         sim = SimulationContext(SimulationCfg(dt=dt, device=args.device, render_interval=decimation))
         sim.set_camera_view([1.2,-1.2,.7], [.45,0.,.08])
         cfg = five_body_scene_config(p, args.five_body_usd.resolve(), airborne=False)
+        if strip:
+            cfg.ground = None
+            cfg.robot.init_state.pos = (args.initial_x_offset, 0., .002)
         scene = InteractiveScene(cfg)
         expected = axle_traction.bind_axle_materials(args.traction_group) if axle_scene else None
+        ground_expected = long_strip.spawn_tiles(strip, args.strip_condition) if strip else None
+        if strip:
+            expected = dict.fromkeys(WHEELS, [.8, .6])
         sim.reset()
         robot = scene["robot"]
         robot.write_joint_state_to_sim(torch.zeros_like(robot.data.joint_pos), torch.zeros_like(robot.data.joint_vel))
         scene.reset(); sim.forward()
         recorder = GroundRecorder(scene, sim, p, out, criteria)
-        audit = runtime_audit(robot, recorder, source, expected)
-        if axle_scene:
+        audit = runtime_audit(robot, recorder, source, expected, ground_expected)
+        if axle_scene or strip:
             audit["physx_wheel_materials"] = axle_traction.audit_physx_materials(robot, expected)
             old_audit = json.loads((args.actuator_reference/"asset_audit.json").read_text())
             if any(audit[k] != v for k, v in old_audit.items() if k != "collisions"):
                 raise RuntimeError("Runtime dynamics differ from frozen G01_kp_x2")
-            audit["traction_group_front_rear"] = args.traction_group
+            if axle_scene:
+                audit["traction_group_front_rear"] = args.traction_group
             audit["expected_wheel_materials"] = expected
             audit["frozen_runtime_dynamics_match"] = True
+        if strip:
+            audit["spatial_strip"] = long_strip.audit_tiles(strip, args.strip_condition, robot)
         if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != dt:
             raise RuntimeError("Runtime wheel servo does not match saved configuration")
         (out/"asset_audit.json").write_text(json.dumps(audit,indent=2))
@@ -243,12 +275,17 @@ def run(args):
             (out/"initial_state.json").write_text(json.dumps(initial,indent=2))
             ramp = np.zeros(4)
             max_delta = dt/criteria["command_ramp_s_per_rpm"]*2*math.pi/60
+            guard = axle_probe.SafetyGuard(probe["safety"], dt) if probe else None
             for step in range(round(boundaries[-1]/control_dt)):
                 t = step*control_dt
-                index = min(int(np.searchsorted(boundaries[1:],t+1e-10,side="right")),2)
+                index = min(int(np.searchsorted(boundaries[1:],t+1e-10,side="right")),len(stages)-1)
                 recorder.reference = criteria["reference_speed_m_s"] if index == 1 else 0.
+                if strip:
+                    recorder.reference = strip["stages"][index]["speed_m_s"]
                 recorder.planner_status = events[index]["name"]
                 requested = dict.fromkeys(WHEELS, recorder.reference/p["geometry"]["wheel_radius_m"])
+                if probe:
+                    recorder.reference, requested = axle_probe.commands(index, p["geometry"]["wheel_radius_m"], probe)
                 packet = encode_wheels(requested)
                 recorder.message = decode_command(packet)
                 desired = np.array([recorder.message[w] for w in WHEELS])
@@ -259,6 +296,16 @@ def run(args):
                     recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
                     sim.step(render=not args.headless and substep==decimation-1); scene.update(dt)
                     recorder.after_physics(step*decimation+substep,step,substep,index,dt)
+                    if guard:
+                        data = robot.data
+                        reason = guard.check(float(data.root_lin_vel_b[0,0]), float(data.root_lin_vel_b[0,1]),
+                                             float(data.root_ang_vel_b[0,2]), data.root_quat_w[0].cpu().tolist(), recorder.last)
+                        if reason:
+                            recorder.flush()
+                            (out/"safety_abort.json").write_text(json.dumps({"reason": reason,
+                                "post_time_s": (step*decimation+substep+1)*dt,
+                                "role": "offline_truth_simulation_guard_not_deployed_protection"}, indent=2))
+                            raise RuntimeError(f"Bounded probe safety abort: {reason}")
                 recorder.after_control(step,index,recorder.reference,0.,packet,control_dt)
             recorder.flush()
         metadata = {"task": "CobraFlex-5Body-GroundStop-v1", "scenario": "ground_stop", "smoke": args.ground_smoke,
@@ -284,6 +331,20 @@ def run(args):
                             traction_group_front_rear=args.traction_group, spatial_patch=False,
                             fixed_actuator="kp_x2_user_adopted_for_node2_and_later",
                             material_status="low_friction_simulation_test_values_not_calibrated")
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if probe:
+            metadata.update(task="CobraFlex-5Body-BoundedAxleProbe-v1", scenario="axle_probe",
+                            probe_criteria_version=probe["version"],
+                            safety_guard="simulation_truth_abort_only_not_controller_input")
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if strip:
+            metadata.update(task="CobraFlex-5Body-LongStrip-v1", scenario="long_strip",
+                            strip_condition=args.strip_condition, spatial_patch=True,
+                            initial_x_offset_m=args.initial_x_offset,
+                            long_strip_config_sha256=long_strip.digest(module/"long_strip.json"),
+                            dry_approval=seal, reference_heading_rad=strip["heading_rad"],
+                            command_schedule=strip["stages"], protection_used=False,
+                            fixed_actuator="kp_x2_user_adopted_for_node2_and_later")
             (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:

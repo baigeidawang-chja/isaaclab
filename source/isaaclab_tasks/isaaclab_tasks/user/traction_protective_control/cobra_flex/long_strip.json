@@ -1,0 +1,33 @@
+{
+  "version": "cobra_long_strip_unprotected_20261210_v2_dry_contact_audit",
+  "control_dt_s": 0.05,
+  "physics_dt_s": 0.001,
+  "seed": 42,
+  "stages": [
+    {"name": "stationary", "duration_s": 3.0, "speed_m_s": 0.0},
+    {"name": "approach", "duration_s": 12.0, "speed_m_s": 0.05},
+    {"name": "inspection", "duration_s": 15.0, "speed_m_s": 0.20}
+  ],
+  "heading_rad": 0.0,
+  "geometry": {"start_x_m": 0.30, "end_x_m": 2.30, "half_width_m": 2.0, "ground_x_min_m": -3.0, "ground_x_max_m": 8.0, "thickness_m": 0.2, "top_z_m": 0.0, "contact_offset_m": 0.02, "rest_offset_m": 0.0},
+  "conditions": {"A": [0.8, 0.6], "B1": [0.20, 0.15], "B2": [0.02, 0.015], "B3": [0.005, 0.00375]},
+  "low_order": ["B1", "B2", "B3"],
+  "friction_status": "B1 reuses node2. B2/B3 are uncalibrated sensitivity hypotheses, not measured oil/ground values. Order-of-magnitude bracketing: ideal mu_dynamic*g=.147/.0368m/s2 for B2/B3, vs a .05m/s increase required to exceed half of the .20m/s reference within1s. This estimate is not a predicted simulation result.",
+  "combine": "min",
+  "initial_offsets_m": [0.0, -0.05],
+  "repeat_rule": "After first target contrast, stop lower-friction escalation; run one A/B pair at x=-0.05m using that same B condition. If all three B conditions fail to reproduce target, stop and report not reproduced. No posthoc thresholds, speed changes, drag, or additional friction levels.",
+  "failure": {
+    "ratio": 0.5,
+    "consecutive_intervals": 20,
+    "initial_startup_exclusion_s": 1.0,
+    "definition": "For each complete50ms interval integrate the planner reference and difference COM world position projected on reference heading. Eligible only if reference is positive throughout and interval start >= first positive command+1s. Insufficient iff signed actual displacement <0.5*expected displacement, strictly. Acceleration while moving is NOT excluded. Twenty consecutive eligible insufficient intervals confirm a failure; no wheel/IMU/material inputs to this predicate.",
+    "timing": "onset=start of first bad interval; first_observed=end of that interval; confirmation=end of20th interval. recovery_start/end are the first subsequent eligible interval with actual>=0.5expected. Zero/excluded intervals break a streak but are not evidence of recovery. Log all bad streaks, including unconfirmed ones.",
+    "shortfall": "sum(max(expected-actual,0)) in m, separately all eligible intervals and each streak; also store signed net expected-actual. Do not cancel deficits by later overshoot.",
+    "target_order": "A: all four wheels downstream and no confirmed failure anywhere. B: first confirmed streak onset >= both-rear entry and all four wheel centers remain inside from onset through confirmation. Classify failures starting before rear entry separately even if confirmed afterward."
+  },
+  "dry_gate": {"minimum_common_inside_s": 1.0, "minimum_per_wheel_contact_fraction": 0.95, "maximum_per_wheel_no_force_duration_s": 0.002, "minimum_both_axles_supported_fraction": 1.0, "maximum_heading_drift_rad": 0.05, "acceleration_time_s": 15.0},
+  "dry_revision": "Before any B: dry A had94.86% simultaneous four-wheel nonzero normal force, but each wheel zero-force gap<=1ms and both axles always supported; center height varied<1.5um. Preserve failed v1 contact gate; v2 audits per-wheel>=95%, gaps<=2ms, both axles supported100%. Repeat dry A2 with identical physics/commands. Main failure predicate, all friction levels, geometry and schedule unchanged.",
+  "pair_gate": {"initial_state_atol": 0.00001, "pre_entry_speed_atol_m_s": 0.001, "pre_entry_position_atol_m": 0.00001, "pre_entry_heading_atol_rad": 0.0001, "pre_entry_margin_m": 0.06},
+  "event_status": "Offline geometric wheel-body center membership x in[start,end], abs(y)<=halfwidth at1ms; not measured tire contact-patch/material occupancy. Save every membership transition and center downstream exit.",
+  "run_policy": "Fixed30s horizon, no position-dependent stop, probing, alarm or protective control. Only nonfinite/runtime errors abort. Deployment observations remain unchanged; actual Iq unavailable."
+}

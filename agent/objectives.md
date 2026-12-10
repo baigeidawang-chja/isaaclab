@@ -18,10 +18,10 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
 2. Five-body full-vehicle normal baseline: node 1 completed.
    Free chassis, high-traction flat ground, 0 -> 0.10 m/s -> hold -> 0.
    Verify contacts, one wheel-speed loop, logging and stopping without tuning.
-3. Four front/rear axle traction combinations: **current execution node 2**.
+3. Four front/rear axle traction combinations: completed node 2 and bounded probe.
    Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
    subsequent Cobra nodes; retain nominal only for historical reproduction.
-4. Unknown-entry local strips and braking window: no entry/material hints to
+4. **Current: long local strip unprotected failure contrast**, then braking window: no entry/material hints to
    the controller; quantify observability and available intervention time.
 5. Blind protective-algorithm tests: freeze thresholds/models before held-out
    conditions; evaluate both protection and unnecessary intervention.
@@ -44,6 +44,36 @@ node 1 and axle traction is node 2.
 - Keep old experiments immutable; use new external-drive result directories.
 
 ### Current node acceptance and scope
+
+Current user request: freeze kp_x2 and replay0 ->.05 ->.20m/s on matched
+spatial ground tiles. A all high, B only center low. `long_strip.json` freezes
+geometry, clock schedule, finite three friction levels and-.05m repeat offset.
+Main failure is20 consecutive complete50ms positive-command intervals with
+COM progress<50% reference integral, initial startup1s excluded. Confirm dry
+pass and seal before any B, then evaluate globally and align to rear entry.
+No steering, probes, protection, classifier, MPC or gain changes. Preserve
+historical node2/probe criteria and raw data; no inferred entry-detection delay.
+
+Completed locally2026-12-10: long-strip A2/B1/B2/B3 and one-.05m A/B3 check.
+A and B1(.20/.15), B2(.02/.015) had no confirmed failure. B3(.005/.00375)
+confirmed1s progress deficit at16s after rear entry, recovered by16.4s; both
+offsets had1.35s insufficient-progress streaks and eventually exited. These
+are uncalibrated simulation sensitivity results, not permanent immobilization
+or online detection evidence. Initial dry simultaneous-contact gate failed;
+preserved and revised before all B runs to per-wheel contact/gap checks.
+See `agent/experiments/2026-12-10_cobra_flex_long_strip.md` and external
+`cobra_flex_long_strip/20261210_long_strip_r1/analysis_final`.
+
+### Historical node2 scope
+
+The user approved bounded probing after node2 on2026-12-10. Current follow-up:
+`eval_cobra_flex.py --scenario axle_probe`, frozen kp_x2 and the same wheel
+materials/asset. Predeclare +/-0.5rad/s opposing axle offsets for2s, swap axle
+roles after4s recovery, keep left/right equal and mean command0.10m/s.
+Run HH gate then LH/HL/LL, no amplitude escalation. Compare command-corrected
+encoder histories and IMU, model current separately; four offline feedback
+phase replays test sampling sensitivity, not physical repeatability. Keep the
+historical node2 acceptance below scoped to its original19s replay.
 
 - Reuse `eval_cobra_flex.py`, five-body asset loading, CobraSpeedServo and
   recorder. Add `axle_traction`; preserve historical scene defaults/behavior.
@@ -100,6 +130,20 @@ separately approved, bounded wheel-speed probing experiment with kp_x2 frozen,
 before claiming unknown-entry strip observability. No probing/control was run here.
 Evidence: `agent/experiments/2026-12-10_cobra_flex_node2_axle_traction.md`.
 Data: `IsaacLabTrainingData/cobra_flex_axle_traction/20261210_node2_r1`; final analysis_v3.
+
+Approved bounded-probe follow-up completed2026-12-10: HH/LH/HL/LL each one25s
+real Isaac Sim run,500control/25000physics steps, same fixed actuator/materials.
+Opposing axle offsets+/-0.5rad/s for2s each, recovery4s, no amplitude escalation.
+All gates passed, forward-command reversals/saturation0; four causal feedback
+phase replays on each same trajectory yielded no sustained paired differences
+under unchanged thresholds. Do not interpret this as fundamental impossibility.
+Probe produced an approximately+/-0.010Nm axle torque bias during same-speed
+recovery from PI memory; the mirrored pulse is not an independent initial-state
+comparison. No classifier, stronger probing or unknown-entry detector justified
+yet. Next design should explicitly address probe force demand and state/history
+before further excitation; keep actuator frozen and do not lower thresholds.
+Record: `agent/experiments/2026-12-10_cobra_flex_node2_bounded_probe.md`.
+Data: `IsaacLabTrainingData/cobra_flex_axle_probe/20261210_probe_r1`; final analysis.
 
 ## Historical objective: Car4WD Phase 1 CommandFollow baseline
 

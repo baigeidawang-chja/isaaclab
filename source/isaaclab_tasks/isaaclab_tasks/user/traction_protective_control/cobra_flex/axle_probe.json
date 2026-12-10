@@ -1,0 +1,45 @@
+{
+  "version": "cobra_node2_bounded_probe_20261210_v1_preregistered",
+  "reference_speed_m_s": 0.10,
+  "axle_offset_rad_s": 0.50,
+  "stages": [
+    {"name": "stationary", "duration_s": 3.0, "moving": false, "front_offset_sign": 0},
+    {"name": "baseline", "duration_s": 4.0, "moving": true, "front_offset_sign": 0},
+    {"name": "front_fast", "duration_s": 2.0, "moving": true, "front_offset_sign": 1},
+    {"name": "recover_front", "duration_s": 4.0, "moving": true, "front_offset_sign": 0},
+    {"name": "rear_fast", "duration_s": 2.0, "moving": true, "front_offset_sign": -1},
+    {"name": "recover_rear", "duration_s": 4.0, "moving": true, "front_offset_sign": 0},
+    {"name": "stop", "duration_s": 6.0, "moving": false, "front_offset_sign": 0}
+  ],
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.05,
+  "seed": 42,
+  "safety": {
+    "absolute_body_speed_m_s": 0.20,
+    "absolute_yaw_rate_rad_s": 0.20,
+    "absolute_tilt_rad": 0.15,
+    "missing_contact_hold_s": 0.10,
+    "saturation_hold_s": 0.50,
+    "significant_reverse_hold_s": 0.05
+  },
+  "analysis_windows_s": {
+    "startup": [3.0, 5.0], "baseline_tail": [6.0, 7.0],
+    "front_fast": [7.0, 9.0], "front_tail": [8.0, 9.0],
+    "recover_front": [9.0, 13.0], "rear_fast": [13.0, 15.0],
+    "rear_tail": [14.0, 15.0], "recover_rear": [15.0, 19.0],
+    "recovered_tail": [18.0, 19.0], "braking": [19.0, 25.0]
+  },
+  "window_origins_s": {
+    "startup": 3.0, "baseline_tail": 3.0, "front_fast": 7.0, "front_tail": 7.0,
+    "recover_front": 9.0, "rear_fast": 13.0, "rear_tail": 13.0,
+    "recover_rear": 15.0, "recovered_tail": 15.0, "braking": 19.0
+  },
+  "visibility_thresholds": {"wheel_rad_s": 0.05, "imu_ax_m_s2": 0.05, "imu_yaw_rate_rad_s": 0.01, "model_current_a": 0.003},
+  "visibility_min_span_s": 0.15,
+  "visibility_min_fresh_samples_per_wheel": 2,
+  "feedback_phase_offsets_s": [0.0, 0.02275, 0.04550, 0.06825],
+  "phase_status": "Offline causal resampling of the SAME physical trajectory; not independent experiments. IMU remains at50ms.",
+  "visibility_status": "Node2 descriptive thresholds unchanged. Paired offline differences, not deployed alarms; commanded front/rear difference is intentional, not a slip label.",
+  "safety_status": "Simulation-only truth-based abort guard, NOT a deployable protective controller. No tuning after observation; save failed run and stop matrix if HH fails.",
+  "HH_gate": "Full horizon, frozen audit, all-wheel contact>=95%, no raw forward-command reverse, no saturation; abs(heading drift)<=0.05rad; baseline and recovered last1s >=95% in0.10+-0.01m/s; persistent stopped tail using original node1 tolerance."
+}

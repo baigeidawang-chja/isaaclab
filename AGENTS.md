@@ -27,9 +27,9 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra Node 2: all-wheel speed mode, fixed actuator, four front/rear traction combinations**
+**Cobra long-strip unprotected progress-failure contrast with fixed kp_x2**
 
-Current entry point: `scripts/user/eval_cobra_flex.py --scenario axle_traction --traction-group HH`.
+Current entry point: `scripts/user/eval_cobra_flex.py --scenario long_strip --strip-condition A`.
 Implementation namespace: `isaaclab_tasks.user.traction_protective_control.cobra_flex`.
 Use the same `CobraFlex_5Body.usd` as the single-wheel load/release experiment;
 verify its path/hash and runtime geometry instead of substituting the old
@@ -42,13 +42,30 @@ actuator configuration against node1 G01_kp_x2, not just these five values.
 New axle_traction defaults to and requires kp_x2; historical entry points keep
 their original nominal default and support explicit kp_x2 for reproduction.
 
-This node compares HH, LH, HL, LL (front/rear), with H=0.8/0.6 and
+The current experiment freezes `cobra_flex/long_strip.json`: clock-only
+0 ->0.05 ->0.20m/s, no entry cue/probe/protection. Same three coplanar tiles
+in A/B; only central ground material differs, wheels stay high traction.
+Evaluate COM progress in complete50ms intervals, exclude initial1s startup
+and zero commands;20 consecutive intervals below50% expected progress confirm
+failure. Evaluate globally before offline wheel-entry alignment. Approve dry A
+and hash/seal criteria and source before B. Preregister B1=.20/.15,
+B2=.02/.015, B3=.005/.00375; last two are sensitivity assumptions, not measured
+oil values. Stop escalation at first target contrast, then one offset-.05m
+paired check; no extra levels/retuning to obtain a positive result. Preserve
+all passed and nontriggered runs. Historical axle/probe scope follows.
+
+Node2 compared HH, LH, HL, LL (front/rear), with H=0.8/0.6 and
 L=0.20/0.15 static/dynamic friction and min combination. Bind axle materials
 to wheel collisions on the same seamless high-traction plane. This is fixed
 whole-run axle traction, not a spatial strip or an entry event. Freeze the
-19 s zero / 0.10 m/s / zero replay, 1 ms physics and 50 ms control. Analyze
-physical truth separately from received wheel/IMU data; do not retune gains,
-increase excitation, start MPC/RL, or train a classifier/protective network.
+historical axle_traction 19 s replay unchanged. The user approved the next
+bounded probing experiment on 2026-12-10: axle_probe.json preregisters a25s
+schedule, front/rear opposite +/-0.5rad/s offsets for2s each at0.10m/s,
+with4s recovery between pulses. Freeze1ms physics and50ms control.
+Run HH and check its gate before LH/HL/LL. Do not increase the registered
+amplitude/duration after observing results. Analyze physical truth separately
+from received wheel/IMU data. Replay sampling phases on the same raw trajectory,
+not as independent experiments. No gains/threshold tuning, MPC/RL or classifier.
 
 Long-term interface and evidence constraints:
 
@@ -77,6 +94,15 @@ forward excursion to8.329 mm and recoil to7.065 mm. Stop-tolerance confirmation
 at0.683 s does not mean no subsequent motion. Preserve both gains' records.
 
 Research order and node acceptance are maintained in `agent/objectives.md`.
+The bounded probe has now completed all four groups with no sustained paired
+separation under frozen criteria. See the2026-12-10 bounded-probe record; do not
+automatically escalate amplitude or treat intentional axle mismatch as a label.
+
+Long-strip follow-up completed2026-12-10: B1/B2 passed without confirmed
+progress failure; only uncalibrated B3(.005/.00375) and its-.05m offset pair
+confirmed1s insufficient progress, then recovered and exited. Preserve the
+sealed criteria and all nontriggered results. Do not call this immobilization
+or a validated online detector. See the long-strip experiment record.
 
 ***
 
