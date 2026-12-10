@@ -1,0 +1,260 @@
+"""Node1 free five-body straight/stop replay, with a separate driver-format data path."""
+
+import hashlib
+import importlib.metadata
+import json
+import math
+from pathlib import Path
+import subprocess
+import sys
+import time
+import traceback
+import numpy as np
+import torch
+from pxr import PhysxSchema, Usd, UsdPhysics, UsdShade
+from isaaclab.scene import InteractiveScene
+from isaaclab.sim import SimulationCfg, SimulationContext
+from isaacsim.core.utils.stage import get_current_stage
+from .config import five_body_scene_config, load_config
+from .five_body_asset import audit_source, MAPPING
+from .protocol import WHEELS, encode_wheels, decode_command
+from .recording import CobraRecorder, CsvStream
+from .timed_feedback import TimedWheelFeedback
+
+
+class GroundRecorder(CobraRecorder):
+    def __init__(self, scene, sim, parameters, output, criteria):
+        super().__init__(scene, sim, parameters, output, False, asset_mapping=MAPPING)
+        self.criteria = criteria
+        self.imu = scene["imu"]
+        self.truth = CsvStream(self.output/"physics_truth.csv")
+        self.deploy = CsvStream(self.output/"deployment_observations.csv")
+        self.candidate = CsvStream(self.output/"candidate_feedback_packets.csv")
+        self.driver = TimedWheelFeedback(criteria["feedback"])
+        self.message = dict.fromkeys(WHEELS, 0.)
+        self.reference = 0.
+        self.planner_status = "stationary_command"
+
+    def physics_extra(self, wheel, row):
+        return {"message_target_rad_s": self.message[wheel],
+                "model_request_equivalent_current_a": row["requested_torque_nm"]/self.criteria["equivalent_kt_nm_per_a"],
+                "model_output_equivalent_current_a": row["submitted_torque_nm"]/self.criteria["equivalent_kt_nm_per_a"],
+                "torque_saturated": int(abs(row["requested_torque_nm"]-row["limited_torque_nm"]) > self.criteria["saturation_tolerance_nm"]),
+                "current_source": "model_derived_not_Iq", "external_load_axle_nm": 0.}
+
+    def after_physics(self, physics_step, control_step, substep, stage_index, dt, settling=False):
+        super().after_physics(physics_step, control_step, substep, stage_index, dt, settling)
+        imu = self.imu.data
+        if settling:
+            return
+        timestamp = (physics_step+1)*dt
+        d = self.robot.data
+        row = {"physics_step": physics_step, "control_step": control_step, "substep": substep,
+               "stage_index": stage_index, "pre_time_s": physics_step*dt, "post_time_s": timestamp,
+               "reference_speed_m_s": self.reference, "body_vx_m_s": float(d.root_lin_vel_b[0,0]),
+               "body_vy_m_s": float(d.root_lin_vel_b[0,1]), "world_vx_m_s": float(d.root_lin_vel_w[0,0]),
+               "world_vy_m_s": float(d.root_lin_vel_w[0,1]), "world_x_m": float(d.root_pos_w[0,0]),
+               "world_y_m": float(d.root_pos_w[0,1]), "world_z_m": float(d.root_pos_w[0,2]),
+               "com_world_x_m": float(d.root_com_state_w[0,0]),
+               "com_world_y_m": float(d.root_com_state_w[0,1]),
+               "heading_rad": float(d.heading_w[0]), "body_yaw_rate_rad_s": float(d.root_ang_vel_b[0,2]),
+               "imu_ax_m_s2": float(imu.lin_acc_b[0,0]), "imu_ay_m_s2": float(imu.lin_acc_b[0,1]),
+               "imu_az_m_s2": float(imu.lin_acc_b[0,2]), "imu_yaw_rate_rad_s": float(imu.ang_vel_b[0,2]),
+               "role": "offline_physics_truth_not_controller_input"}
+        if not all(math.isfinite(v) for v in row.values() if isinstance(v, float)):
+            raise RuntimeError("Nonfinite body or IMU sample")
+        self.truth.append(row)
+        speeds = {w: self.last[w]["post_speed_rad_s"] for w in WHEELS}
+        currents = {w: self.last[w]["model_output_equivalent_current_a"] for w in WHEELS}
+        for packet in self.driver.advance(timestamp, speeds, currents):
+            self.candidate.append(packet)
+
+    def control_extra(self):
+        return {f"message_target_{w}_rad_s": self.message[w] for w in WHEELS}
+
+    def after_control(self, step, stage_index, reference_v, reference_yaw, packet, control_dt):
+        super().after_control(step, stage_index, reference_v, reference_yaw, packet, control_dt)
+        timestamp = (step+1)*control_dt
+        imu = self.imu.data
+        # Explicit whitelist: no body velocity, orientation, contacts or material in this interface.
+        row = {"step": step, "observation_time_s": timestamp, "command_time_s": step*control_dt,
+               "reference_speed_m_s": reference_v, "reference_yaw_rate_rad_s": reference_yaw,
+               "planner_status": self.planner_status, "status_source": "command_schedule_not_safety_estimate",
+               "imu_sample_time_s": timestamp, "imu_receive_time_s": timestamp, "imu_valid": 1,
+               "imu_fresh": 1, "imu_age_s": 0., "imu_ax_m_s2": float(imu.lin_acc_b[0,0]),
+               "imu_yaw_rate_rad_s": float(imu.ang_vel_b[0,2]),
+               "imu_source": "ideal_simulated_sensor_not_hardware_calibrated",
+               "candidate_current_source": "model_torque_divided_by_Kt_not_actual_Iq"}
+        for w in WHEELS:
+            row[f"{w}_command_rad_s"] = self.message[w]
+            row[f"{w}_ramped_command_rad_s"] = self.last[w]["target_speed_rad_s"]
+        row.update(self.driver.observe(timestamp))
+        self.deploy.append(row)
+
+    def flush(self):
+        super().flush()
+        for stream in (self.truth, self.deploy, self.candidate): stream.flush()
+
+    def close(self):
+        super().close()
+        for stream in (self.truth, self.deploy, self.candidate): stream.close()
+
+
+def runtime_audit(robot, recorder, source):
+    view, stage = robot.root_physx_view, get_current_stage()
+    if robot.is_fixed_base or robot.num_bodies != 5 or robot.num_joints != 4:
+        raise RuntimeError("Expected free-base five-body four-joint articulation")
+    audit = {"source": source, "fixed_base": robot.is_fixed_base, "joint_names": robot.joint_names,
+             "body_names": robot.body_names, "mass_sum_kg": float(view.get_masses().sum()),
+             "joint_stiffness": view.get_dof_stiffnesses()[0].cpu().tolist(),
+             "joint_damping": view.get_dof_dampings()[0].cpu().tolist(), "wheels": {}, "collisions": []}
+    for wheel, jid in recorder.joints.items():
+        bid = recorder.bodies[wheel]
+        prim = stage.GetPrimAtPath(f"/World/envs/env_0/Cobra/Joints/{MAPPING[wheel]['joint']}")
+        if prim.HasAPI(UsdPhysics.DriveAPI, "angular") or float(view.get_dof_stiffnesses()[0,jid]) != 0 or float(view.get_dof_dampings()[0,jid]) != 0:
+            raise RuntimeError("Duplicate implicit wheel drive")
+        inertia = view.get_inertias()[0,bid].cpu().numpy().reshape(3,3)
+        if not np.isclose(inertia[1,1], source["wheels"][wheel]["axle_inertia_kg_m2"], rtol=1e-5):
+            raise RuntimeError("Wheel inertia changed")
+        audit["wheels"][wheel] = {"joint_name": MAPPING[wheel]["joint"], "joint_id": jid,
+            "body_name": MAPPING[wheel]["body"], "body_id": bid, "axis_body": [0,1,0], "forward_sign": 1,
+            "axle_inertia_kg_m2": float(inertia[1,1]), "armature_kg_m2": float(view.get_dof_armatures()[0,jid]),
+            "solver_velocity_limit_rad_s": float(view.get_dof_max_velocities()[0,jid]),
+            "solver_effort_limit_nm": float(view.get_dof_max_forces()[0,jid]), "usd_velocity_drive_active": False}
+    for root in ("/World/envs/env_0/Cobra", "/World/ground"):
+        for prim in Usd.PrimRange(stage.GetPrimAtPath(root)):
+            if not prim.HasAPI(UsdPhysics.CollisionAPI): continue
+            mat, _ = UsdShade.MaterialBindingAPI(prim).ComputeBoundMaterial("physics")
+            api = UsdPhysics.MaterialAPI(mat.GetPrim())
+            entry = {"collision": str(prim.GetPath()), "material": str(mat.GetPath()),
+                     "static_friction": api.GetStaticFrictionAttr().Get(),
+                     "dynamic_friction": api.GetDynamicFrictionAttr().Get(),
+                     "combine": PhysxSchema.PhysxMaterialAPI(mat.GetPrim()).GetFrictionCombineModeAttr().Get()}
+            if not np.allclose([entry["static_friction"], entry["dynamic_friction"]], [.8,.6]) or entry["combine"] != "min":
+                raise RuntimeError(f"High-traction material binding not active: {entry}")
+            audit["collisions"].append(entry)
+    if not audit["collisions"]: raise RuntimeError("No collision geometry found")
+    return audit
+
+
+def run(args):
+    started = time.monotonic()
+    out = args.output_dir.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    module = Path(__file__).parent
+    repo = module.parents[5]
+    criteria = json.loads((module/"ground_stop_criteria.json").read_text())
+    (out/"criteria.json").write_text(json.dumps(criteria, indent=2))
+    (out/"invocation.json").write_text(json.dumps(sys.argv, indent=2))
+    sources = list(module.glob("*.py"))+list(module.glob("*.json"))+[repo/"scripts/user/eval_cobra_flex.py", repo/"AGENTS.md", repo/"agent/objectives.md"]
+    hashes = {}
+    for path in sources:
+        key = str(path.relative_to(repo))
+        dest = out/"source_snapshot"/key
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(path.read_bytes())
+        hashes[key] = hashlib.sha256(path.read_bytes()).hexdigest()
+    (out/"source_hashes.json").write_text(json.dumps(hashes, indent=2))
+    provenance = {"commit": subprocess.check_output(["git","rev-parse","HEAD"], cwd=repo,text=True).strip(),
+                  "branch": subprocess.check_output(["git","branch","--show-current"],cwd=repo,text=True).strip(),
+                  "status": subprocess.check_output(["git","status","--short"],cwd=repo,text=True),
+                  "gpu": subprocess.check_output(["nvidia-smi"],text=True), "start_unix_s": time.time()}
+    (out/"provenance.json").write_text(json.dumps(provenance,indent=2))
+    (out/"tracked_changes.patch").write_bytes(subprocess.check_output(["git","diff","--","AGENTS.md","agent/objectives.md","scripts/user/eval_cobra_flex.py",str(module.relative_to(repo))],cwd=repo))
+    recorder, sim = None, None
+    try:
+        source = audit_source(args.five_body_usd)
+        if source["usd_sha256"] != criteria["usd_sha256"]:
+            raise RuntimeError("USD differs from the frozen single-wheel experiment")
+        (out/"source_asset_audit.json").write_text(json.dumps(source,indent=2))
+        base = load_config("nominal", args.physics_dt)
+        p = {"actuator": base["actuator"], "simulation": base["simulation"], "feedback": base["feedback"],
+             "geometry": {"wheel_radius_m": source["wheels"]["front_left"]["radius_m"],
+                          "wheel_width_m": source["wheels"]["front_left"]["width_m"],
+                          "wheelbase_m": source["wheelbase_m"], "physical_track_m": source["physical_track_m"],
+                          "total_mass_kg": source["mass_sum_kg"], "source": "supplied_USD_not_procedural_asset"},
+             "observation_timing": criteria["feedback"], "current_status": criteria["current_status"]}
+        (out/"config.json").write_text(json.dumps(p,indent=2))
+        dt, control_dt = args.physics_dt, criteria["control_dt_s"]
+        decimation = round(control_dt/dt)
+        stages = criteria["smoke_stages_s"] if args.ground_smoke else criteria["formal_stages_s"]
+        boundaries = np.cumsum([0.]+stages)
+        events = [{"time_s": float(t), "name": name} for t,name in zip(boundaries, ["stationary_command","straight_command","stop_command","evaluation_end"])]
+        (out/"events.json").write_text(json.dumps(events,indent=2))
+        torch.manual_seed(criteria["seed"]); np.random.seed(criteria["seed"])
+        sim = SimulationContext(SimulationCfg(dt=dt, device=args.device, render_interval=decimation))
+        sim.set_camera_view([1.2,-1.2,.7], [.45,0.,.08])
+        cfg = five_body_scene_config(p, args.five_body_usd.resolve(), airborne=False)
+        scene = InteractiveScene(cfg)
+        sim.reset()
+        robot = scene["robot"]
+        robot.write_joint_state_to_sim(torch.zeros_like(robot.data.joint_pos), torch.zeros_like(robot.data.joint_vel))
+        scene.reset(); sim.forward()
+        recorder = GroundRecorder(scene, sim, p, out, criteria)
+        audit = runtime_audit(robot, recorder, source)
+        (out/"asset_audit.json").write_text(json.dumps(audit,indent=2))
+        (out/"scene_config.json").write_text(json.dumps(cfg.to_dict(),indent=2,default=str))
+        get_current_stage().GetRootLayer().Export(str(out/"scene.usda"))
+        joint_ids = list(recorder.joints.values())
+        target = torch.zeros((1,4), device=robot.device)
+        with torch.inference_mode():
+            robot.set_joint_velocity_target(target, joint_ids=joint_ids)
+            for k in range(-round(p["simulation"]["settle_s"]/dt),0):
+                recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
+                sim.step(render=False); scene.update(dt)
+                recorder.after_physics(k,k//decimation,k%decimation,-1,dt,settling=True)
+            # Preserve settled contact equilibrium, including servo state; do not teleport the free body.
+            recorder.initial_angles = dict(recorder.unwrapped_angles)
+            initial = {"root": robot.data.root_state_w[0].cpu().tolist(), "heading_rad": float(robot.data.heading_w[0]),
+                       "com_position_w_m": robot.data.root_com_state_w[0,:3].cpu().tolist(),
+                       "joint_pos": robot.data.joint_pos[0].cpu().tolist(), "joint_vel": robot.data.joint_vel[0].cpu().tolist(),
+                       "contacts_n": {w: recorder.last[w]["contact_force_norm_n"] for w in WHEELS},
+                       "initialization": "zero-speed settling; contact equilibrium retained, no post-settle teleport/reset"}
+            (out/"initial_state.json").write_text(json.dumps(initial,indent=2))
+            ramp = np.zeros(4)
+            max_delta = dt/criteria["command_ramp_s_per_rpm"]*2*math.pi/60
+            for step in range(round(boundaries[-1]/control_dt)):
+                t = step*control_dt
+                index = min(int(np.searchsorted(boundaries[1:],t+1e-10,side="right")),2)
+                recorder.reference = criteria["reference_speed_m_s"] if index == 1 else 0.
+                recorder.planner_status = events[index]["name"]
+                requested = dict.fromkeys(WHEELS, recorder.reference/p["geometry"]["wheel_radius_m"])
+                packet = encode_wheels(requested)
+                recorder.message = decode_command(packet)
+                desired = np.array([recorder.message[w] for w in WHEELS])
+                for substep in range(decimation):
+                    ramp += np.clip(desired-ramp,-max_delta,max_delta)
+                    target[0] = torch.as_tensor(ramp,dtype=torch.float32,device=robot.device)
+                    robot.set_joint_velocity_target(target,joint_ids=joint_ids)
+                    recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
+                    sim.step(render=not args.headless and substep==decimation-1); scene.update(dt)
+                    recorder.after_physics(step*decimation+substep,step,substep,index,dt)
+                recorder.after_control(step,index,recorder.reference,0.,packet,control_dt)
+            recorder.flush()
+        metadata = {"task": "CobraFlex-5Body-GroundStop-v1", "scenario": "ground_stop", "smoke": args.ground_smoke,
+                    "usd_path": source["usd_path"], "usd_sha256": source["usd_sha256"], "fixed_base": False,
+                    "steps": recorder.control.count, "physics_steps": recorder.truth.count,
+                    "wheel_physics_rows": recorder.physics.count, "deployment_rows": recorder.deploy.count,
+                    "candidate_packets": recorder.candidate.count, "settling_steps": recorder.settling.count//4,
+                    "duration_s": float(boundaries[-1]), "stage_durations_s": stages,
+                    "physics_dt_s": dt, "control_dt_s": control_dt, "decimation": decimation,
+                    "termination_reason": "evaluation_horizon", "automatic_resets": 0,
+                    "mpc_used": False, "policy_used": False, "external_load": False, "hardware_validated": False,
+                    "source_of_controller_input": "command schedule only; no physics truth inputs",
+                    "truth_frames": "root velocity is base COM velocity; world_x/y are base actor origin; com_world_x/y are COM position for matching stopping distance. IMU is at base_link origin with specific force including gravity.",
+                    "current_status": criteria["current_status"], "iq_valid": False,
+                    "maximum_contact_force_n": recorder.max_contact, "maximum_root_displacement_m": recorder.max_root_displacement,
+                    "wall_time_s": time.monotonic()-started, "git_commit": provenance["commit"],
+                    "runtime": {"python": sys.executable, "isaac_sim": (repo/"_isaac_sim/VERSION").read_text().strip(),
+                                "versions": {n: importlib.metadata.version(n) for n in ("isaaclab","torch","numpy")}}}
+        (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
+    except BaseException:
+        (out/"error.txt").write_text(traceback.format_exc())
+        (out/"failure.json").write_text(json.dumps({"wall_time_s": time.monotonic()-started,
+            "control_steps": recorder.control.count if recorder else 0,
+            "wheel_physics_rows": recorder.physics.count if recorder else 0}))
+        raise
+    finally:
+        if recorder is not None: recorder.close()
+        if sim is not None: sim.stop()

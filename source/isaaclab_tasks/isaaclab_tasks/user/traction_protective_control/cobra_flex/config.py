@@ -6,6 +6,7 @@ from pathlib import Path
 from isaaclab.assets import ArticulationCfg, AssetBaseCfg
 from isaaclab.actuators import ImplicitActuatorCfg
 from isaaclab.scene import InteractiveSceneCfg
+from isaaclab.sensors import ImuCfg
 from isaaclab.utils import configclass
 import isaaclab.sim as sim_utils
 from .actuator import CobraSpeedServoCfg
@@ -68,20 +69,28 @@ def scene_config(parameters, official_meshes, airborne=False):
     return config
 
 
-def five_body_scene_config(parameters, usd_path):
-    """Fixed, airborne supplied USD with only the explicit four-wheel servo active."""
-    from .five_body_asset import MAPPING, spawn_five_body
+@configclass
+class CobraGroundSceneCfg(CobraSceneCfg):
+    imu = ImuCfg(prim_path="{ENV_REGEX_NS}/Cobra/base_link", update_period=0.,
+                 gravity_bias=(0., 0., 9.81))
+
+
+def five_body_scene_config(parameters, usd_path, airborne=True):
+    """Supplied USD; default remains the historical fixed, airborne bench."""
+    from .five_body_asset import MAPPING, spawn_five_body, spawn_ground_five_body
 
     a = parameters["actuator"]
-    config = CobraSceneCfg(num_envs=1, env_spacing=3.)
+    config = (CobraSceneCfg if airborne else CobraGroundSceneCfg)(num_envs=1, env_spacing=3.)
     config.robot = ArticulationCfg(
         prim_path="{ENV_REGEX_NS}/Cobra",
         spawn=sim_utils.UsdFileCfg(
-            func=spawn_five_body, usd_path=str(usd_path), activate_contact_sensors=True,
+            func=spawn_five_body if airborne else spawn_ground_five_body,
+            usd_path=str(usd_path), activate_contact_sensors=True,
             articulation_props=sim_utils.ArticulationRootPropertiesCfg(
-                fix_root_link=True, enabled_self_collisions=False,
+                fix_root_link=airborne, enabled_self_collisions=False,
                 solver_position_iteration_count=8, solver_velocity_iteration_count=4)),
-        init_state=ArticulationCfg.InitialStateCfg(pos=(0., 0., 1.), joint_pos={".*": 0.}, joint_vel={".*": 0.}),
+        init_state=ArticulationCfg.InitialStateCfg(pos=(0., 0., 1. if airborne else .002),
+                                                 joint_pos={".*": 0.}, joint_vel={".*": 0.}),
         actuators={"wheels": CobraSpeedServoCfg(
             joint_names_expr=[MAPPING[w]["joint"] for w in MAPPING], parameters=a,
             physics_dt_s=parameters["simulation"]["physics_dt_s"],

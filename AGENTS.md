@@ -2,7 +2,11 @@
 
 ## Project overview
 
-This repository is an Ubuntu-based wheeled-robot reinforcement-learning research project built on NVIDIA Isaac Lab.
+This repository is an Ubuntu-based wheeled-robot control research project built on NVIDIA Isaac Lab.
+
+The active research line is **Cobra Flex four-wheel differential-drive local
+low-traction protective control**. Car4WD, Ackermann MPC, and PPO experiments
+remain historical baselines, not the current vehicle or default algorithm.
 
 The project studies command following, low-traction locomotion, proprioceptive state estimation, failure prediction, and protective control for a wheeled robot.
 
@@ -23,22 +27,42 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Phase 1 — CommandFollow baseline**
+**Cobra Node 1: five-body full-vehicle normal-ground baseline**
 
-Goal:
+Current entry point: `scripts/user/eval_cobra_flex.py --scenario ground_stop`.
+Implementation namespace: `isaaclab_tasks.user.traction_protective_control.cobra_flex`.
+Use the same `CobraFlex_5Body.usd` as the single-wheel load/release experiment;
+verify its path/hash and runtime geometry instead of substituting the old
+generated Cobra asset or CAR_CFG. Keep `air_load`, `air`, `acc`, and `turn`.
 
-Train the wheeled robot to follow planner-provided speed and heading commands on a flat, high-traction surface.
+This node only validates free-body, high-traction, low-speed straight driving
+and stopping, with the existing explicit wheel-speed servo and raw physics
+logging. Do not tune away the historical single-wheel reversal, launch old
+experiment matrices, start MPC/RL, or train a protective network for this node.
 
-This phase exists to validate the basic closed loop:
+Long-term interface and evidence constraints:
 
-planner command  
-→ policy observation  
-→ policy action  
-→ rate-limited vehicle execution  
-→ vehicle response  
-→ command-tracking reward
+- All four wheels remain in speed mode, including braking and protection.
+- Initial traction is unknown to the controller; no oil/patch entry cue.
+- Upper-layer outputs are four individual wheel-speed targets and status to
+  the planner. Do not rename the historical center steering input as yaw rate.
+- Online inputs: reference commands, wheel commands and encoder histories,
+  per-wheel feedback timestamps/validity, IMU, and explicitly identified
+  candidate current feedback. Keep age/freshness; held values are not new data.
+- Materials, geometric boundaries, contact forces, true body ground speed,
+  and world heading are scene/offline-evaluation quantities, not online inputs.
+- Torque divided by Kt is model-derived, not measured Iq. Keep real Iq invalid
+  until its definition and transmission path are established. Simulated
+  sample times and communication delays must be labelled assumptions.
+- Separate high-rate physics truth from deployment-format observations.
+- Preserve old USDs, experiments, checkpoints, and local modifications.
 
-Do not introduce later-stage traction estimation, failure prediction, or protective-control mechanisms into Phase 1 unless explicitly requested.
+The verified single-wheel result is: steady incremental torque balance passed;
+the 0.02 N*m sudden load produced about 128 ms reversal (also present at half
+dt); real current and message delays still require calibration. See
+`agent/experiments/2026-12-09_cobra_flex_5body_air_load.md`.
+
+Research order and node acceptance are maintained in `agent/objectives.md`.
 
 ***
 
@@ -53,6 +77,7 @@ Expected structure:
 ```text
 source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/
   __init__.py
+  cobra_flex/               # active Cobra vehicle, servo, protocol and logging
   mdp/
     __init__.py
     actions.py
@@ -76,13 +101,20 @@ Do not continue adding new research features under:
 - `isaaclab_tasks.user.dreamerv3`
 - the legacy `user/project` FailureAware namespace
 
-Existing code in those locations may be inspected and reused as references when appropriate, but new Phase 1 implementation should remain logically independent.
+Existing code in those locations may be inspected as references, but new Cobra implementation should remain logically independent.
 
 Do not move or delete legacy DreamerV3 or `user/project` code unless explicitly requested.
 
 ***
 
-## Current Phase 1 task
+## Historical Car4WD scope
+
+The following Car4WD Phase 1 sections, through Legacy-code boundaries, are
+retained historical task-specific guidance. Their geometry, observation
+allowances, steering action, MPC and PPO defaults do not apply to Cobra.
+The common Working rules and repository-safety rules below remain active.
+
+## Historical Car4WD Phase 1 task
 
 Primary training task:
 
@@ -98,7 +130,7 @@ Do not treat them as permanent repository-wide task IDs.
 
 ***
 
-## Current Phase 1 training stack
+## Historical Car4WD Phase 1 training stack
 
 Phase 1 uses:
 
@@ -147,7 +179,7 @@ If a later task explicitly uses DreamerV3, recurrent PPO, or another algorithm, 
 
 ***
 
-## Phase 1 architecture
+## Historical Car4WD Phase 1 architecture
 
 ### Robot asset
 
@@ -688,6 +720,10 @@ Do not use a future-stage metric to redefine success for Phase 1.
 
 Use the lightest useful verification level.
 
+For the active Cobra node, use offline protocol/analysis tests, a bounded
+scene smoke test, and the requested physical replay. PPO training and policy
+evaluation below apply only to historical or explicitly requested RL tasks.
+
 Recommended order:
 
 1. syntax / import checks
@@ -705,7 +741,7 @@ A failed command must be diagnosed from its actual traceback or output before ma
 
 ***
 
-## Phase 1 acceptance checks
+## Historical Car4WD Phase 1 acceptance checks
 
 Before treating CommandFollow as a usable baseline, verify:
 
@@ -734,7 +770,7 @@ The Phase 1 command-following baseline should first demonstrate meaningful learn
 
 ## Experiment discipline
 
-For every RL modification, record:
+For every control, simulation, protocol, or RL modification, record:
 
 - research question or hypothesis
 - task

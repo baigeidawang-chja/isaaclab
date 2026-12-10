@@ -2,7 +2,79 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Active objective: Phase 1 CommandFollow baseline
+## Active objective: Cobra Flex local low-traction protective control
+
+Updated 2026-12-10. The active platform is the four-wheel differential-drive
+Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
+Car4WD/Ackermann/PPO work below as history, not active configuration.
+
+### Research sequence
+
+1. Single-wheel execution baseline: completed the supplied five-body USD
+   load/release bench. Steady incremental torque balance passed. A 0.02 N*m
+   sudden load caused about 128 ms reversal, also observed at 0.5 ms dt.
+   Real current feedback and message timing remain uncalibrated. Keep this
+   result, including the transient failure, unchanged.
+2. Five-body full-vehicle normal baseline: **current execution node 1**.
+   Free chassis, high-traction flat ground, 0 -> 0.10 m/s -> hold -> 0.
+   Verify contacts, one wheel-speed loop, logging and stopping without tuning.
+3. Four front/rear axle traction combinations: high/high, high/low, low/high,
+   low/low. Freeze the normal baseline before controlled comparisons.
+4. Unknown-entry local strips and braking window: no entry/material hints to
+   the controller; quantify observability and available intervention time.
+5. Blind protective-algorithm tests: freeze thresholds/models before held-out
+   conditions; evaluate both protection and unnecessary intervention.
+6. Real-vehicle calibration and revalidation: motor dynamics, current meaning,
+   timing, geometry, IMU and contact assumptions, followed by paired tests.
+
+The completed single-wheel prerequisite and the present numbered execution
+node are distinct: this request calls the full-vehicle normal baseline node 1.
+
+### Permanent Cobra interface constraints
+
+- All wheels use speed mode throughout; output four wheel-speed targets plus
+  planner status. Initial traction is unknown; no oil-strip entry cue.
+- Online data: references, wheel command/encoder histories, individual
+  feedback sample/receive timing and validity, IMU, candidate current.
+- Keep truth ground speed, world heading, material, boundaries and contact
+  force solely in simulation diagnostics/offline evaluation.
+- Torque/Kt is a model-derived equivalent current, never actual Iq.
+  Simulated asynchronous timing is an assumption, not a hardware measurement.
+- Keep old experiments immutable; use new external-drive result directories.
+
+### Current node acceptance and scope
+
+- Reuse `eval_cobra_flex.py`, five-body asset loading, CobraSpeedServo and
+  recorder. Add `ground_stop` without changing `air_load`, `acc`, or `turn`.
+- Verify the supplied USD SHA-256, free base, four wheel contacts and forward
+  sign, zero duplicate implicit wheel drives, and unchanged servo gains.
+- Register steady-state and stopped criteria before running. Separate physical
+  truth, deployment observations and model-current feedback; record freshness.
+- Actually run low-speed straight driving and stopping; report true velocity,
+  heading drift, raw/significant reversal, stop time and distance, and limitations.
+- No old baseline matrix, MPC, RL, current-loop retuning, traction combinations
+  or protection-network training in this node.
+
+Single-wheel evidence:
+`agent/experiments/2026-12-09_cobra_flex_5body_air_load.md`.
+Raw data: `IsaacLabTrainingData/cobra_flex_air_load/20261209_5body_r1`.
+Node 1 completed locally on 2026-12-10: one 2s smoke and one 19s formal run,
+380 formal control steps / 19000 physics steps. Same USD and servo parameters;
+free body, all four contacts, no positive-command wheel reversal. Steady mean
+speed 0.0998354m/s, maximum drive heading drift 0.002429deg. The registered
+stop tolerance is first reached persistently at1.139s and confirmed at1.638s.
+Zero-speed braking produces recoil (minimum body vx -0.0146034m/s); preserve
+it as a normal-ground baseline limitation, not an oil/low-traction label.
+Maximum forward braking excursion is0.0131731m, distinct from the much smaller
+net stopping displacement. This is one local run, not hardware validation.
+Evidence: `agent/experiments/2026-12-10_cobra_flex_node1_ground_stop.md`.
+Data: `IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_r1/G01`.
+Next traction-combination experiments are not executed in this node.
+
+## Historical objective: Car4WD Phase 1 CommandFollow baseline
+
+Everything below is preserved Car4WD history. It does not set Cobra geometry,
+action semantics, privileged-input allowances, or the active research sequence.
 
 Build and validate a clean MLP-PPO baseline for wheeled-robot planner-command following on flat, high-traction ground.
 
@@ -87,7 +159,7 @@ Do not add the following until the CommandFollow baseline is stable and measured
 - waypoint navigation and obstacle recovery rewards
 - GRU-PPO or DreamerV3 changes
 
-## Planned research sequence
+## Historical Car4WD research sequence
 
 After Phase 1 is stable, advance in separate, controlled stages:
 

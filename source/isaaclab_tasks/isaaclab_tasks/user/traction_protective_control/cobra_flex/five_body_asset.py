@@ -72,3 +72,16 @@ def spawn_five_body(prim_path, cfg, translation=None, orientation=None):
             drive.GetTargetVelocityAttr().Set(0.)
             child.RemoveAPI(UsdPhysics.DriveAPI, "angular")
     return prim
+
+
+def spawn_ground_five_body(prim_path, cfg, translation=None, orientation=None):
+    """Explicit high-traction collision bindings in the runtime layer, not source USD."""
+    prim = spawn_five_body(prim_path, cfg, translation, orientation)
+    material_path = str(prim.GetPath()) + "/node1_high_traction"
+    material = sim_utils.RigidBodyMaterialCfg(static_friction=.8, dynamic_friction=.6,
+                                            restitution=0., friction_combine_mode="min")
+    material.func(material_path, material)
+    for child in Usd.PrimRange(prim):
+        if child.HasAPI(UsdPhysics.CollisionAPI):
+            sim_utils.bind_physics_material(str(child.GetPath()), material_path)
+    return prim
