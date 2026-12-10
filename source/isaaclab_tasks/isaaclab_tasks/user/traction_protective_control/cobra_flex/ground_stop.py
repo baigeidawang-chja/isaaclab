@@ -105,6 +105,8 @@ def runtime_audit(robot, recorder, source):
     if robot.is_fixed_base or robot.num_bodies != 5 or robot.num_joints != 4:
         raise RuntimeError("Expected free-base five-body four-joint articulation")
     audit = {"source": source, "fixed_base": robot.is_fixed_base, "joint_names": robot.joint_names,
+             "servo_parameters": robot.actuators["wheels"].cfg.parameters,
+             "servo_physics_dt_s": robot.actuators["wheels"].cfg.physics_dt_s,
              "body_names": robot.body_names, "mass_sum_kg": float(view.get_masses().sum()),
              "joint_stiffness": view.get_dof_stiffnesses()[0].cpu().tolist(),
              "joint_damping": view.get_dof_dampings()[0].cpu().tolist(), "wheels": {}, "collisions": []}
@@ -167,8 +169,8 @@ def run(args):
         if source["usd_sha256"] != criteria["usd_sha256"]:
             raise RuntimeError("USD differs from the frozen single-wheel experiment")
         (out/"source_asset_audit.json").write_text(json.dumps(source,indent=2))
-        base = load_config("nominal", args.physics_dt)
-        p = {"actuator": base["actuator"], "simulation": base["simulation"], "feedback": base["feedback"],
+        base = load_config(args.variant, args.physics_dt)
+        p = {"variant": base["variant"], "actuator": base["actuator"], "simulation": base["simulation"], "feedback": base["feedback"],
              "geometry": {"wheel_radius_m": source["wheels"]["front_left"]["radius_m"],
                           "wheel_width_m": source["wheels"]["front_left"]["width_m"],
                           "wheelbase_m": source["wheelbase_m"], "physical_track_m": source["physical_track_m"],
@@ -192,6 +194,8 @@ def run(args):
         scene.reset(); sim.forward()
         recorder = GroundRecorder(scene, sim, p, out, criteria)
         audit = runtime_audit(robot, recorder, source)
+        if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != dt:
+            raise RuntimeError("Runtime wheel servo does not match saved configuration")
         (out/"asset_audit.json").write_text(json.dumps(audit,indent=2))
         (out/"scene_config.json").write_text(json.dumps(cfg.to_dict(),indent=2,default=str))
         get_current_stage().GetRootLayer().Export(str(out/"scene.usda"))
@@ -232,6 +236,7 @@ def run(args):
                 recorder.after_control(step,index,recorder.reference,0.,packet,control_dt)
             recorder.flush()
         metadata = {"task": "CobraFlex-5Body-GroundStop-v1", "scenario": "ground_stop", "smoke": args.ground_smoke,
+                    "variant": args.variant, "servo_parameter_status": "simulation_assumption_not_factory_parameters",
                     "usd_path": source["usd_path"], "usd_sha256": source["usd_sha256"], "fixed_base": False,
                     "steps": recorder.control.count, "physics_steps": recorder.truth.count,
                     "wheel_physics_rows": recorder.physics.count, "deployment_rows": recorder.deploy.count,

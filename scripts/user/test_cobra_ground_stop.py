@@ -1,12 +1,14 @@
 """Offline tests for the simulated deployment boundary; no Isaac Sim required."""
 
 import importlib.util
+import copy
 import json
 from pathlib import Path
 import sys
 import types
 import unittest
 import numpy as np
+import pandas as pd
 
 MODULE = Path(__file__).resolve().parents[2]/"source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex"
 PACKAGE = "cobra_ground_test"
@@ -82,6 +84,32 @@ class StopCriteriaTests(unittest.TestCase):
 
     def test_raw_event_segmentation(self):
         self.assertEqual(analysis.intervals([False,True,True,False,True]),[(1,3),(4,5)])
+
+
+class ComparisonTests(unittest.TestCase):
+    """Synthetic geometry fixtures, not experimental observations."""
+
+    def test_COM_projection_and_path_are_not_net_displacement(self):
+        truth=pd.DataFrame(dict(physics_step=range(4),stage_index=[1,2,2,2],
+                                com_world_x_m=[10.,10.,10.,10.],com_world_y_m=[20.,20.013,20.006,20.001],
+                                world_x_m=[100.,200.,300.,400.]))
+        _,x,arc=analysis.braking_geometry(truth,{"heading_rad":np.pi/2})
+        np.testing.assert_allclose(x,[.013,.006,.001],atol=1e-14)
+        np.testing.assert_allclose(arc,[.013,.020,.025],atol=1e-14)
+        self.assertAlmostEqual(np.max(np.maximum.accumulate(x)-x),.012)
+        self.assertNotAlmostEqual(x.max(),x[-1])
+
+    def test_only_candidate_kp_change_is_allowed(self):
+        base={"actuator":{"kp_nm_per_rad_s":.006,"ki_nm_per_rad":.010},"physics_dt":.001}
+        candidate=copy.deepcopy(base);candidate["variant"]="kp_x2"
+        candidate["actuator"]["kp_nm_per_rad_s"]=.012
+        analysis.check_kp_only(base,candidate)
+        candidate["actuator"]["ki_nm_per_rad"]=.02
+        with self.assertRaises(AssertionError): analysis.check_kp_only(base,candidate)
+
+    def test_same_gain_is_not_the_requested_contrast(self):
+        base={"actuator":{"kp_nm_per_rad_s":.006}}
+        with self.assertRaises(AssertionError): analysis.check_kp_only(base,base)
 
 
 if __name__ == "__main__": unittest.main()
