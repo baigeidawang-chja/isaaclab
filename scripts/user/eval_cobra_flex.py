@@ -6,14 +6,26 @@ from isaaclab.app import AppLauncher
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output-dir", type=Path, required=True)
-parser.add_argument("--official-sources", type=Path, required=True)
-parser.add_argument("--scenario", choices=("air", "acc", "turn"), required=True)
+parser.add_argument("--official-sources", type=Path)
+parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load"), required=True)
 parser.add_argument("--wheel", choices=("front_left", "front_right", "rear_left", "rear_right"), default="front_left")
 parser.add_argument("--variant", choices=("nominal", "kp_x2", "inertia_half", "torque_half", "response_x2", "torque_x2"), default="nominal")
-parser.add_argument("--physics-dt", type=float, choices=(.01, .005), default=.01)
+parser.add_argument("--physics-dt", type=float, choices=(.01, .005, .001, .0005))
 parser.add_argument("--turn-hold-s", type=float, default=4., help="Explicit supplemental turn hold; same seven commands.")
+parser.add_argument("--five-body-usd", type=Path, default=Path.home()/"myproject/CobraFlex_5Body.usd")
+parser.add_argument("--load-torque-nm", type=float, choices=(0., .01, .02), default=.01)
+parser.add_argument("--wheel-rpm", type=float, choices=(-26., 26.), default=26.)
+parser.add_argument("--air-load-smoke", action="store_true")
 AppLauncher.add_app_launcher_args(parser)
 args = parser.parse_args()
+args.physics_dt = args.physics_dt or (.001 if args.scenario == "air_load" else .01)
+if args.scenario == "air_load":
+    if not args.five_body_usd.is_file():
+        parser.error(f"Missing five-body USD: {args.five_body_usd}")
+    if args.physics_dt not in (.001, .0005) or args.variant != "nominal":
+        parser.error("air_load requires1ms/0.5ms and frozen nominal servo parameters")
+elif args.official_sources is None or args.physics_dt not in (.01, .005):
+    parser.error("Existing scenarios require --official-sources and10ms/5ms physics")
 app = AppLauncher(args).app
 
 import importlib.metadata
@@ -155,7 +167,11 @@ def main():
 
 if __name__ == "__main__":
     try:
-        main()
+        if args.scenario == "air_load":
+            from isaaclab_tasks.user.traction_protective_control.cobra_flex.air_load import run
+            run(args)
+        else:
+            main()
     except BaseException:
         traceback.print_exc(); sys.stderr.flush()
         raise

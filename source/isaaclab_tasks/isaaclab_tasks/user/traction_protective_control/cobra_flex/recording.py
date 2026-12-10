@@ -34,23 +34,27 @@ class CsvStream:
 
 
 class CobraRecorder:
-    def __init__(self, scene, sim, parameters, output, airborne):
+    def __init__(self, scene, sim, parameters, output, airborne, asset_mapping=None):
         self.robot, self.sim, self.p = scene["robot"], sim, parameters
         self.airborne, self.output = airborne, Path(output)
         self.joints, self.bodies, self.suspensions = {}, {}, {}
-        for w, name in JOINTS.items():
+        mapping = asset_mapping or {w: {"joint": JOINTS[w], "body": f"{w}_wheel", "suspension": f"{w}_suspension"} for w in WHEELS}
+        self.joint_names = {w: mapping[w]["joint"] for w in WHEELS}
+        self.body_paths = {w: f"/World/envs/env_0/Cobra/{mapping[w]['body']}" for w in WHEELS}
+        for w, name in self.joint_names.items():
             ids, names = self.robot.find_joints([name], preserve_order=True)
             if names != [name] or len(ids) != 1:
                 raise RuntimeError(f"Invalid wheel mapping: {name}: {names}")
             self.joints[w] = ids[0]
-            self.bodies[w] = self.robot.find_bodies([f"{w}_wheel"], preserve_order=True)[0][0]
-            self.suspensions[w] = self.robot.find_joints([f"{w}_suspension"], preserve_order=True)[0][0]
+            self.bodies[w] = self.robot.find_bodies([mapping[w]["body"]], preserve_order=True)[0][0]
+            suspension = mapping[w]["suspension"]
+            self.suspensions[w] = self.robot.find_joints([suspension], preserve_order=True)[0][0] if suspension else None
         self.physics = CsvStream(self.output / "physics_steps.csv")
         self.settling = CsvStream(self.output / "settling_physics.csv")
         self.control = CsvStream(self.output / "steps.csv")
         self.feedback = CsvStream(self.output / "feedback.csv")
         self.wire = (self.output / "protocol.jsonl").open("x")
-        self.contact_views = {w: sim.physics_sim_view.create_rigid_contact_view(f"/World/envs/env_0/Cobra/{w}_wheel") for w in WHEELS}
+        self.contact_views = {w: sim.physics_sim_view.create_rigid_contact_view(self.body_paths[w]) for w in WHEELS}
         self.initial_root = self.robot.data.root_pos_w[0].cpu().numpy().copy()
         self.initial_angles = {w: float(self.robot.data.joint_pos[0, j]) for w, j in self.joints.items()}
         self.unwrapped_angles = dict(self.initial_angles)
@@ -67,7 +71,7 @@ class CobraRecorder:
         forces = self.robot.root_physx_view.get_dof_actuation_forces()
         servo = self.robot.actuators["wheels"]
         for w, j in self.joints.items():
-            ai = servo.joint_names.index(JOINTS[w])
+            ai = servo.joint_names.index(self.joint_names[w])
             self.pre[w].update(requested_torque_nm=float(self.robot.data.computed_torque[0, j]),
                                limited_torque_nm=float(servo.limited_torque[0, ai]),
                                applied_torque_nm=float(self.robot.data.applied_torque[0, j]),
@@ -94,7 +98,7 @@ class CobraRecorder:
             row = {
                 "physics_step": physics_step, "control_step": control_step, "substep": substep,
                 "stage_index": stage_index, "pre_time_s": physics_step*dt, "post_time_s": (physics_step+1)*dt,
-                "dt_s": dt, "wheel": w, "wire_field": WIRE_FIELDS[w], "joint_name": JOINTS[w], "joint_id": j,
+                "dt_s": dt, "wheel": w, "wire_field": WIRE_FIELDS[w], "joint_name": self.joint_names[w], "joint_id": j,
                 **self.pre[w], "post_speed_rad_s": post_speed, "post_position_rad": post_pos,
                 "raw_position_delta_rad": raw_delta, "position_delta_rad": delta,
                 "unwrapped_position_rad": self.unwrapped_angles[w],
@@ -102,9 +106,10 @@ class CobraRecorder:
                 "contact_fx_n": float(force[0]), "contact_fy_n": float(force[1]), "contact_fz_n": float(force[2]),
                 "contact_force_norm_n": float(np.linalg.norm(force)), "contact_detected": int(np.linalg.norm(force) > 1e-5),
                 "clearance_bound_m": clearance,
-                "suspension_position_m": float(d.joint_pos[0, self.suspensions[w]]),
+                "suspension_position_m": float(d.joint_pos[0, self.suspensions[w]]) if self.suspensions[w] is not None else "",
                 "iq_a": "", "iq_valid": 0,
             }
+            row.update(self.physics_extra(w, row))
             if not math.isfinite(post_speed) or not math.isfinite(post_pos):
                 raise RuntimeError("Nonfinite wheel state.")
             row_stream.append(row)
@@ -115,6 +120,12 @@ class CobraRecorder:
         self.max_root_displacement = max(self.max_root_displacement, float(displacement))
         if self.airborne and displacement > 1e-5:
             raise RuntimeError("Fixed chassis moved.")
+
+    def physics_extra(self, wheel, row):
+        return {}
+
+    def control_extra(self):
+        return {}
 
     def after_control(self, step, stage_index, reference_v, reference_yaw, packet, control_dt):
         d, radius = self.robot.data, self.p["feedback"]["firmware_odometry_diameter_m"] / 2
@@ -145,6 +156,7 @@ class CobraRecorder:
             row[f"target_{w}_rad_s"] = self.last[w]["target_speed_rad_s"]
             row[f"actual_{w}_rad_s"] = self.last[w]["post_speed_rad_s"]
             row[f"submitted_torque_{w}_nm"] = self.last[w]["submitted_torque_nm"]
+        row.update(self.control_extra())
         self.control.append(row)
         if step % 20 == 19:
             self.flush()

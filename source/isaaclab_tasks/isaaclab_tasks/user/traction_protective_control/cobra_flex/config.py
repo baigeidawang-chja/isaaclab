@@ -66,3 +66,27 @@ def scene_config(parameters, official_meshes, airborne=False):
         },
     )
     return config
+
+
+def five_body_scene_config(parameters, usd_path):
+    """Fixed, airborne supplied USD with only the explicit four-wheel servo active."""
+    from .five_body_asset import MAPPING, spawn_five_body
+
+    a = parameters["actuator"]
+    config = CobraSceneCfg(num_envs=1, env_spacing=3.)
+    config.robot = ArticulationCfg(
+        prim_path="{ENV_REGEX_NS}/Cobra",
+        spawn=sim_utils.UsdFileCfg(
+            func=spawn_five_body, usd_path=str(usd_path), activate_contact_sensors=True,
+            articulation_props=sim_utils.ArticulationRootPropertiesCfg(
+                fix_root_link=True, enabled_self_collisions=False,
+                solver_position_iteration_count=8, solver_velocity_iteration_count=4)),
+        init_state=ArticulationCfg.InitialStateCfg(pos=(0., 0., 1.), joint_pos={".*": 0.}, joint_vel={".*": 0.}),
+        actuators={"wheels": CobraSpeedServoCfg(
+            joint_names_expr=[MAPPING[w]["joint"] for w in MAPPING], parameters=a,
+            physics_dt_s=parameters["simulation"]["physics_dt_s"],
+            effort_limit=a["torque_limit_nm"], effort_limit_sim=1.,
+            velocity_limit=a["no_load_speed_rad_s"], velocity_limit_sim=a["solver_velocity_limit_rad_s"],
+            armature=a["armature_kg_m2"], friction=a["joint_friction"])},
+    )
+    return config
