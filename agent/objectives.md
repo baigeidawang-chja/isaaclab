@@ -15,11 +15,12 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
    sudden load caused about 128 ms reversal, also observed at 0.5 ms dt.
    Real current feedback and message timing remain uncalibrated. Keep this
    result, including the transient failure, unchanged.
-2. Five-body full-vehicle normal baseline: **current execution node 1**.
+2. Five-body full-vehicle normal baseline: node 1 completed.
    Free chassis, high-traction flat ground, 0 -> 0.10 m/s -> hold -> 0.
    Verify contacts, one wheel-speed loop, logging and stopping without tuning.
-3. Four front/rear axle traction combinations: high/high, high/low, low/high,
-   low/low. Freeze the normal baseline before controlled comparisons.
+3. Four front/rear axle traction combinations: **current execution node 2**.
+   Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
+   subsequent Cobra nodes; retain nominal only for historical reproduction.
 4. Unknown-entry local strips and braking window: no entry/material hints to
    the controller; quantify observability and available intervention time.
 5. Blind protective-algorithm tests: freeze thresholds/models before held-out
@@ -27,8 +28,8 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
 6. Real-vehicle calibration and revalidation: motor dynamics, current meaning,
    timing, geometry, IMU and contact assumptions, followed by paired tests.
 
-The completed single-wheel prerequisite and the present numbered execution
-node are distinct: this request calls the full-vehicle normal baseline node 1.
+Execution nodes are numbered from the single-wheel node 0; full vehicle is
+node 1 and axle traction is node 2.
 
 ### Permanent Cobra interface constraints
 
@@ -45,15 +46,22 @@ node are distinct: this request calls the full-vehicle normal baseline node 1.
 ### Current node acceptance and scope
 
 - Reuse `eval_cobra_flex.py`, five-body asset loading, CobraSpeedServo and
-  recorder. Add `ground_stop` without changing `air_load`, `acc`, or `turn`.
+  recorder. Add `axle_traction`; preserve historical scene defaults/behavior.
 - Verify the supplied USD SHA-256, free base, four wheel contacts and forward
-  sign, zero duplicate implicit wheel drives, and unchanged servo gains.
+  sign, zero duplicate implicit wheel drives, and complete configuration equal
+  to G01_kp_x2: Kp=.012, Ki=.010, torque=.080 N*m, response=.005 s,
+  anti-windup=.050 s. These remain simulation assumptions.
 - Register steady-state and stopped criteria before running. Separate physical
   truth, deployment observations and model-current feedback; record freshness.
-- Actually run low-speed straight driving and stopping; report true velocity,
-  heading drift, raw/significant reversal, stop time and distance, and limitations.
-- No old baseline matrix, MPC, RL, current-loop retuning, traction combinations
-  or protection-network training in this node.
+- Run HH first and check against historical G01_kp_x2, then LH/HL/LL once
+  each with the same 19s schedule. Ground stays high; per-axle wheel collision
+  materials use H=.8/.6 or L=.20/.15 (simulation test values), min combination.
+- Audit USD bindings and PhysX materials; record contacts and post-settle states.
+- Evaluate LH vs HH, LH vs HL and LL using phase-specific physical responses
+  and causal deployment observations. Distinguish held/asynchronous encoder
+  values, real refreshes, ideal IMU and model-derived candidate current.
+- No spatial-entry timing, old matrix, MPC/RL, retuning, extra excitation or
+  classifier training. Use outcomes to choose strips versus controlled probing.
 
 Single-wheel evidence:
 `agent/experiments/2026-12-09_cobra_flex_5body_air_load.md`.
@@ -69,7 +77,29 @@ Maximum forward braking excursion is0.0131731m, distinct from the much smaller
 net stopping displacement. This is one local run, not hardware validation.
 Evidence: `agent/experiments/2026-12-10_cobra_flex_node1_ground_stop.md`.
 Data: `IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_r1/G01`.
-Next traction-combination experiments are not executed in this node.
+Historical node1 above used nominal and remains unchanged.
+
+User-approved fixed actuator update, 2026-12-10: node0 kp_x2 removed F02's
+128ms reversal, retained torque balance, but load recovery lengthened from
+2.454s to4.183s. Node1 kp_x2 passed original criteria: startup overshoot5.065%,
+maximum forward8.329mm, recoil7.065mm, stop onset/confirmation .184/.683s.
+Small recoil continues after confirmation; this is not a zero-motion guarantee.
+Evidence: `agent/experiments/2026-12-10_cobra_flex_node0_kp_x2.md` and
+`agent/experiments/2026-12-10_cobra_flex_node1_kp_comparison.md`.
+Frozen reference: `IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2`.
+
+Node2 completed locally on2026-12-10: HH/LH/HL/LL each one19s run, fixed kp_x2,
+380 control /19000 physics steps each. Runtime USD bindings and PhysX materials
+verified; HH raw trajectory reproduced node1 exactly. All four passed the original
+normal-ground metrics; max forward8.329-8.337mm and stop confirmation.683s.
+LH/HL/LL showed no sustained descriptive encoder/IMU difference under this0.10m/s
+excitation. Isolated IMU pulses and large asynchronous transient axle differences
+are confounds, not low-traction labels. Model-current differences added no sustained
+separation; actual Iq remains unavailable. Recommended next prerequisite is a
+separately approved, bounded wheel-speed probing experiment with kp_x2 frozen,
+before claiming unknown-entry strip observability. No probing/control was run here.
+Evidence: `agent/experiments/2026-12-10_cobra_flex_node2_axle_traction.md`.
+Data: `IsaacLabTrainingData/cobra_flex_axle_traction/20261210_node2_r1`; final analysis_v3.
 
 ## Historical objective: Car4WD Phase 1 CommandFollow baseline
 

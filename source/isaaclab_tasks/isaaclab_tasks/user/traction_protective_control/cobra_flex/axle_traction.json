@@ -1,0 +1,16 @@
+{
+  "version": "cobra_node2_axle_traction_20261210_v1_preregistered",
+  "fixed_variant": "kp_x2",
+  "front_rear_groups": ["HH", "LH", "HL", "LL"],
+  "materials": {"H": [0.8, 0.6], "L": [0.20, 0.15]},
+  "low_friction_status": "simulation_test_values_not_hardware_calibration",
+  "combine": "min",
+  "spatial_patch": false,
+  "analysis_windows_s": {"startup": [3.0, 5.0], "constant": [5.0, 13.0], "steady_tail": [11.0, 13.0], "braking": [13.0, 19.0]},
+  "visibility_thresholds": {"wheel_rad_s": 0.05, "imu_ax_m_s2": 0.05, "imu_yaw_rate_rad_s": 0.01, "model_current_a": 0.003},
+  "visibility_min_span_s": 0.15,
+  "visibility_min_fresh_samples_per_wheel": 2,
+  "visibility_status": "Preregistered descriptive paired differences, not a trained detector or hardware noise floor. Wheel threshold about five 0.1rpm encoder counts; other thresholds are analysis conventions. Report raw amplitudes even below threshold. HH is an offline counterfactual, not an online input.",
+  "HH_reference_tolerances": {"startup_overshoot_percent": 0.5, "brake_max_forward_excursion_m": 0.001, "brake_max_reverse_excursion_from_peak_m": 0.001, "stop_confirmation_delay_s": 0.10},
+  "HH_tolerance_status": "Baseline-consistency investigation gate, not performance tuning. Preserve any discrepant run before diagnosis."
+}

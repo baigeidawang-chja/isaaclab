@@ -21,6 +21,9 @@ spec.loader.exec_module(module)
 analysis_spec = importlib.util.spec_from_file_location("ground_analysis", Path(__file__).with_name("analyze_cobra_ground_stop.py"))
 analysis = importlib.util.module_from_spec(analysis_spec)
 analysis_spec.loader.exec_module(analysis)
+axle_spec = importlib.util.spec_from_file_location(PACKAGE+".axle_traction", MODULE/"axle_traction.py")
+axle = importlib.util.module_from_spec(axle_spec)
+axle_spec.loader.exec_module(axle)
 
 
 class FeedbackTests(unittest.TestCase):
@@ -110,6 +113,18 @@ class ComparisonTests(unittest.TestCase):
     def test_same_gain_is_not_the_requested_contrast(self):
         base={"actuator":{"kp_nm_per_rad_s":.006}}
         with self.assertRaises(AssertionError): analysis.check_kp_only(base,base)
+
+
+class AxleMaterialTests(unittest.TestCase):
+    def test_front_rear_order_and_left_right_equality(self):
+        for group in ("HH", "LH", "HL", "LL"):
+            values = axle.wheel_materials(group)
+            for axis, letter in zip(("front", "rear"), group):
+                self.assertEqual(values[axis+"_left"], values[axis+"_right"])
+                self.assertEqual(values[axis+"_left"], [.8,.6] if letter == "H" else [.2,.15])
+
+    def test_invalid_group_rejected(self):
+        with self.assertRaises(ValueError): axle.wheel_materials("low_front")
 
 
 if __name__ == "__main__": unittest.main()

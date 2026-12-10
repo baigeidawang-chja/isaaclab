@@ -100,7 +100,7 @@ class GroundRecorder(CobraRecorder):
         for stream in (self.truth, self.deploy, self.candidate): stream.close()
 
 
-def runtime_audit(robot, recorder, source):
+def runtime_audit(robot, recorder, source, expected_wheel_materials=None):
     view, stage = robot.root_physx_view, get_current_stage()
     if robot.is_fixed_base or robot.num_bodies != 5 or robot.num_joints != 4:
         raise RuntimeError("Expected free-base five-body four-joint articulation")
@@ -123,6 +123,7 @@ def runtime_audit(robot, recorder, source):
             "axle_inertia_kg_m2": float(inertia[1,1]), "armature_kg_m2": float(view.get_dof_armatures()[0,jid]),
             "solver_velocity_limit_rad_s": float(view.get_dof_max_velocities()[0,jid]),
             "solver_effort_limit_nm": float(view.get_dof_max_forces()[0,jid]), "usd_velocity_drive_active": False}
+    seen_wheels = set()
     for root in ("/World/envs/env_0/Cobra", "/World/ground"):
         for prim in Usd.PrimRange(stage.GetPrimAtPath(root)):
             if not prim.HasAPI(UsdPhysics.CollisionAPI): continue
@@ -132,10 +133,19 @@ def runtime_audit(robot, recorder, source):
                      "static_friction": api.GetStaticFrictionAttr().Get(),
                      "dynamic_friction": api.GetDynamicFrictionAttr().Get(),
                      "combine": PhysxSchema.PhysxMaterialAPI(mat.GetPrim()).GetFrictionCombineModeAttr().Get()}
-            if not np.allclose([entry["static_friction"], entry["dynamic_friction"]], [.8,.6]) or entry["combine"] != "min":
-                raise RuntimeError(f"High-traction material binding not active: {entry}")
+            expected = [.8, .6]
+            if expected_wheel_materials is not None:
+                for wheel, mapping in MAPPING.items():
+                    if str(prim.GetPath()).startswith(f"/World/envs/env_0/Cobra/{mapping['body']}/"):
+                        expected = expected_wheel_materials[wheel]
+                        entry["wheel"] = wheel
+                        seen_wheels.add(wheel)
+            if not np.allclose([entry["static_friction"], entry["dynamic_friction"]], expected) or entry["combine"] != "min":
+                raise RuntimeError(f"Expected material {expected}/min not active: {entry}")
             audit["collisions"].append(entry)
     if not audit["collisions"]: raise RuntimeError("No collision geometry found")
+    if expected_wheel_materials is not None and seen_wheels != set(WHEELS):
+        raise RuntimeError("Missing per-wheel collision material audit")
     return audit
 
 
@@ -146,6 +156,10 @@ def run(args):
     module = Path(__file__).parent
     repo = module.parents[5]
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
+    axle_scene = args.scenario == "axle_traction"
+    if axle_scene:
+        from . import axle_traction
+        (out/"axle_traction_criteria.json").write_bytes((module/"axle_traction.json").read_bytes())
     (out/"criteria.json").write_text(json.dumps(criteria, indent=2))
     (out/"invocation.json").write_text(json.dumps(sys.argv, indent=2))
     sources = list(module.glob("*.py"))+list(module.glob("*.json"))+[repo/"scripts/user/eval_cobra_flex.py", repo/"AGENTS.md", repo/"agent/objectives.md"]
@@ -177,6 +191,9 @@ def run(args):
                           "total_mass_kg": source["mass_sum_kg"], "source": "supplied_USD_not_procedural_asset"},
              "observation_timing": criteria["feedback"], "current_status": criteria["current_status"]}
         (out/"config.json").write_text(json.dumps(p,indent=2))
+        if axle_scene:
+            reference_audit = axle_traction.reference_check(p, source, args.actuator_reference)
+            (out/"reference_audit.json").write_text(json.dumps(reference_audit, indent=2))
         dt, control_dt = args.physics_dt, criteria["control_dt_s"]
         decimation = round(control_dt/dt)
         stages = criteria["smoke_stages_s"] if args.ground_smoke else criteria["formal_stages_s"]
@@ -188,12 +205,21 @@ def run(args):
         sim.set_camera_view([1.2,-1.2,.7], [.45,0.,.08])
         cfg = five_body_scene_config(p, args.five_body_usd.resolve(), airborne=False)
         scene = InteractiveScene(cfg)
+        expected = axle_traction.bind_axle_materials(args.traction_group) if axle_scene else None
         sim.reset()
         robot = scene["robot"]
         robot.write_joint_state_to_sim(torch.zeros_like(robot.data.joint_pos), torch.zeros_like(robot.data.joint_vel))
         scene.reset(); sim.forward()
         recorder = GroundRecorder(scene, sim, p, out, criteria)
-        audit = runtime_audit(robot, recorder, source)
+        audit = runtime_audit(robot, recorder, source, expected)
+        if axle_scene:
+            audit["physx_wheel_materials"] = axle_traction.audit_physx_materials(robot, expected)
+            old_audit = json.loads((args.actuator_reference/"asset_audit.json").read_text())
+            if any(audit[k] != v for k, v in old_audit.items() if k != "collisions"):
+                raise RuntimeError("Runtime dynamics differ from frozen G01_kp_x2")
+            audit["traction_group_front_rear"] = args.traction_group
+            audit["expected_wheel_materials"] = expected
+            audit["frozen_runtime_dynamics_match"] = True
         if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != dt:
             raise RuntimeError("Runtime wheel servo does not match saved configuration")
         (out/"asset_audit.json").write_text(json.dumps(audit,indent=2))
@@ -253,6 +279,12 @@ def run(args):
                     "runtime": {"python": sys.executable, "isaac_sim": (repo/"_isaac_sim/VERSION").read_text().strip(),
                                 "versions": {n: importlib.metadata.version(n) for n in ("isaaclab","torch","numpy")}}}
         (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if axle_scene:
+            metadata.update(task="CobraFlex-5Body-AxleTraction-v1", scenario="axle_traction",
+                            traction_group_front_rear=args.traction_group, spatial_patch=False,
+                            fixed_actuator="kp_x2_user_adopted_for_node2_and_later",
+                            material_status="low_friction_simulation_test_values_not_calibrated")
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:
         (out/"error.txt").write_text(traceback.format_exc())

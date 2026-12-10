@@ -7,9 +7,11 @@ from isaaclab.app import AppLauncher
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output-dir", type=Path, required=True)
 parser.add_argument("--official-sources", type=Path)
-parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop"), required=True)
+parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop", "axle_traction"), required=True)
 parser.add_argument("--wheel", choices=("front_left", "front_right", "rear_left", "rear_right"), default="front_left")
-parser.add_argument("--variant", choices=("nominal", "kp_x2", "inertia_half", "torque_half", "response_x2", "torque_x2"), default="nominal")
+parser.add_argument("--variant", choices=("nominal", "kp_x2", "inertia_half", "torque_half", "response_x2", "torque_x2"))
+parser.add_argument("--traction-group", choices=("HH", "LH", "HL", "LL"), default="HH")
+parser.add_argument("--actuator-reference", type=Path, default=Path("/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2"))
 parser.add_argument("--physics-dt", type=float, choices=(.01, .005, .001, .0005))
 parser.add_argument("--turn-hold-s", type=float, default=4., help="Explicit supplemental turn hold; same seven commands.")
 parser.add_argument("--five-body-usd", type=Path, default=Path.home()/"myproject/CobraFlex_5Body.usd")
@@ -19,8 +21,11 @@ parser.add_argument("--air-load-smoke", action="store_true")
 parser.add_argument("--ground-smoke", action="store_true")
 AppLauncher.add_app_launcher_args(parser)
 args = parser.parse_args()
-args.physics_dt = args.physics_dt or (.001 if args.scenario in ("air_load", "ground_stop") else .01)
-if args.scenario in ("air_load", "ground_stop"):
+args.variant = args.variant or ("kp_x2" if args.scenario == "axle_traction" else "nominal")
+args.physics_dt = args.physics_dt or (.001 if args.scenario in ("air_load", "ground_stop", "axle_traction") else .01)
+if args.scenario == "axle_traction" and (args.variant != "kp_x2" or args.physics_dt != .001):
+    parser.error("Node2 freezes kp_x2 and 1ms physics; historical scenarios remain available")
+if args.scenario in ("air_load", "ground_stop", "axle_traction"):
     if not args.five_body_usd.is_file():
         parser.error(f"Missing five-body USD: {args.five_body_usd}")
     variants = ("nominal", "kp_x2")
@@ -172,7 +177,7 @@ if __name__ == "__main__":
         if args.scenario == "air_load":
             from isaaclab_tasks.user.traction_protective_control.cobra_flex.air_load import run
             run(args)
-        elif args.scenario == "ground_stop":
+        elif args.scenario in ("ground_stop", "axle_traction"):
             from isaaclab_tasks.user.traction_protective_control.cobra_flex.ground_stop import run
             run(args)
         else:

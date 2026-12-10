@@ -27,18 +27,28 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra Node 1: five-body full-vehicle normal-ground baseline**
+**Cobra Node 2: all-wheel speed mode, fixed actuator, four front/rear traction combinations**
 
-Current entry point: `scripts/user/eval_cobra_flex.py --scenario ground_stop`.
+Current entry point: `scripts/user/eval_cobra_flex.py --scenario axle_traction --traction-group HH`.
 Implementation namespace: `isaaclab_tasks.user.traction_protective_control.cobra_flex`.
 Use the same `CobraFlex_5Body.usd` as the single-wheel load/release experiment;
 verify its path/hash and runtime geometry instead of substituting the old
-generated Cobra asset or CAR_CFG. Keep `air_load`, `air`, `acc`, and `turn`.
+generated Cobra asset or CAR_CFG. Keep `ground_stop`, `air_load`, `air`, `acc`, and `turn`.
 
-This node only validates free-body, high-traction, low-speed straight driving
-and stopping, with the existing explicit wheel-speed servo and raw physics
-logging. Do not tune away the historical single-wheel reversal, launch old
-experiment matrices, start MPC/RL, or train a protective network for this node.
+The user adopted `kp_x2` for node 2 and subsequent Cobra experiments: Kp=0.012,
+Ki=0.010, torque limit=0.080 N*m, response=5 ms, anti-windup=50 ms.
+These are simulation parameters, not DDSM400 factory settings. Freeze the full
+actuator configuration against node1 G01_kp_x2, not just these five values.
+New axle_traction defaults to and requires kp_x2; historical entry points keep
+their original nominal default and support explicit kp_x2 for reproduction.
+
+This node compares HH, LH, HL, LL (front/rear), with H=0.8/0.6 and
+L=0.20/0.15 static/dynamic friction and min combination. Bind axle materials
+to wheel collisions on the same seamless high-traction plane. This is fixed
+whole-run axle traction, not a spatial strip or an entry event. Freeze the
+19 s zero / 0.10 m/s / zero replay, 1 ms physics and 50 ms control. Analyze
+physical truth separately from received wheel/IMU data; do not retune gains,
+increase excitation, start MPC/RL, or train a classifier/protective network.
 
 Long-term interface and evidence constraints:
 
@@ -57,10 +67,14 @@ Long-term interface and evidence constraints:
 - Separate high-rate physics truth from deployment-format observations.
 - Preserve old USDs, experiments, checkpoints, and local modifications.
 
-The verified single-wheel result is: steady incremental torque balance passed;
+The historical nominal single-wheel result is: steady incremental torque balance passed;
 the 0.02 N*m sudden load produced about 128 ms reversal (also present at half
 dt); real current and message delays still require calibration. See
 `agent/experiments/2026-12-09_cobra_flex_5body_air_load.md`.
+The adopted kp_x2 removed that reversal while extending load recovery from
+2.454 to4.183 s (node0); node1 reduced startup overshoot to5.07%, maximum
+forward excursion to8.329 mm and recoil to7.065 mm. Stop-tolerance confirmation
+at0.683 s does not mean no subsequent motion. Preserve both gains' records.
 
 Research order and node acceptance are maintained in `agent/objectives.md`.
 
