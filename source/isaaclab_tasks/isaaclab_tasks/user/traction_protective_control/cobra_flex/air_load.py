@@ -75,7 +75,7 @@ def run(args):
     try:
         source = audit_source(args.five_body_usd)
         (out/"source_asset_audit.json").write_text(json.dumps(source, indent=2))
-        p = load_config("nominal", args.physics_dt)
+        p = load_config(args.variant, args.physics_dt)
         p["geometry"].update(wheelbase_m=source["wheelbase_m"], physical_track_m=source["physical_track_m"],
                              wheel_radius_m=source["wheels"]["front_left"]["radius_m"],
                              wheel_width_m=source["wheels"]["front_left"]["width_m"],
@@ -100,12 +100,16 @@ def run(args):
         scene = InteractiveScene(cfg)
         sim.reset()
         robot = scene["robot"]
+        servo = robot.actuators["wheels"]
+        if servo.cfg.parameters != p["actuator"] or servo.cfg.physics_dt_s != args.physics_dt:
+            raise RuntimeError("Instantiated wheel servo differs from saved configuration")
         # The USD base has a nonzero local z. Preserve the actual fixed-joint world pose.
         robot.write_joint_state_to_sim(torch.zeros_like(robot.data.joint_pos), torch.zeros_like(robot.data.joint_vel))
         scene.reset(); sim.forward()
         recorder = AirLoadRecorder(scene, sim, p, out, True, criteria=criteria)
         view, stage = robot.root_physx_view, get_current_stage()
         audit = {"source": source, "fixed_base": robot.is_fixed_base, "body_names": robot.body_names,
+                 "servo_parameters": servo.cfg.parameters, "servo_physics_dt_s": servo.cfg.physics_dt_s,
                  "joint_names": robot.joint_names, "mass_sum_kg": float(view.get_masses().sum()),
                  "actual_joint_stiffness": view.get_dof_stiffnesses()[0].cpu().tolist(),
                  "actual_joint_damping": view.get_dof_dampings()[0].cpu().tolist(), "wheels": {}}
@@ -183,6 +187,7 @@ def run(args):
                 recorder.after_control(step, stage_index, 0., 0., packet, control_dt)
             recorder.flush()
         metadata = {"task": "CobraFlex-5Body-AirLoad-v1", "scenario": "air_load", "smoke": args.air_load_smoke,
+            "variant": args.variant, "servo_parameter_status": "simulation_assumptions_not_factory_parameters",
             "usd_path": source["usd_path"], "usd_sha256": source["usd_sha256"], "wheel": args.wheel,
             "command_rpm": args.wheel_rpm, "load_torque_nm": args.load_torque_nm, "segment_s": segment,
             "duration_s": duration, "steps": recorder.control.count, "physics_steps": recorder.physics.count//4,

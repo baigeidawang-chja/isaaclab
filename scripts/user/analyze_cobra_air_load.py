@@ -119,10 +119,14 @@ def validate(path, data, control, meta):
     assert meta["maximum_root_displacement_m"] <= 1e-5
     assert data.loc[data.stage_index != 2,"external_load_axle_nm"].abs().max() == 0
     assert data.loc[data.wheel != meta["wheel"],"external_load_axle_nm"].abs().max() == 0
+    loaded = data[(data.stage_index==2)&(data.wheel==meta["wheel"])]
+    assert np.allclose(loaded.external_load_axle_nm,-np.sign(meta["command_rpm"])*meta["load_torque_nm"],atol=1e-7,rtol=0)
     assert np.allclose(data.submitted_torque_nm,data.applied_torque_nm,atol=1e-7,rtol=0)
     assert np.allclose(data.model_output_equivalent_current_a*.30,data.submitted_torque_nm,atol=1e-14,rtol=0)
     assert np.allclose(data.model_request_equivalent_current_a*.30,data.requested_torque_nm,atol=1e-14,rtol=0)
     feedback = pd.read_csv(path/"feedback.csv")
+    assert len(feedback) == len(control)
+    assert meta["termination_reason"] == "evaluation_horizon" and meta["automatic_resets"] == 0
     checks = {"physical_rows":len(data),"control_rows":len(control),"feedback_rows":len(feedback),"wheel_checks":{}}
     for wheel in WHEELS:
         w = data[data.wheel == wheel].reset_index(drop=True)
@@ -154,7 +158,7 @@ def run_metrics(name,path,baseline=None):
     rows, events = [],[]
     for wheel,w in data.groupby("wheel"):
         w = w.reset_index(drop=True)
-        eligible = abs(w.ramp_target_rad_s)>=1
+        eligible = (abs(w.ramp_target_rad_s)>=1) & (sign*w.message_target_rad_s>0)
         for label,threshold in (("raw",0.),("significant",criteria["significant_reversal_rad_s"])):
             mask = eligible & (sign*w.post_speed_rad_s < -threshold)
             for a,b in intervals(mask):
@@ -198,6 +202,8 @@ def run_metrics(name,path,baseline=None):
     delta_tau = float(load.last_1s_motor_torque_nm-base_tau)
     residual = delta_tau+float(load.last_1s_external_torque_nm)
     tolerance = max(criteria["balance_absolute_tolerance_nm"],meta["load_torque_nm"]*criteria["balance_relative_tolerance"])
+    active = data[(data.wheel==meta["wheel"]) & (abs(data.ramp_target_rad_s)>=1)
+                  & (sign*data.message_target_rad_s>0)]
     summary = {"run":name,"rpm":meta["command_rpm"],"load_nm":meta["load_torque_nm"],"physics_dt_s":dt,
         "control_steps":meta["steps"],"physics_steps":meta["physics_steps"],
         "loaded_max_deviation_rad_s":float(load.maximum_abs_speed_error_rad_s),"loaded_recovery_s":load.recovery_s,
@@ -206,6 +212,7 @@ def run_metrics(name,path,baseline=None):
         "increment_baseline":"paired_F0_same_window" if baseline is not None else "same_run_preload",
         "motor_torque_increment_nm":delta_tau,"model_current_increment_a":delta_tau/criteria["equivalent_kt_nm_per_a"],
         "within_run_motor_increment_nm":float(load.last_1s_motor_torque_nm-pre.last_1s_motor_torque_nm),
+        "within_run_balance_residual_nm":float(load.last_1s_motor_torque_nm-pre.last_1s_motor_torque_nm+load.last_1s_external_torque_nm),
         "increment_balance_residual_nm":residual,"balance_tolerance_nm":tolerance,
         "steady_balance_pass":bool(load.last_1s_in_band and load.last_1s_saturation_samples==0 and abs(residual)<=tolerance),
         "unload_peak_directional_overshoot_rad_s":float(release.directional_overshoot_rad_s),
@@ -214,6 +221,9 @@ def run_metrics(name,path,baseline=None):
         "total_saturation_s":float(data[data.wheel==meta["wheel"]].torque_saturated.sum()*dt),
         "raw_reversal_samples":sum(e["samples"] for e in raw),"raw_reversal_events":len(raw),
         "no_raw_reversal_pass":len(raw)==0,
+        "eligible_minimum_directional_speed_rad_s":float((sign*active.post_speed_rad_s).min()),
+        "eligible_reverse_position_samples":int((sign*active.position_delta_rad<0).sum()),
+        "eligible_reverse_position_angle_rad":float(-np.minimum(sign*active.position_delta_rad,0).sum()),
         "significant_reversal_samples":sum(e["samples"] for e in sig),"significant_reversal_events":len(sig),
         "longest_raw_reversal_s":max((e["duration_s"] for e in raw),default=0.),
         "total_reverse_angle_rad":sum(e["reverse_angle_rad"] for e in raw),
@@ -248,17 +258,119 @@ def plot_case(meta,data,packets,out,name):
     fig.tight_layout();fig.savefig(out/f"{name}_aligned.png",dpi=170);plt.close(fig)
 
 
+def phase1_checks(results):
+    """Strict screen of the two candidate runs; no missing check defaults to pass."""
+    if not {"F0", "F02"}.issubset(results):
+        raise ValueError("Phase 1 needs both F0 and F02")
+    checks = []
+    def add(run, check, passed, value, limit):
+        checks.append(dict(run=run, check=check, passed=bool(passed), value=value, limit=limit))
+    for name in ("F0", "F02"):
+        meta,c,data,control,s,rows,events,integrity = results[name]
+        add(name,"complete_24s",meta["steps"]==480 and meta["physics_steps"]==24000
+            and meta["physics_dt_s"]==.001 and meta["segment_s"]==6 and meta["command_rpm"]==26
+            and meta["wheel"]=="front_left" and meta["load_torque_nm"]==(0. if name=="F0" else .02),
+            meta["physics_steps"],"480 control /24000 physics, FL +26rpm, original schedule")
+        add(name,"no_raw_reversal",s["raw_reversal_events"]==0,s["raw_reversal_events"],0)
+        add(name,"unexcited_wheels",s["other_wheels_max_abs_speed_rad_s"]<=c["unexcited_wheel_tolerance_rad_s"],
+            s["other_wheels_max_abs_speed_rad_s"],c["unexcited_wheel_tolerance_rad_s"])
+        add(name,"no_contact",s["maximum_contact_force_n"]<=c["no_contact_max_n"],s["maximum_contact_force_n"],c["no_contact_max_n"])
+        add(name,"clearance",meta["minimum_clearance_bound_m"]>=c["minimum_clearance_bound_m"],
+            meta["minimum_clearance_bound_m"],c["minimum_clearance_bound_m"])
+        add(name,"fixed_chassis",s["root_displacement_m"]<=c["maximum_fixed_body_displacement_m"],
+            s["root_displacement_m"],c["maximum_fixed_body_displacement_m"])
+        add(name,"log_integrity",bool(integrity),integrity["physical_rows"],"validate() passed")
+        for row in rows:
+            if row["wheel"]==meta["wheel"] and row["stage"] in (1,2,3):
+                expected = round(c["steady_window_s"]/meta["physics_dt_s"])
+                add(name,f"stage{row['stage']}_all_last1s_in_band",row["last_1s_in_band"] and row["steady_samples"]==expected,
+                    row["last_1s_in_band"],f"all {expected} samples within +/-{c['speed_band_rad_s']} rad/s")
+        loaded = next(r for r in rows if r["wheel"]==meta["wheel"] and r["stage"]==2)
+        add(name,"loaded_last1s_no_saturation",loaded["last_1s_saturation_samples"]==0,loaded["last_1s_saturation_samples"],0)
+    s = results["F02"][4]
+    add("F02","paired_F0_torque_balance",s["increment_baseline"]=="paired_F0_same_window"
+        and abs(s["motor_torque_increment_nm"]-.020)<=.001
+        and abs(s["increment_balance_residual_nm"])<=.001,s["motor_torque_increment_nm"],"+0.020 +/-0.001 Nm")
+    return checks
+
+
+def candidate_audit(root, reference, results):
+    """Compare real run snapshots to historical runs, not just CLI labels."""
+    report = {}
+    for name,result in results.items():
+        path, old = root/name, reference/name
+        p, q = (json.loads((d/"config.json").read_text()) for d in (path,old))
+        audit = json.loads((path/"asset_audit.json").read_text())
+        assert p["variant"]=="kp_x2" and q["variant"]=="nominal"
+        assert p["actuator"]["kp_nm_per_rad_s"]==.012 and q["actuator"]["kp_nm_per_rad_s"]==.006
+        assert audit["servo_parameters"]==p["actuator"] and audit["servo_physics_dt_s"]==p["simulation"]["physics_dt_s"]
+        p["actuator"]["kp_nm_per_rad_s"]=q["actuator"]["kp_nm_per_rad_s"]
+        p["variant"]=q["variant"]
+        assert p==q, f"Unexpected parameter difference beyond Kp: {name}"
+        for filename in ("criteria.json","events.json","initial_state.json","source_asset_audit.json"):
+            assert json.loads((path/filename).read_text())==json.loads((old/filename).read_text()), (name,filename)
+        assert audit["fixed_base"] and all(not w["usd_angular_drive_enabled"] for w in audit["wheels"].values())
+        assert all(v==0 for v in audit["actual_joint_stiffness"]+audit["actual_joint_damping"])
+        report[name]={"only_dynamic_parameter_change":"Kp 0.006 -> 0.012 Nm/(rad/s)",
+                      "instantiated_servo_parameters":audit["servo_parameters"],"reference":str(old),
+                      "same_initial_state_criteria_timeline_asset":True,"only_explicit_speed_loop":True}
+    return report
+
+
+def plot_reference_comparison(reference, result, out):
+    meta,_,data,_,summary,*_ = result
+    old_free = run_metrics("original_F0",reference/"F0")
+    baseline = next(r for r in old_free[5] if r["wheel"]==meta["wheel"] and r["stage"]==2)
+    old = run_metrics("original_F02",reference/"F02",baseline)
+    old_data=old[2]
+    wheel=meta["wheel"]
+    current=data[data.wheel==wheel].reset_index(drop=True)
+    original=old_data[old_data.wheel==wheel].reset_index(drop=True)
+    for col in ("message_target_rad_s","ramp_target_rad_s","external_load_axle_nm","pre_time_s","post_time_s"):
+        assert np.array_equal(current[col],original[col]), col
+    fig,axes=plt.subplots(3,2,figsize=(15,10),sharex="col")
+    for col,zoom in enumerate((False,True)):
+        for frame,color,label in ((original,"tab:red","Original Kp=0.006"),(current,"tab:blue","Candidate Kp=0.012")):
+            w=frame[(frame.post_time_s>12)&(frame.post_time_s<=12.2+1e-9)] if zoom else frame
+            t=w.post_time_s-12 if zoom else w.post_time_s
+            axes[0,col].plot(t,w.post_speed_rad_s,color=color,label=label,lw=1)
+            axes[1,col].plot(t,w.requested_torque_nm,color=color,label=label+" request",lw=1)
+            axes[1,col].plot(t,w.limited_torque_nm,color=color,ls=":",label=label+" limited",lw=1)
+            axes[2,col].plot(t,w.submitted_torque_nm,color=color,label=label+" submitted",lw=1)
+        axes[0,col].plot(t,w.message_target_rad_s,"k--",label="Message target",lw=.8)
+        axes[0,col].plot(t,w.ramp_target_rad_s,color="gray",ls=":",label="Ramp target",lw=.8)
+        for row in (1,2): axes[row,col].plot(t,w.external_load_axle_nm,"k--",label="External load",lw=.8)
+        axes[2,col].set_xlabel("Time since load [s]" if zoom else "Time [s]")
+        axes[0,col].set_title("First 200 ms after loading" if zoom else "Full F02 trajectory")
+    for row,label in enumerate(("Raw speed [rad/s]","Request / limited torque [Nm]","Submitted / external torque [Nm]")):
+        axes[row,0].set_ylabel(label)
+    for ax in axes.flat:
+        ax.axhline(0,color="gray",lw=.5);ax.grid(alpha=.2);ax.legend(fontsize=7)
+    fig.tight_layout();fig.savefig(out/"F02_original_candidate.png",dpi=180);plt.close(fig)
+    pd.DataFrame([old[4],summary]).to_csv(out/"F02_original_candidate.csv",index=False)
+    fields=["pre_time_s","post_time_s","pre_speed_rad_s","post_speed_rad_s","message_target_rad_s",
+            "ramp_target_rad_s","requested_torque_nm","limited_torque_nm","submitted_torque_nm",
+            "external_load_axle_nm","position_delta_rad","torque_saturated"]
+    pd.concat([f[(f.post_time_s>12)&(f.post_time_s<=12.2+1e-9)][fields].assign(group=n)
+               for n,f in (("original",original),("candidate",current))]).to_csv(out/"F02_loading_first200ms.csv",index=False)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",type=Path,required=True)
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--runs",nargs="+",choices=("F0","F01","F02","R01","F02_dt0005"),
+                        default=["F0","F01","F02","R01","F02_dt0005"])
+    parser.add_argument("--reference-root",type=Path,help="Read-only original nominal group; enables strict Kp-only audit and phase1 gate")
     args=parser.parse_args()
+    if "F0" not in args.runs: parser.error("F0 is required as the paired no-load reference")
+    if args.reference_root and "F02" not in args.runs: parser.error("Candidate screen needs F0 and F02")
     args.output.mkdir(parents=True,exist_ok=False)
     (args.output/"analysis_receipt.json").write_text(json.dumps({"argv":sys.argv,"script_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest()},indent=2))
     (args.output/Path(__file__).name).write_bytes(Path(__file__).read_bytes())
     results, summaries, stages, events, visibility, integrity = {},[],[],[],[],{}
     baseline = None
-    for name in ("F0","F01","F02","R01","F02_dt0005"):
+    for name in (n for n in ("F0","F01","F02","R01","F02_dt0005") if n in args.runs):
         result = run_metrics(name,args.root/name,baseline if name in ("F01","F02","F02_dt0005") else None)
         meta,criteria,data,control,summary,rows,ev,checks = result
         results[name]=result;summaries.append(summary);stages+=rows;events+=ev;integrity[name]=checks
@@ -288,19 +400,53 @@ def main():
             pair_checks[name]["first_loaded_substep_motor_request_difference_nm"]=float(loaded.requested_torque_nm.iloc[k]-free.requested_torque_nm.iloc[k])
             assert pair_checks[name]["preload_max_speed_difference_rad_s"]==0
             assert pair_checks[name]["first_loaded_substep_motor_request_difference_nm"]==0
-    a,b=results["F02"],results["F02_dt0005"]
-    dt_check={"body_of_comparison":"same supplied USD, gains, command and load sequence; only physics dt differs",
+    dt_check={"status":"not_run"}
+    if "F02" in results and "F02_dt0005" in results:
+        a,b=results["F02"],results["F02_dt0005"]
+        dt_check={"status":"completed","body_of_comparison":"same supplied USD, gains, command and load sequence; only physics dt differs",
               "max_50ms_wheel_speed_difference_rad_s":float(abs(a[3].actual_front_left_rad_s-b[3].actual_front_left_rad_s).max()),
               "mean_50ms_wheel_speed_difference_rad_s":float(abs(a[3].actual_front_left_rad_s-b[3].actual_front_left_rad_s).mean())}
     pd.DataFrame(summaries).to_csv(args.output/"case_summary.csv",index=False)
     pd.DataFrame(stages).to_csv(args.output/"wheel_stage_metrics.csv",index=False)
-    pd.DataFrame(events).to_csv(args.output/"reversal_events.csv",index=False)
+    event_columns=["run","wheel","criterion","first_post_time_s","last_post_time_s","samples","duration_s",
+                   "minimum_directional_speed_rad_s","reverse_angle_rad","position_confirmed_samples"]
+    pd.DataFrame(events,columns=event_columns).to_csv(args.output/"reversal_events.csv",index=False)
+    acceptance=[]
+    for name,result in results.items():
+        meta,c,_,_,s,rows,_,_ = result
+        steady={r["stage"]:r for r in rows if r["wheel"]==meta["wheel"]}
+        row={"run":name,"complete":meta["steps"]==480 and meta["physics_steps"]==round(24/meta["physics_dt_s"]),
+             "no_raw_reversal":s["no_raw_reversal_pass"],
+             "no_reverse_position_samples":s["eligible_reverse_position_samples"]==0,
+             "preload_all_last1s_in_band":steady[1]["last_1s_in_band"],
+             "loaded_all_last1s_in_band":steady[2]["last_1s_in_band"],
+             "unloaded_all_last1s_in_band":steady[3]["last_1s_in_band"],
+             "loaded_no_saturation":steady[2]["last_1s_saturation_samples"]==0,
+             "torque_balance":s["steady_balance_pass"],
+             "unexcited_wheels":s["other_wheels_max_abs_speed_rad_s"]<=c["unexcited_wheel_tolerance_rad_s"],
+             "no_contact":s["maximum_contact_force_n"]<=c["no_contact_max_n"],
+             "fixed_chassis":s["root_displacement_m"]<=c["maximum_fixed_body_displacement_m"],
+             "log_integrity":True}
+        row["passed"]=all(v for k,v in row.items() if k!="run")
+        acceptance.append(row)
+    pd.DataFrame(acceptance).to_csv(args.output/"case_acceptance.csv",index=False)
     pd.DataFrame(visibility).to_csv(args.output/"candidate_visibility.csv",index=False)
     (args.output/"integrity_checks.json").write_text(json.dumps(integrity,indent=2))
     (args.output/"pair_checks.json").write_text(json.dumps(pair_checks,indent=2))
     (args.output/"step_size_comparison.json").write_text(json.dumps(dt_check,indent=2))
     index={name:{"directory":str(args.root/name),"metadata":r[0],"hashes":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (args.root/name).iterdir() if f.is_file()}} for name,r in results.items()}
     (args.output/"data_index.json").write_text(json.dumps(index,indent=2))
+    if args.reference_root:
+        audit=candidate_audit(args.root,args.reference_root,results)
+        (args.output/"candidate_parameter_audit.json").write_text(json.dumps(audit,indent=2))
+        checks=phase1_checks(results)
+        pd.DataFrame(checks).to_csv(args.output/"phase1_checks.csv",index=False)
+        gate={"passed":all(c["passed"] for c in checks),"checks":checks,
+              "parameter_audit_passed":True,"paired_initial_state_and_input_checks_passed":True,
+              "raw_data_hashes":{n:index[n]["hashes"] for n in ("F0","F02")},
+              "unrun_cases":[n for n in ("F02_dt0005","F01","R01") if n not in results]}
+        (args.output/"phase1_gate.json").write_text(json.dumps(gate,indent=2))
+        plot_reference_comparison(args.reference_root,results["F02"],args.output)
     usd=Path(results["F0"][0]["usd_path"])
     if hashlib.sha256(usd.read_bytes()).hexdigest()!=results["F0"][0]["usd_sha256"]:
         raise RuntimeError("Source USD changed after experiment; do not archive wrong bytes")

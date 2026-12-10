@@ -23,8 +23,9 @@ args.physics_dt = args.physics_dt or (.001 if args.scenario in ("air_load", "gro
 if args.scenario in ("air_load", "ground_stop"):
     if not args.five_body_usd.is_file():
         parser.error(f"Missing five-body USD: {args.five_body_usd}")
-    if args.physics_dt not in (.001, .0005) or args.variant != "nominal":
-        parser.error("Five-body scenarios require1ms/0.5ms and frozen nominal servo parameters")
+    variants = ("nominal", "kp_x2") if args.scenario == "air_load" else ("nominal",)
+    if args.physics_dt not in (.001, .0005) or args.variant not in variants:
+        parser.error(f"{args.scenario} requires1ms/0.5ms and variant in {variants}")
 elif args.official_sources is None or args.physics_dt not in (.01, .005):
     parser.error("Existing scenarios require --official-sources and10ms/5ms physics")
 app = AppLauncher(args).app
