@@ -27,9 +27,9 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra long-strip unprotected progress-failure contrast with fixed kp_x2**
+**Cobra uniform-slope dry/oil long-strip contrast with fixed kp_x2**
 
-Current entry point: `scripts/user/eval_cobra_flex.py --scenario long_strip --strip-condition A`.
+Current entry point: `scripts/user/eval_cobra_flex.py --scenario slope_strip --grade-percent 0 --slope-condition dry`.
 Implementation namespace: `isaaclab_tasks.user.traction_protective_control.cobra_flex`.
 Use the same `CobraFlex_5Body.usd` as the single-wheel load/release experiment;
 verify its path/hash and runtime geometry instead of substituting the old
@@ -42,7 +42,17 @@ actuator configuration against node1 G01_kp_x2, not just these five values.
 New axle_traction defaults to and requires kp_x2; historical entry points keep
 their original nominal default and support explicit kp_x2 for reproduction.
 
-The current experiment freezes `cobra_flex/long_strip.json`: clock-only
+Current slope follow-up freezes `cobra_flex/slope_strip.json`: run all six
+0/6/8 percent dry/oil pairs, oil static/dynamic=.10/.08, before deciding on
+one -.05m along-slope offset pair at the minimum target-positive grade.
+All three tiles and spawn have the same uniform grade; strip arclength .30-2.30m.
+Use same-point COM XYZ projected on uphill tangent and also report historical
+horizontal projection. Seal each dry assessment before same-grade oil; failed
+dry patrols disable oil attribution, not completion of the six registered runs.
+No posthoc grades/friction/criteria/gains/extra resistance/protection. Literature
+analogy is not Cobra tire or field-contamination calibration.
+
+Historical flat experiment freezes `cobra_flex/long_strip.json`: clock-only
 0 ->0.05 ->0.20m/s, no entry cue/probe/protection. Same three coplanar tiles
 in A/B; only central ground material differs, wheels stay high traction.
 Evaluate COM progress in complete50ms intervals, exclude initial1s startup

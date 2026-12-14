@@ -1,0 +1,39 @@
+{
+  "version": "cobra_slope_strip_20261210_v1",
+  "control_dt_s": 0.05,
+  "physics_dt_s": 0.001,
+  "seed": 42,
+  "stages": [
+    {"name": "stationary", "duration_s": 3.0, "speed_m_s": 0.0},
+    {"name": "approach", "duration_s": 12.0, "speed_m_s": 0.05},
+    {"name": "inspection", "duration_s": 15.0, "speed_m_s": 0.20}
+  ],
+  "heading_rad": 0.0,
+  "grades_percent": [0, 6, 8],
+  "run_order": ["G00_D", "G00_O", "G06_D", "G06_O", "G08_D", "G08_O"],
+  "conditions": {"dry": [0.8, 0.6], "oil": [0.10, 0.08]},
+  "geometry": {"start_s_m": 0.30, "end_s_m": 2.30, "half_width_m": 2.0, "ground_s_min_m": -3.0, "ground_s_max_m": 8.0, "thickness_m": 0.2, "top_z_m": 0.0, "contact_offset_m": 0.02, "rest_offset_m": 0.0},
+  "frame": "grade=rise/horizontal run; theta=atan(grade/100); tangent=(cos(theta),0,sin(theta)); normal=(-sin(theta),0,cos(theta)); origin=(0,0,0). All three tiles and spawn rotate about world Y by -theta. Boundaries are slope arclength, not world X. No grade break at material entry.",
+  "combine": "min",
+  "initial_offsets_m": [0.0, -0.05],
+  "repeat_rule": "Always finish all six in run_order. Then choose the minimum grade with a valid target contrast and run one dry/oil pair with along-slope spawn offset -0.05m. If no target contrast, stop. No extra grades, friction levels, force, speed, gains, criteria or protective interventions.",
+  "failure": {
+    "ratio": 0.5,
+    "consecutive_intervals": 20,
+    "initial_startup_exclusion_s": 1.0,
+    "definition": "Unchanged progress_failure.py predicate: complete50ms, strictly actual<0.5expected for20 consecutive eligible intervals. Positive reference only, exclude first startup1s and zero commands, include moving acceleration. Main actual uses same-point COM XYZ displacement dotted with registered uphill unit tangent. Also evaluate old horizontal XY projection independently.",
+    "timing": "onset=start of first bad interval, first_observed=end of first, confirmation=end of20th. Recovery_start/end are the first eligible good interval. Evaluate globally, then align to geometric wheel-center entry.",
+    "shortfall": "sum(max(expected-actual,0)), no cancellation by later overshoot; additionally signed net shortfall.",
+    "target_order": "Dry all four downstream with no confirmed failure; first oil confirmed streak starts after both rear centers enter, and all four centers remain inside through confirmation."
+  },
+  "dry_gate": {"minimum_common_inside_s": 1.0, "minimum_per_wheel_contact_fraction": 0.95, "maximum_per_wheel_no_force_duration_s": 0.002, "minimum_both_axles_supported_fraction": 1.0, "maximum_heading_drift_rad": 0.05, "acceleration_time_s": 15.0},
+  "pair_gate": {"initial_state_atol": 0.00001, "pre_entry_speed_atol_m_s": 0.001, "pre_entry_position_atol_m": 0.00001, "pre_entry_heading_atol_rad": 0.0001, "pre_entry_margin_m": 0.06},
+  "seal_policy": "Analyze and seal each same-grade dry run before oil, including failed dry gates. Geometry/material/dynamics/log integrity must pass. A dry patrol failure is preserved and disables attribution of a target oil contrast, but does not cancel the preregistered six runs.",
+  "event_status": "Offline wheel-center membership in registered slope frame,1ms resolution, not exact tire footprint occupancy. Rollback=max(running maximum COM s - current COM s).",
+  "slip_diagnostic": "Signed R*mean(pre,post wheel omega) minus finite-difference wheel-center slope speed on the same1ms interval. Position differencing and rigid-wheel approximation, not measured tire slip ground truth. Target-minus-encoder is a separate quantity.",
+  "sources": {
+    "grade": "GB50350-2015 section11.8.6:6% station roads,8% specific large-height-difference sections; explanation identifies unloading-platform approach roads. https://pyso.newswz.cn/upload/202210/202210081314321144.pdf",
+    "dynamic_friction": "Mohan et al., Effect of Hardness and Surface Roughness on Slip Resistance of Rubber, DOI10.1520/JTE20140249,2015. Author-uploaded Table3 verified: R4 ShoreA84 oil-floor COF0.08 at0.2/0.3m/s; shoe rubber on quarry tile with engine oil, not Cobra tire calibration. https://www.researchgate.net/publication/281426539_Effect_of_Hardness_and_Surface_Roughness_on_Slip_Resistance_of_Rubber",
+    "unmeasured": "static0.10 is a candidate assumption; Cobra tire effective friction, actual road material/oil film, continuous2m contamination length, motor/feedback/contact model need measurement. Historical B3=.005/.00375 remains sensitivity-only."
+  }
+}

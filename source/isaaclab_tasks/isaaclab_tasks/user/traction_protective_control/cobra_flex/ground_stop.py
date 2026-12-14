@@ -57,6 +57,7 @@ class GroundRecorder(CobraRecorder):
                "world_y_m": float(d.root_pos_w[0,1]), "world_z_m": float(d.root_pos_w[0,2]),
                "com_world_x_m": float(d.root_com_state_w[0,0]),
                "com_world_y_m": float(d.root_com_state_w[0,1]),
+               "com_world_z_m": float(d.root_com_state_w[0,2]),
                "heading_rad": float(d.heading_w[0]), "body_yaw_rate_rad_s": float(d.root_ang_vel_b[0,2]),
                "imu_ax_m_s2": float(imu.lin_acc_b[0,0]), "imu_ay_m_s2": float(imu.lin_acc_b[0,1]),
                "imu_az_m_s2": float(imu.lin_acc_b[0,2]), "imu_yaw_rate_rad_s": float(imu.ang_vel_b[0,2]),
@@ -160,10 +161,15 @@ def run(args):
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
     axle_scene = args.scenario in ("axle_traction", "axle_probe")
     probe, strip, seal = None, None, None
+    slope = args.scenario == "slope_strip"
     if args.scenario == "long_strip":
         from . import long_strip
         strip = long_strip.settings()
         (out/"long_strip.json").write_bytes((module/"long_strip.json").read_bytes())
+    if slope:
+        from . import slope_strip, long_strip
+        strip = slope_strip.settings()
+        (out/"slope_strip.json").write_bytes((module/"slope_strip.json").read_bytes())
     if args.scenario == "axle_probe":
         from . import axle_probe
         probe = axle_probe.settings()
@@ -191,7 +197,10 @@ def run(args):
     (out/"tracked_changes.patch").write_bytes(subprocess.check_output(["git","diff","--","AGENTS.md","agent/objectives.md","scripts/user/eval_cobra_flex.py",str(module.relative_to(repo))],cwd=repo))
     recorder, sim = None, None
     try:
-        if strip and (args.strip_condition != "A" or args.dry_seal is not None):
+        if slope and (args.slope_condition == "oil" or args.dry_seal is not None):
+            seal = slope_strip.validate_seal(args.dry_seal, strip, args.grade_percent, args.initial_s_offset)
+            (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
+        elif strip and (args.strip_condition != "A" or args.dry_seal is not None):
             seal = long_strip.validate_seal(args.dry_seal, strip)
             (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
         source = audit_source(args.five_body_usd)
@@ -230,9 +239,15 @@ def run(args):
         if strip:
             cfg.ground = None
             cfg.robot.init_state.pos = (args.initial_x_offset, 0., .002)
+        if slope:
+            cfg.robot.init_state.pos = tuple(slope_strip.frame(args.grade_percent) @ [args.initial_s_offset, 0., .002])
+            cfg.robot.init_state.rot = slope_strip.quaternion(args.grade_percent)
         scene = InteractiveScene(cfg)
         expected = axle_traction.bind_axle_materials(args.traction_group) if axle_scene else None
-        ground_expected = long_strip.spawn_tiles(strip, args.strip_condition) if strip else None
+        if slope:
+            ground_expected = slope_strip.spawn_tiles(strip, args.slope_condition, args.grade_percent)
+        else:
+            ground_expected = long_strip.spawn_tiles(strip, args.strip_condition) if strip else None
         if strip:
             expected = dict.fromkeys(WHEELS, [.8, .6])
         sim.reset()
@@ -250,7 +265,9 @@ def run(args):
                 audit["traction_group_front_rear"] = args.traction_group
             audit["expected_wheel_materials"] = expected
             audit["frozen_runtime_dynamics_match"] = True
-        if strip:
+        if slope:
+            audit["spatial_strip"] = slope_strip.audit_tiles(strip, args.slope_condition, args.grade_percent, robot)
+        elif strip:
             audit["spatial_strip"] = long_strip.audit_tiles(strip, args.strip_condition, robot)
         if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != dt:
             raise RuntimeError("Runtime wheel servo does not match saved configuration")
@@ -319,7 +336,7 @@ def run(args):
                     "termination_reason": "evaluation_horizon", "automatic_resets": 0,
                     "mpc_used": False, "policy_used": False, "external_load": False, "hardware_validated": False,
                     "source_of_controller_input": "command schedule only; no physics truth inputs",
-                    "truth_frames": "root velocity is base COM velocity; world_x/y are base actor origin; com_world_x/y are COM position for matching stopping distance. IMU is at base_link origin with specific force including gravity.",
+                    "truth_frames": "root velocity is base COM velocity; world_x/y/z are base actor origin; com_world_x/y/z are the same base COM position. IMU is at base_link origin with specific force including gravity.",
                     "current_status": criteria["current_status"], "iq_valid": False,
                     "maximum_contact_force_n": recorder.max_contact, "maximum_root_displacement_m": recorder.max_root_displacement,
                     "wall_time_s": time.monotonic()-started, "git_commit": provenance["commit"],
@@ -337,11 +354,21 @@ def run(args):
                             probe_criteria_version=probe["version"],
                             safety_guard="simulation_truth_abort_only_not_controller_input")
             (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
-        if strip:
+        if strip and not slope:
             metadata.update(task="CobraFlex-5Body-LongStrip-v1", scenario="long_strip",
                             strip_condition=args.strip_condition, spatial_patch=True,
                             initial_x_offset_m=args.initial_x_offset,
                             long_strip_config_sha256=long_strip.digest(module/"long_strip.json"),
+                            dry_approval=seal, reference_heading_rad=strip["heading_rad"],
+                            command_schedule=strip["stages"], protection_used=False,
+                            fixed_actuator="kp_x2_user_adopted_for_node2_and_later")
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if slope:
+            metadata.update(task="CobraFlex-5Body-SlopeStrip-v1", scenario="slope_strip",
+                            slope_condition=args.slope_condition, grade_percent=args.grade_percent,
+                            initial_s_offset_m=args.initial_s_offset, spatial_patch=True,
+                            slope_strip_config_sha256=long_strip.digest(module/"slope_strip.json"),
+                            uphill_tangent_world=slope_strip.frame(args.grade_percent)[:,0].tolist(),
                             dry_approval=seal, reference_heading_rad=strip["heading_rad"],
                             command_schedule=strip["stages"], protection_used=False,
                             fixed_actuator="kp_x2_user_adopted_for_node2_and_later")

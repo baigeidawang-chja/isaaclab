@@ -21,7 +21,7 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
 3. Four front/rear axle traction combinations: completed node 2 and bounded probe.
    Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
    subsequent Cobra nodes; retain nominal only for historical reproduction.
-4. **Current: long local strip unprotected failure contrast**, then braking window: no entry/material hints to
+4. **Current: 0/6/8 percent uniform-slope dry/oil long-strip contrast**, then braking window: no entry/material hints to
    the controller; quantify observability and available intervention time.
 5. Blind protective-algorithm tests: freeze thresholds/models before held-out
    conditions; evaluate both protection and unnecessary intervention.
@@ -45,7 +45,30 @@ node 1 and axle traction is node 2.
 
 ### Current node acceptance and scope
 
-Current user request: freeze kp_x2 and replay0 ->.05 ->.20m/s on matched
+Current follow-up: `slope_strip.json` preregisters six runs G00_D/O, G06_D/O,
+G08_D/O with dry=.80/.60 and candidate oil=.10/.08. Always finish all six;
+then only if a target contrast occurs, repeat the smallest positive grade
+at along-slope spawn offset -.05m. Same30s clock, USD/servo/feedback frozen.
+Rotate the entire three-tile plane and spawn, no grade break at strip entry.
+Main progress uses COM XYZ tangent projection; also preserve XY result.
+Each dry assessment is sealed before its oil pair, including unsuccessful dry
+outcomes (which cannot support an oil-specific target contrast). No tuning,
+extra grades or extra resistance. GB50350-2015 is grade context; rubber/oil
+friction literature is an analogy, not measured Cobra/site parameters.
+
+Completed locally2026-12-10: all six slope dry/oil runs plus the preregistered
+-.05m pair at8%. All three dry grades pass. Oil0/6% have only.10/.25s
+unconfirmed deficits. Oil8% starts insufficient progress at15s, confirms16s,
+persists to30s, both offsets; final1s slope speeds.030505/.033262m/s.
+The robot still moves forward, not permanently immobilized. Same-grade
+initial states and conservative pre-entry trajectories match exactly.
+Flat dry exactly reproduces historical A2. Initial zero-command rollback
+on6/8% is19.84/26.43mm in formal0-3s and must not be mislabelled oil failure.
+No tuning/protection or actual Iq validation. See
+`agent/experiments/2026-12-10_cobra_flex_slope_strip.md` and external
+`cobra_flex_slope_strip/20261210_slope_r1/analysis_final`.
+
+Previous flat request: freeze kp_x2 and replay0 ->.05 ->.20m/s on matched
 spatial ground tiles. A all high, B only center low. `long_strip.json` freezes
 geometry, clock schedule, finite three friction levels and-.05m repeat offset.
 Main failure is20 consecutive complete50ms positive-command intervals with
