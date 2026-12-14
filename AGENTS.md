@@ -27,9 +27,37 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra uniform-slope dry/oil long-strip contrast with fixed kp_x2**
+**Cobra stage 3A causal pre-entry evidence review, completed locally; awaiting user review**
 
-Current entry point: `scripts/user/eval_cobra_flex.py --scenario slope_strip --grade-percent 0 --slope-condition dry`.
+Updated 2026-12-14. The governing research roadmap is v1.1 of
+`agent/CobraFlex_局部低附着保护控制_VSCode_Codex分阶段执行书.md`, especially
+sections 4 and 13. Current offline entry: `scripts/user/analyze_cobra_preentry.py`.
+Progress and evidence index: `agent/cobra_progress.md`.
+Eight original slope runs were re-audited without physical reruns. Both 8%
+oil runs contain early paired wheel evidence, not a validated online alarm
+or a demonstrated stopping opportunity. Standard packet timing is simulated;
+real Iq remains unavailable. Stop after 3A until the user reviews the results.
+The next proposed stage is 3B mixed-traction braking feasibility, not training.
+
+The sole core protection objective is a whole-vehicle stop BEFORE ANY rear
+wheel enters a dangerous patch. Also evaluate normal passage, short-strip
+passage and false-stop cost. Never substitute post-entry mitigation for this
+goal. Initial traction is unknown and no entry cue is allowed. Geometry and
+matched dry runs are offline evidence only. Hardware absence does not block
+bounded simulation/algorithm development, but assumptions remain labelled.
+Restricted active probing is a later permitted research option, not authorized
+by completion of 3A. Do not manufacture extreme scenes to force success.
+
+Every later method task must follow section 13: primary-paper verification,
+classical-method lineage, module/input/assumption decomposition, falsifiable
+fusion hypothesis, strongest single-module baseline, controlled ablations,
+grouped held-out evaluation, and contribution/negative-result accounting.
+Maintain `agent/research/cobra_flex/{literature_matrix.csv,method_lineage.md,
+fusion_hypotheses.md}`; add ablation/decision records at 5A. No algorithm family
+(including GRU, MPC or RL) is preselected. Paired differences are not single-run
+detector scores; common-source residuals are not independent probabilities.
+
+Historical physical entry: `scripts/user/eval_cobra_flex.py --scenario slope_strip --grade-percent 0 --slope-condition dry`.
 Implementation namespace: `isaaclab_tasks.user.traction_protective_control.cobra_flex`.
 Use the same `CobraFlex_5Body.usd` as the single-wheel load/release experiment;
 verify its path/hash and runtime geometry instead of substituting the old
@@ -42,7 +70,7 @@ actuator configuration against node1 G01_kp_x2, not just these five values.
 New axle_traction defaults to and requires kp_x2; historical entry points keep
 their original nominal default and support explicit kp_x2 for reproduction.
 
-Current slope follow-up freezes `cobra_flex/slope_strip.json`: run all six
+Completed slope follow-up froze `cobra_flex/slope_strip.json`: run all six
 0/6/8 percent dry/oil pairs, oil static/dynamic=.10/.08, before deciding on
 one -.05m along-slope offset pair at the minimum target-positive grade.
 All three tiles and spawn have the same uniform grade; strip arclength .30-2.30m.

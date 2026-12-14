@@ -4,7 +4,7 @@ Use this file for medium-term engineering objectives, not permanent Codex rules.
 
 ## Active objective: Cobra Flex local low-traction protective control
 
-Updated 2026-12-10. The active platform is the four-wheel differential-drive
+Updated 2026-12-14. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
 Car4WD/Ackermann/PPO work below as history, not active configuration.
 
@@ -21,11 +21,18 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
 3. Four front/rear axle traction combinations: completed node 2 and bounded probe.
    Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
    subsequent Cobra nodes; retain nominal only for historical reproduction.
-4. **Current: 0/6/8 percent uniform-slope dry/oil long-strip contrast**, then braking window: no entry/material hints to
-   the controller; quantify observability and available intervention time.
-5. Blind protective-algorithm tests: freeze thresholds/models before held-out
-   conditions; evaluate both protection and unnecessary intervention.
-6. Real-vehicle calibration and revalidation: motor dynamics, current meaning,
+4. Completed: six uniform-slope dry/oil runs plus the prescribed offset pair.
+   Stage 3A offline re-audit and causal evidence analysis completed 2026-12-14;
+   awaiting user review. No repeated physics, actuator/friction change or training.
+5. Next, only after review: 3B mixed-traction stopping/holding and latest reliable
+   send boundary; 3C bounded engineering-domain and short-strip checks. These
+   separate early evidence, dangerous outcomes and actually feasible protection.
+6. Stage 4: deployable differential nominal baseline and dry identification;
+   stage 5A passive evidence/rules, then 5P only when justified by timing budget.
+   Stage 6: grouped data, causal learning only if it improves strong simple baselines.
+7. Stage 7: blind protective-algorithm tests; freeze models before held-out
+   conditions; evaluate rear-entry-prevention AND unnecessary intervention.
+8. Real-vehicle calibration and revalidation: motor dynamics, current meaning,
    timing, geometry, IMU and contact assumptions, followed by paired tests.
 
 Execution nodes are numbered from the single-wheel node 0; full vehicle is
@@ -33,6 +40,9 @@ node 1 and axle traction is node 2.
 
 ### Permanent Cobra interface constraints
 
+- Governing roadmap: execution book v1.1. Core success is whole-vehicle stopping
+  before ANY rear wheel enters, including hold and clearance margins; assess
+  normal/short-strip passage and false-stop cost, not just progress recovery.
 - All wheels use speed mode throughout; output four wheel-speed targets plus
   planner status. Initial traction is unknown; no oil-strip entry cue.
 - Online data: references, wheel command/encoder histories, individual
@@ -42,10 +52,44 @@ node 1 and axle traction is node 2.
 - Torque/Kt is a model-derived equivalent current, never actual Iq.
   Simulated asynchronous timing is an assumption, not a hardware measurement.
 - Keep old experiments immutable; use new external-drive result directories.
+- Restrained active probing is allowed later, not this 3A task. Do not create
+  unjustified extreme scenes. Missing hardware is not a reason to stop bounded
+  simulation development or to claim hardware validation.
 
-### Current node acceptance and scope
+### Stage 3A delivery and next gate
 
-Current follow-up: `slope_strip.json` preregisters six runs G00_D/O, G06_D/O,
+See `agent/cobra_progress.md` and `agent/experiments/2026-12-14_cobra_flex_preentry.md`.
+All eight historical raw runs/hash sets, command packets, dry seals, frozen
+configuration and old failure predicates passed audit. Enhanced timestamp and
+receive-only conservative replay are separate. G08_O and G08_O_shift show early
+aligned wheel residuals, with phase-0 possible sends 9.15/10.15s versus first
+rear entry 11.945/12.947s. These are offline paired evidence, NOT alarms or
+stopping guarantees. IMU alone did not sustain early paired confirmation;
+candidate torque-derived current added no earlier W-combination confirmation.
+No short-strip evidence, real timing/Iq, noise robustness or independent detector
+validation is available. All eight runs remain discovery/regression, not test data.
+
+After user review, implement only the separately authorized 3B physical stopping
+branches from v1.1 section5, with frozen kp_x2 and preserved PI/feedback history.
+Do not infer the latest safe send from the remaining geometric time alone.
+
+### Methodology required for every subsequent node
+
+1. Update primary-source search/version/access status and classical citations.
+2. Specify each module's causal inputs, equations, outputs, assumptions and cost.
+3. Write a falsifiable complementarity claim, strongest single-module comparator
+   and failure/abandonment condition before collecting the new test results.
+4. Keep W, W+I and candidate C sensor ablations distinct from algorithm changes;
+   align timing, command exposure, run-level split and false-stop constraints.
+5. Preserve raw innovations before quality weighting, abstain on insufficient
+   evidence, and never multiply common-source scores as independent likelihoods.
+6. From 5A maintain ablation_plan.csv and decision_log.md; after each stage record
+   supported contributions, negative results, uncertainty and next review gate.
+   The current paired OR availability table is not a classifier ablation study.
+
+### Historical slope node acceptance and scope
+
+Completed follow-up: `slope_strip.json` preregistered six runs G00_D/O, G06_D/O,
 G08_D/O with dry=.80/.60 and candidate oil=.10/.08. Always finish all six;
 then only if a target contrast occurs, repeat the smallest positive grade
 at along-slope spawn offset -.05m. Same30s clock, USD/servo/feedback frozen.
