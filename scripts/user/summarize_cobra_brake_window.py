@@ -27,43 +27,8 @@ def series(run):
 
 
 def window_tables(formal):
-    windows, budgets = [], []
-    for keys,g in formal.groupby(["grade","offset","mode","condition"]):
-        g=g.sort_values("send_s").drop_duplicates("send_s")
-        segments=[];current=[]
-        for r in g.to_dict("records"):
-            if r["stop_success"]:
-                if current and r["send_s"]-current[-1]["send_s"]>.050001:
-                    segments.append(current);current=[]
-                current.append(r)
-            elif current:
-                segments.append(current);current=[]
-        if current:segments.append(current)
-        for i,s in enumerate(segments):
-            windows.append(dict(grade=keys[0],offset=keys[1],mode=keys[2],condition=keys[3],segment=i,
-                first_s=s[0]["send_s"],last_s=s[-1]["send_s"],tested_ticks=len(s),
-                complete50msgrid=True,isolated=len(s)==1,scope="tested ticks only; no state/noise robustness guarantee"))
-        if keys[0]!=8 or keys[3]!="oil":continue
-        primary=keys[1]==0 and keys[2]=="ideal"
-        first=segments[0] if segments else []
-        anchor=10.15 if keys[1] else 9.15
-        failures=g[~g.stop_success]
-        local=[]
-        for s in segments:
-            later=failures[failures.send_s>s[-1]["send_s"]]
-            if len(s)>=2 and len(later) and later.send_s.iloc[0]-s[-1]["send_s"]<=.050001:
-                local.append(s)
-        endpoint=(first[-1]["send_s"] if first else None) if primary else (local[0][-1]["send_s"] if local else None)
-        status=("verified_contiguous_interval" if primary and len(first)>1 else
-                "local_boundary_only_interior_not_fully_tested" if not primary and local else "sparse_or_no_success")
-        budgets.append(dict(grade=8,offset=keys[1],mode=keys[2],candidate_send_s=anchor,
-            verified_endpoint_s=endpoint,
-            remaining_budget_s=endpoint-anchor if endpoint is not None and status=="verified_contiguous_interval" else None,
-            local_endpoint_gap_s=endpoint-anchor if endpoint is not None and status!="verified_contiguous_interval" else None,
-            status=status,candidate_success=bool(g.loc[np.isclose(g.send_s,anchor),"stop_success"].any()),
-            global_reliable_deadline_s=endpoint if status=="verified_contiguous_interval" else None,
-            downstream_delay_already_in_branch=True))
-    return windows,budgets
+    from brake_hold_review import verified_windows
+    return verified_windows(formal)
 
 
 def supplementary_metrics(run):

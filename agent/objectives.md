@@ -22,12 +22,13 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
    Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
    subsequent Cobra nodes; retain nominal only for historical reproduction.
 4. Completed: six uniform-slope dry/oil runs plus the prescribed offset pair.
-   Stage3A conditionally approved;2026-12-14 timing/continuity remediation
-   authorized. Preserve r1/r2 and reanalyze eight original runs without physics reruns.
+   Stage3A remediation formally approved. Preserve r1/r2 and the completed
+   reanalysis of eight original runs without repeating their physics.
 5. Completed3B:131 real starts,128 brake branches, frozen physics. Original
    earliest uninterrupted-hold grid ends9.10s;9.15/shifted10.15s both exhibit
    confirmed-hold exits despite about132mm wheel-center clearance. No cross-start
-   robust deadline established. Await user review;3C remains
+   robust deadline established. Supplemental review also completed50 new starts;
+   holding and unbraked-failure persistence are timestep-sensitive. Await its review;3C remains
    unauthorized: bounded engineering-domain and short-strip checks. These
    separate early evidence, dangerous outcomes and actually feasible protection.
 6. Stage 4: deployable differential nominal baseline and dry identification;
@@ -77,6 +78,15 @@ branches from v1.1 section5, with frozen kp_x2 and preserved PI/feedback history
 Do not infer the latest safe send from the remaining geometric time alone.
 
 ### Completed3B contract and review gate
+
+2026-12-15: user approved3A remediation and3B engineering, authorizing only a
+supplemental hold/numerical review at `main@e34a099573d87ea26392cdb0fe44bba597e6cd5d`.
+New root: `cobra_flex_brake_hold_review/20261215_hold_review_r1`. Completed128 raw
+branch reanalyses,24 timestep/material combinations, candidate deterministic
+repeats, solver/servo separation, seven30s holds and bounded quarter-step checks.
+All50 new physical starts exited0; strict hold and numerical convergence are NOT
+established. Unbraked failure persistence also changes with dt. No PI/contact/
+criterion tuning and no3C. Await review. Frozen contract below is original3B.
 
 Engineering delivery is complete, not a validation of an online protector.
 See `agent/experiments/2026-12-14_cobra_flex_brake_window.md` and the new

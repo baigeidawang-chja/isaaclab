@@ -27,12 +27,32 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3A remediation and 3B braking study completed; awaiting user review**
+**Cobra stage 3B supplemental hold/numerical review completed; awaiting review**
+
+2026-12-15 authorization: preserve all131 historical starts/128 branches at
+`cobra_flex_brake_window/20261214_3B_r1`. Use independent `brake_hold_review`
+for timestamp-based reanalysis, registered1/.5ms comparisons, deterministic
+repeats, servo1ms/physics.5ms separation and30s post-brake holds. Conditional
+.25ms checks are bounded in `brake_hold_review.json`; maximum60 new starts.
+Freeze kp_x2, USD, contact/friction/grade and strict stop thresholds. Old
+brake_window keeps its1ms restriction. Retain every repeat and hold exit;
+missing grid/reference data do not establish a deadline or passage loss.
+Do not start3C or online protection. Stop after this supplemental review.
+
+Supplement completed50 real starts with no physical-process errors;128 historical
+branches/64 original ticks regressed unchanged. Half-step oil holds failed6/6;
+quarter-step checks failed4/4, including3 never-confirmed cases. Repeats were
+byte-identical technical repeats. Long holds still accumulate rollback; strict
+speed tolerance is not position hold. Unbraked oil references also change from
+persistent failure at1ms to recovery at finer steps. Do not infer numerical
+convergence or a cross-start reliable deadline. Keep kp_x2 only as a reproducible
+simulation execution baseline, not certified hardware/parking control. See
+`agent/experiments/2026-12-15_cobra_flex_brake_hold_review.md` and stop for review.
 
 Updated 2026-12-15. The governing research roadmap is v1.1 of
 `agent/CobraFlex_局部低附着保护控制_VSCode_Codex分阶段执行书.md`, especially
-sections 3, 5, 11 and 13. The user conditionally approved3A and explicitly
-authorized its timing fixes plus3B on2026-12-14. Current entries:
+sections 3, 5, 11 and 13. The user formally approved3A remediation and3B engineering,
+then authorized the completed supplemental review. Historical entries:
 `scripts/user/analyze_cobra_preentry.py` and
 `scripts/user/eval_cobra_flex.py --scenario brake_window`.
 Progress and evidence index: `agent/cobra_progress.md`.

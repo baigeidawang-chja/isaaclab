@@ -92,3 +92,45 @@ IEEE R2 的 DOI 能解析，Crossref 已确认题名、作者及2026年11月出�
 **评价代价。** [R10](https://doi.org/10.1017/S0263574724000262)在机械臂协作场景比较停机与流程代价，
 这里只借鉴评价维度，不借用机械臂参数或安全阈值。Cobra正常可通行0/6%分支另报
 同时间无制动少走距离、额外停车时长和回退；不把一律停车当成最优保护。
+
+## 3B补充复核：离散化、摩擦与零速保持
+
+检索日期2026-12-15。检索词包括`PhysX5.4.1 solver timestep friction TGS`、
+`Isaac Sim4.5 simulation fundamentals`、`zero velocity PI friction slope holding`、
+`NASA Richardson oscillatory convergence verification validation`。来源快照与失败回执见
+`cobra_flex_brake_hold_review/20261215_hold_review_r1/research_sources`。未运行文献算法。
+
+**版本限制先于推论。** 本机IsaacSim4.5.0-rc.36，`omni.physx`扩展106.5.7。
+旧场景导出证实GPU TGS、增强确定性关闭、稳定化开启；8个位置/4个速度迭代来自资产。
+4.5和106.5归档网页访问未成功，不能拿latest文档当本机已验证行为。
+另读[IsaacSim5.1.0官方基础说明](https://docs.isaacsim.omniverse.nvidia.com/5.1.0/physics/simulation_fundamentals.html)
+的物理/渲染时间与残差章节；只作明确标版本的概念参考，不假定其残差API存在于本机4.5。
+另核[PhysX5.4.1动力学官方说明](https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html)
+的接触摩擦和求解器章节，作为有明确版本的机制参考，本机SDK补丁版本未独立识别。
+接触约束和迭代会影响低速运动；这不自动证明某次尖峰是错误。
+本轮不改求解器、接触参数、稳定化或迭代数，只比较预登记步长。
+
+**数值验证不等于物理验证。** [NASA/NPARC收敛教程](https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html)
+追溯Richardson与Roache。其条件是受控离散化及渐近误差行为；本项目不是CFD网格问题，
+仅借用多分辨率与误差分层方法。轮地接触的状态切换和布尔保持结局非光滑，
+两档相似不证明收敛，三档非单调也不能强行外推“零步长真值”或套用收敛阶。
+NASA2016[Simulation Credibility](https://www.nas.nasa.gov/assets/nas/pdf/papers/NASA-TP-2016-219422_and_JANNAF-GL-2016-0001.pdf)
+提供验证、确认与不确定性分层；确定性重复不替代实机验证，非单调细化不强作渐近收敛。
+物理步长和PI更新共同变化时先标耦合，再用固定1ms伺服的半步长对照区分。
+
+**零速与静摩擦经典来源。** [Canudas de Wit等1995 LuGre](https://doi.org/10.1109/9.376053)
+描述预滑动、滞回和低速摩擦记忆，是“相同速度不代表相同摩擦状态”的经典反例。
+本项目PhysX刚性Coulomb接触不是LuGre，未新增刷毛状态、Stribeck参数或补偿器。
+仅把静动态转换列为待检机制，不从法向波动唯一推断静摩擦切换。
+与C8积分回算区分：未触限时anti-windup项为零，积分记忆仍可能改变维持力矩。
+
+**坡上保持文献的迁移边界。** [Kim/Kwon2022](https://www.mdpi.com/2076-0825/11/11/339)
+§2.2与§5、图16/17分析未知坡面静态平衡及零速保持。其两轮倒立摆依赖姿态平衡，
+输出为轮端力矩和俯仰参考，不可直接移植到四轮全速度模式Cobra。
+可复用的是“速度跟踪、静态平衡、持续位置保持分别验收”的方法，不是该文控制器或数值。
+2024电动车hill-hold检索主要返回专利和电机热退额方案，本轮未将其当同行评审效果证据。
+
+**因果分层。** A时间离散、B接触状态/摩擦、C积分及力矩响应、D轴荷转移可以共存。
+同状态精确重复和固定伺服半步对照分别检验随机性与离散化；法向力/PI同现只支持耦合解释。
+没有切向力真值、内部接触锚点状态或合法单变量接触试验时，唯一根因保留未知。
+未来停车保持模块必须先取得独立依据与授权；本轮不开发上层补偿策略。

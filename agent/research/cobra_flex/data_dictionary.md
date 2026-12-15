@@ -105,3 +105,35 @@
 `hold_failure_causes.csv`记录首次失败物理步的各轮速度、法向载荷、提交力矩和车体速度，
 用来区分轮速/车体/横摆容差的触发者，不自动给出摩擦或数值误差因果结论。
 PI积分状态、力矩和轮心地速均是离线诊断，不是已确认实机可读字段。
+
+## 3B保持补充复核
+
+独立输出`D/cobra_flex_brake_hold_review/20261215_hold_review_r1`。
+`run_index.csv`每个分析入口有独立`run_id/repeat_id`；同一个历史物理文件的OLD和矩阵别名
+不增加样本量。不同物理启动保留全部记录，按最差结果与一致性汇总，不按发送时刻去重。
+
+| 补充字段/产物 | 定义与限制 |
+|---|---|
+| `physics_dt_s/servo_dt_s` | 物理求解步与执行器/报文斜坡更新周期，单位s；解耦组分别.0005/.001，非更新步零阶保持力矩 |
+| `pre_time_s/post_time_s` | 原始物理区间；时长、积分、微分取实际时间，不用固定500/1000行 |
+| `first_confirmation_s/hold_exits/final_confirmation_s` | 首次满.5s确认、确认后保持退出次数、最终持续确认；原阈值不变 |
+| `events.csv` | 首次确认后的每个连续越限串；很短的重新入容差不一定重新满.5s，所以串数可能大于保持退出次数 |
+| `hold_violation_duration_s` | 首次确认后任一严格条件失败的物理区间宽度总和；不平滑，不删除单步 |
+| `*_excess_distance_m` | `R*sum(max(abs(omega)-.2,0)*dt)`，仅超过轮速阈值部分的轮周累计位移，不是车体滑移距离 |
+| `*_alpha_rad_s2/*_di_nm_s` | 同一物理步前后原始轮速/积分变化除以真实dt；为离线诊断 |
+| `*_mismatch_m_s` | 轮周区间平均速度减轮心沿坡位置后向差分；世界位置真值、差分和浮点精度限制，不作为可部署滑移真值 |
+| `force_estimate_mean_n` | `(submitted_torque-J*alpha)/R`简化轮轴动力学估计；未直接测得切向轮地力，不由法向接触合力冒充 |
+| `event_windows` | 每次越限前后至少.25s原始轮端、车体、报文与部署接收数据；异常临近记录边界时保留实际可用长度 |
+| `historical_grid_coverage.csv` | 已测全通过、已测全失败、重复冲突、尚未验证，显式列出缺失发送拍 |
+| `all_repeats_worst_case.csv` | 同条件独立物理启动的最差结果；确定性重复不称独立随机试验 |
+| `long_hold_metrics.csv` | 发送后.5/1/2/6/10/20/30s与相邻区间统计；近1/5s净位移率不是瞬时速度平滑后的验收 |
+| `raw_violation_run_count/confirmed_hold_exit_count` | 前者数原始连续越限串，后者只数已满0.5s确认之后的保持退出；后者另列累计值，不能混用 |
+| `hold_event_sampling_capture.csv` | 按异常内真实采样时间追踪模拟报文及fresh有效上层接收，剔除持有值重复计数；不是硬件实测通信 |
+| `stop_establishment_metrics.csv` | 首次进入容差至首次持续确认前的峰值与越限时长；避免确认延迟把早期异常排除出分析 |
+| `post_tolerance_excursions.csv` | 首次进入容差至结束逐轮峰值、越限串及超限轮周位移，包含尚未建立保持阶段；无确认不能解释为零异常 |
+| `matched_time_phase_dynamics.csv` | 相对发送时间固定区间内的轮速/法向载荷/力矩/积分/接触统计，用于跨步长相同物理时窗对照 |
+| `unbraked_reference_progress.csv` | 对已有无制动参照复用冻结50ms进展判据的额外数值敏感性检查，不新增场景或改变历史事件 |
+| `passage_loss_status` | 超出30s原无保护参考留空不可计算；不延拓末行或虚构无保护轨迹 |
+
+所有阈值验收仍用原始物理真值；异步量化轮速是不同的候选部署证据。
+模型电流仍为扭矩/Kt派生量，真实Iq无效。有限30s观测不证明无限时间稳定。

@@ -94,18 +94,19 @@ class BrakeTests(unittest.TestCase):
               for t,ok in ((9.1,True),(9.15,True),(9.2,False),(9.25,True))]
         windows,budget=window_tables(pd.DataFrame(rows))
         self.assertEqual(len(windows),2)
-        self.assertAlmostEqual(budget[0]["global_reliable_deadline_s"],9.15)
+        self.assertIsNone(budget[0]["global_reliable_deadline_s"])
+        self.assertEqual(windows[0]["classification"],"local_verified_interval")
 
     def test_sparse_offset_is_local_not_global_deadline(self):
         from summarize_cobra_brake_window import window_tables
         rows=[dict(grade=8,offset=-.05,mode="ideal",condition="oil",send_s=t,stop_success=ok)
               for t,ok in ((9.8,True),(10.15,True),(12.8,True),(12.85,True),(12.9,False))]
         _,budget=window_tables(pd.DataFrame(rows))
-        self.assertAlmostEqual(budget[0]["verified_endpoint_s"],12.85)
+        self.assertIsNone(budget[0]["verified_endpoint_s"])
         self.assertIsNone(budget[0]["global_reliable_deadline_s"])
         self.assertIsNone(budget[0]["remaining_budget_s"])
-        self.assertAlmostEqual(budget[0]["local_endpoint_gap_s"],2.7)
-        self.assertEqual(budget[0]["status"],"local_boundary_only_interior_not_fully_tested")
+        self.assertIsNone(budget[0]["local_endpoint_gap_s"])
+        self.assertEqual(budget[0]["status"],"incomplete_or_failed_first_grid")
 
 
 if __name__=="__main__":unittest.main()

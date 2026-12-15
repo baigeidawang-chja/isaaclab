@@ -165,8 +165,9 @@ def run(args):
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
     axle_scene = args.scenario in ("axle_traction", "axle_probe")
     probe, strip, seal = None, None, None
-    brake = args.scenario == "brake_window"
-    slope = args.scenario in ("slope_strip", "brake_window")
+    review = args.scenario == "brake_hold_review"
+    brake = args.scenario in ("brake_window", "brake_hold_review")
+    slope = args.scenario in ("slope_strip", "brake_window", "brake_hold_review")
     scheduler = None
     if brake:
         from . import brake_window
@@ -174,6 +175,8 @@ def run(args):
         brake_cfg = brake_window.settings()
         scheduler = brake_window.BrakeSchedule(args.brake_send_s, args.brake_delay_mode, brake_cfg)
         (out/"brake_window.json").write_bytes((module/"brake_window.json").read_bytes())
+        if review:
+            (out/"brake_hold_review.json").write_bytes((module/"brake_hold_review.json").read_bytes())
     if args.scenario == "long_strip":
         from . import long_strip
         strip = long_strip.settings()
@@ -233,7 +236,15 @@ def run(args):
              "observation_timing": criteria["feedback"], "current_status": criteria["current_status"]}
         (out/"config.json").write_text(json.dumps(p,indent=2))
         if axle_scene or strip:
-            reference_audit = axle_traction.reference_check(p, source, args.actuator_reference)
+            if review:
+                import copy
+                normalized = copy.deepcopy(p)
+                normalized["simulation"]["physics_dt_s"] = .001
+                reference_audit = axle_traction.reference_check(normalized, source, args.actuator_reference)
+                reference_audit.update(review_physics_dt_s=args.physics_dt,
+                                       allowed_difference="physics timestep only; actuator parameters unchanged")
+            else:
+                reference_audit = axle_traction.reference_check(p, source, args.actuator_reference)
             (out/"reference_audit.json").write_text(json.dumps(reference_audit, indent=2))
         dt, control_dt = args.physics_dt, criteria["control_dt_s"]
         decimation = round(control_dt/dt)
@@ -245,7 +256,7 @@ def run(args):
         boundaries = np.cumsum([0.]+stages)
         duration = float(boundaries[-1])
         if brake:
-            duration = (args.brake_send_s + brake_cfg["post_send_observation_s"]
+            duration = (args.brake_send_s + (args.review_hold_s if review else brake_cfg["post_send_observation_s"])
                         if args.brake_send_s is not None else duration)
             if args.brake_smoke:
                 duration = 2.0
@@ -259,6 +270,17 @@ def run(args):
         sim = SimulationContext(SimulationCfg(dt=dt, device=args.device, render_interval=decimation))
         sim.set_camera_view([1.2,-1.2,.7], [.45,0.,.08])
         cfg = five_body_scene_config(p, args.five_body_usd.resolve(), airborne=False)
+        servo_dt = args.review_servo_period_s or dt if review else dt
+        if review and servo_dt != dt:
+            from .review_servo import SampledCobraSpeedServoCfg
+            original_servo = cfg.robot.actuators["wheels"]
+            cfg.robot.actuators["wheels"] = SampledCobraSpeedServoCfg(
+                joint_names_expr=original_servo.joint_names_expr,
+                parameters=original_servo.parameters, physics_dt_s=servo_dt, solver_dt_s=dt,
+                effort_limit=original_servo.effort_limit, velocity_limit=original_servo.velocity_limit,
+                effort_limit_sim=original_servo.effort_limit_sim,
+                velocity_limit_sim=original_servo.velocity_limit_sim,
+                armature=original_servo.armature, friction=original_servo.friction)
         if strip:
             cfg.ground = None
             cfg.robot.init_state.pos = (args.initial_x_offset, 0., .002)
@@ -283,7 +305,8 @@ def run(args):
         if axle_scene or strip:
             audit["physx_wheel_materials"] = axle_traction.audit_physx_materials(robot, expected)
             old_audit = json.loads((args.actuator_reference/"asset_audit.json").read_text())
-            if any(audit[k] != v for k, v in old_audit.items() if k != "collisions"):
+            excluded = ("collisions", "servo_physics_dt_s") if review else ("collisions",)
+            if any(audit[k] != v for k, v in old_audit.items() if k not in excluded):
                 raise RuntimeError("Runtime dynamics differ from frozen G01_kp_x2")
             if axle_scene:
                 audit["traction_group_front_rear"] = args.traction_group
@@ -293,7 +316,7 @@ def run(args):
             audit["spatial_strip"] = slope_strip.audit_tiles(strip, args.slope_condition, args.grade_percent, robot)
         elif strip:
             audit["spatial_strip"] = long_strip.audit_tiles(strip, args.strip_condition, robot)
-        if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != dt:
+        if audit["servo_parameters"] != p["actuator"] or audit["servo_physics_dt_s"] != servo_dt:
             raise RuntimeError("Runtime wheel servo does not match saved configuration")
         (out/"asset_audit.json").write_text(json.dumps(audit,indent=2))
         (out/"scene_config.json").write_text(json.dumps(cfg.to_dict(),indent=2,default=str))
@@ -315,7 +338,8 @@ def run(args):
                        "initialization": "zero-speed settling; contact equilibrium retained, no post-settle teleport/reset"}
             (out/"initial_state.json").write_text(json.dumps(initial,indent=2))
             ramp = np.zeros(4)
-            max_delta = dt/criteria["command_ramp_s_per_rpm"]*2*math.pi/60
+            max_delta = servo_dt/criteria["command_ramp_s_per_rpm"]*2*math.pi/60
+            servo_stride = round(servo_dt/dt)
             guard = axle_probe.SafetyGuard(probe["safety"], dt) if probe else None
             for step in range(round(duration/control_dt)):
                 t = step*control_dt
@@ -343,7 +367,8 @@ def run(args):
                         desired = np.array([active[w] for w in WHEELS])
                         for effect in effects:
                             recorder.brake_log.append(effect)
-                    ramp += np.clip(desired-ramp,-max_delta,max_delta)
+                    if substep % servo_stride == 0:
+                        ramp += np.clip(desired-ramp,-max_delta,max_delta)
                     target[0] = torch.as_tensor(ramp,dtype=torch.float32,device=robot.device)
                     robot.set_joint_velocity_target(target,joint_ids=joint_ids)
                     recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
@@ -417,6 +442,13 @@ def run(args):
                             brake_smoke=args.brake_smoke,
                             protection_used=False, offline_brake_scheduler=True,
                             original_reference_preserved=True, state_resets_at_brake=0)
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if review:
+            metadata.update(task="CobraFlex-BrakeHoldReview-v1", scenario="brake_hold_review",
+                            review_hold_s=args.review_hold_s, servo_update_period_s=servo_dt,
+                            ramp_update_period_s=servo_dt,
+                            numerical_coupling="solver_and_servo" if servo_dt==dt else "solver_only_servo_held_1ms",
+                            review_config_sha256=brake_window.digest(module/"brake_hold_review.json"))
             (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:
