@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 from analyze_cobra_brake_window import MODULE, read, write_json, digest, frame, WHEELS
 from brake_window import settings as stop_settings, stop_events
-from brake_hold_review import at_time, runs, excursion, frozen_equivalent
+from brake_hold_review import at_time, runs, excursion, frozen_equivalent, confirmed_excursion
 
 
 def load_trace(run):
@@ -40,7 +40,7 @@ def load_trace(run):
             ("target","target_speed_rad_s"),("message","message_target_rad_s"),
             ("request","requested_torque_nm"),("limited","limited_torque_nm"),
             ("torque","submitted_torque_nm"),("integral","pi_integral_post_nm"),
-            ("integral_pre","pi_integral_pre_nm"),("angle_delta","angle_delta_rad"),
+            ("integral_pre","pi_integral_pre_nm"),("angle_delta","position_delta_rad"),
             ("contact","contact_detected"),("saturated","torque_saturated")):
             if source in a: trace[f"{wheel}_{target}"]=a[source].to_numpy()
         trace[f"{wheel}_s_m"]=xyz[:,0]
@@ -80,6 +80,13 @@ def prefix(run, reference, until):
         assert a==b,"Execution/feedback queue prefix differs"
         result["full_state_queue_exact"]=True
     return result
+
+
+def confirmation_summary(confirmation, exits):
+    """Keep event-log counts distinct from metrics conditional on an established hold."""
+    return dict(first_hold_exit_s=exits[0] if exits else None,
+                hold_exits=len(exits) if confirmation is not None else None,
+                observed_confirmed_hold_event_count=len(exits))
 
 
 def analyze(run, out, run_id=None, reference=None, baseline=None):
@@ -124,7 +131,7 @@ def analyze(run, out, run_id=None, reference=None, baseline=None):
     final=st["final"]
     finalpass=bool(st["sufficiently_observed"] and r["minimum_rear_margin_m"]>0)
     r.update(first_tolerance_s=st["first_tolerance_s"],first_confirmation_s=first,
-        first_hold_exit_s=exits[0] if exits else None,hold_exits=len(exits),
+        **confirmation_summary(first,exits),
         final_confirmation_s=final["confirmation_s"] if final else None,
         final_stop_success=finalpass,strict_pass=bool(finalpass and not exits),
         max_forward_m=float(max(0.,delta.max())),max_rollback_m=rollback,final_net_m=float(delta[-1]),
@@ -136,6 +143,8 @@ def analyze(run, out, run_id=None, reference=None, baseline=None):
         refpos=at_time(rf.post_time_s.to_numpy(),rp,t[-1])
         if refpos is not None:
             r.update(passage_loss_m=float(refpos-tr.com_s_m.iloc[-1]),passage_loss_status="same_end_time_reference")
+    r.update(post_confirmation_net_m=None,post_confirmation_max_forward_m=None,
+             post_confirmation_recoil_m=None,confirmation_status="confirmed" if first is not None else "never_confirmed")
     if first is not None:
         mask=t>=first-1e-9;h=tr.com_s_m.to_numpy()[mask]-at_time(t,tr.com_s_m.to_numpy(),first)
         r.update(post_confirmation_net_m=float(h[-1]),post_confirmation_max_forward_m=float(max(0,h.max())),
@@ -184,11 +193,15 @@ def analyze(run, out, run_id=None, reference=None, baseline=None):
     for q in WHEELS:
         mask=hold_mask & (abs(tr[q+"_omega"].to_numpy())>.2)
         excess=np.where(hold_mask,np.maximum(abs(tr[q+"_omega"].to_numpy())-.2,0),0)
-        metric=excursion(t,tr.pre_time_s.to_numpy(),mask,excess)
+        metric=confirmed_excursion(t,tr.pre_time_s.to_numpy(),tr[q+"_omega"].to_numpy(),first)
+        metric.pop('peak_rad_s')
         r.update({q+"_"+k:v for k,v in metric.items()})
         r[q+"_peak_after_confirmation_rad_s"]=float(abs(tr.loc[hold_mask,q+"_omega"]).max()) if hold_mask.any() else None
-        r[q+"_excess_distance_m"]=metric["excess_integral"]*p["geometry"]["wheel_radius_m"]
-    r["hold_violation_duration_s"]=float(tr.loc[invalid&hold_mask,"dt_s"].sum())
+        r[q+"_excess_distance_m"]=metric["excess_integral"]*p["geometry"]["wheel_radius_m"] if first is not None else None
+    r["hold_violation_duration_s"]=float(tr.loc[invalid&hold_mask,"dt_s"].sum()) if first is not None else None
+    establishment=(t>send+1e-9)&((t<first-1e-9) if first is not None else True)
+    r['establishment_violation_duration_s']=float(tr.loc[invalid&establishment,'dt_s'].sum())
+    r['establishment_violation_runs']=len(runs(invalid&establishment))
     r["max_hold_peak_rad_s"]=float(np.max(abs(omega[hold_mask]))) if hold_mask.any() else None
     write_json(out/"stop_events.json",st)
     # Immutable historical analyses are regression oracles, never rewritten.
@@ -212,8 +225,8 @@ def analyze(run, out, run_id=None, reference=None, baseline=None):
             max_forward_m=float(max(0.,x.max())),max_recoil_m=float(np.max(np.maximum.accumulate(np.r_[0.,x])-np.r_[0.,x])),
             interval_net_m=float(at_time(t,tr.com_s_m.to_numpy(),send+elapsed)-at_time(t,tr.com_s_m.to_numpy(),send+last)),
             rear_margin_m=float(allseg.rear_margin_m.min()),
-            interval_violation_s=float(tr.loc[(t>send+last+1e-9)&(t<=send+elapsed+1e-9)&invalid&hold_mask,"dt_s"].sum()),
-            hold_exit_count=sum(send+last<event["start_s"]<=send+elapsed+1e-9 for event in events))
+            interval_violation_s=float(tr.loc[(t>send+last+1e-9)&(t<=send+elapsed+1e-9)&invalid&hold_mask,"dt_s"].sum()) if first is not None and first<=send+elapsed else None,
+            hold_exit_count=sum(send+last<event["start_s"]<=send+elapsed+1e-9 for event in events) if first is not None and first<=send+elapsed else None)
         for seconds in (1.,5.):
             row[f"recent_{seconds:g}s_drift_m_s"]=(at_time(t,tr.com_s_m.to_numpy(),send+elapsed)-at_time(t,tr.com_s_m.to_numpy(),send+elapsed-seconds))/seconds if elapsed>=seconds else None
         for q in WHEELS:

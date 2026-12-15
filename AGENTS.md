@@ -27,9 +27,32 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3B supplemental hold/numerical review completed; awaiting review**
+**Cobra stage 3B-R completed; awaiting review, no automatic 3C**
 
-2026-12-15 authorization: preserve all131 historical starts/128 branches at
+3B-R completed exactly four successful new physical starts;20 unbraked
+references analyzed. Historical128 branches remain99 strict/106 final-recovery
+passes,64 original ticks unchanged. Undefined post-confirmation values are NA;
+missing ticks never establish a global deadline. With servo fixed1ms, solver
+1/.5/.25ms still changes oil recovery and exit. All10 oil references confirm
+insufficient progress at16.000s, but long failure is not robust. Paired early
+wheel evidence survives, absolute timing and IMU are sensitive; not an online
+alarm or transferable braking budget. Keep kp_x2 frozen as a comparison model,
+not certified position hold. See the2026-12-15 numerical-reliability record.
+3C has a design draft only. Await explicit approval before any new physics.
+
+2026-12-15 user authorization supersedes the previous waiting gate only for3B-R.
+Baseline main@4d0d86cb5569710403788cc44f7066005d9a45f5. Preserve all historical
+raw data and submodule changes. New campaign: `cobra_flex_numerical_reliability/20261215_3BR_r1`.
+Exactly four new unbraked30s starts:8percent, original/-.05m origins, dry/oil;
+physics.25ms, fixed1ms servo,50ms control. Dry audit before each oil pair.
+Reuse16 historical references and128 brake branches; no old batch reruns.
+Freeze full kp_x2, USD, physics/contact/materials and failure/stop criteria.
+Fix undefined hold metrics and gapped deadline semantics; use physical-time
+recovery/dynamics and causal3A analysis. Prepare3C design only, do not run3C.
+No additional brake/probe/controller/training, no extra physical starts or
+.125ms, no Git commit/push. Complete3B-R then stop for user review.
+
+Historical2026-12-15 supplemental authorization: preserve all131 starts/128 branches at
 `cobra_flex_brake_window/20261214_3B_r1`. Use independent `brake_hold_review`
 for timestamp-based reanalysis, registered1/.5ms comparisons, deterministic
 repeats, servo1ms/physics.5ms separation and30s post-brake holds. Conditional

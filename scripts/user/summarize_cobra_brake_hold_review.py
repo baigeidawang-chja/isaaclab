@@ -177,8 +177,10 @@ def main():
             exits=[event["hold_failure_s"] for event in read(path/"stop_events.json")["events"]
                    if event["confirmation_s"] is not None and event["hold_failure_s"] is not None]
             milestone["confirmed_hold_exit_count"]=[sum(row["send_s"]+lo<t<=row["send_s"]+hi+1e-9 for t in exits)
+                if row['first_confirmation_s'] is not None and row['first_confirmation_s']<=row['send_s']+hi else None
                 for lo,hi in zip(milestone.interval_start_s,milestone.elapsed_s)]
             milestone["cumulative_confirmed_hold_exit_count"]=[sum(t<=row["send_s"]+hi+1e-9 for t in exits)
+                if row['first_confirmation_s'] is not None and row['first_confirmation_s']<=row['send_s']+hi else None
                 for hi in milestone.elapsed_s]
             milestones.append(milestone)
     pd.concat(events,ignore_index=True).to_csv(out/"all_hold_events.csv",index=False)
@@ -212,7 +214,7 @@ def main():
                 r[key+"_prefix_max_difference"]=float(diff[pre].max())
                 r[key+"_full_max_difference"]=float(diff.max())
             for key in ("max_forward_m","max_rollback_m","minimum_rear_margin_m","final_net_m","hold_violation_duration_s","max_hold_peak_rad_s"):
-                r[key+"_minus_1ms"]=row[key]-baseline[key]
+                r[key+"_minus_1ms"]=row[key]-baseline[key] if pd.notna(row[key]) and pd.notna(baseline[key]) else None
             initial=[read(Path(x)/"initial_state.json") for x in (row["path"],baseline.path)]
             r["settled_root_max_difference"]=float(np.max(abs(np.array(initial[0]["root"])-initial[1]["root"])))
             root_delta=abs(np.array(initial[0]["root"])-initial[1]["root"])

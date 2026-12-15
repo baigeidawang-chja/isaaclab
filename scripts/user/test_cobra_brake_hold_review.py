@@ -75,7 +75,8 @@ class HoldReviewTests(unittest.TestCase):
         windows,budget=verified_windows(self.table([(8.8,True),(8.85,True),(8.85,True)]))
         self.assertEqual(windows[0]["repeats"],3)
         self.assertEqual(windows[0]["tested_ticks"],2)
-        self.assertEqual(budget[0]["global_reliable_deadline_s"],8.85)
+        self.assertEqual(budget[0]["verified_endpoint_s"],8.85)
+        self.assertIsNone(budget[0]["global_reliable_deadline_s"])
 
     def test_missing_and_conflicting_grid_ticks_explicit(self):
         from summarize_cobra_brake_hold_review import grid_coverage
@@ -125,21 +126,23 @@ class HoldReviewTests(unittest.TestCase):
             module=importlib.import_module("_cobra_servo_fixture.review_servo")
             parameters=dict(kp_nm_per_rad_s=.012,ki_nm_per_rad=.010,torque_limit_nm=.080,
                 no_load_speed_rad_s=18.8495559,antiwindup_time_s=.050,response_time_s=.005)
-            cfg=SimpleNamespace(parameters=parameters,physics_dt_s=.001,solver_dt_s=.0005)
-            sampled=module.SampledCobraSpeedServo(cfg)
-            direct=module.CobraSpeedServo(cfg)
             def action():return SimpleNamespace(joint_velocities=torch.full((1,4),.5))
             velocity=torch.zeros((1,4))
-            for _ in range(10):
-                expected=direct.compute(action(),None,velocity).joint_efforts.clone()
-                for substep in range(2):
-                    measured=velocity if substep==0 else torch.full((1,4),2.)
-                    actual=sampled.compute(action(),None,measured).joint_efforts
-                    self.assertTrue(torch.equal(actual,expected))
-                    self.assertTrue(torch.equal(sampled.integral,direct.integral))
-            sampled.reset()
-            self.assertEqual(sampled.review_count,0)
-            self.assertTrue(torch.equal(sampled.integral,torch.zeros((1,4))))
+            for stride in (2,4):
+                with self.subTest(stride=stride):
+                    cfg=SimpleNamespace(parameters=parameters,physics_dt_s=.001,solver_dt_s=.001/stride)
+                    sampled=module.SampledCobraSpeedServo(cfg)
+                    direct=module.CobraSpeedServo(cfg)
+                    for _ in range(10):
+                        expected=direct.compute(action(),None,velocity).joint_efforts.clone()
+                        for substep in range(stride):
+                            measured=velocity if substep==0 else torch.full((1,4),2.)
+                            actual=sampled.compute(action(),None,measured).joint_efforts
+                            self.assertTrue(torch.equal(actual,expected))
+                            self.assertTrue(torch.equal(sampled.integral,direct.integral))
+                    sampled.reset()
+                    self.assertEqual(sampled.review_count,0)
+                    self.assertTrue(torch.equal(sampled.integral,torch.zeros((1,4))))
 
 
 if __name__=="__main__":unittest.main()

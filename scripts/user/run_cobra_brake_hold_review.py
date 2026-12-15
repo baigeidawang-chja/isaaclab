@@ -9,7 +9,7 @@ import subprocess
 import time
 import pandas as pd
 from analyze_cobra_brake_hold_review import analyze, prefix, read, write_json, digest, MODULE
-from brake_hold_review import settings
+from brake_hold_review import settings, optional_difference
 
 REPO=Path(__file__).resolve().parents[2]
 DATA=Path("/media/chja/CE54D158C95990271/IsaacLabTrainingData")
@@ -179,10 +179,11 @@ def main():
             a,b=[read(root/"analysis"/f"M_{origin}_{int(send*100+.1):04d}_{step}_O"/"metrics.json") for step in ("1000","0500")]
             trigger=cfg["quarter_trigger"]
             evidence.append(dict(origin=origin,strict_difference=a["strict_pass"]!=b["strict_pass"],
-                peak_difference=abs(a["max_hold_peak_rad_s"]-b["max_hold_peak_rad_s"]),
+                peak_difference=optional_difference(a["max_hold_peak_rad_s"],b["max_hold_peak_rad_s"]),
                 recoil_difference=abs(a["max_rollback_m"]-b["max_rollback_m"]),
-                confirmation_difference=abs(a["first_confirmation_s"]-b["first_confirmation_s"])))
-        yes=any(r["strict_difference"] or r["peak_difference"]>trigger["peak_abs_difference_rad_s"] or r["recoil_difference"]>trigger["recoil_difference_m"] or r["confirmation_difference"]>trigger["confirmation_difference_s"] for r in evidence)
+                confirmation_difference=optional_difference(a["first_confirmation_s"],b["first_confirmation_s"])))
+        yes=any(r["strict_difference"] or any(r[k] is not None and r[k]>trigger[v] for k,v in
+            (("peak_difference","peak_abs_difference_rad_s"),("recoil_difference","recoil_difference_m"),("confirmation_difference","confirmation_difference_s"))) for r in evidence)
         write_json(root/"quarter_decision.json",dict(triggered=yes,evidence=evidence,criteria=cfg["quarter_trigger"]))
         if yes:
             references(.00025)

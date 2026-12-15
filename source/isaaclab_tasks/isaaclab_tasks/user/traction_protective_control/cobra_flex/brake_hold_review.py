@@ -46,6 +46,22 @@ def excursion(t, pre_t, mask, magnitude):
                 excess_integral=float(np.dot(np.maximum(magnitude, 0), widths)))
 
 
+def confirmed_excursion(t, pre_t, omega, confirmation, limit=.2):
+    """No confirmed hold means these conditional metrics are undefined, not zero."""
+    keys = ('count', 'duration_s', 'longest_s', 'excess_integral', 'peak_rad_s')
+    if confirmation is None:
+        return dict.fromkeys(keys)
+    selected = np.asarray(t) >= confirmation-1e-9
+    excess = np.where(selected, np.maximum(abs(np.asarray(omega))-limit, 0), 0)
+    result = excursion(t, pre_t, selected & (abs(np.asarray(omega))>limit), excess)
+    result['peak_rad_s'] = float(np.max(abs(np.asarray(omega)[selected]))) if selected.any() else None
+    return result
+
+
+def optional_difference(a, b):
+    return abs(a-b) if a is not None and b is not None else None
+
+
 def verified_windows(formal):
     """Worst outcome at each tick, with repeat evidence retained, never first-win."""
     windows, budgets = [], []
@@ -77,12 +93,24 @@ def verified_windows(formal):
         if keys[0] != 8 or keys[3] != "oil": continue
         anchor = 10.15 if keys[1] else 9.15
         endpoint = segments[0][-1]["send_s"] if valid_first else None
+        next_tick = next((x for x in ticks if endpoint is not None and
+                          abs(x['send_s']-endpoint-.05)<1e-8), None)
+        # A truncated or gapped grid establishes an endpoint, not a deadline.
+        bounded = bool(valid_first and next_tick and not next_tick['passed'] and
+                       not next_tick['inconsistent'])
+        deadline = endpoint if bounded else None
+        expected = np.arange(round(required*20), round(max(x['send_s'] for x in ticks)*20)+1)/20
+        missing = [float(t) for t in expected if not any(abs(x['send_s']-t)<1e-8 for x in ticks)]
         selected = [x for x in ticks if abs(x["send_s"]-anchor)<1e-8]
         budgets.append(dict(grade=8,offset=keys[1],mode=keys[2],candidate_send_s=anchor,
-            verified_endpoint_s=endpoint,global_reliable_deadline_s=endpoint,
-            remaining_budget_s=endpoint-anchor if endpoint is not None else None,
-            local_endpoint_gap_s=None,
-            status="verified_contiguous_interval" if valid_first else "incomplete_or_failed_first_grid",
+            verified_endpoint_s=endpoint,global_reliable_deadline_s=deadline,
+            deadline_scope="initial complete grid bounded by adjacent measured failure; not cross-scene reliability",
+            first_failure_boundary_s=next_tick['send_s'] if bounded else None,
+            missing_ticks_s=missing,cross_scene_decision_budget_s=None,
+            remaining_budget_s=deadline-anchor if deadline is not None else None,
+            local_endpoint_gap_s=endpoint-anchor if endpoint is not None else None,
+            status="failure_bounded_initial_interval" if bounded else
+                   "verified_endpoint_only_missing_boundary" if valid_first else "incomplete_or_failed_first_grid",
             candidate_success=bool(selected and selected[0]["passed"]),
             inconsistent_repeat_ticks=sum(x["inconsistent"] for x in ticks),
             downstream_delay_already_in_branch=True))

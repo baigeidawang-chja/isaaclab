@@ -8,6 +8,23 @@ Updated 2026-12-15. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
 Car4WD/Ackermann/PPO work below as history, not active configuration.
 
+Completed authorization:3B-R numerical credibility/failure/evidence review,
+main@4d0d86cb5569710403788cc44f7066005d9a45f5. User accepted supplemental
+engineering, not hold reliability or convergence. Reuse16 references and128
+brakes, add ONLY four unbraked quarter-step/fixed1ms-servo runs. Correct NA/gap
+semantics; evaluate20 references, causal evidence, dynamics and literature.
+3C receives a design document only; stop for review after3B-R. No new controls,
+training, physics tuning or Git operations. Previous waiting clauses below
+are historical gates, superseded only within this bounded authorization.
+
+Completed four new starts, all exit0,20 references and128 historical branches
+reprocessed. Historical99 strict/106 final-recovery passes unchanged. Fixed1ms
+servo does not remove solver-step sensitivity: all oil cases confirm16s, but
+recovery/exit vary strongly. Early paired axle evidence persists without a
+transferable send deadline. Numerical convergence, long failure and reliable
+parking hold remain unestablished. Await3B-R review;3C is design-only.
+See `agent/experiments/2026-12-15_cobra_flex_numerical_reliability.md`.
+
 ### Research sequence
 
 1. Single-wheel execution baseline: completed the supplied five-body USD
@@ -28,7 +45,8 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
    earliest uninterrupted-hold grid ends9.10s;9.15/shifted10.15s both exhibit
    confirmed-hold exits despite about132mm wheel-center clearance. No cross-start
    robust deadline established. Supplemental review also completed50 new starts;
-   holding and unbraked-failure persistence are timestep-sensitive. Await its review;3C remains
+   holding and unbraked-failure persistence are timestep-sensitive. Its engineering
+   review was accepted;3B-R completed the authorized follow-up. Await3B-R review;3C remains
    unauthorized: bounded engineering-domain and short-strip checks. These
    separate early evidence, dangerous outcomes and actually feasible protection.
 6. Stage 4: deployable differential nominal baseline and dry identification;
@@ -86,7 +104,8 @@ branch reanalyses,24 timestep/material combinations, candidate deterministic
 repeats, solver/servo separation, seven30s holds and bounded quarter-step checks.
 All50 new physical starts exited0; strict hold and numerical convergence are NOT
 established. Unbraked failure persistence also changes with dt. No PI/contact/
-criterion tuning and no3C. Await review. Frozen contract below is original3B.
+criterion tuning and no3C. Its engineering review is accepted; physical reliability
+is not. Frozen contract below is original3B.
 
 Engineering delivery is complete, not a validation of an online protector.
 See `agent/experiments/2026-12-14_cobra_flex_brake_window.md` and the new
