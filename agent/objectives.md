@@ -4,7 +4,7 @@ Use this file for medium-term engineering objectives, not permanent Codex rules.
 
 ## Active objective: Cobra Flex local low-traction protective control
 
-Updated 2026-12-14. The active platform is the four-wheel differential-drive
+Updated 2026-12-15. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
 Car4WD/Ackermann/PPO work below as history, not active configuration.
 
@@ -22,10 +22,13 @@ Car4WD/Ackermann/PPO work below as history, not active configuration.
    Order HH, LH, HL, LL (front/rear). The user adopted kp_x2 for this and
    subsequent Cobra nodes; retain nominal only for historical reproduction.
 4. Completed: six uniform-slope dry/oil runs plus the prescribed offset pair.
-   Stage 3A offline re-audit and causal evidence analysis completed 2026-12-14;
-   awaiting user review. No repeated physics, actuator/friction change or training.
-5. Next, only after review: 3B mixed-traction stopping/holding and latest reliable
-   send boundary; 3C bounded engineering-domain and short-strip checks. These
+   Stage3A conditionally approved;2026-12-14 timing/continuity remediation
+   authorized. Preserve r1/r2 and reanalyze eight original runs without physics reruns.
+5. Completed3B:131 real starts,128 brake branches, frozen physics. Original
+   earliest uninterrupted-hold grid ends9.10s;9.15/shifted10.15s both exhibit
+   confirmed-hold exits despite about132mm wheel-center clearance. No cross-start
+   robust deadline established. Await user review;3C remains
+   unauthorized: bounded engineering-domain and short-strip checks. These
    separate early evidence, dangerous outcomes and actually feasible protection.
 6. Stage 4: deployable differential nominal baseline and dry identification;
    stage 5A passive evidence/rules, then 5P only when justified by timing budget.
@@ -52,7 +55,7 @@ node 1 and axle traction is node 2.
 - Torque/Kt is a model-derived equivalent current, never actual Iq.
   Simulated asynchronous timing is an assumption, not a hardware measurement.
 - Keep old experiments immutable; use new external-drive result directories.
-- Restrained active probing is allowed later, not this 3A task. Do not create
+- Restrained active probing is allowed later, not this 3A/3B task. Do not create
   unjustified extreme scenes. Missing hardware is not a reason to stop bounded
   simulation development or to claim hardware validation.
 
@@ -69,9 +72,28 @@ candidate torque-derived current added no earlier W-combination confirmation.
 No short-strip evidence, real timing/Iq, noise robustness or independent detector
 validation is available. All eight runs remain discovery/regression, not test data.
 
-After user review, implement only the separately authorized 3B physical stopping
+The user has now approved3A conditionally and authorized3B physical stopping
 branches from v1.1 section5, with frozen kp_x2 and preserved PI/feedback history.
 Do not infer the latest safe send from the remaining geometric time alone.
+
+### Completed3B contract and review gate
+
+Engineering delivery is complete, not a validation of an online protector.
+See `agent/experiments/2026-12-14_cobra_flex_brake_window.md` and the new
+external `cobra_flex_brake_window/20261214_3B_r1` directory. Keep kp_x2 frozen
+for comparison; investigate holding-limit sensitivity before certifying backup
+stopping. Do not retune thresholds to erase single-step failures. No automatic3C.
+
+Freeze `cobra_flex/brake_window.json` before new physics; dry-first paired
+times8.80/9.15/10.40/11.35/11.80/11.90/11.95s at8percent. Check same-material
+unbraked prefixes, then50ms boundary coverage, -.05m start,0/6percent false-stop
+cost and explicitly hypothetical downstream delay/sequential wheel effects.
+Keep1ms truth separate from50ms deployment observations. Stop acceptance uses
+slope-plane speed<=.01, yaw<=.05, all wheel speeds<=.2, continuous.5s and hold
+through6s after send, with at least2s post-confirmation. Record transient holds,
+recoil/drift and ANY rear crossing; wheel-center margin is not a tire-footprint
+guarantee. No rollback safety threshold is calibrated. No online detector,
+active probing, MPC/RL, training, hardware deployment or Git commit/push.
 
 ### Methodology required for every subsequent node
 

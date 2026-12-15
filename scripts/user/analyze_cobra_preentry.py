@@ -17,7 +17,7 @@ from analyze_cobra_ground_stop import WHEELS, write_json
 from analyze_cobra_slope_strip import analyze, pair, read, MODULE, REPO
 from analyze_cobra_probe import resample
 from long_strip import digest
-from preentry_features import features, descriptive_events, first_rear_entry
+from preentry_features import features, descriptive_events, first_rear_entry, visibility_classification
 
 
 def protocol_audit(r):
@@ -113,6 +113,8 @@ def compare_features(a, b, fa, fb, phase, cfg):
         early = [e for e in confirmed if front <= e["first_s"] and e["earliest_send_s"] < rear]
         before = [e for e in confirmed if e["first_s"] < front]
         late = [e for e in confirmed if e["confirmation_s"] >= rear]
+        send_late = [e for e in confirmed if front <= e["first_s"] and
+                     e["confirmation_s"] < rear <= e["earliest_send_s"]]
         selection = early[0] if early else confirmed[0] if confirmed else None
         m = (fb.time_s >= front) & (fb.time_s < rear)
         delta = (fb[signal] - fa[signal]).to_numpy()
@@ -127,8 +129,8 @@ def compare_features(a, b, fa, fb, phase, cfg):
                          early_send_s=early[0]["earliest_send_s"] if early else None,
                          send_lead_to_first_rear_s=rear-selection["earliest_send_s"] if selection else None,
                          early_events=len(early), pre_front_events=len(before), late_events=len(late),
-                         classification="early_candidate" if early else "after_rear_only" if late else
-                         "pre_front_confound" if before else "not_observed"))
+                         confirmed_but_send_too_late_events=len(send_late),
+                         classification=visibility_classification(ev, front, rear)))
     return rows, events
 
 

@@ -11,7 +11,7 @@ import pandas as pd
 
 MODULE = Path(__file__).resolve().parents[2] / "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex"
 sys.path.insert(0, str(MODULE))
-from preentry_features import WHEELS, features, descriptive_events, first_rear_entry
+from preentry_features import WHEELS, features, descriptive_events, first_rear_entry, integral, visibility_classification
 
 CFG = json.loads((MODULE / "preentry_analysis.json").read_text())
 
@@ -147,6 +147,65 @@ class CausalTests(unittest.TestCase):
         pd.testing.assert_series_equal(a.axle_residual, b.axle_residual)
         self.assertTrue(b.imu_ax_m_s2.isna().all())
         self.assertTrue((b.proxy_valid == 0).all())
+
+    def test_evidence_missing_cycles_restart_span(self):
+        a = features(fixture(), CFG).iloc[[20, 21, 30, 31]].reset_index(drop=True)
+        b = a.copy()
+        a["axle_residual"], b["axle_residual"] = 0., 1.
+        for w in WHEELS:
+            a[w+"_new"] = b[w+"_new"] = 1
+        ev = descriptive_events(a, b, "axle_residual", .05, WHEELS, CFG)
+        self.assertEqual(len(ev), 2)
+        self.assertTrue(all(e["confirmation_s"] is None for e in ev))
+
+    def test_imu_invalid_then_old_packet_is_not_new(self):
+        x = fixture()
+        x.loc[20, "imu_valid"] = 0
+        for c in ("imu_sample_time_s", "imu_receive_time_s", "imu_ax_m_s2"):
+            x.loc[21, c] = x.loc[19, c]
+        f = features(x, CFG)
+        self.assertEqual(f.imu_new.iloc[21], 0)
+        self.assertTrue(np.isnan(f.imu_ax_m_s2.iloc[21]))
+        self.assertTrue((f.proxy_valid.iloc[20:28] == 0).all())
+        self.assertEqual(f.proxy_valid.iloc[-1], 1)
+
+    def test_integral_rejects_interior_gap(self):
+        h = [(0., 1.), (.05, 1.), (.3, 1.), (.35, 1.)]
+        self.assertTrue(np.isnan(integral(h, 0., .35, 1, .075)))
+        self.assertAlmostEqual(integral(h, .30, .35, 1, .075), .05)
+
+    def test_invalid_new_timestamp_needs_later_sample_to_recover(self):
+        x = fixture()
+        x.loc[20, "imu_valid"] = 0
+        for c in ("imu_sample_time_s", "imu_receive_time_s", "imu_ax_m_s2"):
+            x.loc[21, c] = x.loc[20, c]
+        f = features(x, CFG)
+        self.assertEqual(f.imu_new.iloc[21], 0)
+        self.assertTrue(np.isnan(f.imu_ax_m_s2.iloc[21]))
+        self.assertEqual(f.imu_new.iloc[22], 1)
+        self.assertEqual(f.proxy_valid.iloc[-1], 1)
+
+    def test_missing_observation_breaks_proxy_window(self):
+        x = fixture().drop(index=range(20, 25)).reset_index(drop=True)
+        f = features(x, CFG)
+        self.assertTrue((f.proxy_valid.iloc[20:27] == 0).all())
+        self.assertEqual(f.proxy_valid.iloc[-1], 1)
+
+    def test_missing_wheel_updates_breaks_interpolation(self):
+        x = fixture()
+        for c in ("sample_time_s", "receive_time_s", "encoder_rad_s"):
+            x.loc[20:25, "front_left_"+c] = x.loc[19, "front_left_"+c]
+        f = features(x, CFG)
+        self.assertEqual(f.proxy_valid.iloc[26], 0)
+        self.assertTrue(np.isnan(f.axle_residual.iloc[26]))
+        self.assertEqual(f.proxy_valid.iloc[-1], 1)
+
+    def test_confirmed_before_rear_but_send_late(self):
+        ev = [dict(first_s=1., confirmation_s=1.15, earliest_send_s=1.20)]
+        self.assertEqual(visibility_classification(ev, .9, 1.18), "confirmed_but_send_too_late")
+        self.assertEqual(visibility_classification(ev, .9, 1.20), "confirmed_but_send_too_late")
+        self.assertEqual(visibility_classification(ev, .9, 1.21), "early_candidate")
+        self.assertEqual(visibility_classification(ev, .9, 1.14), "after_rear_only")
 
     @unittest.skipUnless(os.environ.get("COBRA_PREENTRY_DATA_ROOT"), "Optional real CSV regression")
     def test_real_data_prefix_and_truth_separation(self):

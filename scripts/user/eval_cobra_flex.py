@@ -7,7 +7,10 @@ from isaaclab.app import AppLauncher
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output-dir", type=Path, required=True)
 parser.add_argument("--official-sources", type=Path)
-parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip"), required=True)
+parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window"), required=True)
+parser.add_argument("--brake-send-s", type=float, help="Offline3B clock send; omitted means unbraked replay")
+parser.add_argument("--brake-delay-mode", choices=("ideal", "delay50", "delay100", "sequential", "sequential50"), default="ideal")
+parser.add_argument("--brake-smoke", action="store_true", help="3B two-second scene-only smoke")
 parser.add_argument("--wheel", choices=("front_left", "front_right", "rear_left", "rear_right"), default="front_left")
 parser.add_argument("--variant", choices=("nominal", "kp_x2", "inertia_half", "torque_half", "response_x2", "torque_x2"))
 parser.add_argument("--traction-group", choices=("HH", "LH", "HL", "LL"), default="HH")
@@ -27,19 +30,19 @@ parser.add_argument("--air-load-smoke", action="store_true")
 parser.add_argument("--ground-smoke", action="store_true")
 AppLauncher.add_app_launcher_args(parser)
 args = parser.parse_args()
-args.variant = args.variant or ("kp_x2" if args.scenario in ("axle_traction", "axle_probe", "long_strip", "slope_strip") else "nominal")
-args.physics_dt = args.physics_dt or (.001 if args.scenario in ("air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip") else .01)
-if args.scenario in ("axle_traction", "axle_probe", "long_strip", "slope_strip") and (args.variant != "kp_x2" or args.physics_dt != .001):
+args.variant = args.variant or ("kp_x2" if args.scenario in ("axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window") else "nominal")
+args.physics_dt = args.physics_dt or (.001 if args.scenario in ("air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window") else .01)
+if args.scenario in ("axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window") and (args.variant != "kp_x2" or args.physics_dt != .001):
     parser.error("Node2 freezes kp_x2 and 1ms physics; historical scenarios remain available")
 if args.scenario in ("axle_probe", "long_strip", "slope_strip") and args.ground_smoke:
     parser.error("This scenario requires its complete preregistered dry-run schedule")
 if args.scenario == "long_strip" and args.strip_condition != "A" and (args.dry_seal is None or not args.dry_seal.is_file()):
     parser.error("Low-traction long_strip requires an existing --dry-seal")
-if args.scenario == "slope_strip" and args.slope_condition == "oil" and (args.dry_seal is None or not args.dry_seal.is_file()):
+if args.scenario in ("slope_strip", "brake_window") and args.slope_condition == "oil" and (args.dry_seal is None or not args.dry_seal.is_file()):
     parser.error("Slope oil run requires the same-grade dry assessment --dry-seal")
-if args.scenario == "slope_strip" and args.initial_x_offset != 0.:
+if args.scenario in ("slope_strip", "brake_window") and args.initial_x_offset != 0.:
     parser.error("Use --initial-s-offset for slope scenes")
-if args.scenario in ("air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip"):
+if args.scenario in ("air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window"):
     if not args.five_body_usd.is_file():
         parser.error(f"Missing five-body USD: {args.five_body_usd}")
     variants = ("nominal", "kp_x2")
@@ -191,7 +194,7 @@ if __name__ == "__main__":
         if args.scenario == "air_load":
             from isaaclab_tasks.user.traction_protective_control.cobra_flex.air_load import run
             run(args)
-        elif args.scenario in ("ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip"):
+        elif args.scenario in ("ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window"):
             from isaaclab_tasks.user.traction_protective_control.cobra_flex.ground_stop import run
             run(args)
         else:

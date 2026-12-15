@@ -62,6 +62,7 @@ class GroundRecorder(CobraRecorder):
                "imu_ax_m_s2": float(imu.lin_acc_b[0,0]), "imu_ay_m_s2": float(imu.lin_acc_b[0,1]),
                "imu_az_m_s2": float(imu.lin_acc_b[0,2]), "imu_yaw_rate_rad_s": float(imu.ang_vel_b[0,2]),
                "role": "offline_physics_truth_not_controller_input"}
+        row.update(self.truth_extra())
         if not all(math.isfinite(v) for v in row.values() if isinstance(v, float)):
             raise RuntimeError("Nonfinite body or IMU sample")
         self.truth.append(row)
@@ -72,6 +73,9 @@ class GroundRecorder(CobraRecorder):
 
     def control_extra(self):
         return {f"message_target_{w}_rad_s": self.message[w] for w in WHEELS}
+
+    def truth_extra(self):
+        return {}
 
     def after_control(self, step, stage_index, reference_v, reference_yaw, packet, control_dt):
         super().after_control(step, stage_index, reference_v, reference_yaw, packet, control_dt)
@@ -161,7 +165,15 @@ def run(args):
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
     axle_scene = args.scenario in ("axle_traction", "axle_probe")
     probe, strip, seal = None, None, None
-    slope = args.scenario == "slope_strip"
+    brake = args.scenario == "brake_window"
+    slope = args.scenario in ("slope_strip", "brake_window")
+    scheduler = None
+    if brake:
+        from . import brake_window
+        from .brake_recording import BrakeRecorder
+        brake_cfg = brake_window.settings()
+        scheduler = brake_window.BrakeSchedule(args.brake_send_s, args.brake_delay_mode, brake_cfg)
+        (out/"brake_window.json").write_bytes((module/"brake_window.json").read_bytes())
     if args.scenario == "long_strip":
         from . import long_strip
         strip = long_strip.settings()
@@ -197,7 +209,12 @@ def run(args):
     (out/"tracked_changes.patch").write_bytes(subprocess.check_output(["git","diff","--","AGENTS.md","agent/objectives.md","scripts/user/eval_cobra_flex.py",str(module.relative_to(repo))],cwd=repo))
     recorder, sim = None, None
     try:
-        if slope and (args.slope_condition == "oil" or args.dry_seal is not None):
+        if brake:
+            if args.slope_condition == "oil":
+                seal = brake_window.validate_seal(args.dry_seal, args.grade_percent, args.initial_s_offset,
+                                                 args.brake_send_s, args.brake_delay_mode)
+                (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
+        elif slope and (args.slope_condition == "oil" or args.dry_seal is not None):
             seal = slope_strip.validate_seal(args.dry_seal, strip, args.grade_percent, args.initial_s_offset)
             (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
         elif strip and (args.strip_condition != "A" or args.dry_seal is not None):
@@ -226,6 +243,12 @@ def run(args):
         if strip:
             stages = [s["duration_s"] for s in strip["stages"]]
         boundaries = np.cumsum([0.]+stages)
+        duration = float(boundaries[-1])
+        if brake:
+            duration = (args.brake_send_s + brake_cfg["post_send_observation_s"]
+                        if args.brake_send_s is not None else duration)
+            if args.brake_smoke:
+                duration = 2.0
         events = [{"time_s": float(t), "name": name} for t,name in zip(boundaries, ["stationary_command","straight_command","stop_command","evaluation_end"])]
         if probe:
             events = [{"time_s": float(t), "name": name} for t, name in zip(boundaries, [s["name"] for s in probe["stages"]]+["evaluation_end"])]
@@ -254,7 +277,8 @@ def run(args):
         robot = scene["robot"]
         robot.write_joint_state_to_sim(torch.zeros_like(robot.data.joint_pos), torch.zeros_like(robot.data.joint_vel))
         scene.reset(); sim.forward()
-        recorder = GroundRecorder(scene, sim, p, out, criteria)
+        recorder = (BrakeRecorder(scene, sim, p, out, criteria, scheduler, args.grade_percent) if brake
+                    else GroundRecorder(scene, sim, p, out, criteria))
         audit = runtime_audit(robot, recorder, source, expected, ground_expected)
         if axle_scene or strip:
             audit["physx_wheel_materials"] = axle_traction.audit_physx_materials(robot, expected)
@@ -293,8 +317,10 @@ def run(args):
             ramp = np.zeros(4)
             max_delta = dt/criteria["command_ramp_s_per_rpm"]*2*math.pi/60
             guard = axle_probe.SafetyGuard(probe["safety"], dt) if probe else None
-            for step in range(round(boundaries[-1]/control_dt)):
+            for step in range(round(duration/control_dt)):
                 t = step*control_dt
+                if brake:
+                    recorder.snapshot(t, ramp)
                 index = min(int(np.searchsorted(boundaries[1:],t+1e-10,side="right")),len(stages)-1)
                 recorder.reference = criteria["reference_speed_m_s"] if index == 1 else 0.
                 if strip:
@@ -303,10 +329,20 @@ def run(args):
                 requested = dict.fromkeys(WHEELS, recorder.reference/p["geometry"]["wheel_radius_m"])
                 if probe:
                     recorder.reference, requested = axle_probe.commands(index, p["geometry"]["wheel_radius_m"], probe)
+                if brake and args.brake_send_s is not None and t >= args.brake_send_s-1e-9:
+                    requested = dict.fromkeys(WHEELS, 0.)
+                    recorder.planner_status = "offline_scheduled_zero_not_online_detection"
                 packet = encode_wheels(requested)
                 recorder.message = decode_command(packet)
+                if brake:
+                    scheduler.send(t, recorder.message)
                 desired = np.array([recorder.message[w] for w in WHEELS])
                 for substep in range(decimation):
+                    if brake:
+                        active, effects = scheduler.advance((step*decimation+substep)*dt)
+                        desired = np.array([active[w] for w in WHEELS])
+                        for effect in effects:
+                            recorder.brake_log.append(effect)
                     ramp += np.clip(desired-ramp,-max_delta,max_delta)
                     target[0] = torch.as_tensor(ramp,dtype=torch.float32,device=robot.device)
                     robot.set_joint_velocity_target(target,joint_ids=joint_ids)
@@ -331,7 +367,7 @@ def run(args):
                     "steps": recorder.control.count, "physics_steps": recorder.truth.count,
                     "wheel_physics_rows": recorder.physics.count, "deployment_rows": recorder.deploy.count,
                     "candidate_packets": recorder.candidate.count, "settling_steps": recorder.settling.count//4,
-                    "duration_s": float(boundaries[-1]), "stage_durations_s": stages,
+                    "duration_s": duration, "stage_durations_s": stages,
                     "physics_dt_s": dt, "control_dt_s": control_dt, "decimation": decimation,
                     "termination_reason": "evaluation_horizon", "automatic_resets": 0,
                     "mpc_used": False, "policy_used": False, "external_load": False, "hardware_validated": False,
@@ -372,6 +408,15 @@ def run(args):
                             dry_approval=seal, reference_heading_rad=strip["heading_rad"],
                             command_schedule=strip["stages"], protection_used=False,
                             fixed_actuator="kp_x2_user_adopted_for_node2_and_later")
+            (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if brake:
+            metadata.update(task="CobraFlex-5Body-BrakeWindow-v1", scenario="brake_window",
+                            brake_send_s=args.brake_send_s, brake_delay_mode=args.brake_delay_mode,
+                            brake_effect_times_s=scheduler.effects,
+                            brake_configuration_sha256=brake_window.digest(module/"brake_window.json"),
+                            brake_smoke=args.brake_smoke,
+                            protection_used=False, offline_brake_scheduler=True,
+                            original_reference_preserved=True, state_resets_at_brake=0)
             (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:

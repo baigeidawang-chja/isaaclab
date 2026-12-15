@@ -27,17 +27,34 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3A causal pre-entry evidence review, completed locally; awaiting user review**
+**Cobra stage 3A remediation and 3B braking study completed; awaiting user review**
 
-Updated 2026-12-14. The governing research roadmap is v1.1 of
+Updated 2026-12-15. The governing research roadmap is v1.1 of
 `agent/CobraFlex_局部低附着保护控制_VSCode_Codex分阶段执行书.md`, especially
-sections 4 and 13. Current offline entry: `scripts/user/analyze_cobra_preentry.py`.
+sections 3, 5, 11 and 13. The user conditionally approved3A and explicitly
+authorized its timing fixes plus3B on2026-12-14. Current entries:
+`scripts/user/analyze_cobra_preentry.py` and
+`scripts/user/eval_cobra_flex.py --scenario brake_window`.
 Progress and evidence index: `agent/cobra_progress.md`.
 Eight original slope runs were re-audited without physical reruns. Both 8%
 oil runs contain early paired wheel evidence, not a validated online alarm
 or a demonstrated stopping opportunity. Standard packet timing is simulated;
-real Iq remains unavailable. Stop after 3A until the user reviews the results.
-The next proposed stage is 3B mixed-traction braking feasibility, not training.
+real Iq remains unavailable. Preserve original3A r1/r2; revised analysis uses a
+new directory. Stage3B is an OFFLINE clock-scheduled zero-wheel-speed experiment,
+not an online protector. Freeze full kp_x2, USD, slope/friction and old failure
+criteria. No PI/ramp/torque/feedback queue resets at braking. Audit unbraked
+prefixes, stop/hold and either-rear-wheel crossing at1ms. Register finite runs,
+50ms refinement, offset and communication sensitivities in brake_window.json.
+Stop after3B for user review; do not automatically run3C, probes or training.
+
+3B completed131 real starts (128 brake branches) with frozen physics; see
+`agent/experiments/2026-12-14_cobra_flex_brake_window.md`. Original-start
+earliest contiguous first-confirmation-hold interval is8.80-9.10s on50ms grid.
+Candidate9.15s leaves132.060mm wheel-center clearance but has a confirmed-hold
+exit; shifted10.15s also exits. Later successful points do NOT bridge failures.
+Final-window recovery and uninterrupted first-confirmed hold are separate.
+Cross-start robust deadline and hardware protection are not established.
+Keep timing/quantization counterexamples and all failed/unproven branches.
 
 The sole core protection objective is a whole-vehicle stop BEFORE ANY rear
 wheel enters a dangerous patch. Also evaluate normal passage, short-strip

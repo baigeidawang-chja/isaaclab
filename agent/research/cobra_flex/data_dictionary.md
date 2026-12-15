@@ -65,3 +65,43 @@
 | R3扰动估计/创新 | 指令校正轴差及短窗代理 | 缺完整六轴惯性/姿态估计状态；不称其为DOB复现或实测滑移 |
 
 `signal_windows.csv`给分窗统计；`visibility_events.json`给首次越限、确认、下一拍及确认所用新样本数。`pair_visibility.csv`是离线干油差异；`absolute_confound_events.json`仅示范直接把同一数值门槛用于单车会遇到的正常反例，不是已经批准的报警器。
+
+## 3A审核整改与3B新增字段
+
+原r1/r2保持只读。整改输出独立命名`20261214_3A_review_r1/r2`，r2补充了失效帧新时间戳
+在恢复时重复出现的反例。质量条件增加控制/IMU间隔75ms和轮采样间隔115ms，
+不改变幅值、0.15s持续或新样本计数阈值。超限重建窗口、旧包不重复计数；
+`confirmed_but_send_too_late`表示已确认但下一发送拍不早于首后轮入带，不是无异常。
+
+3B目录`D/cobra_flex_brake_window/20261214_3B_r1`中，每次真实运行保留：
+
+| 文件/字段 | 时间与角色 |
+|---|---|
+| `protocol.jsonl`的`command_time_s/tx` | 真正由离线调度器发出的T11，每50ms一条；保留原任务参考与实际零速替换的区别 |
+| `brake_commands.csv` | 每轮第一次零速的发送、计划生效、实际1ms步生效时刻；不是轮子已经静止的时刻 |
+| `physics_steps.csv`的`message_target/effective_message_target/target_speed` | 报文目标、下行送达后目标、原驱动斜坡后目标；后三者不能混用 |
+| `pi_integral_pre_nm/pi_integral_post_nm/torque_state_pre_nm` | 同一物理步前后显式执行器记忆；仅仿真诊断，未来实机不能假定可直接读取 |
+| `execution_state.jsonl` | 每拍下发前的车体、PI、斜坡、力矩及上/下行队列；用于与同材质无制动前缀核验 |
+| `physics_truth.csv`的`com_world_*` | 同一base COM三维位置；不是base原点，也不是另算五体总质心；沿坡位移只用于离线评价 |
+| `contact_fx/fy/fz` | PhysX法向接触合力世界分量，不包含切向摩擦合力；用作接触/法向载荷检查 |
+| `deployment_observations.csv` | 原有部署白名单、已收到轮速/模型电流、IMU、时间与新鲜度；材质、坡面位置、真实地速不加入 |
+| `analysis/stop_events.json` | 所有瞬时容差段、持续确认、退出及最终保持；首次满足不等于最终停稳 |
+| `first_tolerance_s/stop_onset_s/confirm_s` | 第一次瞬时满足、最终保持段起点、该段满0.500s确认；旧500样本=0.499s口径另存 |
+| `minimum_rear_margin_m` | 全接近/停车/保持期间入口减两后轮最前轮心位置；先越界再退回仍失败 |
+| `max_forward_m/max_rollback_m/final_net_displacement_m` | 发送原点最大前冲、从此前最前位置回退、最终净位移；不是同一个量 |
+| `hold_drift_m/final_one_second_drift_m` | 最终持续确认后净漂移、末1s净漂移；倒溜容许值尚无标定，不自行判安全 |
+| `global_reliable_deadline_s` | 仅原起点理想下行、最早连续50ms实跑网格的末端；仍非跨条件/实机鲁棒界 |
+| `verified_endpoint_s`（偏移/延迟） | 已测局部成功/失败边界；中间未全覆盖时显式标局部，不冒充连续可靠区间 |
+
+所有制动分支以发出后6s为终点，最终确认后不足2s为未证实。0/6%分支另计同时间
+无制动进展减本分支进展的通行损失。有限保持容差允许缓慢漂移，不能据此声称绝对静止。
+同步/接触斑/位置误差敏感性只用来扣除轮心裕量，不把已在分支内实现的下行延迟再扣一次。
+### 3B补充验收派生表
+
+`first_confirmation_hold_pass`在最终保持条件之外要求此前没有确认后的保持退出。
+`final_window_stop_success`保留最初最终恢复口径，两者同时输出，原始记录不重写。
+`remaining_budget_s`仅对已完整测试的最早连续区间给值；稀疏复核的
+`local_endpoint_gap_s`只是局部端点与候选发送的间隔，不是可靠等待预算。
+`hold_failure_causes.csv`记录首次失败物理步的各轮速度、法向载荷、提交力矩和车体速度，
+用来区分轮速/车体/横摆容差的触发者，不自动给出摩擦或数值误差因果结论。
+PI积分状态、力矩和轮心地速均是离线诊断，不是已确认实机可读字段。
