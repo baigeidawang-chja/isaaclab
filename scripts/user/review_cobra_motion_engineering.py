@@ -11,8 +11,10 @@ from traction_margin import overlap, masked_spans, rollback, prefix_acceptance
 
 def contact_windows(x,label):
     tr=x['trace'];r=x['row'];t=tr.time_s.to_numpy();pre=tr.pre_time_s.to_numpy();end=r['evaluation_end_s']
+    geometry=read(Path(r['path'])/'slope_strip.json')['geometry']
+    entry,exit=geometry['start_s_m'],geometry['end_s_m']
     intervals=[('initial',0,3),('approach',3,r['first_front_s']),('front_only',r['first_front_s'],r['first_rear_s']),
-        ('all_inside_pre15',r['both_rear_s'],15),('15_20',15,20),('20_30',20,30),('after30',30,end),
+        ('historical_first_both_rear_to15',r['both_rear_s'],15),('15_20',15,20),('20_30',20,30),('after30',30,end),
         ('common0_15',0,15),('historical0_30',0,30),('effective',0,end),('recorded',0,t[-1]),
         ('central_interior',0,end),('seam_near',0,end),('after_downstream_exit',0,end)]
     rows=[];gaps=[]
@@ -21,9 +23,9 @@ def contact_windows(x,label):
         weights=overlap(pre,t,lo,hi)
         for q in WHEELS:
             pos=tr[q+'_s_m'].to_numpy();space=np.ones(len(t),bool)
-            if name=='central_interior':space=(pos>.36)&(pos<2.24)
-            elif name=='seam_near':space=np.minimum(abs(pos-.3),abs(pos-2.3))<=.06
-            elif name=='after_downstream_exit':space=pos>=2.3
+            if name=='central_interior':space=(pos>entry+.06)&(pos<exit-.06)
+            elif name=='seam_near':space=np.minimum(abs(pos-entry),abs(pos-exit))<=.06
+            elif name=='after_downstream_exit':space=pos>=exit
             weight=weights*space;duration=weight.sum()
             if duration<1e-9:continue
             active=weight>1e-10;contact=tr[q+'_contact'].to_numpy(bool)

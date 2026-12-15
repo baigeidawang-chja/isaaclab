@@ -1,0 +1,830 @@
+{
+  "L05-D": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:28:56 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:28:56 [254ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:28:56 [536ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:28:58 [2,202ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:28:58 [2,202ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:28:59 [2,970ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:28:59 [2,971ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:28:59 [2,971ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:28:59 [2,971ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:28:59 [2,971ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:28:59 [2,971ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L05-O": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:32:27 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:32:27 [243ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:32:28 [499ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:32:29 [2,124ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:32:29 [2,124ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:32:30 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:32:30 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:32:30 [2,978ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:32:30 [2,978ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:32:30 [2,978ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L09-D": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:35:57 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:35:57 [249ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:35:57 [506ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:35:59 [2,135ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:35:59 [2,135ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:35:59 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:35:59 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:35:59 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:35:59 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:35:59 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:35:59 [2,745ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L09-O": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:39:27 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:39:27 [245ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:39:28 [496ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:39:29 [2,128ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:39:29 [2,128ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:39:30 [2,933ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:39:30 [2,934ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L10-D": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:42:57 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:42:57 [249ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:42:57 [517ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:42:59 [2,116ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:42:59 [2,116ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:43:00 [2,709ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:43:00 [2,710ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:43:00 [2,711ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L10-O": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:46:28 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:46:28 [265ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:46:28 [523ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:46:30 [2,147ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:46:30 [2,147ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:46:31 [3,021ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:46:31 [3,021ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:46:31 [3,021ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:46:31 [3,021ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:46:31 [3,022ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L11-D": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:49:58 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:49:58 [240ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:49:59 [503ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:50:00 [2,103ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:50:00 [2,103ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:50:01 [2,772ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:50:01 [2,773ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:50:01 [2,773ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:50:01 [2,773ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:50:01 [2,773ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L11-O": [
+    {
+      "line": 6,
+      "text": "2026-12-15 11:53:31 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 7,
+      "text": "2026-12-15 11:53:31 [237ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 8,
+      "text": "2026-12-15 11:53:31 [278ms] [Error] [omni.core.ITypeFactory] Circular dependency detected! Interface: omni::platforminfo::ICpuInfo requested. But plugin with an interface: /home/chja/isaacsim/kit/kernel/plugins/libomni.platforminfo.plugin.so is already in resolving state."
+    },
+    {
+      "line": 9,
+      "text": "2026-12-15 11:53:31 [280ms] [Error] [carb] [Plugin: gpu.foundation.plugin] Dependency: [omni::platforminfo::ICpuInfo v1.0] failed to be resolved."
+    },
+    {
+      "line": 10,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 12,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:53:32 [498ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 15,
+      "text": "2026-12-15 11:53:33 [2,101ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 16,
+      "text": "2026-12-15 11:53:33 [2,101ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 49,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float3.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": " [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:53:34 [2,945ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:53:34 [2,946ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:53:34 [2,946ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 67,
+      "text": "2026-12-15 11:53:34 [2,946ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L20-D": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 11:57:03 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 11:57:04 [263ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 11:57:04 [532ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 11:57:05 [2,129ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 11:57:05 [2,129ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 11:57:06 [2,743ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 11:57:06 [2,743ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 11:57:06 [2,743ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 11:57:06 [2,743ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 11:57:06 [2,744ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ],
+  "L20-O": [
+    {
+      "line": 4,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 6,
+      "text": "/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: \u001b[33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.\u001b[0m"
+    },
+    {
+      "line": 10,
+      "text": "2026-12-15 12:00:34 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+    },
+    {
+      "line": 11,
+      "text": "2026-12-15 12:00:34 [247ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX"
+    },
+    {
+      "line": 12,
+      "text": "2026-12-15 12:00:34 [513ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users."
+    },
+    {
+      "line": 13,
+      "text": "2026-12-15 12:00:36 [2,104ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 14,
+      "text": "2026-12-15 12:00:36 [2,104ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+    },
+    {
+      "line": 39,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPreviewSurface.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 41,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdUVTexture.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 43,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 45,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float2.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 47,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtil[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit"
+    },
+    {
+      "line": 51,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_float4.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 53,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_int.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 55,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_string.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 57,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_normal.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 59,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_point.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 61,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_vector.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 63,
+      "text": "2026-12-15 12:00:37 [2,976ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdPrimvarReader_matrix.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    },
+    {
+      "line": 65,
+      "text": "2026-12-15 12:00:37 [2,977ms] [Warning] [omni.usd] Warning: in GetNodeDiscoveryResults at line 136 of /builds/omniverse/usd-ci/USD/pxr/usd/usdShade/shaderDefUtils.cpp -- Unable to resolve info:sourceAsset </UsdTransform2d.info:mdl:sourceAsset> with value @UsdPreviewSurface.mdl@."
+    }
+  ]
+}

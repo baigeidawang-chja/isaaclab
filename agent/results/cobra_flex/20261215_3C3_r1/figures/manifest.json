@@ -1,0 +1,128 @@
+[
+  {
+    "name": "01_geometry",
+    "description": "Registered geometry and axle spacing",
+    "png": "01_geometry.png",
+    "pdf": "01_geometry.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "02_speed",
+    "description": "Complete50 ms progress intervals and reference",
+    "png": "02_speed.png",
+    "pdf": "02_speed.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "03_progress",
+    "description": "Matched dry/oil cumulative travel; unequal full horizons shown",
+    "png": "03_progress.png",
+    "pdf": "03_progress.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "04_regions",
+    "description": "Independent wheel regions, including reversals and re-entry",
+    "png": "04_regions.png",
+    "pdf": "04_regions.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "05_common_occupancy",
+    "description": "Short strips may have zero all-four occupancy; not a failure",
+    "png": "05_common_occupancy.png",
+    "pdf": "05_common_occupancy.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "06_deficit",
+    "description": "Original deficit labels; no event is not a missing result",
+    "png": "06_deficit.png",
+    "pdf": "06_deficit.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "07_passage_cost",
+    "description": "No protective action: observed unprotected passage costs",
+    "png": "07_passage_cost.png",
+    "pdf": "07_passage_cost.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "08_raw_wheels",
+    "description": "Raw physical wheel speeds, no smoothing",
+    "png": "08_raw_wheels.png",
+    "pdf": "08_raw_wheels.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "09_wheel_diagnostics",
+    "description": "Wheel response; normal force is NOT longitudinal friction",
+    "png": "09_wheel_diagnostics.png",
+    "pdf": "09_wheel_diagnostics.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "10_near_axle_length",
+    "description": "0.9L / 1.0L / 1.1L geometric and received evidence",
+    "png": "10_near_axle_length.png",
+    "pdf": "10_near_axle_length.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "11_recovery_window",
+    "description": "Negative means no front-recovered-before-rear window; not a stopping budget",
+    "png": "11_recovery_window.png",
+    "pdf": "11_recovery_window.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "12_axle_evidence",
+    "description": "Causal features, enhanced timestamps, phase0",
+    "png": "12_axle_evidence.png",
+    "pdf": "12_axle_evidence.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "13_length_difference",
+    "description": "Paired short/long difference; NOT a single-vehicle detector",
+    "png": "13_length_difference.png",
+    "pdf": "13_length_difference.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "14_timing_modes",
+    "description": "Paired W differences across geometries; NOT validated length sensing",
+    "png": "14_timing_modes.png",
+    "pdf": "14_timing_modes.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "15_feedback_opportunities",
+    "description": "Front recovery to rear entry; four replay phases, not independent runs",
+    "png": "15_feedback_opportunities.png",
+    "pdf": "15_feedback_opportunities.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "16_classification",
+    "description": "Oil-case task applicability; NOT field hazard calibration",
+    "png": "16_classification.png",
+    "pdf": "16_classification.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "17_contact_audit",
+    "description": "Frozen95percent /2ms criteria; zero force does not establish physical lift-off",
+    "png": "17_contact_audit.png",
+    "pdf": "17_contact_audit.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  },
+  {
+    "name": "18_O07_remediation",
+    "description": "Historical O07: original confirmation windows fail continuous all-four geometry",
+    "png": "18_O07_remediation.png",
+    "pdf": "18_O07_remediation.pdf",
+    "data": "raw CSV derived; fixed criteria; no acceptance smoothing"
+  }
+]

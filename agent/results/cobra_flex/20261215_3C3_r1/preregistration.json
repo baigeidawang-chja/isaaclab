@@ -1,0 +1,289 @@
+{
+  "configuration": {
+    "version": "cobra-3C3-strip-length-v1",
+    "maximum_new_starts": 10,
+    "wheelbase_m": 0.154,
+    "entry_s_m": 0.3,
+    "lengths_m": {
+      "L05": 0.077,
+      "L09": 0.1386,
+      "L10": 0.154,
+      "L11": 0.1694,
+      "L20": 0.308,
+      "LONG": 2.0
+    },
+    "new_order": [
+      "L05-D",
+      "L05-O",
+      "L09-D",
+      "L09-O",
+      "L10-D",
+      "L10-O",
+      "L11-D",
+      "L11-O",
+      "L20-D",
+      "L20-O"
+    ],
+    "physics_dt_s": 0.0005,
+    "servo_dt_s": 0.001,
+    "control_dt_s": 0.05,
+    "grade_percent": 8,
+    "seed": 42,
+    "offset_m": 0.0,
+    "settle_s": 1.0,
+    "minimum_duration_s": 30.0,
+    "exit_observation_s": 2.0,
+    "maximum_duration_s": 75.0,
+    "motion_demand": "V2",
+    "dry": [
+      0.8,
+      0.6
+    ],
+    "oil": [
+      0.1,
+      0.08
+    ],
+    "seam_window_half_m": 0.06,
+    "causal_prefix_clearance_m": 0.06,
+    "evidence": "Frozen3A thresholds, full causal histories, four phases and two timing modes; paired differences NOT alarms",
+    "dry_gate": "Original contact/headings/logs/no-confirmed-deficit/all-forward-exit; NO required common-inside duration",
+    "scope": "10 starts maximum; no retries/smoke/braking/probes/control/training; geometry affects only scene and evaluation end"
+  },
+  "created_unix_s": 1797334117.5692701,
+  "runs": [
+    {
+      "id": "L05-D",
+      "length_key": "L05",
+      "length_m": 0.077,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L05-O",
+      "length_key": "L05",
+      "length_m": 0.077,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-O",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L09-D",
+      "length_key": "L09",
+      "length_m": 0.1386,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L09-O",
+      "length_key": "L09",
+      "length_m": 0.1386,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-O",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L10-D",
+      "length_key": "L10",
+      "length_m": 0.154,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L10-O",
+      "length_key": "L10",
+      "length_m": 0.154,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-O",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L11-D",
+      "length_key": "L11",
+      "length_m": 0.1694,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L11-O",
+      "length_key": "L11",
+      "length_m": 0.1694,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-O",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L20-D",
+      "length_key": "L20",
+      "length_m": 0.308,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "L20-O",
+      "length_key": "L20",
+      "length_m": 0.308,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-O",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "LONG-D",
+      "length_key": "LONG",
+      "length_m": 2.0,
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms",
+      "reused": true,
+      "reuse_source": "G08-D"
+    },
+    {
+      "id": "LONG-O",
+      "length_key": "LONG",
+      "length_m": 2.0,
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "kind": "V2",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O",
+      "reused": true,
+      "reuse_source": "G08-O08"
+    }
+  ],
+  "source_hashes": {
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/asset.py": "1cfe7b284f708cee24f22a781d25d2b435b2c8ca8af4c35b54e5ff20f0c12657",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_recording.py": "24b6b6fded8e95dbdcc34cf71ad2c2a576569192164e4122314b53abe528e914",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py": "2ba2116f665db67e035b2e3be085df6ee92eb597fee1d483e8e64cb671830334",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/recording.py": "900d053168c7ba7d101d8f208f150b1275f7d183844f416352049238f63dfd8d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.py": "e8c21711bc60d6e706feba28abcc4b15fae4ae6bb59caca61873f9ddda0e21b3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/progress_failure.py": "d89ea94fe04fd56b86497e72f38937b9cb0693a3f59acef53cde76ed9482116a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py": "0f0cfca9edb3503d24e045045d5386b0f6d4648b90a17a2c82aeee7379cb1761",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load.py": "3b229ea0282436d956c9ff94e0fe4349f014cc30a175a92362191c556cc663b9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.py": "87f247e1b8b38676f904b0be48c1ac5efeaba9948a11f538cd291174f6589779",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.py": "ceae2b4d74d61434ea20582b21d452b71647751367c19f0d59cf474265f3016d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.py": "784df761a59d8c98dcf33e8d9a66bed08b3003c3752e2fa2331ddd3089f91460",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py": "2755ef1192314d1ba68283a1f5427d5f449a65366814eafe0e82f8f6dc7eced0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.py": "6f85a3cbc2f80cf4400cee5a0f31a6e44464569a413766a04b3a2454289816ab",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.py": "69f134cb9924e6a9c96db0af7e739c5339e752108e352e39b06e929feb85d20c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.py": "474eb34069c0b098ed6f139837dd2510c02e8b2c3c4d7c128adee93cd957dac4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.py": "59ef5a695cb3ef333e020e1d8d78affee17956e525b31c8261f15ac6189595b7",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/__init__.py": "9f26a5febb9a4cb84379166e41bef21c00113e80abda4834a15c80e88bf67ead",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.py": "027072b8f2bceccf2b47c39e6d9965a45f9e83cdfc7a35c15825655c3eaed0e5",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.py": "abf0b1a3151a34cffe263fc93873d86fe35d7110f1be8c0b3765890a70a845ba",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_geometry.py": "32fd68dae5bc63563a13d9966d6f89abd6e1e08e52ddc8162a0d3e695ffb38dd",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load_criteria.json": "ce17fef0fb8fa3ab7695a028380e7cf577805564804a8b82860d0d3b70e1a441",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_analysis.json": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.json": "976e85ec1c29cfa725dbe7aaa88c8a9f2d217b19cdb296ff96e49d1cf400bf55",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.json": "070ebb152495b166ee831812862517da837b8407fea76a11409bd98a76f83b06",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.json": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json": "218cdb0632a36b9fe8b3bae9663cc4ecb6ae43d4d9dc5a61adcd16c6d09ff1e1",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop_criteria.json": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.json": "e2034cfa1748ae162de8315e093bdd5e0d7ebb88f676c77c981556aa738dd4a6",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json": "e7b9749cd56f432261f21b3b5415081c5e9124703e1fd2a04b1a8eb30add5a7f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.json": "1ba5aa6d8373828ec2603fb7eafd14575818f3474ed4361cd5606e542acb2b15",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.json": "a8cc395adf1ac1ec4af80fcbfc0f617b1c3c98bce93d77de5bac7866546cacac",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.json": "72640bd9849e999aaf6b9d54c8e9e866e906ad7a9c29f8e13a5ab0cb4b4f0132",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.json": "c94f1eb2f7de63895cb620854cf690026805aa17dcc580808bb695b3654e1da0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.json": "53e95e8cebe47ced17e3bcba234283baa824a1adc298b810d6db90eda4713139",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.json": "527213616fddf0599725682d7408fe989adec9a64ab57824f09fe6dc8064889b",
+    "scripts/user/eval_cobra_flex.py": "c0fd2c94c469859d1aa982d687c05393e8c8978a072c8cdca4373e20f52a6107",
+    "scripts/user/run_cobra_strip_length.py": "9a9f66dcd5fb7ca8de294c45dea1e60ba48fb55933f39f2c5dc1915b09c4009f",
+    "scripts/user/run_cobra_traction_margin.py": "86fa63587ec52c7ee2c3fd89691c034c805ffff4e3fc8379a4fa55762e1f5551"
+  },
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "hypothesis": "Shorter strips may restore front traction earlier. Early histories may remain indistinguishable before downstream influence.",
+  "classification": "Execution book3.2: first confirmed deficit onset after both rear entry and EVERY interval all-four-inside to confirmation; P geometry separated from contact numeric qualification and hazard.",
+  "geometry": "post-step region on(pre,post];81 disjoint four-wheel patterns; actual per-run boundaries",
+  "windows": "30s common; effective min(75,max(30,forward-all-exit+2)); raw rounded50ms; complete50ms task intervals",
+  "causal": "Whole-run frozen3A,2modes*4phases; sixD/O+five shortO/longO. Joint valid prefixes; no future or geometry inputs. Numeric differences not deployable length cues.",
+  "no_extra_starts": true,
+  "retries": false,
+  "offline_gate_sha256": "4986fc18a5ac863129a795482e3eca8848ed5b2f51932617781065d7948f94c8"
+}

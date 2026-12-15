@@ -1,0 +1,17 @@
+{
+  "id": "L11-D",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "strip_length",
+    "--length-case",
+    "L11-D",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario strip_length --length-case L11-D --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D",
+  "start_unix_s": 1797335398.5190048
+}

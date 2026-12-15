@@ -1,0 +1,296 @@
+{
+  "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "openusd_version": [
+    0,
+    22,
+    11
+  ],
+  "physics_launches": 0,
+  "bodies": {
+    "base_link": {
+      "path": "/CobraFlex/base_link",
+      "mass_kg": 1.430999994277954,
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.02449999935925007
+      ],
+      "inertia": [
+        0.0020211683586239815,
+        0.005130731035023928,
+        0.006430436857044697
+      ],
+      "principal_axes": "(1, 0, 0, 0)",
+      "center_m": [
+        0.0,
+        0.0,
+        0.03725
+      ],
+      "bbox_radius_m": 0.06400000303983688
+    },
+    "wheel_FL": {
+      "path": "/CobraFlex/wheel_FL",
+      "mass_kg": 0.23600000143051147,
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)",
+      "center_m": [
+        0.07699999999999999,
+        0.07649999999999998,
+        0.03725
+      ],
+      "bbox_radius_m": 0.03724474087357522
+    },
+    "wheel_FR": {
+      "path": "/CobraFlex/wheel_FR",
+      "mass_kg": 0.23600000143051147,
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)",
+      "center_m": [
+        0.07700000000000033,
+        -0.07650000000000001,
+        0.03724999999999999
+      ],
+      "bbox_radius_m": 0.03724474087357521
+    },
+    "wheel_RL": {
+      "path": "/CobraFlex/wheel_RL",
+      "mass_kg": 0.23600000143051147,
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)",
+      "center_m": [
+        -0.07700000000000001,
+        0.07650000000000001,
+        0.03725
+      ],
+      "bbox_radius_m": 0.03724474087357522
+    },
+    "wheel_RR": {
+      "path": "/CobraFlex/wheel_RR",
+      "mass_kg": 0.23600000143051147,
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertia": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)",
+      "center_m": [
+        -0.07699999999999999,
+        -0.07650000000000001,
+        0.03725
+      ],
+      "bbox_radius_m": 0.03724474087357522
+    }
+  },
+  "collisions": [
+    {
+      "path": "/CobraFlex/base_link/collision",
+      "type": "Cube"
+    },
+    {
+      "path": "/CobraFlex/wheel_FL/collision",
+      "type": "Cylinder",
+      "radius_m": 0.03725,
+      "height_m": 0.02,
+      "axis": "Y"
+    },
+    {
+      "path": "/CobraFlex/wheel_FR/collision",
+      "type": "Cylinder",
+      "radius_m": 0.03725,
+      "height_m": 0.02,
+      "axis": "Y"
+    },
+    {
+      "path": "/CobraFlex/wheel_RL/collision",
+      "type": "Cylinder",
+      "radius_m": 0.03725,
+      "height_m": 0.02,
+      "axis": "Y"
+    },
+    {
+      "path": "/CobraFlex/wheel_RR/collision",
+      "type": "Cylinder",
+      "radius_m": 0.03725,
+      "height_m": 0.02,
+      "axis": "Y"
+    }
+  ],
+  "joints": [
+    {
+      "path": "/CobraFlex/Joints/wheel_FL_joint",
+      "axis": "Y",
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)",
+      "body0": [
+        "/CobraFlex/base_link"
+      ],
+      "body1": [
+        "/CobraFlex/wheel_FL"
+      ]
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_FR_joint",
+      "axis": "Y",
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)",
+      "body0": [
+        "/CobraFlex/base_link"
+      ],
+      "body1": [
+        "/CobraFlex/wheel_FR"
+      ]
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_RL_joint",
+      "axis": "Y",
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)",
+      "body0": [
+        "/CobraFlex/base_link"
+      ],
+      "body1": [
+        "/CobraFlex/wheel_RL"
+      ]
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_RR_joint",
+      "axis": "Y",
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)",
+      "body0": [
+        "/CobraFlex/base_link"
+      ],
+      "body1": [
+        "/CobraFlex/wheel_RR"
+      ]
+    }
+  ],
+  "base_mass_kg": 1.430999994277954,
+  "wheel_mass_kg": {
+    "front_left": 0.23600000143051147,
+    "front_right": 0.23600000143051147,
+    "rear_left": 0.23600000143051147,
+    "rear_right": 0.23600000143051147
+  },
+  "mass_kg": 2.375,
+  "wheelbase_m": 0.154,
+  "track_m": 0.153,
+  "radius": {
+    "visual_bbox_m": 0.03724474087357522,
+    "collision_cylinder_m": 0.03725,
+    "runtime_m": 0.03724474087357522,
+    "command_mapping_m": 0.03724474087357522,
+    "feature_3A_m": 0.03725,
+    "dynamics_historical_m": 0.03724474087357522,
+    "dynamics_new_primary_m": 0.03725,
+    "effective_hardware_m": null,
+    "feature_source": "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py",
+    "mapping_note": "ground_stop uses source bbox radius; preserved. Collision-radius force estimate is separately labelled."
+  },
+  "quantization_units": {
+    "0.05": {
+      "0.03724474087357522": 128,
+      "0.03725": 128
+    },
+    "0.18": {
+      "0.03724474087357522": 462,
+      "0.03725": 461
+    },
+    "0.2": {
+      "0.03724474087357522": 513,
+      "0.03725": 513
+    }
+  },
+  "runtime_config": {
+    "variant": "kp_x2",
+    "actuator": {
+      "kp_nm_per_rad_s": 0.012,
+      "ki_nm_per_rad": 0.01,
+      "torque_limit_nm": 0.08,
+      "response_time_s": 0.005,
+      "antiwindup_time_s": 0.05,
+      "no_load_speed_rad_s": 18.84955592153876,
+      "solver_velocity_limit_rad_s": 50.0,
+      "rigid_angular_limit_rad_s": 50.0,
+      "armature_kg_m2": 0.0,
+      "joint_friction": 0.0
+    },
+    "simulation": {
+      "control_dt_s": 0.05,
+      "physics_dt_s": 0.0005,
+      "settle_s": 1.0,
+      "seed": 42,
+      "static_friction": 0.8,
+      "dynamic_friction": 0.6,
+      "contact_offset_m": 0.001,
+      "rest_offset_m": 0.0,
+      "solver_position_iterations": 8,
+      "solver_velocity_iterations": 4,
+      "max_vehicle_reference_m_s": 0.53
+    },
+    "feedback": {
+      "period_s": 0.05,
+      "voltage_v": 12.0,
+      "firmware_odometry_diameter_m": 0.0739,
+      "firmware_position_counts_per_turn": 32767,
+      "firmware_slot_s": 0.01,
+      "iq_available": false,
+      "timing_model": "50ms synchronous T=1001 emulator; actual sequential 6-slot LIN polling latency and stale field ages are NOT simulated in v1"
+    },
+    "geometry": {
+      "wheel_radius_m": 0.03724474087357522,
+      "wheel_width_m": 0.021150024607777596,
+      "wheelbase_m": 0.154,
+      "physical_track_m": 0.153,
+      "total_mass_kg": 2.375,
+      "source": "supplied_USD_not_procedural_asset"
+    },
+    "observation_timing": {
+      "per_wheel_update_s": 0.091,
+      "slot_s": 0.02275,
+      "receive_latency_s": 0.02275,
+      "max_valid_age_s": 0.2,
+      "wire_order": [
+        "front_left",
+        "front_right",
+        "rear_right",
+        "rear_left"
+      ],
+      "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value."
+    },
+    "current_status": "model torque/Kt derived only; actual Iq unavailable and iq_valid=0"
+  }
+}

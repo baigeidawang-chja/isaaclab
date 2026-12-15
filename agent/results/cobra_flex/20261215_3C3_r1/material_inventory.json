@@ -1,0 +1,626 @@
+[
+  {
+    "id": "L05-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L05-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L09-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L10-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L11-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "L20-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-D",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-D",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-D",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-D",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-O",
+    "wheel": "front_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-O",
+    "wheel": "front_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-O",
+    "wheel": "rear_left",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "LONG-O",
+    "wheel": "rear_right",
+    "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+    "shape_count": 1,
+    "static_dynamic_restitution": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  }
+]

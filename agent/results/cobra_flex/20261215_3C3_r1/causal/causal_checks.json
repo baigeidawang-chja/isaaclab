@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "id": "L05-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L05-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L05-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L05-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L09-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L09-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L09-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L09-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L10-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L10-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L10-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L10-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L11-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L11-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L11-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L11-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L20-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L20-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L20-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "L20-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "LONG-D",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "LONG-D",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "LONG-O",
+      "mode": "enhanced",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    },
+    {
+      "id": "LONG-O",
+      "mode": "standard",
+      "prefix_exact": true,
+      "future_truth_length_ignored": true
+    }
+  ],
+  "criteria_sha256": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71",
+  "features_sha256": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c",
+  "independent_runs": 12,
+  "pair_count": 16,
+  "registered_pairs": 11,
+  "dry_geometry_diagnostic_pairs": 5,
+  "phase_replays_not_new_samples": true,
+  "paired_evidence_not_online_alarm": true
+}

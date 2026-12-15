@@ -1,0 +1,1 @@
+SUMMARIZED 768 evidence rows; 288 counterfactual rows

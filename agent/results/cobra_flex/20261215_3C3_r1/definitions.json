@@ -1,0 +1,17 @@
+{
+  "class_scope": "P/N/U applicability requires matching qualified dry; task outcome and numeric contact qualification reported separately.",
+  "task": "Original50ms progress failure unchanged. No protection in any run.",
+  "geometry": "Post-step wheel centers assigned(pre,post]; not contact points. All81 patterns allowed.",
+  "region_codes": {
+    "0": "upstream",
+    "1": "central",
+    "2": "downstream"
+  },
+  "timing": "Only valid send BEFORE either rear entry has valid lead. Late send and absent evidence distinct.",
+  "pairs": "SixD/O existence contrasts plus five shortO/LONG-O length contrasts. Not single-vehicle alarms.",
+  "repeated_samples": "Four phases are communication replays, not independent physical repeats.",
+  "force": "Axle inverse dynamics omit unknown losses; not independent friction truth.",
+  "window": "Common0-30; exact effective end; recorded rounded50ms; labels complete50ms only.",
+  "false_stop": "Hypothetical stop on paired low-traction evidence; no stopping distance or success tested.",
+  "fresh_counts": "Enhanced sample after recovery count separate from received updates; standard age bounds only."
+}

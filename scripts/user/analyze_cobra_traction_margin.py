@@ -50,7 +50,7 @@ def geometry_and_motion(x):
 def phases(x,label):
     tr=x['trace'];r=x['row'];pre=tr.pre_time_s.to_numpy();t=tr.time_s.to_numpy();end=r['evaluation_end_s']
     limits=[('initial',0,3),('approach',3,r['first_front_s']),('mixed_front',r['first_front_s'],r['first_rear_s']),
-        ('all_inside_pre15',r['both_rear_s'],15),('pre_accel',14,15),('initial_accel',15,16.5),('confirm_window',15,17),
+        ('historical_first_both_rear_to15',r['both_rear_s'],15),('pre_accel',14,15),('initial_accel',15,16.5),('confirm_window',15,17),
         ('after_ramp',16.5,20),('late30',20,30),('after30',30,end),('tail1',end-1,end),('tail5',end-5,end)]
     initial=float(np.asarray(x['initial']['com_position_w_m'])@frame(x['meta']['grade_percent'])[:,0]);s=np.r_[initial,tr.com_s_m]
     rows=[]

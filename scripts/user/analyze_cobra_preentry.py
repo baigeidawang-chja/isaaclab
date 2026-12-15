@@ -115,7 +115,7 @@ def compare_features(a, b, fa, fb, phase, cfg):
         late = [e for e in confirmed if e["confirmation_s"] >= rear]
         send_late = [e for e in confirmed if front <= e["first_s"] and
                      e["confirmation_s"] < rear <= e["earliest_send_s"]]
-        selection = early[0] if early else confirmed[0] if confirmed else None
+        after = [e for e in confirmed if e['earliest_send_s'] >= rear]
         m = (fb.time_s >= front) & (fb.time_s < rear)
         delta = (fb[signal] - fa[signal]).to_numpy()
         st = stats(delta[m])
@@ -127,7 +127,11 @@ def compare_features(a, b, fa, fb, phase, cfg):
                          first_confirmation_s=confirmed[0]["confirmation_s"] if confirmed else None,
                          early_confirmation_s=early[0]["confirmation_s"] if early else None,
                          early_send_s=early[0]["earliest_send_s"] if early else None,
-                         send_lead_to_first_rear_s=rear-selection["earliest_send_s"] if selection else None,
+                         first_possible_send_s=confirmed[0]['earliest_send_s'] if confirmed else None,
+                         valid_pre_rear_send_s=early[0]['earliest_send_s'] if early else None,
+                         after_rear_send_s=after[0]['earliest_send_s'] if after else None,
+                         late_send_by_s=after[0]['earliest_send_s']-rear if after else None,
+                         send_lead_to_first_rear_s=rear-early[0]['earliest_send_s'] if early else None,
                          early_events=len(early), pre_front_events=len(before), late_events=len(late),
                          confirmed_but_send_too_late_events=len(send_late),
                          classification=visibility_classification(ev, front, rear)))

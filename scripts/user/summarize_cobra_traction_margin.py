@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 from analyze_cobra_motion_demand import read, write_json, WHEELS
 from traction_margin import masked_spans, overlap
+from strip_geometry import coverage
 
 
 def main():
@@ -27,22 +28,26 @@ def main():
                 v.update(gravity_n=basis['gravity_n'],ideal_dynamic_upper_n=basis['ideal_dynamic_upper_n'])
                 rows.append(v)
         tr=pd.read_csv(root/'detail'/label/'trace.csv');end=r.evaluation_end_s
+        geo=read(Path(r.path)/'slope_strip.json')['geometry'];entry,exit=geo['start_s_m'],geo['end_s_m']
         progress=pd.read_csv(root/'analysis'/label/'progress.csv');moving=progress[progress.eligible]
         results.loc[label,'minimum_eligible_progress_m_s']=moving.actual_progress_m_s.min()
         results.loc[label,'negative_eligible_interval_s']=float((moving.end_s-moving.start_s)[moving.actual_m<0].sum())
         for lo,hi in ((12,15),(15,20),(end-5,end)):
             active=(tr.time_s>lo)&(tr.time_s<=hi);part=tr[active]
             for q in WHEELS:
-                distance=part[q+'_s_m']-.3
+                distance=part[q+'_s_m']-entry
                 boundary.append(dict(id=label,wheel=q,start_s=lo,end_s=hi,center_entry_distance_mean_m=float(distance.mean()),
                     center_entry_distance_min_m=float(distance.min()),center_entry_distance_max_m=float(distance.max()),
                     within20mm_entry_fraction=float((abs(distance)<.02).mean()),
                     inferred_traction_over_normal=float(part[q+'_Fx_est_n'].mean()/part[q+'_normal_n'].mean()),
                     scope='Geometry and axle inverse estimate only; center-inside does not prove all contacts on oil.20mm is frozen contact offset, NOT measured footprint.'))
-        inside=np.column_stack([(tr[q+'_s_m']>=.3)&(tr[q+'_s_m']<2.3) for q in WHEELS])
+        inside=np.column_stack([(tr[q+'_s_m']>=entry)&(tr[q+'_s_m']<exit) for q in WHEELS])
+        exhaustive=coverage(tr.pre_time_s,tr.time_s,tr[[q+'_s_m' for q in WHEELS]],entry,exit,end)
+        write_json(root/'analysis'/label/'exhaustive_geometry.json',exhaustive)
         front=inside[:,:2].all(axis=1);rear=inside[:,2:].all(axis=1)
         states={'all_four_in':front&rear,'front_only_low':front&~inside[:,2:].any(axis=1),
             'rear_only_low':rear&~inside[:,:2].any(axis=1),'all_four_out':~inside.any(axis=1)}
+        states['other_single_or_three_or_split'] = ~np.logical_or.reduce(list(states.values()))
         for name,mask in states.items():
             intervals=masked_spans(mask,tr.pre_time_s,tr.time_s,0,end);weight=overlap(tr.pre_time_s,tr.time_s,0,end)*mask
             rec=dict(id=label,geometry_state=name,total_s=float(weight.sum()),intervals=intervals,

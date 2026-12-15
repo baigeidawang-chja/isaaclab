@@ -1,0 +1,47 @@
+[
+  {
+    "file": "bocpd2007.pdf",
+    "url": "https://arxiv.org/pdf/0710.3742",
+    "status": 200,
+    "sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f",
+    "bytes": 255274
+  },
+  {
+    "file": "robust_bocd2023.pdf",
+    "url": "https://proceedings.mlr.press/v202/altamirano23a/altamirano23a.pdf",
+    "status": 200,
+    "sha256": "7a8c0a76a800f228f09f65a0744f068ac43f1b8bad4000ff419e5162f28780ea",
+    "bytes": 1463734
+  },
+  {
+    "file": "robust_bocd_readme.md",
+    "url": "https://raw.githubusercontent.com/maltamiranomontero/DSM-bocd/main/README.md",
+    "status": 200,
+    "sha256": "42255ab215a142711fb8b9f85deaf4c1a173cd1f7e3f234196e0330133e5fcba",
+    "bytes": 931
+  },
+  {
+    "file": "active_safety2026.html",
+    "url": "https://arxiv.org/html/2603.23450v1",
+    "status": 200,
+    "sha256": "746578107468d986dd56596e4648c62120895b62588bdef1e6fdb9b5df0128a5",
+    "bytes": 482341
+  },
+  {
+    "file": "pomdp2025.html",
+    "url": "https://arxiv.org/html/2504.13288v1",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+  },
+  {
+    "file": "slip_inekf2023.html",
+    "url": "https://arxiv.org/html/2209.15140v2",
+    "status": 200,
+    "sha256": "2e4b2c6a19564ed9f56448a933c7539e99b0c41f6de57f5ed2e612dc13215de3",
+    "bytes": 244629
+  },
+  {
+    "file": "friction_contact_issue.json",
+    "url": "https://api.github.com/repos/isaac-sim/IsaacSim/issues/122",
+    "error": "HTTP Error 403: rate limit exceeded"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "path": "/home/chja/isaacsim/exts/isaacsim.core.api/isaacsim/core/api/sensors/rigid_contact_view.py",
+    "copy": "local_contact_0.py",
+    "sha256": "91c1de0bdc3ccaaf552ee658201ae537a162956375a58a3a5d688ce81a4a0ec0"
+  },
+  {
+    "path": "/home/chja/isaacsim/extsPhysics/omni.physics.tensors/omni/physics/tensors/impl/api.py",
+    "copy": "local_contact_1.py",
+    "sha256": "bb5e684dce25e0ad7f3e03ec395ec4729d55203f3b3a58bfa824b8d106c0e54b"
+  }
+]

@@ -8,16 +8,25 @@ Updated 2026-12-15. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
 Car4WD/Ackermann/PPO work below as history, not active configuration.
 
-Current status:3C-1 completed2026-12-15 at main@65b0312. Five new successful
-physics starts plus matching V2-D reuse; six complete results, all exited.
-No further physical execution is authorized. Await external review before
-3C-2/3C-3 or any controller work. Frozen0.5ms physics/1ms servo is a research
-configuration, not ground truth. V1 is contact-audit-limited; V2/V3 dry pass.
-V2/V3 oil transient progress failure recovered and exited; ramp did not improve
-observed exit time. Same pre15 history cannot identify unreceived future demand.
-See `agent/experiments/2026-12-15_cobra_flex_motion_demand.md` and the latest
-section of `agent/cobra_progress.md`. Historical gate statements below are
-retained as history, superseded only by explicitly authorized completed work.
+Current authorization:3C-2 offline remediation followed by bounded3C-3 strip
+length study at main@ecf72a92d96058e61d819c53faff7f2bec8e1a1e. At most ten
+new starts, five lengths each dry then oil; verified2m pair reused. Frozen
+0.5ms physics/1ms servo/50ms control,kp_x2,V2,8percent,.10/.08. No protection,
+probe, training or node4. Stop for review after the complete authorized study.
+Historical gate statements below are retained as history and superseded only
+within this explicit scope. The physical configuration is not ground truth.
+
+This authorization is now completed:10 new successful starts plus2 verified
+long-strip reuses,146 offline tests/zero skips,18 inspected PNG/PDF figures.
+O07 strictly U after reverse-entry audit; original progress labels unchanged.
+All five short oil tasks pass, but corresponding dry contact audits fail;
+do not label them qualified negative training examples. LONG-O temporarily
+fails then recovers/exits. Different-length dry trajectories also diverge at
+the common entry, so early paired differences do not establish length sensing.
+Only .5L/.9L have positive front-recovery windows. Stop for external review.
+Node4 nominal wheel-model/interface work is a conditional recommendation,
+not authorization; no controller/probe/training or further physics this round.
+See `agent/experiments/2026-12-15_cobra_flex_strip_length.md` and its tracked bundle.
 
 Historical completed authorization:3B-R numerical credibility/failure/evidence review,
 main@4d0d86cb5569710403788cc44f7066005d9a45f5. User accepted supplemental
@@ -57,9 +66,10 @@ See `agent/experiments/2026-12-15_cobra_flex_numerical_reliability.md`.
    confirmed-hold exits despite about132mm wheel-center clearance. No cross-start
    robust deadline established. Supplemental review also completed50 new starts;
    holding and unbraked-failure persistence are timestep-sensitive. Its engineering
-   review was accepted;3B-R completed the authorized follow-up. Await3B-R review;3C remains
-   unauthorized: bounded engineering-domain and short-strip checks. These
-   separate early evidence, dangerous outcomes and actually feasible protection.
+   review was accepted;3B-R and the subsequently authorized3C1/3C2/3C3 studies
+   are complete. Current gate is external review of3C2 remediation/3C3, not
+   permission for further physics. These separate early evidence, dangerous
+   outcomes and actually feasible protection; holding/convergence remain open.
 6. Stage 4: deployable differential nominal baseline and dry identification;
    stage 5A passive evidence/rules, then 5P only when justified by timing budget.
    Stage 6: grouped data, causal learning only if it improves strong simple baselines.
@@ -371,7 +381,17 @@ After Phase 1 is stable, advance in separate, controlled stages:
 3. Add failure-risk prediction with explicit labels used for supervision, not as policy observations.
 4. Add protective execution behavior such as active slowdown, stopping, reversing, or takeover.
 5. Compare MLP-PPO with GRU-PPO only after the environment and baseline metrics are stable.
-# 当前活动节点：3C-2已完成，等待审核（2026-12-15）
+# 当前活动节点：3C-2整改及3C-3带长研究（2026-12-15授权）
+
+先只读复算历史六组、六组运动需求和20条参照，严格区分不足标签、P/N/U、
+接触数值限制和真实危险。0.07反向退带不能直接算严格P。
+随后最多十次新启动，五档短带各干地先行；复用核验后的2m干/低附着两组。
+冻结完整kp_x2、USD、.5ms物理/1ms伺服/50ms控制及V2时钟指令。
+仅开展通行、因果本体证据和潜在误停研究，不执行保护或探测、不训练。
+短带独立验收，保留历史长带共同占据条件和接触数值失败。
+结果写cobra_flex_strip_length/20261215_3C3_r1，完成后停止审核，不进入节点4。
+
+# 历史活动节点：3C-2完成（2026-12-15）
 
 4次新启动均成功，2条历史复用；6组完整、133测试通过。报告见
 `agent/experiments/2026-12-15_cobra_flex_traction_margin.md`。

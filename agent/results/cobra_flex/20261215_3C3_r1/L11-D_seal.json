@@ -1,0 +1,38 @@
+{
+  "version": "cobra-3C3-strip-length-v1",
+  "length_m": 0.1694,
+  "grade": 8,
+  "offset": 0.0,
+  "send": null,
+  "mode": "ideal",
+  "motion_demand": "V2",
+  "integrity_passed": true,
+  "runtime_audit_pass": true,
+  "stop_success": false,
+  "strict_dry_pass": false,
+  "dry_gates": {
+    "logs_complete": true,
+    "all_four_forward_pass": true,
+    "no_confirmed_failure": true,
+    "contact_ok": false,
+    "heading_ok": true
+  },
+  "created_unix_s": 1797335611.502798,
+  "files": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/metadata.json": "fe52a250f193c892052dabccb386c3b25c70e602cf622a09938ebc72122bbb53",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/asset_audit.json": "77ff3c46e848984779b5a9fab2765a5f5f8f921e0dc68a4186ce5810267f8f53",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/physics_truth.csv": "9841f95bda6fc111804bdf48ad10a123dfd9e5731ead7080420d66b3c13b2aeb",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/physics_steps.csv": "91cac9b0579d01fa9f4fc8669364f8539764f0608ed18e7d3a42c8ae907b8034",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/steps.csv": "5bd2e31ec878a2f3ce8fa485c292542af210b0260655982a1d92834c1b5b334e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/deployment_observations.csv": "30b31add183da5f890785c91b5946b793201c9ac8a2d7db4ebc1442537d590d8",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/candidate_feedback_packets.csv": "390ff4585e3df32b4b4e2e9a9c448f84423300c01516f3e6eae90e31108e0ecd",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/execution_state.jsonl": "0a4b3d0a5d77e53b5b40593b2eba0eafd76b0d70b9477a94d070ad9a44dbe7b5",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/slope_strip.json": "1846b58eeebfa82c132fa75ef6ee9b919bb17b33dd818155a704d2c9701944f4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/criteria.json": "f79d4a78ddd828fd5346079b16fcfc0474a15d6eb79b213633a1d02461ccafca",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/settling_physics.csv": "d3fa165c95c49176737f9601b5aa9ad072702c79022274bd0c06a880a4a23d03",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D/protocol.jsonl": "c5d47e6a2b1621afd35d851253dcf976fbbe699d167c9a34318143c97e68cb5b"
+  },
+  "scope": "No minimum all-four-inside requirement. Contact failure retained; does not establish qualified P."
+}

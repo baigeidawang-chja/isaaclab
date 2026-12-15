@@ -1,0 +1,13 @@
+id,path,reused,control_steps,physics_steps,wheel_rows,settling_wheel_rows,recorded_duration_s,evaluation_end_s,source_head,runtime_audit_pass,exit_code
+L05-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-D,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L05-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-O,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L09-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-D,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L09-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-O,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L10-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-D,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L10-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-O,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L11-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L11-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-O,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L20-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-D,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+L20-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-O,False,600,60000,240000,8000,30.0,30.0,ecf72a92d96058e61d819c53faff7f2bec8e1a1e,True,0.0
+LONG-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms,True,600,60000,240000,8000,30.0,30.0,e34a099573d87ea26392cdb0fe44bba597e6cd5d,True,
+LONG-O,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O,True,763,76300,305200,8000,38.15,38.1365,65b0312f4696df0259eb50866a30f1fa4c5d6959,True,

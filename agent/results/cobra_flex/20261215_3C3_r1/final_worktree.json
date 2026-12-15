@@ -1,0 +1,9 @@
+{
+  "head": "ecf72a92d96058e61d819c53faff7f2bec8e1a1e",
+  "status": " M .vscode/browse.vc.db-shm\n M AGENTS.md\n m WheeledLab\n M agent/cobra_progress.md\n M agent/objectives.md\n M agent/research/cobra_flex/fusion_hypotheses.md\n M agent/research/cobra_flex/literature_matrix.csv\n M agent/research/cobra_flex/method_lineage.md\n M scripts/user/analyze_cobra_preentry.py\n M scripts/user/analyze_cobra_traction_margin.py\n M scripts/user/eval_cobra_flex.py\n M scripts/user/review_cobra_motion_engineering.py\n M scripts/user/run_cobra_traction_margin.py\n M scripts/user/summarize_cobra_traction_margin.py\n M source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py\n m tdmpc2/tdmpc2\n?? agent/experiments/2026-12-15_cobra_flex_strip_length.md\n?? agent/research/cobra_flex/3C3_contact_capability.md\n?? agent/research/cobra_flex/3C3_methodology.md\n?? agent/results/cobra_flex/20261215_3C3_r1/\n?? scripts/user/analyze_cobra_strip_length.py\n?? scripts/user/finalize_cobra_strip_length.py\n?? scripts/user/plot_cobra_strip_length.py\n?? scripts/user/review_cobra_strip_geometry.py\n?? scripts/user/run_cobra_strip_length.py\n?? scripts/user/summarize_cobra_strip_length.py\n?? scripts/user/test_cobra_strip_geometry.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_geometry.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.json\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.py\n",
+  "time_unix_s": 1797337413.4758887,
+  "snapshot_refreshed": [
+    "agent/cobra_progress.md"
+  ],
+  "scope": "Final read-only worktree inventory; no Git history operation"
+}

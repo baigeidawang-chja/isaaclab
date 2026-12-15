@@ -1,0 +1,312 @@
+[
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 7.568,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REPLAY_D",
+    "oil": "REPLAY_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 8.569,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_1000_S_D",
+    "oil": "REF_1000_S_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 7.577,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0500_N_D",
+    "oil": "REF_0500_N_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 8.579,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0500_S_D",
+    "oil": "REF_0500_S_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 7.576,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0500_N_D_servo1ms",
+    "oil": "REF_0500_N_O_servo1ms"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 8.5785,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": true,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0500_S_D_servo1ms",
+    "oil": "REF_0500_S_O_servo1ms"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 7.58225,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": false,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0250_N_D",
+    "oil": "REF_0250_N_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 8.58275,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": false,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "REF_0250_S_D",
+    "oil": "REF_0250_S_O"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 7.5805,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": false,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "R01",
+    "oil": "R02"
+  },
+  {
+    "gates": {
+      "config_equal": true,
+      "usd_equal": true,
+      "command_equal": true,
+      "feedback_timing_equal": true,
+      "initial_comparable": true,
+      "speed_comparable": true,
+      "position_comparable": true,
+      "heading_comparable": true
+    },
+    "passed": true,
+    "prefix_end_s": 8.582,
+    "pre_entry_max_differences": {
+      "body_vx_m_s": 0.0,
+      "com_world_x_m": 0.0,
+      "com_world_y_m": 0.0,
+      "com_world_z_m": 0.0,
+      "heading_rad": 0.0
+    },
+    "initial_max_differences": {
+      "root": 0.0,
+      "joint_pos": 0.0,
+      "joint_vel": 0.0
+    },
+    "common_comparison_end_s": 30.0,
+    "qualified_dry": false,
+    "source_changes_note": "Runtime hashes audited separately; new evaluation-only hooks differ from historical runner",
+    "dry": "R03",
+    "oil": "R04"
+  }
+]

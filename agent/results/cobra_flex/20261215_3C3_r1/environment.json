@@ -1,0 +1,18 @@
+{
+  "python": "3.10.16 (main, Dec 11 2024, 16:24:50) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "repository_version": "2.0.1",
+  "isaac_sim_version": "4.5.0-rc.36+release.19112.f59b3005.gl",
+  "isaac_sim_path": "/home/chja/isaacsim",
+  "distributions": {
+    "isaaclab": "0.34.1",
+    "isaaclab_tasks": "0.10.24",
+    "torch": "2.5.1+cu124",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.8.4",
+    "scipy": "1.10.1"
+  },
+  "gpu": "Tue Dec 15 19:28:37 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 570.144                Driver Version: 570.144        CUDA Version: 12.8     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4060        Off |   00000000:01:00.0  On |                  N/A |\n|  0%   31C    P8            N/A  /  115W |     844MiB /   8188MiB |     30%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2246      G   /usr/lib/xorg/Xorg                      360MiB |\n|    0   N/A  N/A            2419      G   /usr/bin/gnome-shell                     38MiB |\n|    0   N/A  N/A            3090      G   ...ess --variations-seed-version         50MiB |\n|    0   N/A  N/A           11256      G   ...rack-uuid=3190708988185955192        123MiB |\n|    0   N/A  N/A           11657      G   ...1212-030030.094000-production         94MiB |\n|    0   N/A  N/A           59569      G   ...ns-seed-version --log-level=2         31MiB |\n|    0   N/A  N/A          927788      G   .../9057/usr/lib/firefox/firefox         31MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "scope": "Read-only inventory, no additional SimulationApp"
+}

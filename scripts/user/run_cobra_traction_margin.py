@@ -17,10 +17,11 @@ from slope_strip import frame
 PRIOR=DATA/'cobra_flex_motion_demand/20261215_3C1_r1'
 
 
-def scene_audit(path,spec):
-    m=read(path/'metadata.json');a=read(path/'asset_audit.json');cfg=read(path/'slope_strip.json');c=case(spec['id'])
+def scene_audit(path,spec,expected_case=None,expected_scene=None):
+    m=read(path/'metadata.json');a=read(path/'asset_audit.json');cfg=read(path/'slope_strip.json');c=expected_case or case(spec['id'])
     assert m['grade_percent']==c['grade'] and m['slope_condition']==c['condition']
-    assert cfg['geometry']==scene_settings(spec['id'])['geometry'] and cfg['combine']=='min'
+    expected_scene=expected_scene or scene_settings(spec['id'])
+    assert cfg['geometry']==expected_scene['geometry'] and cfg['combine']=='min'
     assert cfg['conditions'][c['condition']]==c['material']
     assert m['physics_dt_s']==.0005 and m['servo_update_period_s']==.001 and m['control_dt_s']==.05
     assert m['initial_s_offset_m']==0 and m['brake_send_s'] is None
@@ -38,6 +39,9 @@ def scene_audit(path,spec):
         np.testing.assert_allclose([binding['static_friction'],binding['dynamic_friction']],expected,atol=1e-6,rtol=0)
         results.append(dict(name=tile['name'],expected=expected,physx_readback=tile['physx_material'],binding=binding))
     assert len(results)==3 and max(abs(x) for x in spatial['seam_gaps_m'])<=1e-6
+    bounds=[cfg['geometry'][k] for k in ('ground_s_min_m','start_s_m','end_s_m','ground_s_max_m')]
+    for i,tile in enumerate(spatial['tiles']):
+        np.testing.assert_allclose([tile['slope_bounds_min_m'][0],tile['slope_bounds_max_m'][0]],bounds[i:i+2],atol=1e-6,rtol=0)
     for material in a['expected_wheel_materials'].values():assert material==[.8,.6]
     assert a['frozen_runtime_dynamics_match']
     return dict(passed=True,grade=c['grade'],tiles=results,wheel_physx=a['physx_wheel_materials'],

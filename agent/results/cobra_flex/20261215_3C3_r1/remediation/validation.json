@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "physical_starts": 0,
+  "six_regression": [
+    {
+      "id": "G08-D",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    },
+    {
+      "id": "G08-O08",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    },
+    {
+      "id": "G08-O07",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    },
+    {
+      "id": "G08-O09",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    },
+    {
+      "id": "G07-D",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    },
+    {
+      "id": "G07-O08",
+      "metrics_unchanged": true,
+      "events_unchanged": true,
+      "raw_hashes_unchanged": true
+    }
+  ],
+  "timing_changes": 117,
+  "geometry_exhaustive": true,
+  "frozen_hashes": {
+    "progress_failure.py": "d89ea94fe04fd56b86497e72f38937b9cb0693a3f59acef53cde76ed9482116a",
+    "brake_window.json": "527213616fddf0599725682d7408fe989adec9a64ab57824f09fe6dc8064889b",
+    "ground_stop_criteria.json": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c",
+    "preentry_features.py": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c",
+    "preentry_analysis.json": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71"
+  }
+}

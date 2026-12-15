@@ -1,0 +1,1630 @@
+{
+  "G08-D": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.779,
+          "longest_s": 8.779,
+          "intervals": [
+            [
+              0.0,
+              8.779
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0009999999999994458,
+          "longest_s": 0.0009999999999994458,
+          "intervals": [
+            [
+              8.779,
+              8.78
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.086500000000001,
+          "longest_s": 3.086500000000001,
+          "intervals": [
+            [
+              8.78,
+              11.8665
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0009999999999994458,
+          "longest_s": 0.0009999999999994458,
+          "intervals": [
+            [
+              11.8665,
+              11.8675
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 11.594000000000001,
+          "longest_s": 11.594000000000001,
+          "intervals": [
+            [
+              11.8675,
+              23.4615
+            ]
+          ]
+        },
+        {
+          "code": 67,
+          "regions": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0004999999999988347,
+          "longest_s": 0.0004999999999988347,
+          "intervals": [
+            [
+              23.4615,
+              23.462
+            ]
+          ]
+        },
+        {
+          "code": 76,
+          "regions": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "low_wheels": 2,
+          "total_s": 0.7740000000000009,
+          "longest_s": 0.7740000000000009,
+          "intervals": [
+            [
+              23.462,
+              24.236
+            ]
+          ]
+        },
+        {
+          "code": 79,
+          "regions": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0004999999999988347,
+          "longest_s": 0.0004999999999988347,
+          "intervals": [
+            [
+              24.236,
+              24.2365
+            ]
+          ]
+        },
+        {
+          "code": 80,
+          "regions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "low_wheels": 0,
+          "total_s": 5.7635000000000005,
+          "longest_s": 5.7635000000000005,
+          "intervals": [
+            [
+              24.2365,
+              30.0
+            ]
+          ]
+        }
+      ],
+      "covered_s": 30.0,
+      "end_s": 30.0,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [],
+    "historical_first_both_rear_to15": {
+      "start_s": 11.868,
+      "end_s": 15,
+      "all_inside_total_s": 3.1319999999999997,
+      "all_inside_longest_s": 3.1319999999999997,
+      "entire_window_inside": true,
+      "not_all_inside_fraction": 0.0
+    },
+    "old_four_category_uncovered_s": 0.002999999999996561,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.7795,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_left",
+        "time_s": 23.462,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.7805,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 23.4625,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 11.867,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 24.2365,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 11.868,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 24.237,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      }
+    ]
+  },
+  "G08-O08": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.779,
+          "longest_s": 8.779,
+          "intervals": [
+            [
+              0.0,
+              8.779
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0009999999999994458,
+          "longest_s": 0.0009999999999994458,
+          "intervals": [
+            [
+              8.779,
+              8.78
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.208500000000001,
+          "longest_s": 3.208500000000001,
+          "intervals": [
+            [
+              8.78,
+              11.9885
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.002000000000000668,
+          "longest_s": 0.002000000000000668,
+          "intervals": [
+            [
+              11.9885,
+              11.9905
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 23.358999999999998,
+          "longest_s": 23.358999999999998,
+          "intervals": [
+            [
+              11.9905,
+              35.3495
+            ]
+          ]
+        },
+        {
+          "code": 67,
+          "regions": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.005500000000004945,
+          "longest_s": 0.005500000000004945,
+          "intervals": [
+            [
+              35.3495,
+              35.355000000000004
+            ]
+          ]
+        },
+        {
+          "code": 76,
+          "regions": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "low_wheels": 2,
+          "total_s": 0.7759999999999962,
+          "longest_s": 0.7759999999999962,
+          "intervals": [
+            [
+              35.355000000000004,
+              36.131
+            ]
+          ]
+        },
+        {
+          "code": 79,
+          "regions": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "low_wheels": 1,
+          "total_s": 0.005000000000002558,
+          "longest_s": 0.005000000000002558,
+          "intervals": [
+            [
+              36.131,
+              36.136
+            ]
+          ]
+        },
+        {
+          "code": 80,
+          "regions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "low_wheels": 0,
+          "total_s": 2.0004999999999953,
+          "longest_s": 2.0004999999999953,
+          "intervals": [
+            [
+              36.136,
+              38.1365
+            ]
+          ]
+        }
+      ],
+      "covered_s": 38.1365,
+      "end_s": 38.1365,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [
+      {
+        "start_s": 15.0,
+        "end_s": 16.0,
+        "all_inside_total_s": 1.0,
+        "all_inside_longest_s": 1.0,
+        "entire_window_inside": true,
+        "not_all_inside_fraction": 0.0,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "both_rear_first_s": 11.991,
+        "begins_after_both_rear": true,
+        "strict_event_geometry": true
+      }
+    ],
+    "historical_first_both_rear_to15": {
+      "start_s": 11.991,
+      "end_s": 15,
+      "all_inside_total_s": 3.0090000000000003,
+      "all_inside_longest_s": 3.0090000000000003,
+      "entire_window_inside": true,
+      "not_all_inside_fraction": 0.0
+    },
+    "old_four_category_uncovered_s": 0.013500000000007617,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.7795,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_left",
+        "time_s": 35.35,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.7805,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 35.3555,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 11.989,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 36.1315,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 11.991,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 36.1365,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      }
+    ]
+  },
+  "G08-O07": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.779,
+          "longest_s": 8.779,
+          "intervals": [
+            [
+              0.0,
+              8.779
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0009999999999994458,
+          "longest_s": 0.0009999999999994458,
+          "intervals": [
+            [
+              8.779,
+              8.78
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.3340000000000014,
+          "longest_s": 3.3340000000000014,
+          "intervals": [
+            [
+              8.78,
+              12.114
+            ]
+          ]
+        },
+        {
+          "code": 37,
+          "regions": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.9925000000000015,
+          "longest_s": 0.5195000000000007,
+          "intervals": [
+            [
+              12.9985,
+              13.518
+            ],
+            [
+              14.245,
+              14.593
+            ],
+            [
+              15.207,
+              15.3085
+            ],
+            [
+              15.936,
+              15.9505
+            ],
+            [
+              16.2075,
+              16.2165
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0019999999999988916,
+          "longest_s": 0.0019999999999988916,
+          "intervals": [
+            [
+              12.114,
+              12.116
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 61.8915,
+          "longest_s": 58.783500000000004,
+          "intervals": [
+            [
+              12.116,
+              12.9985
+            ],
+            [
+              13.518,
+              14.245
+            ],
+            [
+              14.593,
+              15.207
+            ],
+            [
+              15.3085,
+              15.936
+            ],
+            [
+              15.9505,
+              16.2075
+            ],
+            [
+              16.2165,
+              75.0
+            ]
+          ]
+        }
+      ],
+      "covered_s": 75.0,
+      "end_s": 75.0,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [
+      {
+        "start_s": 12.350000000000001,
+        "end_s": 13.350000000000001,
+        "all_inside_total_s": 0.6484999999999985,
+        "all_inside_longest_s": 0.6484999999999985,
+        "entire_window_inside": false,
+        "not_all_inside_fraction": 0.3515000000000015,
+        "onset_s": 12.350000000000001,
+        "first_observed_s": 12.4,
+        "confirmation_s": 13.350000000000001,
+        "both_rear_first_s": 12.1165,
+        "begins_after_both_rear": true,
+        "strict_event_geometry": false
+      },
+      {
+        "start_s": 14.65,
+        "end_s": 15.65,
+        "all_inside_total_s": 0.8985000000000003,
+        "all_inside_longest_s": 0.5570000000000004,
+        "entire_window_inside": false,
+        "not_all_inside_fraction": 0.1014999999999997,
+        "onset_s": 14.65,
+        "first_observed_s": 14.700000000000001,
+        "confirmation_s": 15.65,
+        "both_rear_first_s": 12.1165,
+        "begins_after_both_rear": true,
+        "strict_event_geometry": false
+      }
+    ],
+    "historical_first_both_rear_to15": {
+      "start_s": 12.1165,
+      "end_s": 15,
+      "all_inside_total_s": 2.0159999999999982,
+      "all_inside_longest_s": 0.8819999999999997,
+      "entire_window_inside": false,
+      "not_all_inside_fraction": 0.30084966186925666
+    },
+    "old_four_category_uncovered_s": 0.9954999999999998,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.7795,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.7805,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 12.1145,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 12.999,
+        "kind": "reverse_entry_exit",
+        "from_region": 1,
+        "to_region": 0,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 13.5185,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 14.2455,
+        "kind": "reverse_entry_exit",
+        "from_region": 1,
+        "to_region": 0,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 14.5935,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 15.2075,
+        "kind": "reverse_entry_exit",
+        "from_region": 1,
+        "to_region": 0,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 15.309,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 15.9365,
+        "kind": "reverse_entry_exit",
+        "from_region": 1,
+        "to_region": 0,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 15.951,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 16.208000000000002,
+        "kind": "reverse_entry_exit",
+        "from_region": 1,
+        "to_region": 0,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 16.217,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 12.1165,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      }
+    ]
+  },
+  "G08-O09": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.779,
+          "longest_s": 8.779,
+          "intervals": [
+            [
+              0.0,
+              8.779
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0009999999999994458,
+          "longest_s": 0.0009999999999994458,
+          "intervals": [
+            [
+              8.779,
+              8.78
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.133000000000001,
+          "longest_s": 3.133000000000001,
+          "intervals": [
+            [
+              8.78,
+              11.913
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0015000000000000568,
+          "longest_s": 0.0015000000000000568,
+          "intervals": [
+            [
+              11.913,
+              11.9145
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 12.1845,
+          "longest_s": 12.1845,
+          "intervals": [
+            [
+              11.9145,
+              24.099
+            ]
+          ]
+        },
+        {
+          "code": 67,
+          "regions": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0015000000000000568,
+          "longest_s": 0.0015000000000000568,
+          "intervals": [
+            [
+              24.099,
+              24.1005
+            ]
+          ]
+        },
+        {
+          "code": 76,
+          "regions": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "low_wheels": 2,
+          "total_s": 0.7759999999999998,
+          "longest_s": 0.7759999999999998,
+          "intervals": [
+            [
+              24.1005,
+              24.8765
+            ]
+          ]
+        },
+        {
+          "code": 79,
+          "regions": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0010000000000012221,
+          "longest_s": 0.0010000000000012221,
+          "intervals": [
+            [
+              24.8765,
+              24.8775
+            ]
+          ]
+        },
+        {
+          "code": 80,
+          "regions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "low_wheels": 0,
+          "total_s": 5.122499999999999,
+          "longest_s": 5.122499999999999,
+          "intervals": [
+            [
+              24.8775,
+              30.0
+            ]
+          ]
+        }
+      ],
+      "covered_s": 30.0,
+      "end_s": 30.0,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [],
+    "historical_first_both_rear_to15": {
+      "start_s": 11.915,
+      "end_s": 15,
+      "all_inside_total_s": 3.085000000000001,
+      "all_inside_longest_s": 3.085000000000001,
+      "entire_window_inside": true,
+      "not_all_inside_fraction": 0.0
+    },
+    "old_four_category_uncovered_s": 0.005000000000000782,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.7795,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_left",
+        "time_s": 24.0995,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.7805,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 24.101,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 11.9135,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 24.877,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 11.915,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 24.878,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      }
+    ]
+  },
+  "G07-D": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.5685,
+          "longest_s": 8.5685,
+          "intervals": [
+            [
+              0.0,
+              8.5685
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.002000000000000668,
+          "longest_s": 0.002000000000000668,
+          "intervals": [
+            [
+              8.5685,
+              8.570500000000001
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.0814999999999984,
+          "longest_s": 3.0814999999999984,
+          "intervals": [
+            [
+              8.570500000000001,
+              11.652
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.002000000000000668,
+          "longest_s": 0.002000000000000668,
+          "intervals": [
+            [
+              11.652,
+              11.654
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 11.7545,
+          "longest_s": 11.7545,
+          "intervals": [
+            [
+              11.654,
+              23.4085
+            ]
+          ]
+        },
+        {
+          "code": 67,
+          "regions": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0004999999999988347,
+          "longest_s": 0.0004999999999988347,
+          "intervals": [
+            [
+              23.4085,
+              23.409
+            ]
+          ]
+        },
+        {
+          "code": 76,
+          "regions": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "low_wheels": 2,
+          "total_s": 0.7744999999999997,
+          "longest_s": 0.7744999999999997,
+          "intervals": [
+            [
+              23.409,
+              24.1835
+            ]
+          ]
+        },
+        {
+          "code": 79,
+          "regions": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0005000000000023874,
+          "longest_s": 0.0005000000000023874,
+          "intervals": [
+            [
+              24.1835,
+              24.184
+            ]
+          ]
+        },
+        {
+          "code": 80,
+          "regions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "low_wheels": 0,
+          "total_s": 5.815999999999999,
+          "longest_s": 5.815999999999999,
+          "intervals": [
+            [
+              24.184,
+              30.0
+            ]
+          ]
+        }
+      ],
+      "covered_s": 30.0,
+      "end_s": 30.0,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [],
+    "historical_first_both_rear_to15": {
+      "start_s": 11.6545,
+      "end_s": 15,
+      "all_inside_total_s": 3.3454999999999995,
+      "all_inside_longest_s": 3.3454999999999995,
+      "entire_window_inside": true,
+      "not_all_inside_fraction": 0.0
+    },
+    "old_four_category_uncovered_s": 0.005000000000002558,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.569,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_left",
+        "time_s": 23.409,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.571,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 23.4095,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 11.6525,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 24.184,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 11.6545,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 24.1845,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      }
+    ]
+  },
+  "G07-O08": {
+    "coverage": {
+      "states": [
+        {
+          "code": 0,
+          "regions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 0,
+          "total_s": 8.5685,
+          "longest_s": 8.5685,
+          "intervals": [
+            [
+              0.0,
+              8.5685
+            ]
+          ]
+        },
+        {
+          "code": 27,
+          "regions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_wheels": 1,
+          "total_s": 0.002000000000000668,
+          "longest_s": 0.002000000000000668,
+          "intervals": [
+            [
+              8.5685,
+              8.570500000000001
+            ]
+          ]
+        },
+        {
+          "code": 36,
+          "regions": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_wheels": 2,
+          "total_s": 3.1499999999999986,
+          "longest_s": 3.1499999999999986,
+          "intervals": [
+            [
+              8.570500000000001,
+              11.7205
+            ]
+          ]
+        },
+        {
+          "code": 39,
+          "regions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0045000000000001705,
+          "longest_s": 0.0045000000000001705,
+          "intervals": [
+            [
+              11.7205,
+              11.725
+            ]
+          ]
+        },
+        {
+          "code": 40,
+          "regions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 4,
+          "total_s": 12.367500000000001,
+          "longest_s": 12.367500000000001,
+          "intervals": [
+            [
+              11.725,
+              24.0925
+            ]
+          ]
+        },
+        {
+          "code": 67,
+          "regions": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "low_wheels": 3,
+          "total_s": 0.0015000000000000568,
+          "longest_s": 0.0015000000000000568,
+          "intervals": [
+            [
+              24.0925,
+              24.094
+            ]
+          ]
+        },
+        {
+          "code": 76,
+          "regions": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "low_wheels": 2,
+          "total_s": 0.7734999999999985,
+          "longest_s": 0.7734999999999985,
+          "intervals": [
+            [
+              24.094,
+              24.8675
+            ]
+          ]
+        },
+        {
+          "code": 79,
+          "regions": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "low_wheels": 1,
+          "total_s": 0.0019999999999988916,
+          "longest_s": 0.0019999999999988916,
+          "intervals": [
+            [
+              24.8675,
+              24.8695
+            ]
+          ]
+        },
+        {
+          "code": 80,
+          "regions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "low_wheels": 0,
+          "total_s": 5.130500000000001,
+          "longest_s": 5.130500000000001,
+          "intervals": [
+            [
+              24.8695,
+              30.0
+            ]
+          ]
+        }
+      ],
+      "covered_s": 30.0,
+      "end_s": 30.0,
+      "complete": true,
+      "convention": "post-step region over (pre,post]; boundary resolution is physics dt; wheel centers only"
+    },
+    "confirmed_events": [],
+    "historical_first_both_rear_to15": {
+      "start_s": 11.7255,
+      "end_s": 15,
+      "all_inside_total_s": 3.2744999999999997,
+      "all_inside_longest_s": 3.2744999999999997,
+      "entire_window_inside": true,
+      "not_all_inside_fraction": 0.0
+    },
+    "old_four_category_uncovered_s": 0.009999999999999787,
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "wheel_events": [
+      {
+        "wheel": "front_left",
+        "time_s": 8.569,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_left",
+        "time_s": 24.093,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 8.571,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "front_right",
+        "time_s": 24.0945,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 11.721,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_left",
+        "time_s": 24.868,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 11.7255,
+        "kind": "forward_entry",
+        "from_region": 0,
+        "to_region": 1,
+        "resolution_s": 0.0005
+      },
+      {
+        "wheel": "rear_right",
+        "time_s": 24.87,
+        "kind": "forward_exit",
+        "from_region": 1,
+        "to_region": 2,
+        "resolution_s": 0.0005
+      }
+    ]
+  }
+}

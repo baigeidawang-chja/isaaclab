@@ -1,0 +1,12 @@
+{
+  "old_records": 17,
+  "new_records": 17,
+  "original_physical_results_unchanged": true,
+  "acceptance": {
+    "passed": true,
+    "expected_records": 17,
+    "actual_records": 17,
+    "errors": []
+  },
+  "old_missing_cross_feature_result": true
+}

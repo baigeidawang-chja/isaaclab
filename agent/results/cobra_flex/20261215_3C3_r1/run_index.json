@@ -1,0 +1,182 @@
+[
+  {
+    "id": "L05-D",
+    "length_key": "L05",
+    "length_m": 0.077,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L05-O",
+    "length_key": "L05",
+    "length_m": 0.077,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L05-O",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L09-D",
+    "length_key": "L09",
+    "length_m": 0.1386,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L09-O",
+    "length_key": "L09",
+    "length_m": 0.1386,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L09-O",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L10-D",
+    "length_key": "L10",
+    "length_m": 0.154,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L10-O",
+    "length_key": "L10",
+    "length_m": 0.154,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L10-O",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L11-D",
+    "length_key": "L11",
+    "length_m": 0.1694,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L11-O",
+    "length_key": "L11",
+    "length_m": 0.1694,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L11-O",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L20-D",
+    "length_key": "L20",
+    "length_m": 0.308,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "L20-O",
+    "length_key": "L20",
+    "length_m": 0.308,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_strip_length/20261215_3C3_r1/L20-O",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "LONG-D",
+    "length_key": "LONG",
+    "length_m": 2.0,
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms",
+    "reused": true,
+    "reuse_source": "G08-D"
+  },
+  {
+    "id": "LONG-O",
+    "length_key": "LONG",
+    "length_m": 2.0,
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "kind": "V2",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O",
+    "reused": true,
+    "reuse_source": "G08-O08"
+  }
+]

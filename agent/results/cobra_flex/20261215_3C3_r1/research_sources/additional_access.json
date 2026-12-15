@@ -1,0 +1,18 @@
+[
+  {
+    "file": "physical_parameters2024.html",
+    "url": "https://arxiv.org/html/2408.16567v1",
+    "access_unix_s": 1797335248.9361434,
+    "status": 200,
+    "bytes": 156900,
+    "sha256": "f3eaac65d45dfd78536cf9cdb1a2d20d872b9962aa673b2ede47f8ec86f55aa8"
+  },
+  {
+    "file": "abrupt_changes_book1993.pdf",
+    "url": "https://isy.gitlab-pages.liu.se/fs/courses/TSFS06/PDFs/Basseville.pdf",
+    "access_unix_s": 1797335249.78172,
+    "status": 200,
+    "bytes": 306630,
+    "sha256": "1a6879e63e1d576135f187f5d019d00d01741a84ea0685ae22712041e809d058"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {"name":"01_geometry","passed":true,"notes":"Opened PNG; entry,154mm axle spacing and all six exits readable."},
+  {"name":"02_speed","passed":true,"notes":"Opened PNG; six D/O/reference panels, formal time and50ms interval units checked."},
+  {"name":"03_progress","passed":true,"notes":"Opened PNG; complete trajectories, unequal LONG horizons explicit."},
+  {"name":"04_regions","passed":true,"notes":"Opened PNG; four wheel rows per length,15s line, region colors readable."},
+  {"name":"05_common_occupancy","passed":true,"notes":"Opened revised PNG; zero and small durations explicitly labelled, total versus longest separate."},
+  {"name":"06_deficit","passed":true,"notes":"Opened revised PNG; no-event rows retained,13.75s duration and16/28.8s event markers readable."},
+  {"name":"07_passage_cost","passed":true,"notes":"Opened revised PNG; small displacement and exit-delay bars labelled; no protection claim."},
+  {"name":"08_raw_wheels","passed":true,"notes":"Opened PNG; full raw four-wheel traces and targets, no acceptance smoothing."},
+  {"name":"09_wheel_diagnostics","passed":true,"notes":"Opened revised PNG; raw normal-force entry zoom8.75-8.85s prevents overplotting, other rows full horizon; separate axes labelled."},
+  {"name":"10_near_axle_length","passed":true,"notes":"Opened PNG;0.9L/1L/1.1L margins and causal axle residual use same9-13s axis."},
+  {"name":"11_recovery_window","passed":true,"notes":"Opened revised PNG; positive1.5685/.314 and negative-.0015 etc explicitly labelled, no stopping-budget claim."},
+  {"name":"12_axle_evidence","passed":true,"notes":"Opened PNG; front/rear/aligned axle residual7-15s, phase0 enhanced, no future scale contamination."},
+  {"name":"13_length_difference","passed":true,"notes":"Opened revised PNG; legends moved off first differences, all-dry contrasts and first rear markers retained."},
+  {"name":"14_timing_modes","passed":true,"notes":"Opened revised PNG; standard two NA cases retained, all four replay phases, title explicitly rejects validated length-sensing claim."},
+  {"name":"15_feedback_opportunities","passed":true,"notes":"Opened revised PNG; fixed blue standard/orange enhanced, phase jitter and zero-window counts readable."},
+  {"name":"16_classification","passed":true,"notes":"Opened revised PNG; U due to dry contact audit distinguished from task failure; P not field calibration."},
+  {"name":"17_contact_audit","passed":true,"notes":"Opened PNG; original95percent/2ms thresholds and all failures visible; zero-force not physical lift-off."},
+  {"name":"18_O07_remediation","passed":true,"notes":"Opened PNG; original two confirmation windows shade raw rear reverse exit/reentry; all-four mask visibly discontinuous."}
+]

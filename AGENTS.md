@@ -27,7 +27,35 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3C-2 completed locally; STOP for external review**
+**Cobra 3C-2 remediation and 3C-3 strip-length study completed; await review**
+
+User authorization at main@ecf72a92d96058e61d819c53faff7f2bec8e1a1e supersedes
+the historical wait below only for this scope. First regress historical data
+and strict P/N/U geometry, then at most ten new starts: L05/L09/L10/L11/L20,
+each dry before oil. Reuse the verified2m D/O pair. Frozen .5ms physics,1ms
+servo,50ms control,kp_x2,USD,8percent,.10/.08,V2 clock-only commands.
+Independent short-strip gates do not require1s common wheel occupancy.
+Retain contact audit failures. No retries/smoke/brakes/probes/controllers,
+training,node4,Git commit or push. Stop after3C3 for external review.
+Current output: cobra_flex_strip_length/20261215_3C3_r1.
+
+Completed exactly ten new starts (all exit0) plus two verified2m reuses.
+146 offline tests pass with real CSV tests enabled, zero skipped;18 PNG/PDF
+figures individually inspected. Read the strip_length experiment record and
+agent/results/cobra_flex/20261215_3C3_r1. All five short-oil tasks pass without
+confirmed deficit, but ALL matching short dry cases fail frozen contact audit:
+strict applicability stays U, not qualified negative data. LONG-O confirms16s,
+recovers28.8s, exits36.1365s: P geometry/task, contact-limited, not immobilized.
+Historical O07 is U: reverse rear exits break both first-confirmation windows.
+Keep original progress labels; late evidence has NA valid lead.
+Different-length trajectories diverge near the COMMON ENTRY even on all dry
+ground, before the different exits. Early paired differences are NOT validated
+length sensing. Only .5L/.9L have positive front-recovery-before-rear windows
+1.5685/.314s; these are not safe stopping budgets. No new controller/probe,
+node4, training, physical starts, Git commit/push without further authorization.
+Stop here. Historical authorization/wait statements below describe old stages.
+
+Historical 3C-2 completion (unchanged evidence):
 
 Exactly four authorized new starts exited0; two verified historical runs reused.
 Six cases complete. G08-O07 confirmed deficit13.35s before the15s speed step,
