@@ -1,0 +1,80 @@
+[
+  {
+    "id": "G08-D",
+    "kind": "V2",
+    "grade": 8,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms",
+    "reused": true,
+    "reuse_source": "V2-D"
+  },
+  {
+    "id": "G08-O08",
+    "kind": "V2",
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O",
+    "reused": true,
+    "reuse_source": "V2-O"
+  },
+  {
+    "id": "G08-O07",
+    "kind": "V2",
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.07
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O07",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "G08-O09",
+    "kind": "V2",
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.09
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O09",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "G07-D",
+    "kind": "V2",
+    "grade": 7,
+    "condition": "dry",
+    "material": [
+      0.8,
+      0.6
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D",
+    "reused": false,
+    "reuse_source": null
+  },
+  {
+    "id": "G07-O08",
+    "kind": "V2",
+    "grade": 7,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.08
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-O08",
+    "reused": false,
+    "reuse_source": null
+  }
+]

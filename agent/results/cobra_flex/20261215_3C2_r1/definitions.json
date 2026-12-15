@@ -1,0 +1,9 @@
+{
+  "NA": "unobserved/undefined; no zero imputation",
+  "sample_count": "6 trajectories, 2 dry references, 4 oil; phases are replay not replicates",
+  "material": "mu_d.07/.09 sensitivity assumptions, not calibrated oil",
+  "force": "wheel inverse dynamics and material upper bounds are estimates, not tangential force truth",
+  "body_progress": "main task uses base COM displacement; dynamics base momentum is approximate; five-body COM interval momentum stored separately",
+  "windows": "Effective end exact; progress labels complete50ms; dynamics50/200ms full intervals with clipped weighting for phase summary",
+  "safety": "progress deficit, impaired capability and harmful consequence are distinct; no brake/online protection tested"
+}

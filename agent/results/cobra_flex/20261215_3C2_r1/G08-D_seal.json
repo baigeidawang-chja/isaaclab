@@ -1,0 +1,36 @@
+{
+  "version": "cobra_3C2_20261215_v1",
+  "grade": 8,
+  "offset": 0.0,
+  "send": null,
+  "mode": "ideal",
+  "motion_demand": "V2",
+  "integrity_passed": true,
+  "stop_success": false,
+  "strict_dry_pass": true,
+  "dry_gates": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": true,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "created_unix_s": 1797326652.7004519,
+  "scope": "Full original dry gate. Numeric limitations retained; failed dry task disables oil attribution.",
+  "files": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/metadata.json": "5f3e485ba6ab97237634eb1f8091a47b967194b5c22d5ccc5772d7a75650cc2d",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/asset_audit.json": "39aafa273e0539e271c4323c4e5d3a3d21d3f56467d246a7d683602db0130230",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/physics_truth.csv": "ff0c02a217550463e052ea97c858fe9746dd10c7f58e96960b2fea683225ef2c",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/physics_steps.csv": "a292bfedd62a350e32c84ad38beae60a295b49fa7c1a9c42d4001c10c0463f13",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/steps.csv": "b374a5dc6fc9b8127c8748cc0e4d10f801153c30a7c37a27ee1499dfb3a18e8f",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/deployment_observations.csv": "5a3634b6be1ccbfaef97ed0fa5f84ae7a8835d251407261f1b9934b30aeba1e9",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/candidate_feedback_packets.csv": "27c5ef7476252c7a96ba55ea627637fb7152bd8557ef7af494d74fdac8a16c04",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/execution_state.jsonl": "fdd6e6070c4b293d1aa4c4599f2c259b77b20a8be0ebf27bdcbc9ae41f7a4e5a",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/slope_strip.json": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms/criteria.json": "f79d4a78ddd828fd5346079b16fcfc0474a15d6eb79b213633a1d02461ccafca"
+  }
+}

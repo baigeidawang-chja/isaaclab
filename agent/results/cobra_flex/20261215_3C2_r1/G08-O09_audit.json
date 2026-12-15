@@ -1,0 +1,462 @@
+{
+  "spec": {
+    "id": "G08-O09",
+    "kind": "V2",
+    "grade": 8,
+    "condition": "oil",
+    "material": [
+      0.1,
+      0.09
+    ],
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O09",
+    "reused": false,
+    "reuse_source": null
+  },
+  "metrics": {
+    "failure_count": 0,
+    "failure_onset_s": null,
+    "failure_first_observed_s": null,
+    "failure_confirm_s": null,
+    "repeated_bad_streaks": 0,
+    "bad_streaks": 1,
+    "signed_deficit_eligible_m": 0.13308335506197477,
+    "positive_deficit_all_m": 0.16737277860778374,
+    "signed_deficit_all_m": 0.16319516339015544,
+    "first_recovery_s": null,
+    "first_recovery_continuous_s": null,
+    "first_recovery_then_bad_s": null,
+    "sustained_recovery_start_s": null,
+    "sustained_recovery_confirm_s": null,
+    "near_reference_start_s": null,
+    "near_reference_confirm_s": null,
+    "deficit_eligible_m": 0.13648501109168146,
+    "bad_duration_s": 0.5500000000000007,
+    "run_id": "G08-O09",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O09",
+    "kind": "V2",
+    "condition": "oil",
+    "offset": 0.0,
+    "physics_dt_s": 0.0005,
+    "servo_dt_s": 0.001,
+    "logs_complete": true,
+    "window_complete": true,
+    "evaluation_end_s": 30.0,
+    "required_end_s": 30.0,
+    "recorded_end_s": 30.0,
+    "complete_criterion_end_s": 30.0,
+    "historical_end_s": 30.0,
+    "window_definition": "All descriptive fields use exact overlap in [0,evaluation_end_s]; labels use complete50ms intervals.",
+    "right_censored_exit": false,
+    "all_exited": true,
+    "exit_s": 24.878,
+    "final_all_downstream": true,
+    "reentered_after_exit": false,
+    "first_front_s": 8.7795,
+    "both_front_s": 8.7805,
+    "first_rear_s": 11.9135,
+    "both_rear_s": 11.915,
+    "front_left_entry_s": 8.7795,
+    "front_right_entry_s": 8.7805,
+    "rear_left_entry_s": 11.9135,
+    "rear_right_entry_s": 11.915,
+    "common_inside_s": 12.1845,
+    "contact_min_fraction": 0.9651666666666671,
+    "all_four_contact_fraction": 0.9242333333333348,
+    "max_no_contact_s": 0.002500000000001279,
+    "both_axles_supported_fraction": 1.0,
+    "heading_max_rad": 0.0015139119896047254,
+    "total_progress_m": 3.4368048366098454,
+    "maximum_rollback_m": 0.026603785045745752,
+    "final_1s_progress_m_s": 0.1999791256052661,
+    "final_5s_progress_m_s": 0.19981318476456095,
+    "final_speed_error_m_s": 2.087439473391628e-05,
+    "strict_gate_pass": false,
+    "audit_class": "numeric_contact_audit_limited",
+    "full_descriptive_positive_deficit_m": 0.16776194271188366,
+    "full_descriptive_signed_deficit_m": 0.16319516339015844
+  },
+  "gates": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "runtime": {
+    "passed": true,
+    "grade": 8,
+    "tiles": [
+      {
+        "name": "approach",
+        "expected": [
+          0.8,
+          0.6
+        ],
+        "physx_readback": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ],
+        "binding": {
+          "collision": "/World/ground/approach/geometry/mesh",
+          "material": "/World/ground/approach/geometry/material",
+          "static_friction": 0.800000011920929,
+          "dynamic_friction": 0.6000000238418579,
+          "combine": "min"
+        }
+      },
+      {
+        "name": "strip",
+        "expected": [
+          0.1,
+          0.09
+        ],
+        "physx_readback": [
+          [
+            0.10000000149011612,
+            0.09000000357627869,
+            0.0
+          ]
+        ],
+        "binding": {
+          "collision": "/World/ground/strip/geometry/mesh",
+          "material": "/World/ground/strip/geometry/material",
+          "static_friction": 0.10000000149011612,
+          "dynamic_friction": 0.09000000357627869,
+          "combine": "min"
+        }
+      },
+      {
+        "name": "exit",
+        "expected": [
+          0.8,
+          0.6
+        ],
+        "physx_readback": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ],
+        "binding": {
+          "collision": "/World/ground/exit/geometry/mesh",
+          "material": "/World/ground/exit/geometry/material",
+          "static_friction": 0.800000011920929,
+          "dynamic_friction": 0.6000000238418579,
+          "combine": "min"
+        }
+      }
+    ],
+    "wheel_physx": {
+      "front_left": {
+        "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+        "shape_count": 1,
+        "static_dynamic_restitution": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ]
+      },
+      "front_right": {
+        "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+        "shape_count": 1,
+        "static_dynamic_restitution": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ]
+      },
+      "rear_left": {
+        "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+        "shape_count": 1,
+        "static_dynamic_restitution": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ]
+      },
+      "rear_right": {
+        "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+        "shape_count": 1,
+        "static_dynamic_restitution": [
+          [
+            0.800000011920929,
+            0.6000000238418579,
+            0.0
+          ]
+        ]
+      }
+    },
+    "geometry": {
+      "start_s_m": 0.3,
+      "end_s_m": 2.3,
+      "half_width_m": 2.0,
+      "ground_s_min_m": -3.0,
+      "ground_s_max_m": 8.0,
+      "thickness_m": 0.2,
+      "top_z_m": 0.0,
+      "contact_offset_m": 0.02,
+      "rest_offset_m": 0.0
+    },
+    "spatial": {
+      "tiles": [
+        {
+          "name": "approach",
+          "collision_path": "/World/ground/approach/geometry/mesh",
+          "world_corners_m": [
+            [
+              -2.974496814798895,
+              -2.0,
+              -0.43859872594254623
+            ],
+            [
+              -2.9904458592554732,
+              -2.0,
+              -0.23923567023532127
+            ],
+            [
+              -2.974496814798895,
+              2.0,
+              -0.43859872594254623
+            ],
+            [
+              -2.9904458592554732,
+              2.0,
+              -0.23923567023532127
+            ],
+            [
+              0.3149936043703172,
+              -2.0,
+              -0.17543949240900208
+            ],
+            [
+              0.2990445599137388,
+              -2.0,
+              0.023923563298222872
+            ],
+            [
+              0.3149936043703172,
+              2.0,
+              -0.17543949240900208
+            ],
+            [
+              0.2990445599137388,
+              2.0,
+              0.023923563298222872
+            ]
+          ],
+          "slope_bounds_min_m": [
+            -3.000000023841858,
+            -2.0,
+            -0.2000000014901226
+          ],
+          "slope_bounds_max_m": [
+            0.2999999761581424,
+            2.0,
+            -1.4901154719859644e-09
+          ],
+          "actual_normal_world": [
+            -0.07974522228289216,
+            0.0,
+            0.9968152785361248
+          ],
+          "physx_material": [
+            [
+              0.800000011920929,
+              0.6000000238418579,
+              0.0
+            ]
+          ],
+          "shape_count": 1
+        },
+        {
+          "name": "strip",
+          "collision_path": "/World/ground/strip/geometry/mesh",
+          "world_corners_m": [
+            [
+              0.3149935806043891,
+              -2.0,
+              -0.1754394943102764
+            ],
+            [
+              0.2990445361478107,
+              -2.0,
+              0.023923561396948623
+            ],
+            [
+              0.3149935806043891,
+              2.0,
+              -0.1754394943102764
+            ],
+            [
+              0.2990445361478107,
+              2.0,
+              0.023923561396948623
+            ],
+            [
+              2.308624137676639,
+              -2.0,
+              -0.015949049744492044
+            ],
+            [
+              2.29267509322006,
+              -2.0,
+              0.18341400596273294
+            ],
+            [
+              2.308624137676639,
+              2.0,
+              -0.015949049744492044
+            ],
+            [
+              2.29267509322006,
+              2.0,
+              0.18341400596273294
+            ]
+          ],
+          "slope_bounds_min_m": [
+            0.29999995231628424,
+            -2.0,
+            -0.20000000149011551
+          ],
+          "slope_bounds_max_m": [
+            2.2999999523162846,
+            2.0,
+            -1.4901111455856153e-09
+          ],
+          "actual_normal_world": [
+            -0.07974522228289216,
+            0.0,
+            0.9968152785361248
+          ],
+          "physx_material": [
+            [
+              0.10000000149011612,
+              0.09000000357627869,
+              0.0
+            ]
+          ],
+          "shape_count": 1
+        },
+        {
+          "name": "exit",
+          "collision_path": "/World/ground/exit/geometry/mesh",
+          "world_corners_m": [
+            [
+              2.3086242802722086,
+              -2.0,
+              -0.01594903833684652
+            ],
+            [
+              2.2926752358156297,
+              -2.0,
+              0.1834140173703785
+            ],
+            [
+              2.3086242802722086,
+              2.0,
+              -0.01594903833684652
+            ],
+            [
+              2.2926752358156297,
+              2.0,
+              0.1834140173703785
+            ],
+            [
+              7.990471367928121,
+              -2.0,
+              0.4385987286756388
+            ],
+            [
+              7.974522323471541,
+              -2.0,
+              0.6379617843828638
+            ],
+            [
+              7.990471367928121,
+              2.0,
+              0.4385987286756388
+            ],
+            [
+              7.974522323471541,
+              2.0,
+              0.6379617843828638
+            ]
+          ],
+          "slope_bounds_min_m": [
+            2.300000095367432,
+            -2.0,
+            -0.20000000149011124
+          ],
+          "slope_bounds_max_m": [
+            8.000000095367433,
+            2.0,
+            -1.4900989331323444e-09
+          ],
+          "actual_normal_world": [
+            -0.07974522228289216,
+            0.0,
+            0.9968152785361248
+          ],
+          "physx_material": [
+            [
+              0.800000011920929,
+              0.6000000238418579,
+              0.0
+            ]
+          ],
+          "shape_count": 1
+        }
+      ],
+      "grade_percent": 8,
+      "angle_deg": 4.573921259900861,
+      "tangent_world": [
+        0.996815278536125,
+        0.0,
+        0.07974522228289001
+      ],
+      "normal_world": [
+        -0.07974522228289001,
+        0.0,
+        0.996815278536125
+      ],
+      "seam_gaps_m": [
+        -2.3841858154405315e-08,
+        1.4305114737211966e-07
+      ],
+      "no_infinite_ground": true,
+      "single_uniform_slope": true,
+      "no_grade_change_at_material_entry": true,
+      "geometry_status": "Adjacent rotated cuboids; shared top plane; geometry tolerance1um. No external force/drag."
+    },
+    "external_load": false,
+    "sole_servo": true,
+    "source_version": "11a9849892f6dde3543f7bb2be8e3670185ae05f",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e"
+  },
+  "raw_hashes": {
+    "metadata.json": "ce415f1629161ce62ea0932cd64cd8d4befd58e05c78908fe6ca9e389253c548",
+    "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+    "asset_audit.json": "643e9aa036911307d07a18ddd564c28e2d1487b1f078a37d3c073052f0498112",
+    "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+    "physics_truth.csv": "4894ad524350f4574190c0326970bf49b44e40fb5f4a66915abf3fa922521660",
+    "physics_steps.csv": "132493bf12329389bf5e8b1e425736d47c7ed1d2bee621417f62ce24eb4ad122",
+    "steps.csv": "24caf9e27b5afefb8e4247c60fcb80bcc33687cf6a9e2ae8f53f4b241cc34e88",
+    "deployment_observations.csv": "ea7bcdbb957d0f5cf6a32aed8f169dd695121a0b69494bbab7038c962477224f",
+    "candidate_feedback_packets.csv": "6f63429d3a5e6bc84289ba6d849f5ac48a7de3e23bf9c851b1d8d517541e1e2d",
+    "execution_state.jsonl": "b3130a6d324a2ee1e999d1c65dfa745a0f2ee7d8f80c1f9bab23c32237b2e85d",
+    "slope_strip.json": "876243d4b6c71ca99ad8a8af4fe08f9f28a954ef9bae3577b77c835a7d372430",
+    "criteria.json": "f79d4a78ddd828fd5346079b16fcfc0474a15d6eb79b213633a1d02461ccafca"
+  }
+}

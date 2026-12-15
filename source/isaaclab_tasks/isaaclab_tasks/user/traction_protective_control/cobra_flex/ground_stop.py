@@ -165,10 +165,11 @@ def run(args):
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
     axle_scene = args.scenario in ("axle_traction", "axle_probe")
     probe, strip, seal = None, None, None
-    motion = args.scenario == "motion_demand"
-    review = args.scenario in ("brake_hold_review", "motion_demand")
-    brake = args.scenario in ("brake_window", "brake_hold_review", "motion_demand")
-    slope = args.scenario in ("slope_strip", "brake_window", "brake_hold_review", "motion_demand")
+    margin = args.scenario == 'traction_margin'
+    motion = args.scenario in ("motion_demand", "traction_margin")
+    review = args.scenario in ("brake_hold_review", "motion_demand", "traction_margin")
+    brake = args.scenario in ("brake_window", "brake_hold_review", "motion_demand", "traction_margin")
+    slope = args.scenario in ("slope_strip", "brake_window", "brake_hold_review", "motion_demand", "traction_margin")
     motion_log, exit_time = None, None
     if motion:
         from . import motion_demand
@@ -191,7 +192,13 @@ def run(args):
     if slope:
         from . import slope_strip, long_strip
         strip = slope_strip.settings()
-        (out/"slope_strip.json").write_bytes((module/"slope_strip.json").read_bytes())
+        if margin:
+            from . import traction_margin
+            strip = traction_margin.scene_settings(args.traction_case)
+            (out/'traction_margin.json').write_bytes((module/'traction_margin.json').read_bytes())
+            (out/'slope_strip.json').write_text(json.dumps(strip,indent=2))
+        else:
+            (out/"slope_strip.json").write_bytes((module/"slope_strip.json").read_bytes())
     if args.scenario == "axle_probe":
         from . import axle_probe
         probe = axle_probe.settings()
@@ -223,6 +230,8 @@ def run(args):
             if args.slope_condition == "oil":
                 seal = brake_window.validate_seal(args.dry_seal, args.grade_percent, args.initial_s_offset,
                                                  args.brake_send_s, args.brake_delay_mode)
+                if margin:
+                    traction_margin.validate_dry_seal(args.dry_seal,args.traction_case)
                 if motion and json.loads(args.dry_seal.read_text())['motion_demand'] != args.motion_demand:
                     raise RuntimeError('Dry seal belongs to a different motion demand')
                 (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
@@ -387,6 +396,15 @@ def run(args):
                     recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
                     sim.step(render=not args.headless and substep==decimation-1); scene.update(dt)
                     recorder.after_physics(step*decimation+substep,step,substep,index,dt)
+                    if margin:
+                        centers=np.array([[recorder.last[w][k] for k in ('wheel_x_m','wheel_y_m','wheel_z_m')] for w in WHEELS])@slope_strip.frame(args.grade_percent)
+                        g=strip['geometry']
+                        if (centers[:,0].min()<g['ground_s_min_m'] or centers[:,0].max()>g['ground_s_max_m']
+                                or abs(centers[:,1]).max()>g['half_width_m'] or centers[:,2].min()<-.1):
+                            recorder.flush()
+                            (out/'safety_abort.json').write_text(json.dumps(dict(reason='outside_frozen_terrain_not_traction_label',
+                                post_time_s=(step*decimation+substep+1)*dt,wheel_centers_slope_m=centers.tolist())))
+                            raise RuntimeError('3C2 scene-domain guard; partial record preserved')
                     if motion and exit_time is None:
                         tangent = slope_strip.frame(args.grade_percent)[:,0]
                         if all(np.dot([recorder.last[w][k] for k in ('wheel_x_m','wheel_y_m','wheel_z_m')], tangent)
@@ -486,6 +504,14 @@ def run(args):
                 geometry_used_only_for_evaluation_end=True,
                 motion_demand_config_sha256=brake_window.digest(module/'motion_demand.json'))
             (out/'metadata.json').write_text(json.dumps(metadata,indent=2))
+        if margin:
+            metadata.update(task='CobraFlex-TractionMargin-v1',scenario='traction_margin',traction_case=args.traction_case,
+                central_material=strip['conditions'][args.slope_condition],
+                slope_strip_config_sha256=long_strip.digest(out/'slope_strip.json'),
+                traction_margin_config_sha256=long_strip.digest(module/'traction_margin.json'))
+            (out/'metadata.json').write_text(json.dumps(metadata,indent=2))
+            (out/'actual_events.json').write_text(json.dumps(dict(command_times_s=[0,3,15],
+                first_all_forward_exit_s=exit_time,effective_end_s=metadata['evaluation_end_s'],recorded_end_s=duration),indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:
         (out/"error.txt").write_text(traceback.format_exc())

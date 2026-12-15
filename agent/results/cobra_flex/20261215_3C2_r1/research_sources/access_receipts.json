@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T1_Bayesian2024",
+    "url": "https://arxiv.org/html/2407.11805v1",
+    "accessed_unix_s": 1797327224.611102,
+    "status": 200,
+    "final_url": "https://arxiv.org/html/2407.11805v1",
+    "content_type": "text/html; charset=utf-8",
+    "path": "T1_Bayesian2024.html",
+    "sha256": "f129e8e535d7f1ef38b0c1a8ed1a2cf7dbc7a8a0704306bbb660c4f947a4f9ac",
+    "bytes": 216905,
+    "download_ok": true
+  },
+  {
+    "id": "T2_Racing2025",
+    "url": "https://arxiv.org/html/2509.15423v1",
+    "accessed_unix_s": 1797327230.3414693,
+    "status": 200,
+    "final_url": "https://arxiv.org/html/2509.15423v1",
+    "content_type": "text/html; charset=utf-8",
+    "path": "T2_Racing2025.html",
+    "sha256": "a4262a907059cf1e1fb310817b53844148285d7595d86737a827330e8055e931",
+    "bytes": 202718,
+    "download_ok": true
+  },
+  {
+    "id": "T3_SixWheel2025",
+    "url": "https://www.mdpi.com/2075-1702/13/5/359",
+    "accessed_unix_s": 1797327233.8357434,
+    "status": 403,
+    "final_url": "https://www.mdpi.com/2075-1702/13/5/359",
+    "content_type": "text/html",
+    "path": "T3_SixWheel2025.html",
+    "sha256": "6f14fbf2d12f02b3fb4758676cf7a48073382fb46dfaa2e27b10e2214b49592b",
+    "bytes": 400,
+    "download_ok": false
+  },
+  {
+    "id": "T4_Excitation2016",
+    "url": "https://research.chalmers.se/en/publication/241863",
+    "accessed_unix_s": 1797327235.4914124,
+    "status": 200,
+    "final_url": "https://research.chalmers.se/en/publication/241863",
+    "content_type": "text/html; charset=utf-8",
+    "path": "T4_Excitation2016.html",
+    "sha256": "1d86845e044f6b27649787d9d56f2e48d65e7f0e4eaba1a02ede126994d12821",
+    "bytes": 35705,
+    "download_ok": true
+  },
+  {
+    "id": "T5_ExcitationDesign",
+    "url": "https://publications.lib.chalmers.se/records/fulltext/244682/local_244682.pdf",
+    "accessed_unix_s": 1797327242.0779293,
+    "status": 200,
+    "final_url": "https://publications.lib.chalmers.se/records/fulltext/244682/local_244682.pdf",
+    "content_type": "application/pdf",
+    "path": "T5_ExcitationDesign.pdf",
+    "sha256": "d4185454e7aeffbb5a5f102524560e3d5339258a3bc5baa5243d1f645402d280",
+    "bytes": 1667935,
+    "download_ok": true
+  },
+  {
+    "id": "T6_OMRON_RevD",
+    "url": "https://assets.omron.eu/downloads/manual/en/v3/i642_ld-250_user_s_guide_users_manual_en.pdf",
+    "accessed_unix_s": 1797327452.3475215,
+    "status": 404,
+    "final_url": "https://assets.omron.eu/downloads/manual/en/v3/i642_ld-250_user_s_guide_users_manual_en.pdf",
+    "content_type": "application/xml; charset=UTF-8",
+    "path": "T6_OMRON_RevD.html",
+    "sha256": "bbdebe1828234259a425a9f31449f3a3780ec45bacf9a48e4cf4d9386a0c97d0",
+    "bytes": 129,
+    "download_ok": false
+  },
+  {
+    "id": "HSE_cleaning",
+    "url": "https://www.hse.gov.uk/slips/cleaning.htm",
+    "accessed_unix_s": 1797327452.9380012,
+    "status": 200,
+    "final_url": "https://www.hse.gov.uk/slips/cleaning.htm",
+    "content_type": "text/html",
+    "path": "HSE_cleaning.html",
+    "sha256": "3cab60f0db41c1c213c6264175c9fee97ffaff3e454ec299c381013da3fd0df6",
+    "bytes": 37363,
+    "download_ok": true
+  },
+  {
+    "id": "HSE_production",
+    "url": "https://www.hse.gov.uk/printing/slips/production.htm",
+    "accessed_unix_s": 1797327456.9247575,
+    "status": 200,
+    "final_url": "https://www.hse.gov.uk/printing/slips/production.htm",
+    "content_type": "text/html",
+    "path": "HSE_production.html",
+    "sha256": "73624798d2bc4a70e232bfc7ebb42f3a3af57cf4ae5732174f01e6086a6362d6",
+    "bytes": 37318,
+    "download_ok": true
+  },
+  {
+    "id": "R4b_Active2026",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0967066126003825",
+    "accessed_unix_s": 1797327458.4573278,
+    "status": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0967066126003825",
+    "content_type": "text/html; charset=UTF-8",
+    "path": "R4b_Active2026.html",
+    "sha256": "a891a5420bc057225b578270d99a1a3ab19167a1d562ea41312443ca65248a5e",
+    "bytes": 832980,
+    "download_ok": false
+  },
+  {
+    "id": "T7_Grip2026",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0967066126001140",
+    "accessed_unix_s": 1797327463.6367364,
+    "status": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0967066126001140",
+    "content_type": "text/html; charset=UTF-8",
+    "path": "T7_Grip2026.html",
+    "sha256": "2c16312792f2e67a63ba36d9b97b37ca2cfbf4bf84f85fca0e698bd9da5c9530",
+    "bytes": 832980,
+    "download_ok": false
+  }
+]

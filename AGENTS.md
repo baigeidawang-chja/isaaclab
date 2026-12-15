@@ -27,9 +27,35 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3C-1 completed: await external review**
+**Cobra stage 3C-2 completed locally; STOP for external review**
 
-Completed2026-12-15 at main@65b0312: five new successful physical starts plus
+Exactly four authorized new starts exited0; two verified historical runs reused.
+Six cases complete. G08-O07 confirmed deficit13.35s before the15s speed step,
+did not exit by75s; G08-O08 recovered and exited36.1365s; G08-O09/G07-O08
+exited24.878/24.870s with no confirmed deficit. These are one-run observations.
+O07 late rear centers remain only~.3mm inside the entry: actual contact-material
+allocation remains unresolved, not proven uniform-low immobilization.
+O09/G07-O08 contact gaps2.5/5ms exceed the original2ms audit criterion; retain.
+Original6/20 histories and causal-prefix gates regressed;133 offline tests pass.
+19 PNG/PDF figures inspected. Read the traction_margin experiment record and
+agent/results/cobra_flex/20261215_3C2_r1. No further starts,3C3, tuning,
+protection/training, Git commit or push without explicit new authorization.
+Frozen kp_x2 is still a comparison baseline, not reliable slope position hold.
+
+User approved3C1 research and authorized engineering remediation plus3C2 on
+2026-12-15 at main@11a9849892f6dde3543f7bb2be8e3670185ae05f. This supersedes
+the historical wait below only for3C2. Use independent traction_margin case IDs:
+G08-D and G08-O08 reuse verified V2 records; only G08-O07, G08-O09, G07-D,
+G07-O08 may start new physics (cap4, no extra smoke/retries). Fixed .5ms physics,
+1ms servo,50ms control, complete kp_x2, USD and V2 schedule. Central .10/.07,
+.10/.08,.10/.09 at8percent and .10/.08 at7percent are sensitivity assumptions.
+Dry first, exact runtime material audit, effective-time metrics and causal-prefix
+gates mandatory. Preserve all original criteria and numeric-contact failures.
+Outputs: cobra_flex_traction_margin/20261215_3C2_r1; lightweight review artifacts
+also in agent/results. Stop after3C2 for review; no3C3, controller/probe/training,
+parameter tuning, Git commit/push. Historical phase notes below remain historical.
+
+Historical3C1 completed2026-12-15 at main@65b0312: five new successful physical starts plus
 one matching historical V2-D reuse; no additional physics authorized. All six
 exited. V1 oil had no confirmed progress failure; V2/V3 oil confirmed16/16.25s,
 recovered28.80/28.85s and exited36.1365/36.2015s. The ramp reduced initial

@@ -1,0 +1,36 @@
+{
+  "version": "cobra_3C2_20261215_v1",
+  "grade": 7,
+  "offset": 0.0,
+  "send": null,
+  "mode": "ideal",
+  "motion_demand": "V2",
+  "integrity_passed": true,
+  "stop_success": false,
+  "strict_dry_pass": true,
+  "dry_gates": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": true,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "created_unix_s": 1797327620.337816,
+  "scope": "Full original dry gate. Numeric limitations retained; failed dry task disables oil attribution.",
+  "files": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/metadata.json": "bc83433634e9386f433af9c45a534658a3aa4e33f29a5e131ee2d071c826e3e3",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/asset_audit.json": "9d119b1003c4ec068fd1457dc748e92adcacd0336ef328b1315897983f0e7caa",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/initial_state.json": "5a2df3019e803c9d853985b0cb31ee18dad545b49586aa97d1c939be88318b96",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/physics_truth.csv": "d384add9a818ede2fac9dc738464ab4a28bac61c233ccc9bc8172bc629a0a048",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/physics_steps.csv": "e45c86868850d8a51e9dddede8a80bdbd1316a4e435c1af4b4edd4a68dba8e67",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/steps.csv": "183c219d15510ed4bea6b6faedb6ec6f8d0b2ab04a7a65e3de8647777842dc40",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/deployment_observations.csv": "e633d4c07d96f1cf1c61a5c2974835a2bdbe5945f7b381da856ec63945da9762",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/candidate_feedback_packets.csv": "0698a7b4ede8643c226172425830e974a1e10ae507a2c270557acdec915c29ed",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/execution_state.jsonl": "c943f6d752e8204a4ae1c0248603750a7072a0c448ec1e9dff75b7f5b41146a4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/slope_strip.json": "8106dbfa2d91fdd30eb2b41c7ceb3aa7701722236af5ddfab7c13ca1b7269447",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D/criteria.json": "f79d4a78ddd828fd5346079b16fcfc0474a15d6eb79b213633a1d02461ccafca"
+  }
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "number": 1,
+    "title": "Six actual runs: progress and clock-only reference",
+    "note": "one run/case; reused dry is not repeated evidence",
+    "png": "01.png",
+    "pdf": "01.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "379dd74524da3a80b2f466eb6d8cf4a7ca68be57852e71913196fa866c435bd2",
+      "pdf": "613452254521348eb9d25cd7968e4b22be7e0bb06d98ceccadbead0734892b36"
+    }
+  },
+  {
+    "number": 2,
+    "title": "Progress and offline strip geometry",
+    "note": "entry0.30 / exit2.30m; all-exit uses all four raw wheel centers",
+    "png": "02.png",
+    "pdf": "02.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "0a0ed04a5ee8775d10f053af88bbc580b803a88d72f1a736986efb673528645c",
+      "pdf": "ed20404ab5987521b1179e3457831eeb826da5a37f1ad0f727b96b88ac295a3a"
+    }
+  },
+  {
+    "number": 3,
+    "title": "Fixed8% grade: dynamic friction .07/.08/.09",
+    "note": "own measured trajectories; no alignment by row number",
+    "png": "03.png",
+    "pdf": "03.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "919c055155b207148e64527e2e830556dacb511e000f98911f76807c394786a1",
+      "pdf": "b11507fa088ee454f0aed40a2d59ba80cbe692a4aeb3c98a3c201c6518eea5f7"
+    }
+  },
+  {
+    "number": 4,
+    "title": "Same oil.10/.08, different grades7% and8%",
+    "note": "own measured trajectories; no alignment by row number",
+    "png": "04.png",
+    "pdf": "04.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "dac1617d284278653dc48f4d62509bbf4765bb3beb21ddb4f1ced0a765d36556",
+      "pdf": "2e109e8f2dd598297edb8cd3cd850831ec8deea3a1c8658d9cd23f5242fe3d9b"
+    }
+  },
+  {
+    "number": 5,
+    "title": "Similar ideal dynamic margin, different gravity and static margin",
+    "note": "own measured trajectories; no alignment by row number",
+    "png": "05.png",
+    "pdf": "05.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "c1c309df7018397b29fee5208ecdb93f1881b89ca211ba8d450363ecb46362ce",
+      "pdf": "cb1edf9c7713e8dccc40318c506e0d1fb50920d2678559613121424d84c0607d"
+    }
+  },
+  {
+    "number": 6,
+    "title": "Ideal traction bounds versus actual acceleration",
+    "note": "ideal bound is not actual force or a failure criterion; m=2.375kg",
+    "png": "06.png",
+    "pdf": "06.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Zoom y range uses14-20s only, theory and actual distinguished.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "a89d9b122af2e868e3068ac4853b62cfe715acd08ba9981674e4ecc016cd4450",
+      "pdf": "a3a474ebee80ebbc46361428c123da2e26bdd42b22dfa3187979ce20a3f47970"
+    }
+  },
+  {
+    "number": 7,
+    "title": "15s command transition",
+    "note": "50ms actual COM progress and base-momentum demand, unknown losses omitted",
+    "png": "07.png",
+    "pdf": "07.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "0363f65621b1a1ec8a30e9ef31f9ec7fe366d5d9a672d9c6f43beb061b85ca7c",
+      "pdf": "73e2bdaa8ad540169f95c57de1b0f284284abb5b3198ba63c5cf7a871a3d696f"
+    }
+  },
+  {
+    "number": 8,
+    "title": "Wheel rotation and longitudinal mismatch",
+    "note": "50ms means; Rcollision=.03725m; mismatch uses simulator wheel-center velocity",
+    "png": "08.png",
+    "pdf": "08.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "75aa099abb857cbf80f2c8e372059fb48ade4f0bba8822b3816a7a7d70150316",
+      "pdf": "4a573db3eb097bb94bcea302562faab3655934a36f82867e8f0c27c4864235c1"
+    }
+  },
+  {
+    "number": 9,
+    "title": "Frozen wheel servo response",
+    "note": "50ms mean; torque solid=submitted, dashed=request; no current is measured Iq",
+    "png": "09.png",
+    "pdf": "09.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Requested dashed, submitted solid, PI units Nm; raw peaks remain in CSV.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "bc41a0c130928818084958fcb8d5865b9bb90fd2b9def7438b1c7c589c0c4ad6",
+      "pdf": "46fb4a3cb1605fccfae058299cc9f50e14a8f600e7cf7d41cb8407557757a2af"
+    }
+  },
+  {
+    "number": 10,
+    "title": "Normal load and contact-record validity",
+    "note": "50ms mean; normal is not tangential force; zero record is not proven flight",
+    "png": "10.png",
+    "pdf": "10.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Checked curve visibility, axis units/time, legend and case/source labels.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "3ad0a9f000c773856593813f42a9a55e61b1e9c35ca3e8a120c205d868528c7e",
+      "pdf": "943cb806acc44053c5d19a2017850c3956f728dd60aa8e36a750b190ca53bb34"
+    }
+  },
+  {
+    "number": 11,
+    "title": "Fixed-time dynamics windows",
+    "note": "inverse estimate omits unknown losses; per-wheel material times normal, not measured traction",
+    "png": "11.png",
+    "pdf": "11.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "50/200ms same14-20s, local material upper is estimated.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "e5d01a1a6124eeebdf9737eb99379d7700ab926955aa55008317e34a37f50d3a",
+      "pdf": "caed86cb18dcc4e09791f6a31b5f7e242c7c67bdaee55ad9a347c5d724790fb9"
+    }
+  },
+  {
+    "number": 12,
+    "title": "Geometry, confirmed deficit, recovery and forward exit",
+    "note": "points below runs are bad50ms intervals; absent event remains NA",
+    "png": "12.png",
+    "pdf": "12.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Repeated confirmed deficits, recoveries and reverse-wheel crossings included.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "72f9a54aa1d0f8fe59f8a2096a536ce334698917b1c00ea7f3f2396433c3f8e4",
+      "pdf": "b06db93728e58d7db0e6dca02e5b5334f208b620ead5c3033effde1d707defa6"
+    }
+  },
+  {
+    "number": 13,
+    "title": "Causal early encoder evidence",
+    "note": "enhanced phase0; held values not new samples; paired evidence is not a single-vehicle alarm",
+    "png": "13.png",
+    "pdf": "13.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Aligned causal encoder rad/s, only7-13s plotted.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "242bfe05340a490ec4f70a8188689a1a6a1a9caec529f2a642313d7fdd4d8f81",
+      "pdf": "ae6acc10de5b3ec7e10b65c7ea505ae188d0d400a9b40e05325ef820ad7bc88f"
+    }
+  },
+  {
+    "number": 14,
+    "title": "IMU and candidate current, early window",
+    "note": "model current is torque/.30; real Iq invalid; no truth speed input",
+    "png": "14.png",
+    "pdf": "14.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Specific force and model-derived A separate, realIq unavailable.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "415c8009e2b77be23556962fc5e432b2044f29e991fb486009506e61bab88e8e",
+      "pdf": "008a7d8c9b6a40bbf9776d4c33d52972b1e4cfa8d1241872b43725a31a30ee1d"
+    }
+  },
+  {
+    "number": 15,
+    "title": "Early evidence versus later ability: descriptive only",
+    "note": "four oil trajectories; no fitted trend, classifier, significance or causal prediction claim",
+    "png": "15.png",
+    "pdf": "15.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Descriptive4oil runs; annotations fit; own-duration deficit versus common30loss separated.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "ac372d8307ed42fa6a5a37777a2c2c4461fe0566d911fbd32cbcbb89a907cfad",
+      "pdf": "5f0737eb0bea07262dc7f79161b510b8ca19a957366d8b5d50eb720a8abd6a3c"
+    }
+  },
+  {
+    "number": 16,
+    "title": "Passage, demand deficit and retreat",
+    "note": "own effective windows; missing exit is right-censored, not zero",
+    "png": "16.png",
+    "pdf": "16.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "NA right-censored exit, own effective windows disclosed.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "fa7325b8034c19fb90f98024e9625da545182dacf6355bdf788a1fc08a0b33b1",
+      "pdf": "0f7e144f96bf0655a685c8614d7901a8ed070956a38b01564749564c3e8c435d"
+    }
+  },
+  {
+    "number": 17,
+    "title": "Reference cross-evaluation on identical0-30s trajectories",
+    "note": "columns are evaluation references, not extra physical runs; V2 diagonal regressed",
+    "png": "17.png",
+    "pdf": "17.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Shared0-30s; white text on dark cells, no extra experiments.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "e539cccfcc490db200ffe6d539edf8271ad26e025fccf06e84d57fc21d2e043d",
+      "pdf": "1634eb7e0d3b38887ad1a9b6a1f04e51ad9f54840a2508bc741357769d3b83b0"
+    }
+  },
+  {
+    "number": 18,
+    "title": "Historical V1 dry contact limitations, not removed",
+    "note": "unchanged thresholds; partial physical intervals clipped to each named window",
+    "png": "18.png",
+    "pdf": "18.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Missing long dry windows NA, unchanged contact thresholds.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "9bd9541478fa032964b42b9bef3c888d8e8f1b7230506ceb5115b91b5d0f1a75",
+      "pdf": "b1d3abfa34b3e33cd1f5aec0d7d4e109f54f81492a82731fe99061985fbf699b"
+    }
+  },
+  {
+    "number": 19,
+    "title": "O07 near-entry residence: contact attribution remains unresolved",
+    "note": "geometric centers do not locate all contact points; inverse force is NOT tangential truth",
+    "png": "19.png",
+    "pdf": "19.pdf",
+    "visual_review": "passed",
+    "review_method": "Opened each PNG with view_image; PDF produced from identical figure.",
+    "review_note": "Rear-center near-entry detail, force attribution uncertainty explicit.",
+    "review_date": "2026-12-15",
+    "hashes": {
+      "png": "ee9277c9c22e478a795d77edec80810f9126754479adca96c2adb0838b795764",
+      "pdf": "e45ba6b06e4df3933e023bcdf24bf8df66f80dc4abc727d9f2ec4ff153fa39ff"
+    }
+  }
+]

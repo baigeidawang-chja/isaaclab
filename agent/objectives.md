@@ -371,7 +371,20 @@ After Phase 1 is stable, advance in separate, controlled stages:
 3. Add failure-risk prediction with explicit labels used for supervision, not as policy observations.
 4. Add protective execution behavior such as active slowdown, stopping, reversing, or takeover.
 5. Compare MLP-PPO with GRU-PPO only after the environment and baseline metrics are stable.
-# 当前活动节点：3C-1（2026-12-15授权）
+# 当前活动节点：3C-2已完成，等待审核（2026-12-15）
+
+4次新启动均成功，2条历史复用；6组完整、133测试通过。报告见
+`agent/experiments/2026-12-15_cobra_flex_traction_margin.md`。
+0.07组75s未驶出，后轮靠入口约0.3mm；0.08组恢复驶出，正余量两组无确认不足。
+接触归属、数值收敛、真实危险后果和停车保持仍未证明。3C3只准备草案，禁止自动执行。
+
+先完成3C1接触/前缀验收/有效窗口整改，再执行独立traction_margin六组，
+2条核验复用、最多4次新物理启动。固定完整kp_x2、.5ms物理/1ms伺服、V2需求。
+仅登记8%下动摩擦.07/.08/.09和7%下.08及匹配干地。不得扩档、调参或训练。
+方法流程继续原文核查、经典溯源、模块拆解、因果反例和独立基线；本轮仅研究。
+完成3C2后等待审核。以下3C1授权作为历史保留。
+
+# 历史活动节点：3C-1（2026-12-15授权）
 
 只执行运动需求与低附着失效形成机理研究。冻结kp_x2、USD、坡面及判据，
 使用0.5ms物理/1ms伺服；六组V1/V2/V3干低配对，上限6次新启动。

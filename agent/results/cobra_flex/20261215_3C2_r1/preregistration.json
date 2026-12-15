@@ -1,0 +1,236 @@
+{
+  "created_unix_s": 1797326651.384387,
+  "configuration": {
+    "version": "cobra_3C2_20261215_v1",
+    "physical_start_cap": 4,
+    "physics_dt_s": 0.0005,
+    "servo_dt_s": 0.001,
+    "control_dt_s": 0.05,
+    "seed": 42,
+    "settle_s": 1.0,
+    "offset_m": 0.0,
+    "motion_demand": "V2",
+    "cases": {
+      "G08-D": {
+        "grade": 8,
+        "condition": "dry",
+        "material": [
+          0.8,
+          0.6
+        ],
+        "reuse": "V2-D"
+      },
+      "G08-O07": {
+        "grade": 8,
+        "condition": "oil",
+        "material": [
+          0.1,
+          0.07
+        ],
+        "reuse": null
+      },
+      "G08-O08": {
+        "grade": 8,
+        "condition": "oil",
+        "material": [
+          0.1,
+          0.08
+        ],
+        "reuse": "V2-O"
+      },
+      "G08-O09": {
+        "grade": 8,
+        "condition": "oil",
+        "material": [
+          0.1,
+          0.09
+        ],
+        "reuse": null
+      },
+      "G07-D": {
+        "grade": 7,
+        "condition": "dry",
+        "material": [
+          0.8,
+          0.6
+        ],
+        "reuse": null
+      },
+      "G07-O08": {
+        "grade": 7,
+        "condition": "oil",
+        "material": [
+          0.1,
+          0.08
+        ],
+        "reuse": null
+      }
+    },
+    "run_order": [
+      "G08-D",
+      "G08-O08",
+      "G08-O07",
+      "G08-O09",
+      "G07-D",
+      "G07-O08"
+    ],
+    "observation": {
+      "minimum_s": 30.0,
+      "post_exit_s": 2.0,
+      "maximum_s": 75.0
+    },
+    "safety": "Preserve finite-value guard; additionally stop with preserved partial logs if any wheel center leaves the unchanged tile footprint or drops >0.1m below its top. Not a traction failure or online protection.",
+    "windows": "Recorded, effective=min(75,max(30,forward_all_exit+2)), complete50ms floor(effective/.05), historical0-30. Exact interval overlap, no tail extrapolation.",
+    "seam_half_width_m": 0.06,
+    "dynamics_windows_s": [
+      0.05,
+      0.2
+    ],
+    "recovery": "Reuse motion_demand/numerical_reliability descriptive definitions and original progress_failure; no threshold changes.",
+    "hypotheses": [
+      "Negative/zero/positive ideal sliding margin may change motion capability, not necessarily monotonically or permanently.",
+      "Equal dynamic margin from grade or material need not yield equal response: static margin, load and history differ.",
+      "Early low-traction presence evidence need not identify severity or future danger. No paired reference online."
+    ],
+    "limitations": "Sensitivity assumptions, not measured oil/tire calibration. One deterministic run per condition, shared dry counted once. No further physics, tuning, protection, training or3C3."
+  },
+  "runs": [
+    {
+      "id": "G08-D",
+      "kind": "V2",
+      "grade": 8,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms",
+      "reused": true,
+      "reuse_source": "V2-D"
+    },
+    {
+      "id": "G08-O08",
+      "kind": "V2",
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O",
+      "reused": true,
+      "reuse_source": "V2-O"
+    },
+    {
+      "id": "G08-O07",
+      "kind": "V2",
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.07
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O07",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "G08-O09",
+      "kind": "V2",
+      "grade": 8,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.09
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O09",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "G07-D",
+      "kind": "V2",
+      "grade": 7,
+      "condition": "dry",
+      "material": [
+        0.8,
+        0.6
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D",
+      "reused": false,
+      "reuse_source": null
+    },
+    {
+      "id": "G07-O08",
+      "kind": "V2",
+      "grade": 7,
+      "condition": "oil",
+      "material": [
+        0.1,
+        0.08
+      ],
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-O08",
+      "reused": false,
+      "reuse_source": null
+    }
+  ],
+  "source_hashes": {
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/asset.py": "1cfe7b284f708cee24f22a781d25d2b435b2c8ca8af4c35b54e5ff20f0c12657",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_recording.py": "24b6b6fded8e95dbdcc34cf71ad2c2a576569192164e4122314b53abe528e914",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py": "2ba2116f665db67e035b2e3be085df6ee92eb597fee1d483e8e64cb671830334",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/recording.py": "900d053168c7ba7d101d8f208f150b1275f7d183844f416352049238f63dfd8d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.py": "e8c21711bc60d6e706feba28abcc4b15fae4ae6bb59caca61873f9ddda0e21b3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/progress_failure.py": "d89ea94fe04fd56b86497e72f38937b9cb0693a3f59acef53cde76ed9482116a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py": "0f0cfca9edb3503d24e045045d5386b0f6d4648b90a17a2c82aeee7379cb1761",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load.py": "3b229ea0282436d956c9ff94e0fe4349f014cc30a175a92362191c556cc663b9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.py": "87f247e1b8b38676f904b0be48c1ac5efeaba9948a11f538cd291174f6589779",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.py": "ceae2b4d74d61434ea20582b21d452b71647751367c19f0d59cf474265f3016d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.py": "784df761a59d8c98dcf33e8d9a66bed08b3003c3752e2fa2331ddd3089f91460",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py": "30cc8fc8447dc90c09420d4312ffd9027d5ec2e9b6e160e12af530ebbe1a9822",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.py": "6f85a3cbc2f80cf4400cee5a0f31a6e44464569a413766a04b3a2454289816ab",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.py": "69f134cb9924e6a9c96db0af7e739c5339e752108e352e39b06e929feb85d20c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.py": "474eb34069c0b098ed6f139837dd2510c02e8b2c3c4d7c128adee93cd957dac4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/__init__.py": "9f26a5febb9a4cb84379166e41bef21c00113e80abda4834a15c80e88bf67ead",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.py": "027072b8f2bceccf2b47c39e6d9965a45f9e83cdfc7a35c15825655c3eaed0e5",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.py": "abf0b1a3151a34cffe263fc93873d86fe35d7110f1be8c0b3765890a70a845ba",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load_criteria.json": "ce17fef0fb8fa3ab7695a028380e7cf577805564804a8b82860d0d3b70e1a441",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_analysis.json": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.json": "976e85ec1c29cfa725dbe7aaa88c8a9f2d217b19cdb296ff96e49d1cf400bf55",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.json": "070ebb152495b166ee831812862517da837b8407fea76a11409bd98a76f83b06",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.json": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json": "218cdb0632a36b9fe8b3bae9663cc4ecb6ae43d4d9dc5a61adcd16c6d09ff1e1",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop_criteria.json": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.json": "e2034cfa1748ae162de8315e093bdd5e0d7ebb88f676c77c981556aa738dd4a6",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json": "e7b9749cd56f432261f21b3b5415081c5e9124703e1fd2a04b1a8eb30add5a7f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.json": "1ba5aa6d8373828ec2603fb7eafd14575818f3474ed4361cd5606e542acb2b15",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.json": "72640bd9849e999aaf6b9d54c8e9e866e906ad7a9c29f8e13a5ab0cb4b4f0132",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.json": "c94f1eb2f7de63895cb620854cf690026805aa17dcc580808bb695b3654e1da0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.json": "53e95e8cebe47ced17e3bcba234283baa824a1adc298b810d6db90eda4713139",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.json": "527213616fddf0599725682d7408fe989adec9a64ab57824f09fe6dc8064889b",
+    "scripts/user/eval_cobra_flex.py": "1b0b037b43081a9911fcd66057b45b8dc10af48bb63c552e91bac60539cfc7c2",
+    "scripts/user/run_cobra_traction_margin.py": "fdd9cb21c14641c62be1478a9c76801e2e20b256f6ba4508f28fbf042132db77"
+  },
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "history_remediation_sha256": "ce0f1c7639226031d63713c469731fa461accb7897439b2a31abcd21be336232",
+  "original_geometry": {
+    "start_s_m": 0.3,
+    "end_s_m": 2.3,
+    "half_width_m": 2.0,
+    "ground_s_min_m": -3.0,
+    "ground_s_max_m": 8.0,
+    "thickness_m": 0.2,
+    "top_z_m": 0.0,
+    "contact_offset_m": 0.02,
+    "rest_offset_m": 0.0
+  },
+  "frozen_criteria_sha256": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4",
+  "causal_criteria_sha256": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71",
+  "guard": "Existing finite-value rejection plus wheel footprint bounds[-3,8]x[-2,2] and normal height>=-.1. Preserve failed partial data; no retry.",
+  "windows": "registered in traction_margin.json; seam +/- .06m matches historical pre-entry margin; post30 distinct",
+  "early_evidence": "Frozen3A, enhanced/standard, four phases; four dry/oil pairs and three same8percent oil/oil contrasts. No threshold fitting."
+}

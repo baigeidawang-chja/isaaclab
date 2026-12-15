@@ -1,0 +1,126 @@
+{
+  "G08-D": [
+    {
+      "first_interval": 300,
+      "last_interval": 300,
+      "onset_s": 15.0,
+      "first_observed_s": 15.05,
+      "confirmation_s": null,
+      "bad_intervals": 1,
+      "duration_s": 0.05000000000000071,
+      "recovery_start_s": 15.05,
+      "recovery_observed_s": 15.100000000000001,
+      "end_reason": "recovered",
+      "shortfall_m": 0.006776389494403949,
+      "shortfall_at_confirmation_m": null
+    }
+  ],
+  "G08-O08": [
+    {
+      "first_interval": 300,
+      "last_interval": 574,
+      "onset_s": 15.0,
+      "first_observed_s": 15.05,
+      "confirmation_s": 16.0,
+      "bad_intervals": 275,
+      "duration_s": 13.75,
+      "recovery_start_s": 28.75,
+      "recovery_observed_s": 28.8,
+      "end_reason": "recovered",
+      "shortfall_m": 2.1548696707423614,
+      "shortfall_at_confirmation_m": 0.16312159636528428
+    }
+  ],
+  "G08-O07": [
+    {
+      "first_interval": 247,
+      "last_interval": 268,
+      "onset_s": 12.350000000000001,
+      "first_observed_s": 12.4,
+      "confirmation_s": 13.350000000000001,
+      "bad_intervals": 22,
+      "duration_s": 1.0999999999999996,
+      "recovery_start_s": 13.450000000000001,
+      "recovery_observed_s": 13.5,
+      "end_reason": "recovered",
+      "shortfall_m": 0.06147870611291614,
+      "shortfall_at_confirmation_m": 0.058584600260503744
+    },
+    {
+      "first_interval": 273,
+      "last_interval": 291,
+      "onset_s": 13.65,
+      "first_observed_s": 13.700000000000001,
+      "confirmation_s": null,
+      "bad_intervals": 19,
+      "duration_s": 0.9500000000000011,
+      "recovery_start_s": 14.600000000000001,
+      "recovery_observed_s": 14.65,
+      "end_reason": "recovered",
+      "shortfall_m": 0.05132314941810598,
+      "shortfall_at_confirmation_m": null
+    },
+    {
+      "first_interval": 293,
+      "last_interval": 1499,
+      "onset_s": 14.65,
+      "first_observed_s": 14.700000000000001,
+      "confirmation_s": 15.65,
+      "bad_intervals": 1207,
+      "duration_s": 60.35,
+      "recovery_start_s": null,
+      "recovery_observed_s": null,
+      "end_reason": "horizon",
+      "shortfall_m": 12.02275347685462,
+      "shortfall_at_confirmation_m": 0.14964144203474297
+    }
+  ],
+  "G08-O09": [
+    {
+      "first_interval": 300,
+      "last_interval": 310,
+      "onset_s": 15.0,
+      "first_observed_s": 15.05,
+      "confirmation_s": null,
+      "bad_intervals": 11,
+      "duration_s": 0.5500000000000007,
+      "recovery_start_s": 15.55,
+      "recovery_observed_s": 15.600000000000001,
+      "end_reason": "recovered",
+      "shortfall_m": 0.06880489991555241,
+      "shortfall_at_confirmation_m": null
+    }
+  ],
+  "G07-D": [
+    {
+      "first_interval": 300,
+      "last_interval": 300,
+      "onset_s": 15.0,
+      "first_observed_s": 15.05,
+      "confirmation_s": null,
+      "bad_intervals": 1,
+      "duration_s": 0.05000000000000071,
+      "recovery_start_s": 15.05,
+      "recovery_observed_s": 15.100000000000001,
+      "end_reason": "recovered",
+      "shortfall_m": 0.006782315739830895,
+      "shortfall_at_confirmation_m": null
+    }
+  ],
+  "G07-O08": [
+    {
+      "first_interval": 300,
+      "last_interval": 310,
+      "onset_s": 15.0,
+      "first_observed_s": 15.05,
+      "confirmation_s": null,
+      "bad_intervals": 11,
+      "duration_s": 0.5500000000000007,
+      "recovery_start_s": 15.55,
+      "recovery_observed_s": 15.600000000000001,
+      "end_reason": "recovered",
+      "shortfall_m": 0.0694924478978586,
+      "shortfall_at_confirmation_m": null
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+id,path,reused,control_steps,physics_steps,wheel_rows,settling_wheel_rows,duration_s,evaluation_end_s,source_head,runtime_audit_pass
+G08-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms,True,600,60000,240000,8000,30.0,30.0,e34a099573d87ea26392cdb0fe44bba597e6cd5d,True
+G08-O08,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V2-O,True,763,76300,305200,8000,38.15,38.1365,65b0312f4696df0259eb50866a30f1fa4c5d6959,True
+G08-O07,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O07,False,1500,150000,600000,8000,75.0,75.0,11a9849892f6dde3543f7bb2be8e3670185ae05f,True
+G08-O09,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G08-O09,False,600,60000,240000,8000,30.0,30.0,11a9849892f6dde3543f7bb2be8e3670185ae05f,True
+G07-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-D,False,600,60000,240000,8000,30.0,30.0,11a9849892f6dde3543f7bb2be8e3670185ae05f,True
+G07-O08,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_traction_margin/20261215_3C2_r1/G07-O08,False,600,60000,240000,8000,30.0,30.0,11a9849892f6dde3543f7bb2be8e3670185ae05f,True

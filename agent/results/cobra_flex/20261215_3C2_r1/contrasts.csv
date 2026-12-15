@@ -1,0 +1,5 @@
+group,left,right,difference,bad_duration_s_delta,exit_s_delta,final_5s_progress_m_s_delta,post15_rollback_m_delta,matched_dry_progress_loss_30_m_delta
+mu,G08-O07,G08-O08,right minus left; one deterministic run each,-48.65,,0.19313307750123,-0.0076546365179844,-0.8685419677235151
+mu,G08-O08,G08-O09,right minus left; one deterministic run each,-13.2,-11.258499999999998,0.00667888771472358,0.0,-2.154609474794557
+grade,G07-O08,G08-O08,right minus left; one deterministic run each,13.2,11.266499999999997,-0.006241162646964088,0.0,2.1458135156727103
+equal_margin,G08-O09,G07-O08,right minus left; one deterministic run each,0.0,-0.007999999999999119,-0.0004377250677594924,0.0,0.008795959121846497

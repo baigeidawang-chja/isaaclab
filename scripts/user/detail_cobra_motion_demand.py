@@ -8,6 +8,7 @@ from analyze_cobra_motion_demand import MODULE, read, write_json, digest, WHEELS
 from analyze_cobra_preentry import compare_features, specs
 from analyze_cobra_probe import resample
 from preentry_features import features, descriptive_events
+from traction_margin import prefix_acceptance
 
 
 def dynamics(root,spec):
@@ -15,9 +16,11 @@ def dynamics(root,spec):
     m,f,w,tr=load_trace(path);audit=read(root/'usd_mass_audit.json');mass=audit['mass_kg']
     row=read(root/'analysis'/spec['id']/'metrics.json');end=row['evaluation_end_s']
     radius=audit['radius']['collision_cylinder_m'];runtime=read(path/'config.json')['geometry']['wheel_radius_m']
-    gravity=mass*9.81*np.sin(np.arctan(.08));normal=mass*9.81*np.cos(np.arctan(.08))
+    grade=m['grade_percent'];scene=read(path/'slope_strip.json')
+    material=scene['conditions'][m['slope_condition']]
+    gravity=mass*9.81*np.sin(np.arctan(grade/100));normal=mass*9.81*np.cos(np.arctan(grade/100))
     initial=read(path/'initial_state.json');settle=pd.read_csv(path/'settling_physics.csv')
-    initial_s=float(np.asarray(initial['com_position_w_m'])@frame(8)[:,0])
+    initial_s=float(np.asarray(initial['com_position_w_m'])@frame(grade)[:,0])
     system=audit['base_mass_kg']*tr.com_s_m.to_numpy();sys0=audit['base_mass_kg']*initial_s
     for q in WHEELS:
         inertia=read(path/'asset_audit.json')['wheels'][q]
@@ -28,10 +31,14 @@ def dynamics(root,spec):
         tr[q+'_wheel_error']=tr[q+'_target']-tr[q+'_omega']
         system+=audit['wheel_mass_kg'][q]*tr[q+'_s_m'].to_numpy()
         last=settle[settle.wheel==q].iloc[-1]
-        sys0+=audit['wheel_mass_kg'][q]*float(np.array([last.wheel_x_m,last.wheel_y_m,last.wheel_z_m])@frame(8)[:,0])
+        sys0+=audit['wheel_mass_kg'][q]*float(np.array([last.wheel_x_m,last.wheel_y_m,last.wheel_z_m])@frame(grade)[:,0])
+        local_low=(tr[q+'_s_m']>=scene['geometry']['start_s_m'])&(tr[q+'_s_m']<scene['geometry']['end_s_m'])
+        for kind,j in (('static',0),('dynamic',1)):
+            mu=np.where(local_low,material[j],scene['conditions']['dry'][j])
+            tr[q+'_'+kind+'_upper_n']=mu*tr[q+'_normal_n']
     tr['system_com_s_m']=system/mass
     pre,t=tr.pre_time_s.to_numpy(),tr.time_s.to_numpy()
-    v0=float(np.asarray(initial['root'][7:10])@frame(8)[:,0])
+    v0=float(np.asarray(initial['root'][7:10])@frame(grade)[:,0])
     vpre=np.r_[v0,tr.slope_speed_m_s.to_numpy()[:-1]]
     tr['base_acceleration_m_s2']=(tr.slope_speed_m_s-vpre)/(t-pre)
     selected=[c for c in tr if c not in ('pre_time_s','time_s','dt_s')]
@@ -81,8 +88,9 @@ def dynamics(root,spec):
         levels.append(dict(speed_m_s=level,first_post15_attainment_s=float(t[crossings[0]]) if len(crossings) else None,
             definition='first raw physical sample; not sustained tracking'))
     write_json(out/'dynamics_basis.json',dict(mass_kg=mass,gravity_n=gravity,normal_gravity_n=normal,
-        ideal_static_upper_n=.1*normal,ideal_dynamic_upper_n=.08*normal,
-        static_acceleration_margin_m_s2=(.1*normal-gravity)/mass,dynamic_acceleration_margin_m_s2=(.08*normal-gravity)/mass,
+        grade_percent=grade,central_material=material,
+        ideal_static_upper_n=material[0]*normal,ideal_dynamic_upper_n=material[1]*normal,
+        static_acceleration_margin_m_s2=(material[0]*normal-gravity)/mass,dynamic_acceleration_margin_m_s2=(material[1]*normal-gravity)/mass,
         V3_reference_additional_force_n=.10*mass,collision_radius_m=radius,runtime_radius_m=runtime,
         notes='Fx is axle inverse-dynamics estimate omitting unknown torque loss, not tangential truth. Normal is not traction. Unclosed residual is not measured rolling resistance. Base COM progress and five-body COM momentum separate.',
         absolute_speed_levels=levels))
@@ -95,17 +103,32 @@ def compare_prefix(a,b,until):
                      ('deployment_observations.csv','observation_time_s'),('candidate_feedback_packets.csv','scheduled_poll_s')):
         x,y=[pd.read_csv(p/name) for p in (a,b)]
         x,y=[z[z[col]<=until+1e-9].reset_index(drop=True) for z in (x,y)]
-        assert len(x)==len(y)
+        if len(x)!=len(y):
+            result['files'][name]=dict(exact=False,max_abs=None,first_difference_s=None,field='row_count',counts=[len(x),len(y)])
+            continue
+        if set(x.columns)!=set(y.columns) or x.empty:
+            result['files'][name]=dict(exact=False,max_abs=None,first_difference_s=None,field='schema_or_empty',
+                reference_columns=list(x.columns),comparison_columns=list(y.columns),rows=len(x))
+            continue
         cols=x.select_dtypes('number').columns.intersection(y.select_dtypes('number').columns)
         dx=(x[cols]-y[cols]).abs();changed=((dx>0)&~(x[cols].isna()&y[cols].isna())).any(axis=1)
         badnull=(x[cols].isna()!=y[cols].isna()).any(axis=1);changed|=badnull
+        other=x.columns.difference(cols)
+        unequal=~(x[other].eq(y[other])|(x[other].isna()&y[other].isna()))
+        changed|=unequal.any(axis=1)
+        first=int(np.flatnonzero(changed)[0]) if changed.any() else None
+        fields=[] if first is None else list(dx.columns[((dx.iloc[first]>0)|(x[cols].iloc[first].isna()!=y[cols].iloc[first].isna())).to_numpy(dtype=bool)])+list(other[unequal.iloc[first].to_numpy(dtype=bool)])
         errors=dx.max().dropna()
         result['files'][name]=dict(max_abs=float(errors.max()),first_difference_s=float(x.loc[changed,col].iloc[0]) if changed.any() else None,
-            exact=bool(not changed.any()),max_by_column=errors.to_dict())
+            exact=bool(not changed.any()),rows=len(x),columns=list(cols),max_by_column=errors.to_dict(),
+            nonnumeric_columns=list(other),first_difference_fields=fields)
     states=[]
     for p in (a,b):
         states.append([json.loads(l) for l in (p/'execution_state.jsonl').read_text().splitlines() if json.loads(l)['time_s']<until-1e-9])
     result['execution_queue_exact']=states[0]==states[1]
+    result['execution_state_counts']=[len(s) for s in states]
+    result['execution_first_difference']=next((dict(time_s=x['time_s'],reference=x,comparison=y)
+        for x,y in zip(*states) if x!=y),None)
     result['passed']=result['initial_exact'] and result['execution_queue_exact'] and all(v['exact'] for v in result['files'].values())
     return result
 
@@ -145,13 +168,17 @@ def causal(root,index):
         base=next(Path(s['path']) for s in index if s['id']=='V1-'+condition)
         for kind in ('V2','V3'):
             p=next(Path(s['path']) for s in index if s['id']==kind+'-'+condition)
-            checks.append(compare_prefix(base,p,15.))
+            comparison=compare_prefix(base,p,15.)
             for mode in ('enhanced','standard'):
                 fa,fb=[pd.read_csv(out/f'{k}-{condition}_{mode}_0.0.csv').iloc[:300] for k in ('V1',kind)]
                 pd.testing.assert_frame_equal(fa,fb,check_exact=True)
+            comparison['causal_features_exact']=True
+            checks.append(comparison)
     old=Path('/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_O_servo1ms')
     checks.append(compare_prefix(old,Path(next(s['path'] for s in index if s['id']=='V2-O')),30.))
     write_json(out/'prefix_checks.json',checks);write_json(out/'events.json',all_events);write_json(out/'normal_confounds.json',confounds)
+    acceptance=prefix_acceptance(checks);write_json(out/'prefix_acceptance.json',acceptance)
+    assert acceptance['passed'],acceptance
     pd.DataFrame(vis).to_csv(out/'visibility.csv',index=False);pd.DataFrame(sets).to_csv(out/'sensor_sets.csv',index=False)
     write_json(out/'criteria_audit.json',dict(criteria_sha256=digest(MODULE/'preentry_analysis.json'),feature_sha256=digest(MODULE/'preentry_features.py'),
         window='0-30 shared, first300 completed observations include t15 but command14.95; state snapshots strictly pre15',

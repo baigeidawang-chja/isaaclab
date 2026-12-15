@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "content": {
+    "passed": true,
+    "expected_records": 17,
+    "actual_records": 17,
+    "errors": []
+  },
+  "exact_expected_pairs": true,
+  "nonempty_files": true,
+  "queues": true,
+  "historical_reference": true
+}

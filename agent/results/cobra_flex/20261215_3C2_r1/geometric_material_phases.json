@@ -1,0 +1,808 @@
+[
+  {
+    "id": "G08-D",
+    "geometry_state": "all_four_in",
+    "total_s": 11.594000000000001,
+    "intervals": [
+      [
+        11.8675,
+        23.4615
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.15921862416152593,
+    "front_left_normal_n": 5.268449648454215,
+    "front_right_normal_n": 5.70327786193981,
+    "rear_left_normal_n": 5.674529493402516,
+    "rear_right_normal_n": 6.578282280132215,
+    "front_left_torque": 0.0176885474765792,
+    "front_right_torque": 0.01763675960250887,
+    "rear_left_torque": 0.017714457629624064,
+    "rear_right_torque": 0.017722331902148097,
+    "front_left_mismatch_collision_m_s": 7.809135581311788e-05,
+    "front_right_mismatch_collision_m_s": 9.162579225472015e-05,
+    "rear_left_mismatch_collision_m_s": 6.253389889758617e-05,
+    "rear_right_mismatch_collision_m_s": 7.30902450069869e-05,
+    "front_left_dynamic_upper_n": 3.1610697890725294,
+    "front_right_dynamic_upper_n": 3.421966717163886,
+    "rear_left_dynamic_upper_n": 3.404717696041509,
+    "rear_right_dynamic_upper_n": 3.946969368079328,
+    "front_left_static_upper_n": 4.214759718763373,
+    "front_right_static_upper_n": 4.5626222895518485,
+    "rear_left_static_upper_n": 4.539623594722013,
+    "rear_right_static_upper_n": 5.262625824105772
+  },
+  {
+    "id": "G08-D",
+    "geometry_state": "front_only_low",
+    "total_s": 3.086500000000001,
+    "intervals": [
+      [
+        8.78,
+        11.8665
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.04987214217933559,
+    "front_left_normal_n": 5.544159199811894,
+    "front_right_normal_n": 5.440326508675007,
+    "rear_left_normal_n": 5.590400782559498,
+    "rear_right_normal_n": 6.649757304876753,
+    "front_left_torque": 0.017307883620964547,
+    "front_right_torque": 0.017301420592014154,
+    "rear_left_torque": 0.01731254204337642,
+    "rear_right_torque": 0.017332470099410427,
+    "front_left_mismatch_collision_m_s": 4.765408833291532e-05,
+    "front_right_mismatch_collision_m_s": 7.353207120490036e-05,
+    "rear_left_mismatch_collision_m_s": 5.560406334017449e-05,
+    "rear_right_mismatch_collision_m_s": 6.697108941695902e-05,
+    "front_left_dynamic_upper_n": 3.3264955198871364,
+    "front_right_dynamic_upper_n": 3.264195905205004,
+    "rear_left_dynamic_upper_n": 3.354240469535698,
+    "rear_right_dynamic_upper_n": 3.989854382926052,
+    "front_left_static_upper_n": 4.4353273598495155,
+    "front_right_static_upper_n": 4.352261206940006,
+    "rear_left_static_upper_n": 4.4723206260475985,
+    "rear_right_static_upper_n": 5.319805843901403
+  },
+  {
+    "id": "G08-D",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.7740000000000009,
+    "intervals": [
+      [
+        23.462,
+        24.236
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.19878227364404097,
+    "front_left_normal_n": 5.486764291177245,
+    "front_right_normal_n": 5.490731309481749,
+    "rear_left_normal_n": 6.047312116959919,
+    "rear_right_normal_n": 6.200775346593473,
+    "front_left_torque": 0.017521465331970517,
+    "front_right_torque": 0.017391932261891088,
+    "rear_left_torque": 0.01784105441299592,
+    "rear_right_torque": 0.01778051117555419,
+    "front_left_mismatch_collision_m_s": 0.0007786689576626644,
+    "front_right_mismatch_collision_m_s": 0.0010070200475484456,
+    "rear_left_mismatch_collision_m_s": 0.00025320576004550326,
+    "rear_right_mismatch_collision_m_s": 0.00029292490591607936,
+    "front_left_dynamic_upper_n": 3.292058574706347,
+    "front_right_dynamic_upper_n": 3.2944387856890494,
+    "rear_left_dynamic_upper_n": 3.6283872701759514,
+    "rear_right_dynamic_upper_n": 3.7204652079560843,
+    "front_left_static_upper_n": 4.389411432941796,
+    "front_right_static_upper_n": 4.392585047585398,
+    "rear_left_static_upper_n": 4.837849693567935,
+    "rear_right_static_upper_n": 4.960620277274779
+  },
+  {
+    "id": "G08-D",
+    "geometry_state": "all_four_out",
+    "total_s": 14.5425,
+    "intervals": [
+      [
+        0.0,
+        8.779
+      ],
+      [
+        24.2365,
+        30.0
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.09699773807255312,
+    "front_left_normal_n": 5.50383939523802,
+    "front_right_normal_n": 5.471381944400841,
+    "rear_left_normal_n": 5.785501905346972,
+    "rear_right_normal_n": 6.463825081217103,
+    "front_left_torque": 0.017605968903720032,
+    "front_right_torque": 0.01748983674398168,
+    "rear_left_torque": 0.017721595013799416,
+    "rear_right_torque": 0.017677689577249942,
+    "front_left_mismatch_collision_m_s": 7.069494117221616e-05,
+    "front_right_mismatch_collision_m_s": 0.00014957972593020698,
+    "rear_left_mismatch_collision_m_s": 4.3570337325402614e-05,
+    "rear_right_mismatch_collision_m_s": 8.498327790083357e-05,
+    "front_left_dynamic_upper_n": 3.3023036371428116,
+    "front_right_dynamic_upper_n": 3.2828291666405045,
+    "rear_left_dynamic_upper_n": 3.4713011432081826,
+    "rear_right_dynamic_upper_n": 3.878295048730262,
+    "front_left_static_upper_n": 4.403071516190416,
+    "front_right_static_upper_n": 4.377105555520672,
+    "rear_left_static_upper_n": 4.628401524277577,
+    "rear_right_static_upper_n": 5.171060064973682
+  },
+  {
+    "id": "G08-O08",
+    "geometry_state": "all_four_in",
+    "total_s": 23.358999999999998,
+    "intervals": [
+      [
+        11.9905,
+        35.3495
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.07900055345868943,
+    "front_left_normal_n": 5.509571612220326,
+    "front_right_normal_n": 5.468379390636513,
+    "rear_left_normal_n": 6.125731317364253,
+    "rear_right_normal_n": 6.120872000624487,
+    "front_left_torque": 0.0166381739242701,
+    "front_right_torque": 0.01647810082004063,
+    "rear_left_torque": 0.018486858791752943,
+    "rear_right_torque": 0.018450793819877125,
+    "front_left_mismatch_collision_m_s": 0.10171528387830717,
+    "front_right_mismatch_collision_m_s": 0.1013450369198616,
+    "rear_left_mismatch_collision_m_s": 0.10164754526051059,
+    "rear_right_mismatch_collision_m_s": 0.10184213835949757,
+    "front_left_dynamic_upper_n": 0.4407657289776261,
+    "front_right_dynamic_upper_n": 0.4374703512509211,
+    "rear_left_dynamic_upper_n": 0.49005850538914025,
+    "rear_right_dynamic_upper_n": 0.4896697600499591,
+    "front_left_static_upper_n": 0.5509571612220326,
+    "front_right_static_upper_n": 0.5468379390636512,
+    "rear_left_static_upper_n": 0.6125731317364255,
+    "rear_right_static_upper_n": 0.6120872000624488
+  },
+  {
+    "id": "G08-O08",
+    "geometry_state": "front_only_low",
+    "total_s": 3.208500000000001,
+    "intervals": [
+      [
+        8.78,
+        11.9885
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.047979953265065683,
+    "front_left_normal_n": 5.684713651384723,
+    "front_right_normal_n": 5.300052424503358,
+    "rear_left_normal_n": 5.9256868248513275,
+    "rear_right_normal_n": 6.314087992895212,
+    "front_left_torque": 0.016204233879410057,
+    "front_right_torque": 0.015264500842080022,
+    "rear_left_torque": 0.01887455567408703,
+    "rear_right_torque": 0.0188793799856894,
+    "front_left_mismatch_collision_m_s": 0.0033065253107061356,
+    "front_right_mismatch_collision_m_s": 0.00429500494244149,
+    "rear_left_mismatch_collision_m_s": 9.265286718102159e-05,
+    "rear_right_mismatch_collision_m_s": 0.00012140472740400323,
+    "front_left_dynamic_upper_n": 0.45477709211077777,
+    "front_right_dynamic_upper_n": 0.42400419396026867,
+    "rear_left_dynamic_upper_n": 3.555412094910797,
+    "rear_right_dynamic_upper_n": 3.7884527957371272,
+    "front_left_static_upper_n": 0.5684713651384723,
+    "front_right_static_upper_n": 0.5300052424503358,
+    "rear_left_static_upper_n": 4.740549459881063,
+    "rear_right_static_upper_n": 5.05127039431617
+  },
+  {
+    "id": "G08-O08",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.7759999999999962,
+    "intervals": [
+      [
+        35.355000000000004,
+        36.131
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.1971501105229617,
+    "front_left_normal_n": 5.523725899101288,
+    "front_right_normal_n": 5.439229770297428,
+    "rear_left_normal_n": 6.02934662226907,
+    "rear_right_normal_n": 6.23332534508977,
+    "front_left_torque": 0.016651695906232566,
+    "front_right_torque": 0.017771743047147088,
+    "rear_left_torque": 0.01885490186186024,
+    "rear_right_torque": 0.018873455994234355,
+    "front_left_mismatch_collision_m_s": 0.0013911897218935306,
+    "front_right_mismatch_collision_m_s": 0.0013668552898993983,
+    "rear_left_mismatch_collision_m_s": 0.002326904456494335,
+    "rear_right_mismatch_collision_m_s": 0.0011450816700111944,
+    "front_left_dynamic_upper_n": 3.314235539460773,
+    "front_right_dynamic_upper_n": 3.263537862178456,
+    "rear_left_dynamic_upper_n": 0.4823477297815257,
+    "rear_right_dynamic_upper_n": 0.49866602760718154,
+    "front_left_static_upper_n": 4.4189807192810315,
+    "front_right_static_upper_n": 4.351383816237942,
+    "rear_left_static_upper_n": 0.6029346622269071,
+    "rear_right_static_upper_n": 0.6233325345089771
+  },
+  {
+    "id": "G08-O08",
+    "geometry_state": "all_four_out",
+    "total_s": 10.779499999999995,
+    "intervals": [
+      [
+        0.0,
+        8.779
+      ],
+      [
+        36.136,
+        38.1365
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.061125403247480344,
+    "front_left_normal_n": 5.509528465574882,
+    "front_right_normal_n": 5.466414190506162,
+    "rear_left_normal_n": 5.667130149046639,
+    "rear_right_normal_n": 6.581450928987356,
+    "front_left_torque": 0.01729975798933155,
+    "front_right_torque": 0.017506697285251442,
+    "rear_left_torque": 0.01777219260580153,
+    "rear_right_torque": 0.017740082337082373,
+    "front_left_mismatch_collision_m_s": 7.027012261973254e-05,
+    "front_right_mismatch_collision_m_s": 9.887957448430708e-05,
+    "rear_left_mismatch_collision_m_s": 5.780149862180648e-05,
+    "rear_right_mismatch_collision_m_s": 6.701832529537869e-05,
+    "front_left_dynamic_upper_n": 3.3057170793449293,
+    "front_right_dynamic_upper_n": 3.279848514303697,
+    "rear_left_dynamic_upper_n": 3.4002780894279843,
+    "rear_right_dynamic_upper_n": 3.9488705573924143,
+    "front_left_static_upper_n": 4.407622772459906,
+    "front_right_static_upper_n": 4.373131352404931,
+    "rear_left_static_upper_n": 4.533704119237312,
+    "rear_right_static_upper_n": 5.2651607431898855
+  },
+  {
+    "id": "G08-O07",
+    "geometry_state": "all_four_in",
+    "total_s": 61.8915,
+    "intervals": [
+      [
+        12.116,
+        12.9985
+      ],
+      [
+        13.518,
+        14.245
+      ],
+      [
+        14.593,
+        15.207
+      ],
+      [
+        15.3085,
+        15.936
+      ],
+      [
+        15.9505,
+        16.2075
+      ],
+      [
+        16.2165,
+        75.0
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": -4.961751023228235e-06,
+    "front_left_normal_n": 5.643452421582607,
+    "front_right_normal_n": 5.342750698982182,
+    "rear_left_normal_n": 6.301320802183102,
+    "rear_right_normal_n": 5.938942793256406,
+    "front_left_torque": 0.014771687104835668,
+    "front_right_torque": 0.014007314236916951,
+    "rear_left_torque": 0.019889527305781363,
+    "rear_right_torque": 0.020442616502737987,
+    "front_left_mismatch_collision_m_s": 0.1952016789815087,
+    "front_right_mismatch_collision_m_s": 0.19503818114098442,
+    "rear_left_mismatch_collision_m_s": 0.195977005627507,
+    "rear_right_mismatch_collision_m_s": 0.19518873993253744,
+    "front_left_dynamic_upper_n": 0.39504166951078257,
+    "front_right_dynamic_upper_n": 0.3739925489287527,
+    "rear_left_dynamic_upper_n": 0.44109245615281734,
+    "rear_right_dynamic_upper_n": 0.4157259955279485,
+    "front_left_static_upper_n": 0.5643452421582609,
+    "front_right_static_upper_n": 0.534275069898218,
+    "rear_left_static_upper_n": 0.6301320802183106,
+    "rear_right_static_upper_n": 0.5938942793256407
+  },
+  {
+    "id": "G08-O07",
+    "geometry_state": "front_only_low",
+    "total_s": 3.3340000000000014,
+    "intervals": [
+      [
+        8.78,
+        12.114
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.04617277916969305,
+    "front_left_normal_n": 5.633394282997852,
+    "front_right_normal_n": 5.351372293815665,
+    "rear_left_normal_n": 6.0413356575685935,
+    "rear_right_normal_n": 6.198424486662056,
+    "front_left_torque": 0.01442333123907576,
+    "front_right_torque": 0.01365026420911956,
+    "rear_left_torque": 0.02056989940268837,
+    "rear_right_torque": 0.02057649191562808,
+    "front_left_mismatch_collision_m_s": 0.007111204964449511,
+    "front_right_mismatch_collision_m_s": 0.007658440111554578,
+    "rear_left_mismatch_collision_m_s": 8.057848254383907e-05,
+    "rear_right_mismatch_collision_m_s": 0.00010636662342307525,
+    "front_left_dynamic_upper_n": 0.3943375998098496,
+    "front_right_dynamic_upper_n": 0.3745960605670966,
+    "rear_left_dynamic_upper_n": 3.6248013945411555,
+    "rear_right_dynamic_upper_n": 3.7190546919972327,
+    "front_left_static_upper_n": 0.5633394282997852,
+    "front_right_static_upper_n": 0.5351372293815666,
+    "rear_left_static_upper_n": 4.833068526054873,
+    "rear_right_static_upper_n": 4.958739589329645
+  },
+  {
+    "id": "G08-O07",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.0,
+    "intervals": [],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil"
+  },
+  {
+    "id": "G08-O07",
+    "geometry_state": "all_four_out",
+    "total_s": 8.779,
+    "intervals": [
+      [
+        0.0,
+        8.779
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.02953668905553415,
+    "front_left_normal_n": 5.499961702104132,
+    "front_right_normal_n": 5.476768983580929,
+    "rear_left_normal_n": 5.580678503965287,
+    "rear_right_normal_n": 6.66712004450945,
+    "front_left_torque": 0.017522818967445355,
+    "front_right_torque": 0.017536192946114734,
+    "rear_left_torque": 0.017536432796844963,
+    "rear_right_torque": 0.01755035031145142,
+    "front_left_mismatch_collision_m_s": 7.273455227464191e-05,
+    "front_right_mismatch_collision_m_s": 7.254162915197322e-05,
+    "rear_left_mismatch_collision_m_s": 6.739840973577993e-05,
+    "rear_right_mismatch_collision_m_s": 6.340538044018216e-05,
+    "front_left_dynamic_upper_n": 3.299977021262479,
+    "front_right_dynamic_upper_n": 3.286061390148557,
+    "rear_left_dynamic_upper_n": 3.3484071023791717,
+    "rear_right_dynamic_upper_n": 4.00027202670567,
+    "front_left_static_upper_n": 4.399969361683305,
+    "front_right_static_upper_n": 4.381415186864744,
+    "rear_left_static_upper_n": 4.46454280317223,
+    "rear_right_static_upper_n": 5.33369603560756
+  },
+  {
+    "id": "G08-O09",
+    "geometry_state": "all_four_in",
+    "total_s": 12.1845,
+    "intervals": [
+      [
+        11.9145,
+        24.099
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.15149862161786978,
+    "front_left_normal_n": 5.245684127945355,
+    "front_right_normal_n": 5.7267282073955865,
+    "rear_left_normal_n": 5.757942529445239,
+    "rear_right_normal_n": 6.494191355543303,
+    "front_left_torque": 0.016246421084872183,
+    "front_right_torque": 0.017355472044885845,
+    "rear_left_torque": 0.01810092522803107,
+    "rear_right_torque": 0.01897839245507299,
+    "front_left_mismatch_collision_m_s": 0.010772023030947635,
+    "front_right_mismatch_collision_m_s": 0.010136964961507861,
+    "rear_left_mismatch_collision_m_s": 0.01044310107071857,
+    "rear_right_mismatch_collision_m_s": 0.010094721687698162,
+    "front_left_dynamic_upper_n": 0.472111571515082,
+    "front_right_dynamic_upper_n": 0.5154055386656027,
+    "rear_left_dynamic_upper_n": 0.5182148276500714,
+    "rear_right_dynamic_upper_n": 0.5844772219988973,
+    "front_left_static_upper_n": 0.5245684127945356,
+    "front_right_static_upper_n": 0.5726728207395587,
+    "rear_left_static_upper_n": 0.5757942529445239,
+    "rear_right_static_upper_n": 0.6494191355543304
+  },
+  {
+    "id": "G08-O09",
+    "geometry_state": "front_only_low",
+    "total_s": 3.133000000000001,
+    "intervals": [
+      [
+        8.78,
+        11.913
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.0491400705381744,
+    "front_left_normal_n": 5.64889201475081,
+    "front_right_normal_n": 5.335723511130465,
+    "rear_left_normal_n": 5.912501340330535,
+    "rear_right_normal_n": 6.327448324457648,
+    "front_left_torque": 0.01699047899833839,
+    "front_right_torque": 0.01646889975140484,
+    "rear_left_torque": 0.017894177683033037,
+    "rear_right_torque": 0.017885806934924038,
+    "front_left_mismatch_collision_m_s": 0.0011597736206136527,
+    "front_right_mismatch_collision_m_s": 0.0018447084519208205,
+    "rear_left_mismatch_collision_m_s": 6.847880176767237e-05,
+    "rear_right_mismatch_collision_m_s": 0.00012175241219088634,
+    "front_left_dynamic_upper_n": 0.508400281327573,
+    "front_right_dynamic_upper_n": 0.48021511600174177,
+    "rear_left_dynamic_upper_n": 3.547500804198321,
+    "rear_right_dynamic_upper_n": 3.7964689946745884,
+    "front_left_static_upper_n": 0.5648892014750811,
+    "front_right_static_upper_n": 0.5335723511130465,
+    "rear_left_static_upper_n": 4.730001072264428,
+    "rear_right_static_upper_n": 5.06195865956612
+  },
+  {
+    "id": "G08-O09",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.7759999999999998,
+    "intervals": [
+      [
+        24.1005,
+        24.8765
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.19801905054094024,
+    "front_left_normal_n": 5.539424493208681,
+    "front_right_normal_n": 5.437063483625556,
+    "rear_left_normal_n": 6.052610310480393,
+    "rear_right_normal_n": 6.196644380162439,
+    "front_left_torque": 0.01567682105274962,
+    "front_right_torque": 0.017518916666584484,
+    "rear_left_torque": 0.018455216113823544,
+    "rear_right_torque": 0.018976998115774465,
+    "front_left_mismatch_collision_m_s": 0.0015701087859739226,
+    "front_right_mismatch_collision_m_s": 0.0016559120381356809,
+    "rear_left_mismatch_collision_m_s": 0.0008536260698135667,
+    "rear_right_mismatch_collision_m_s": 0.0008843322593506019,
+    "front_left_dynamic_upper_n": 3.323654695925209,
+    "front_right_dynamic_upper_n": 3.2622380901753334,
+    "rear_left_dynamic_upper_n": 0.5447349279432353,
+    "rear_right_dynamic_upper_n": 0.5576979942146194,
+    "front_left_static_upper_n": 4.431539594566945,
+    "front_right_static_upper_n": 4.349650786900445,
+    "rear_left_static_upper_n": 0.6052610310480393,
+    "rear_right_static_upper_n": 0.619664438016244
+  },
+  {
+    "id": "G08-O09",
+    "geometry_state": "all_four_out",
+    "total_s": 13.901499999999999,
+    "intervals": [
+      [
+        0.0,
+        8.779
+      ],
+      [
+        24.8775,
+        30.0
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.09225142695550279,
+    "front_left_normal_n": 5.52736614678358,
+    "front_right_normal_n": 5.447925253910379,
+    "rear_left_normal_n": 5.746567737930309,
+    "rear_right_normal_n": 6.502681299406294,
+    "front_left_torque": 0.016939609499406785,
+    "front_right_torque": 0.017539419579289024,
+    "rear_left_torque": 0.017883523585579524,
+    "rear_right_torque": 0.01811250100737719,
+    "front_left_mismatch_collision_m_s": 7.33152420893148e-05,
+    "front_right_mismatch_collision_m_s": 0.00015205352889957895,
+    "rear_left_mismatch_collision_m_s": 5.748830268950748e-05,
+    "rear_right_mismatch_collision_m_s": 0.00010313641567281106,
+    "front_left_dynamic_upper_n": 3.3164196880701478,
+    "front_right_dynamic_upper_n": 3.2687551523462264,
+    "rear_left_dynamic_upper_n": 3.4479406427581853,
+    "rear_right_dynamic_upper_n": 3.9016087796437766,
+    "front_left_static_upper_n": 4.421892917426864,
+    "front_right_static_upper_n": 4.358340203128303,
+    "rear_left_static_upper_n": 4.597254190344247,
+    "rear_right_static_upper_n": 5.202145039525036
+  },
+  {
+    "id": "G07-D",
+    "geometry_state": "all_four_in",
+    "total_s": 11.7545,
+    "intervals": [
+      [
+        11.654,
+        23.4085
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.15705806650402745,
+    "front_left_normal_n": 5.653126864088406,
+    "front_right_normal_n": 5.405464079661153,
+    "rear_left_normal_n": 6.122626740665347,
+    "rear_right_normal_n": 6.060665746287431,
+    "front_left_torque": 0.015322696680855183,
+    "front_right_torque": 0.01530016352377329,
+    "rear_left_torque": 0.01589444116708077,
+    "rear_right_torque": 0.015619860602680334,
+    "front_left_mismatch_collision_m_s": 0.0001231312135661892,
+    "front_right_mismatch_collision_m_s": 0.00011719187285825507,
+    "rear_left_mismatch_collision_m_s": 4.6842086944119625e-05,
+    "rear_right_mismatch_collision_m_s": 4.150445018353131e-05,
+    "front_left_dynamic_upper_n": 3.391876118453043,
+    "front_right_dynamic_upper_n": 3.2432784477966914,
+    "rear_left_dynamic_upper_n": 3.673576044399208,
+    "rear_right_dynamic_upper_n": 3.6363994477724586,
+    "front_left_static_upper_n": 4.522501491270725,
+    "front_right_static_upper_n": 4.324371263728922,
+    "rear_left_static_upper_n": 4.898101392532277,
+    "rear_right_static_upper_n": 4.848532597029945
+  },
+  {
+    "id": "G07-D",
+    "geometry_state": "front_only_low",
+    "total_s": 3.0814999999999984,
+    "intervals": [
+      [
+        8.570500000000001,
+        11.652
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.04990132785566606,
+    "front_left_normal_n": 5.762041406513149,
+    "front_right_normal_n": 5.30909825077584,
+    "rear_left_normal_n": 6.471898434366031,
+    "rear_right_normal_n": 5.6988107379711765,
+    "front_left_torque": 0.015029085444175498,
+    "front_right_torque": 0.015015598113763242,
+    "rear_left_torque": 0.01541887663510922,
+    "rear_right_torque": 0.015183035745030772,
+    "front_left_mismatch_collision_m_s": 4.5605900153254284e-05,
+    "front_right_mismatch_collision_m_s": 4.979651900431651e-05,
+    "rear_left_mismatch_collision_m_s": -0.00010891671700231989,
+    "rear_right_mismatch_collision_m_s": -2.034597944310676e-05,
+    "front_left_dynamic_upper_n": 3.45722484390789,
+    "front_right_dynamic_upper_n": 3.1854589504655038,
+    "rear_left_dynamic_upper_n": 3.883139060619618,
+    "rear_right_dynamic_upper_n": 3.4192864427827057,
+    "front_left_static_upper_n": 4.60963312521052,
+    "front_right_static_upper_n": 4.247278600620673,
+    "rear_left_static_upper_n": 5.177518747492825,
+    "rear_right_static_upper_n": 4.559048590376941
+  },
+  {
+    "id": "G07-D",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.7744999999999997,
+    "intervals": [
+      [
+        23.409,
+        24.1835
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.19880304579438943,
+    "front_left_normal_n": 5.517776666602187,
+    "front_right_normal_n": 5.545955247081116,
+    "rear_left_normal_n": 6.042062275060247,
+    "rear_right_normal_n": 6.1370457793962725,
+    "front_left_torque": 0.014882035997772533,
+    "front_right_torque": 0.015133246310473672,
+    "rear_left_torque": 0.01615951576536508,
+    "rear_right_torque": 0.015755408261334407,
+    "front_left_mismatch_collision_m_s": 0.0011354638205055834,
+    "front_right_mismatch_collision_m_s": 0.0011880617755590647,
+    "rear_left_mismatch_collision_m_s": 0.0002251155463981448,
+    "rear_right_mismatch_collision_m_s": 0.0002664785632877523,
+    "front_left_dynamic_upper_n": 3.310665999961313,
+    "front_right_dynamic_upper_n": 3.32757314824867,
+    "rear_left_dynamic_upper_n": 3.625237365036148,
+    "rear_right_dynamic_upper_n": 3.6822274676377633,
+    "front_left_static_upper_n": 4.414221333281751,
+    "front_right_static_upper_n": 4.436764197664893,
+    "rear_left_static_upper_n": 4.8336498200481985,
+    "rear_right_static_upper_n": 4.909636623517018
+  },
+  {
+    "id": "G07-D",
+    "geometry_state": "all_four_out",
+    "total_s": 14.3845,
+    "intervals": [
+      [
+        0.0,
+        8.5685
+      ],
+      [
+        24.184,
+        30.0
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.0983215357022886,
+    "front_left_normal_n": 5.688785498529162,
+    "front_right_normal_n": 5.373160654287176,
+    "rear_left_normal_n": 6.246397840199708,
+    "rear_right_normal_n": 5.933522231283083,
+    "front_left_torque": 0.015255052019745158,
+    "front_right_torque": 0.015153491102115465,
+    "rear_left_torque": 0.015916883688427908,
+    "rear_right_torque": 0.015559169095479696,
+    "front_left_mismatch_collision_m_s": 0.00011449997782636921,
+    "front_right_mismatch_collision_m_s": 0.00023558727671355552,
+    "rear_left_mismatch_collision_m_s": -3.155755469806623e-05,
+    "rear_right_mismatch_collision_m_s": 4.8432408858307345e-05,
+    "front_left_dynamic_upper_n": 3.4132712991174974,
+    "front_right_dynamic_upper_n": 3.2238963925723056,
+    "rear_left_dynamic_upper_n": 3.7478387041198244,
+    "rear_right_dynamic_upper_n": 3.5601133387698503,
+    "front_left_static_upper_n": 4.55102839882333,
+    "front_right_static_upper_n": 4.2985285234297415,
+    "rear_left_static_upper_n": 4.997118272159767,
+    "rear_right_static_upper_n": 4.746817785026468
+  },
+  {
+    "id": "G07-O08",
+    "geometry_state": "all_four_in",
+    "total_s": 12.367500000000001,
+    "intervals": [
+      [
+        11.725,
+        24.0925
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.14931051711257762,
+    "front_left_normal_n": 5.300247118961187,
+    "front_right_normal_n": 5.7589757353248165,
+    "rear_left_normal_n": 5.851188826619213,
+    "rear_right_normal_n": 6.33146867451171,
+    "front_left_torque": 0.014090848680489937,
+    "front_right_torque": 0.015178975187413676,
+    "rear_left_torque": 0.015786381663910037,
+    "rear_right_torque": 0.017007181723719733,
+    "front_left_mismatch_collision_m_s": 0.010992147563008238,
+    "front_right_mismatch_collision_m_s": 0.010682708724365763,
+    "rear_left_mismatch_collision_m_s": 0.011052420994083751,
+    "rear_right_mismatch_collision_m_s": 0.010782898774726785,
+    "front_left_dynamic_upper_n": 0.42401976951689496,
+    "front_right_dynamic_upper_n": 0.4607180588259853,
+    "rear_left_dynamic_upper_n": 0.468095106129537,
+    "rear_right_dynamic_upper_n": 0.5065174939609368,
+    "front_left_static_upper_n": 0.5300247118961188,
+    "front_right_static_upper_n": 0.5758975735324816,
+    "rear_left_static_upper_n": 0.5851188826619214,
+    "rear_right_static_upper_n": 0.6331468674511711
+  },
+  {
+    "id": "G07-O08",
+    "geometry_state": "front_only_low",
+    "total_s": 3.1499999999999986,
+    "intervals": [
+      [
+        8.570500000000001,
+        11.7205
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.0487925128198033,
+    "front_left_normal_n": 5.284305582826647,
+    "front_right_normal_n": 5.787172733686012,
+    "rear_left_normal_n": 6.576786730185315,
+    "rear_right_normal_n": 5.5936645318626015,
+    "front_left_torque": 0.013868537069933943,
+    "front_right_torque": 0.014612049854079597,
+    "rear_left_torque": 0.016164828283889616,
+    "rear_right_torque": 0.01597040216216724,
+    "front_left_mismatch_collision_m_s": 0.002690942558433314,
+    "front_right_mismatch_collision_m_s": 0.0016505670006807293,
+    "rear_left_mismatch_collision_m_s": -1.7302483916409244e-05,
+    "rear_right_mismatch_collision_m_s": 4.9392707310527054e-05,
+    "front_left_dynamic_upper_n": 0.42274444662613175,
+    "front_right_dynamic_upper_n": 0.46297381869488097,
+    "rear_left_dynamic_upper_n": 3.9460720381111885,
+    "rear_right_dynamic_upper_n": 3.3561987191175606,
+    "front_left_static_upper_n": 0.5284305582826647,
+    "front_right_static_upper_n": 0.5787172733686012,
+    "rear_left_static_upper_n": 5.261429384148252,
+    "rear_right_static_upper_n": 4.474931625490081
+  },
+  {
+    "id": "G07-O08",
+    "geometry_state": "rear_only_low",
+    "total_s": 0.7734999999999985,
+    "intervals": [
+      [
+        24.094,
+        24.8675
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.19884564878690789,
+    "front_left_normal_n": 5.646730287203229,
+    "front_right_normal_n": 5.416367749384719,
+    "rear_left_normal_n": 5.9507591923454894,
+    "rear_right_normal_n": 6.2289114317031,
+    "front_left_torque": 0.013610712166468586,
+    "front_right_torque": 0.015374121223061591,
+    "rear_left_torque": 0.01605888943500335,
+    "rear_right_torque": 0.01702444726010056,
+    "front_left_mismatch_collision_m_s": 0.001042386838243634,
+    "front_right_mismatch_collision_m_s": 0.0010088633967734652,
+    "rear_left_mismatch_collision_m_s": 0.0003978349044933326,
+    "rear_right_mismatch_collision_m_s": 0.00029801112437360293,
+    "front_left_dynamic_upper_n": 3.388038172321937,
+    "front_right_dynamic_upper_n": 3.2498206496308315,
+    "rear_left_dynamic_upper_n": 0.47606073538763916,
+    "rear_right_dynamic_upper_n": 0.49831291453624793,
+    "front_left_static_upper_n": 4.517384229762582,
+    "front_right_static_upper_n": 4.333094199507776,
+    "rear_left_static_upper_n": 0.5950759192345491,
+    "rear_right_static_upper_n": 0.6228911431703099
+  },
+  {
+    "id": "G07-O08",
+    "geometry_state": "all_four_out",
+    "total_s": 13.699000000000002,
+    "intervals": [
+      [
+        0.0,
+        8.5685
+      ],
+      [
+        24.8695,
+        30.0
+      ]
+    ],
+    "material_meaning": "Virtual position on dry; geometric estimate of local material on oil",
+    "body_speed_mean_m_s": 0.09322471812554275,
+    "front_left_normal_n": 5.687194113826055,
+    "front_right_normal_n": 5.374907223581477,
+    "rear_left_normal_n": 6.262936860791688,
+    "rear_right_normal_n": 5.916841100382046,
+    "front_left_torque": 0.014696124759183473,
+    "front_right_torque": 0.01528384492379263,
+    "rear_left_torque": 0.015769648316319454,
+    "rear_right_torque": 0.016108234676034956,
+    "front_left_mismatch_collision_m_s": 0.00011968607998877543,
+    "front_right_mismatch_collision_m_s": 0.0002574910134187283,
+    "rear_left_mismatch_collision_m_s": -3.6059998170624214e-05,
+    "rear_right_mismatch_collision_m_s": 4.567394918464089e-05,
+    "front_left_dynamic_upper_n": 3.4123164682956335,
+    "front_right_dynamic_upper_n": 3.2249443341488866,
+    "rear_left_dynamic_upper_n": 3.757762116475013,
+    "rear_right_dynamic_upper_n": 3.550104660229227,
+    "front_left_static_upper_n": 4.549755291060844,
+    "front_right_static_upper_n": 4.299925778865183,
+    "rear_left_static_upper_n": 5.010349488633351,
+    "rear_right_static_upper_n": 4.733472880305637
+  }
+]

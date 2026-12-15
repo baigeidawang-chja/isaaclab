@@ -10,6 +10,7 @@ from brake_hold_review import frozen_equivalent
 from motion_demand import reference, evaluation_end, window_mean, tail_mean, dry_gates, gate_pass, settings
 from progress_failure import evaluate
 from numerical_reliability import recovery_descriptions
+from traction_margin import overlap, masked_spans, rollback
 
 
 def progress(tr, initial, kind, stop):
@@ -34,7 +35,7 @@ def progress(tr, initial, kind, stop):
     return row,table,events
 
 
-def inspect_run(path, kind='V2', output=None, verify=True):
+def inspect_run(path, kind='V2', output=None, verify=True, expected_scene=None):
     m,f,w,tr=load_trace(path);p=read(path/'config.json');cfg=read(path/'slope_strip.json');a=read(path/'asset_audit.json')
     initial=read(path/'initial_state.json');dt=m['physics_dt_s'];servo=m.get('servo_update_period_s',dt)
     if verify:
@@ -43,7 +44,7 @@ def inspect_run(path, kind='V2', output=None, verify=True):
         assert not any(a['joint_stiffness']) and not any(a['joint_damping'])
         assert a['frozen_runtime_dynamics_match'] and a['spatial_strip']['single_uniform_slope']
         assert m['usd_sha256']==digest(Path(m['usd_path']))
-        assert cfg==read(MODULE/'slope_strip.json')
+        assert cfg==(read(MODULE/'slope_strip.json') if expected_scene is None else expected_scene)
         assert m['automatic_resets']==0 and m['termination_reason']=='evaluation_horizon'
         assert m['settling_steps']==round(1/dt)
         assert len(tr)==round(m['duration_s']/dt) and m['steps']==round(m['duration_s']/.05)
@@ -57,34 +58,40 @@ def inspect_run(path, kind='V2', output=None, verify=True):
                 assert (z[col].diff()[z.index%stride!=0]==0).all()
     t=tr.time_s.to_numpy();pre=tr.pre_time_s.to_numpy()
     coords=tr[[q+'_s_m' for q in WHEELS]].to_numpy()
-    inside=((coords>=.3)&(coords<2.3)).all(axis=1);exited=(coords>=2.3).all(axis=1)
+    entry,exit_boundary=cfg['geometry']['start_s_m'],cfg['geometry']['end_s_m']
+    inside=((coords>=entry)&(coords<exit_boundary)).all(axis=1);exited=(coords>=exit_boundary).all(axis=1)
     first=lambda mask:float(t[np.flatnonzero(mask)[0]]) if mask.any() else None
     exit_s=first(exited);required=evaluation_end(exit_s);end=min(required,float(t[-1]))
     initial_s=float(np.asarray(initial['com_position_w_m'])@frame(m['grade_percent'])[:,0])
     row,tab,events=progress(tr,initial_s,kind,end)
-    geom={q+'_entry_s':first(coords[:,i]>=.3) for i,q in enumerate(WHEELS)}
+    geom={q+'_entry_s':first(coords[:,i]>=entry) for i,q in enumerate(WHEELS)}
     safe_min=lambda x:min(x) if all(v is not None for v in x) else None
     safe_max=lambda x:max(x) if all(v is not None for v in x) else None
     contact=tr[[q+'_contact' for q in WHEELS]].to_numpy(bool)
-    span=lambda mask:max((t[b-1]-pre[a] for a,b in intervals(mask)),default=0.)
+    span=lambda mask:max((b-a for a,b in masked_spans(mask,pre,t,0,end)),default=0.)
+    weights=overlap(pre,t,0,end);active=weights>1e-10
+    mean=lambda x:float(np.average(np.asarray(x),weights=weights))
     heading=np.arctan2(np.sin(f.heading_rad-initial['heading_rad']),np.cos(f.heading_rad-initial['heading_rad']))
     complete=bool(t[-1]>=required-1e-9)
     row.update(run_id=path.name,path=str(path),kind=kind,condition=m['slope_condition'],offset=m['initial_s_offset_m'],
         physics_dt_s=dt,servo_dt_s=servo,logs_complete=True,window_complete=complete,
         evaluation_end_s=end,required_end_s=required,recorded_end_s=float(t[-1]),
+        complete_criterion_end_s=float(tab.end_s.iloc[-1]),historical_end_s=min(30.,end),
+        window_definition='All descriptive fields use exact overlap in [0,evaluation_end_s]; labels use complete50ms intervals.',
         right_censored_exit=exit_s is None,all_exited=exit_s is not None,exit_s=exit_s,
-        final_all_downstream=bool(exited[-1]),reentered_after_exit=bool(exit_s is not None and (~exited[t>=exit_s]).any()),
+        final_all_downstream=bool((np.array([np.interp(end,t,coords[:,i]) for i in range(4)])>=exit_boundary).all()),
+        reentered_after_exit=bool(exit_s is not None and (~exited[(t>=exit_s)&active]).any()),
         first_front_s=safe_min([geom[q+'_entry_s'] for q in WHEELS[:2]]),
         both_front_s=safe_max([geom[q+'_entry_s'] for q in WHEELS[:2]]),
         first_rear_s=safe_min([geom[q+'_entry_s'] for q in WHEELS[2:]]),
         both_rear_s=safe_max([geom[q+'_entry_s'] for q in WHEELS[2:]]),**geom,
-        common_inside_s=span(inside),contact_min_fraction=float(contact.mean(axis=0).min()),
-        all_four_contact_fraction=float(contact.all(axis=1).mean()),
+        common_inside_s=span(inside),contact_min_fraction=min(mean(contact[:,i]) for i in range(4)),
+        all_four_contact_fraction=mean(contact.all(axis=1)),
         max_no_contact_s=max(span(~contact[:,i]) for i in range(4)),
-        both_axles_supported_fraction=float((contact[:,:2].any(axis=1)&contact[:,2:].any(axis=1)).mean()),
-        heading_max_rad=float(abs(heading).max()),
+        both_axles_supported_fraction=mean(contact[:,:2].any(axis=1)&contact[:,2:].any(axis=1)),
+        heading_max_rad=float(abs(heading[active]).max()),
         total_progress_m=float(np.interp(end,np.r_[0,t],np.r_[initial_s,tr.com_s_m])-initial_s),
-        maximum_rollback_m=float(np.max(np.maximum.accumulate(np.r_[initial_s,tr.com_s_m])-np.r_[initial_s,tr.com_s_m])))
+        maximum_rollback_m=rollback(np.r_[0,t],np.r_[initial_s,tr.com_s_m],0,end))
     rate=np.diff(np.r_[initial_s,tr.com_s_m])/(t-pre)
     for width in (1,5):row[f'final_{width}s_progress_m_s']=tail_mean(pre,t,rate,width,end)
     final_ref=float(reference(kind,np.floor((end-1e-9)/.05)*.05))
@@ -111,7 +118,9 @@ def inspect_run(path, kind='V2', output=None, verify=True):
 
 def pair_audit(a,b):
     cfg=read(MODULE/'slope_strip.json')['pair_gate'];ta,tb=a['trace'],b['trace']
-    prefix=min(float(z.loc[z[[q+'_s_m' for q in WHEELS]].max(axis=1)>=.3-cfg['pre_entry_margin_m'],'pre_time_s'].iloc[0]) for z in (ta,tb))
+    assert a['meta']['grade_percent']==b['meta']['grade_percent'],'Pair grades must match'
+    entry=read(Path(a['row']['path'])/'slope_strip.json')['geometry']['start_s_m']
+    prefix=min(float(z.loc[z[[q+'_s_m' for q in WHEELS]].max(axis=1)>=entry-cfg['pre_entry_margin_m'],'pre_time_s'].iloc[0]) for z in (ta,tb))
     fa,fb=[x['truth'][x['truth'].post_time_s<=prefix+1e-9].reset_index(drop=True) for x in (a,b)]
     assert np.allclose(fa.post_time_s,fb.post_time_s,rtol=0,atol=1e-10)
     diff={k:float(abs(fa[k]-fb[k]).max()) for k in ('body_vx_m_s','com_world_x_m','com_world_y_m','com_world_z_m','heading_rad')}

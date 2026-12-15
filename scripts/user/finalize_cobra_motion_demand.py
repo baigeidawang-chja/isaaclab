@@ -10,6 +10,7 @@ import pandas as pd
 from analyze_cobra_motion_demand import read, write_json, digest, MODULE, WHEELS
 from motion_demand import reference
 from protocol import encode_wheels, decode_command
+from traction_margin import prefix_acceptance
 
 
 def main():
@@ -71,6 +72,9 @@ def main():
     checks['fifteen_figures_opened']=len(figures)==15 and all(f['manual_review']=='passed' for f in figures)
     checks['figure_formats']=all((root/'figures'/(f['file']+suffix)).stat().st_size>1000 for f in figures for suffix in ('.png','.pdf'))
     checks['pair_matching']=all(p['passed'] for p in read(root/'pair_audit.json').values())
+    prefix=prefix_acceptance(read(root/'causal/prefix_checks.json'))
+    write_json(root/'causal/prefix_acceptance.json',prefix)
+    checks['all_causal_prefixes_and_history']=prefix['passed']
     tests=(root/'tests_final.log').read_text();checks['offline_tests_pass']='\nOK\n' in tests and 'FAILED' not in tests
     # Fresh analysis directory is intentional: no previous audit file may supply missing fields.
     fresh=root/'fresh_usd_reproduction/usd_mass_audit.json'

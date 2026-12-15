@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "physical_starts": 0,
+  "raw_hashes": {
+    "V1-D": {
+      "metadata.json": "ae099d684a8ec196c078f1e95455a34abf128ba86565553e407b4011069251ca",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "39aafa273e0539e271c4323c4e5d3a3d21d3f56467d246a7d683602db0130230",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "48698bcb41e8e57f296cee13c6ebd24428e6636eba5d3f5dd811f185665e55d7",
+      "physics_steps.csv": "2de866cc62af9f1d18fa0bed93d689d64b02e788650f20c0d3663ced449abb94",
+      "deployment_observations.csv": "f638433d3b3426d73007f4122543dc15184961e44226b747da436bfec6bf3caa",
+      "execution_state.jsonl": "2459f0eb356d0ea7d9f29869b0eb581eeef0d9717787af945006b69bc3610a0f"
+    },
+    "V1-O": {
+      "metadata.json": "bd77d6eb5bcfdaa15d6af2d6e61af4eb1a735190dbad6792157c886953125d00",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "35f3d733ab697900c4cadbc410d1505363236d39db96700f4fab08a884527352",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "4be92756d6b1aca6a18f79f4d8e4ad7ea56ca9476202043f56063a92a8bd27c4",
+      "physics_steps.csv": "ffffeecb406192ad2f7f44b56d948409823851b7b01e3b4f1a6abde9a0d02a2e",
+      "deployment_observations.csv": "829211643a514c81b497a3244da363689f5510627371ed5bd5d352c3581b0365",
+      "execution_state.jsonl": "814cbb2190d3aa5239bfdf4c761648c7d5ea5c8747b62849c7a106083baf67db"
+    },
+    "V2-D": {
+      "metadata.json": "5f3e485ba6ab97237634eb1f8091a47b967194b5c22d5ccc5772d7a75650cc2d",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "39aafa273e0539e271c4323c4e5d3a3d21d3f56467d246a7d683602db0130230",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "ff0c02a217550463e052ea97c858fe9746dd10c7f58e96960b2fea683225ef2c",
+      "physics_steps.csv": "a292bfedd62a350e32c84ad38beae60a295b49fa7c1a9c42d4001c10c0463f13",
+      "deployment_observations.csv": "5a3634b6be1ccbfaef97ed0fa5f84ae7a8835d251407261f1b9934b30aeba1e9",
+      "execution_state.jsonl": "fdd6e6070c4b293d1aa4c4599f2c259b77b20a8be0ebf27bdcbc9ae41f7a4e5a"
+    },
+    "V2-O": {
+      "metadata.json": "fd5ad8b119b296bbe51b927cf58f650b3fdf421174a0afe302151945f487c366",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "35f3d733ab697900c4cadbc410d1505363236d39db96700f4fab08a884527352",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "e3f6f62319855ebc60d2f0d20338bce8ce0a6e8793d9642dbdc18015ea321224",
+      "physics_steps.csv": "c641423f074a5ee3dd42536692cc22e54e9f5b0960d6eb9293414965c8abb721",
+      "deployment_observations.csv": "d4458cacf5fec5969baf698c195261200dfaf4f2591659b6741ceb89e0aaa370",
+      "execution_state.jsonl": "755d0dca38ec5a6182cc2187a366a0fed218f981759ed93ec011794981b19077"
+    },
+    "V3-D": {
+      "metadata.json": "d11698870a270bdf1540f82b115df020c33a16e756869d40f3a4cc754bb0e854",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "39aafa273e0539e271c4323c4e5d3a3d21d3f56467d246a7d683602db0130230",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "19ff9859f9778caad9dcac076e41a8461062b99cc39d84e23d0b7d437f547fe4",
+      "physics_steps.csv": "016174905a1faff8e6e5f183993df63d502866bafeace086566738c9d62ac1ce",
+      "deployment_observations.csv": "7910de89786c21e2cc40f48cb3d153db4be48740de763a1e1a2550b8b0b64de6",
+      "execution_state.jsonl": "bbeeeea9da51a62eaf75d16852d67c03d226af34deb0fbf320a6c8a2e0704e71"
+    },
+    "V3-O": {
+      "metadata.json": "92813ef20675180ee3b43090232b722f9b131966088e2fe97ece93d47e7e908b",
+      "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+      "asset_audit.json": "35f3d733ab697900c4cadbc410d1505363236d39db96700f4fab08a884527352",
+      "initial_state.json": "58d0ffdc0f1b421059709d731b29ccad62ed27b54253e9c25e3069b759379611",
+      "physics_truth.csv": "33018cb34a06a5d569ea7bdabb235a77319c36aed8fedc58bdbebc499a5dd422",
+      "physics_steps.csv": "1acca131467360433f151a213b900955aa0d868ebce51df91630cc4b8b364c24",
+      "deployment_observations.csv": "2117cdfbfd6fe42dc978af4a5e10f6ea4126ccecd7829979088a7bab4c9b0968",
+      "execution_state.jsonl": "6726627c170564797583a379beccf7e329bbf3c31c362d5c93899835ab531ea8"
+    }
+  },
+  "six_labels_regressed": true,
+  "twenty_history_regressed": true,
+  "prefix": {
+    "passed": true,
+    "expected_records": 17,
+    "actual_records": 17,
+    "errors": []
+  },
+  "window_correction": "Effective overlap, complete50ms labels; recorded contact retained separately. No original result overwritten."
+}
