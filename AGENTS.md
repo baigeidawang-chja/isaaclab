@@ -23,7 +23,39 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current development phase
+## Current development phase (2026-12-15 user supersession)
+
+**Node4A engineering completed; dry moving-turn and contact gates failed. Await review.**
+The latest user authorization supersedes conflicting historical goals below.
+Research now concerns causal proprioceptive temporal wheel-ground anomaly,
+task-demand-conditioned constraint risk, and graded protective responses.
+Rear-wheel-before-entry stopping is retained as a historical/special case,
+NOT the sole objective. Preserve all3A/3B/3C results and unresolved numeric,
+contact, identifiability and holding limitations.
+Use `eval_cobra_flex.py --scenario dry_turning --turning-case D30-L`.
+Ten registered runs only: .15/.30/.40m/s S/L/R, then identical D30-L repeat.
+Same five-body USD/full G01_kp_x2, .5ms physics/1ms servo/50ms control,
+single seamless .8/.6/min horizontal plane, nominal mapping track .159m.
+Clock-only smoothed90degree references; no yaw feedback/trajectory correction,
+low traction, gain/geometry/solver changes, probe, training or protection.
+Audit contact separately from motion; failed contact data are not qualified
+normal-model training data. Preserve true-Iq invalid and causal feedback age.
+New roadmap: `agent/CobraFlex_pump_room_roadmap_v2.md`.
+Complete4A and STOP for review; no4B, commit or push.
+
+Completion2026-12-15: exactly10 physical starts, all exit0;479700 formal
+physics steps,1918800 wheel rows;158 offline tests pass, zero skipped.
+Twenty-five PNG/vector-PDF figures inspected. Straight .15/.30/.40m/s
+tracking is good, but all six turns achieve less than .14degree instead of90.
+Actual differential wheel speed does not follow the correctly mapped targets;
+.40m/s outer wheels additionally saturate about61.6percent of the turn plateau.
+All full-run contact audits fail the unchanged2ms gate (longest5.5ms,
+initial stationary phase); no qualified normal-turn training data.
+Radius/apparent track stay NA. D30-L repeat is byte-identical, technical only.
+Read agent/experiments/2026-12-15_cobra_flex_dry_turning.md and its audit bundle.
+No new physics/controller changes or4B until external review and authorization.
+
+## Historical development phases
 
 The current active development phase is:
 

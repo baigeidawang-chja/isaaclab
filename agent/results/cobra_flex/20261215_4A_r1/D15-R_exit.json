@@ -1,0 +1,19 @@
+{
+  "id": "D15-R",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "dry_turning",
+    "--turning-case",
+    "D15-R",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-R"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario dry_turning --turning-case D15-R --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-R",
+  "start_unix_s": 1797341032.0483475,
+  "exit_code": 0,
+  "end_unix_s": 1797341334.2848876
+}

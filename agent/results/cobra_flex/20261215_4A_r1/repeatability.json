@@ -1,0 +1,40 @@
+{
+  "runs": [
+    "D30-L",
+    "D30-L-repeat"
+  ],
+  "samples": 2,
+  "kind": "technical_repeat_not_independent_statistical_evidence",
+  "files": {
+    "physics_truth.csv": {
+      "sha256_equal": true,
+      "max_absolute_difference": {
+        "post_time_s": 0.0,
+        "body_vx_m_s": 0.0,
+        "com_world_x_m": 0.0,
+        "com_world_y_m": 0.0,
+        "body_yaw_rate_rad_s": 0.0
+      }
+    },
+    "physics_steps.csv": {
+      "sha256_equal": true,
+      "max_absolute_difference": {
+        "post_time_s": 0.0,
+        "submitted_torque_nm": 0.0,
+        "post_speed_rad_s": 0.0
+      }
+    },
+    "deployment_observations.csv": {
+      "sha256_equal": true
+    },
+    "command_mapping.csv": {
+      "sha256_equal": true
+    },
+    "execution_state.jsonl": {
+      "sha256_equal": true
+    },
+    "initial_state.json": {
+      "sha256_equal": true
+    }
+  }
+}

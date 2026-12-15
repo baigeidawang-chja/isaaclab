@@ -1,0 +1,11 @@
+case,path,control_steps,physics_steps,wheel_rows,duration_s,termination,exit_code,contact_pass,detailed_contact_valid
+D15-S,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-S,675,67500,270000,33.75,evaluation_horizon,0,False,True
+D15-L,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-L,675,67500,270000,33.75,evaluation_horizon,0,False,True
+D15-R,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-R,675,67500,270000,33.75,evaluation_horizon,0,False,True
+D30-S,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-S,423,42300,169200,21.150000000000002,evaluation_horizon,0,False,True
+D30-L,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-L,423,42300,169200,21.150000000000002,evaluation_horizon,0,False,True
+D30-R,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-R,423,42300,169200,21.150000000000002,evaluation_horizon,0,False,True
+D40-S,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-S,360,36000,144000,18.0,evaluation_horizon,0,False,True
+D40-L,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-L,360,36000,144000,18.0,evaluation_horizon,0,False,True
+D40-R,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-R,360,36000,144000,18.0,evaluation_horizon,0,False,True
+D30-L-repeat,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-L-repeat,423,42300,169200,21.150000000000002,evaluation_horizon,0,False,True

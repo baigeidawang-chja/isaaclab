@@ -1,0 +1,35 @@
+[
+  {
+    "speed_m_s": 0.15,
+    "initial_states_equal": true,
+    "common_prefix_end_s": 17.3,
+    "maximum_body_prefix_difference": 0.0,
+    "maximum_wheel_prefix_difference": 0.0,
+    "longitudinal_reference_identical": true,
+    "mirrored_wire_targets_identical": true,
+    "max_mirrored_xy_difference_m": 0.0012265700501281752,
+    "max_opposite_heading_sum_deg": 0.050221887379215714
+  },
+  {
+    "speed_m_s": 0.3,
+    "initial_states_equal": true,
+    "common_prefix_end_s": 10.65,
+    "maximum_body_prefix_difference": 0.0,
+    "maximum_wheel_prefix_difference": 0.0,
+    "longitudinal_reference_identical": true,
+    "mirrored_wire_targets_identical": true,
+    "max_mirrored_xy_difference_m": 0.0008009444565208969,
+    "max_opposite_heading_sum_deg": 0.03608722443848356
+  },
+  {
+    "speed_m_s": 0.4,
+    "initial_states_equal": true,
+    "common_prefix_end_s": 9.0,
+    "maximum_body_prefix_difference": 0.0,
+    "maximum_wheel_prefix_difference": 0.0,
+    "longitudinal_reference_identical": true,
+    "mirrored_wire_targets_identical": true,
+    "max_mirrored_xy_difference_m": 0.0007241331297746074,
+    "max_opposite_heading_sum_deg": 0.02539739808813679
+  }
+]

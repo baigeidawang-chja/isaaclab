@@ -1,0 +1,16 @@
+{
+  "tests_initial": 154,
+  "real_csv_regression_enabled": true,
+  "skipped": 0,
+  "offline_attempts": [
+    {
+      "stage": "prepare",
+      "issue": "unmatched closing parenthesis; fixed before prepare or physical start"
+    },
+    {
+      "stage": "run",
+      "issue": "started before async prepare finished; FileNotFoundError preregistration; no physical start, reran after prepare completion"
+    }
+  ],
+  "physical_retries": 0
+}

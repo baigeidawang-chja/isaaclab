@@ -1,0 +1,302 @@
+[
+  {
+    "name": "01_scene",
+    "png_size": [
+      1800,
+      1200
+    ],
+    "pixel_std": 36.85391078355238,
+    "pdf_vector": true,
+    "png_sha256": "4e6ea2d46c9b0d66d2016eb2c908057fb434f1779d439ddad11c4aea99b05463",
+    "pdf_sha256": "a791283cee8c0c6b38d47ac0f3f1ac7a4b4209af4d55610c44f73cd15bd5960c",
+    "visually_checked": true
+  },
+  {
+    "name": "02_trajectories",
+    "png_size": [
+      2800,
+      1000
+    ],
+    "pixel_std": 37.42118535621326,
+    "pdf_vector": true,
+    "png_sha256": "4f52e503d40d163f5624d0da5f2c9202bf900a24e4f76480135c172c68047602",
+    "pdf_sha256": "52a58eb886c3610f91b1b8d4dd14ec904f549d634bf06a375d3811ddbbc60404",
+    "visually_checked": true
+  },
+  {
+    "name": "03_mirror",
+    "png_size": [
+      2800,
+      1600
+    ],
+    "pixel_std": 36.76213558448983,
+    "pdf_vector": true,
+    "png_sha256": "596dfde346708d94f64e0290966c2be343c02e12ae521638c515277afa6d0c4b",
+    "pdf_sha256": "dc1f7cc6a110b66620f76224b95fe7746649e2d16a09f596fbff976e0cf87629",
+    "visually_checked": true
+  },
+  {
+    "name": "04_speed",
+    "png_size": [
+      2600,
+      1800
+    ],
+    "pixel_std": 42.96269742725254,
+    "pdf_vector": true,
+    "png_sha256": "ddf8bb72b06e6ef5d37b53449fa06ea02162c8082b3b615cac1999f34ddc2168",
+    "pdf_sha256": "87f6c180674a652d187cc862356edf4d9ccf9e2e4560d56a9451732f1a23ee89",
+    "visually_checked": true
+  },
+  {
+    "name": "05_yaw",
+    "png_size": [
+      2600,
+      1800
+    ],
+    "pixel_std": 47.41462012869465,
+    "pdf_vector": true,
+    "png_sha256": "2a20a363a7781ae0d27b21a0fbbaecc980551c1b2dc8e5d3de113d9cef10842e",
+    "pdf_sha256": "a020984817c13ade2bc783faacc858ef3a215958db3106b477d0f439def6a494",
+    "visually_checked": true
+  },
+  {
+    "name": "06_heading",
+    "png_size": [
+      2600,
+      1800
+    ],
+    "pixel_std": 40.53049515222478,
+    "pdf_vector": true,
+    "png_sha256": "8332dbe3979e1a65d2727923dd892c4534d2719202f4abc77c6202e927e37575",
+    "pdf_sha256": "00b7eeb1330f859b97589ae2323286ea4f5d22343bf4c1f7dc7b8faf984f8699",
+    "visually_checked": true
+  },
+  {
+    "name": "07_wheels",
+    "png_size": [
+      2400,
+      2000
+    ],
+    "pixel_std": 34.02818067781643,
+    "pdf_vector": true,
+    "png_sha256": "4ccfea0fce6aa623d56c346b26d2d1b7cdbd38dc66e0bf4ca080da91e78d64f4",
+    "pdf_sha256": "5b99416ae3a2a21afc0369581ef2aceacedf85f70f1241d421c68f8b818d4783",
+    "visually_checked": true
+  },
+  {
+    "name": "08_torque",
+    "png_size": [
+      2400,
+      2000
+    ],
+    "pixel_std": 34.55242219353184,
+    "pdf_vector": true,
+    "png_sha256": "354d70076f855eb03fee788d9e0fe4507be49b066d73449ed5b5850775e7bebc",
+    "pdf_sha256": "ac9c99c416251957109a19386b48334a468d160a7ccc5687ecf9a910d7bc68bf",
+    "visually_checked": true
+  },
+  {
+    "name": "09_contact",
+    "png_size": [
+      2400,
+      2000
+    ],
+    "pixel_std": 73.29256922293129,
+    "pdf_vector": true,
+    "png_sha256": "81988b2dbfda61bceb670c8337f124b4e9423ec713cc99da0afc19f1be2bcb84",
+    "pdf_sha256": "0e8e8e7f68ce9c1199ef2d6e29b2dd81e6044f1cd48c7a2baf462660a6300081",
+    "visually_checked": true
+  },
+  {
+    "name": "10_mismatch",
+    "png_size": [
+      2400,
+      2000
+    ],
+    "pixel_std": 61.05239045837473,
+    "pdf_vector": true,
+    "png_sha256": "73004191362a008f56bdfd5aa97efe489ef995fc56f1f86fccedde53bd8b55d0",
+    "pdf_sha256": "f2a5aab40be566332dea827e6a838b4ee99a07bd2bd7a5b4b1307df84be61438",
+    "visually_checked": true
+  },
+  {
+    "name": "11_task_error",
+    "png_size": [
+      2400,
+      2200
+    ],
+    "pixel_std": 45.336861310116,
+    "pdf_vector": true,
+    "png_sha256": "2f2892dc97f952820ccac074a074040dd75b4bb5d900b889e7f8008fc911caf8",
+    "pdf_sha256": "fd3b3c873478b5c191ef9c7e2776f6c9619505fd81cfc8be94f6e7ebd1c6f3f8",
+    "visually_checked": true
+  },
+  {
+    "name": "12_kinematics",
+    "png_size": [
+      2400,
+      1000
+    ],
+    "pixel_std": 38.47325726788981,
+    "pdf_vector": true,
+    "png_sha256": "7ca46b8a5aaaf250b40c6b6372d4a90fae1a92790cec8c00d5f4d16c9ed128cd",
+    "pdf_sha256": "90fc38558f66c894b898f000f2d9a86b189077a383cb7cd2ebb1e07caf4fab5c",
+    "visually_checked": true
+  },
+  {
+    "name": "13_deployment",
+    "png_size": [
+      2400,
+      1800
+    ],
+    "pixel_std": 66.30167088214417,
+    "pdf_vector": true,
+    "png_sha256": "e2eb2ce737126a50875e6a57b9cdd8e9a3494794fd18bd9e9a7777ac8af2a645",
+    "pdf_sha256": "d1c0fdf2a314ff9d172c21e6c33a5d1bfce076230d6a88a8edeafb16b00966d6",
+    "visually_checked": true
+  },
+  {
+    "name": "14_repeat",
+    "png_size": [
+      2400,
+      1600
+    ],
+    "pixel_std": 37.04547662390896,
+    "pdf_vector": true,
+    "png_sha256": "1225828140e83274f2f65d6d49290cdf86ea83735c8a60b11272bc2b637a5d4a",
+    "pdf_sha256": "543995d71c90f1031f982fd8099c7ddfed240700afac4947a631da2e842e65ac",
+    "visually_checked": true
+  },
+  {
+    "name": "15_contact_zoom",
+    "png_size": [
+      2400,
+      1600
+    ],
+    "pixel_std": 42.276071301460874,
+    "pdf_vector": true,
+    "png_sha256": "d589ffd1e9a434e1865a100fcb1e8d3b9a25dae4b7deaa4d321b27fcc1f4c09c",
+    "pdf_sha256": "0102499fd2e3f96cb1d244150cfb8d6e0e627a0ed41a4f5bbe88a48dbb19a0cc",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D15-L",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 50.86002658521823,
+    "pdf_vector": true,
+    "png_sha256": "c0d0072af55629edaab5d94f23b9ae8d356b346c1d36f1c2fab9cec034447302",
+    "pdf_sha256": "0f299f075973fbc99b65f43bdf04b47548b70f88f142625d3496030068c5cff7",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D15-R",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 51.411974043294585,
+    "pdf_vector": true,
+    "png_sha256": "4e10ec438446e2cdff44adb45bb986a0bf43552b9e2202b0da59166416098a13",
+    "pdf_sha256": "691dfa7f718cb6d458c970ddedf5a7a2de20c8572a43e22730339f6fa0cdcb88",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D15-S",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 52.594086189191664,
+    "pdf_vector": true,
+    "png_sha256": "699448693ebe3ab4fb5e4f31b296b861da36105c296ef96a836f92cd35bd2791",
+    "pdf_sha256": "3bfe795af81089329cd69368387a16f25341550704ee871420f37d8fd49b9c69",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D30-L",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 50.82420908573419,
+    "pdf_vector": true,
+    "png_sha256": "bcf0ade0eef612e4af109277d20adc53e3571e42853f78ee4d3ffc1314355b3f",
+    "pdf_sha256": "f60686ebf8841903e8c777f850af6b9a02de7d4cdb1430dcad843382da333af5",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D30-L-repeat",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 50.88735858500049,
+    "pdf_vector": true,
+    "png_sha256": "22dbcbf391507f30e2eb220f4e7d995d78328815624d87af741ee15c8b1f24fb",
+    "pdf_sha256": "2ca48d4f74c9a663a1b693578caaed71d45eb8b35f0f90001823f170a28c03b1",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D30-R",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 51.35103688399747,
+    "pdf_vector": true,
+    "png_sha256": "bc1894eab78de5145f8ee2523a97efe3c4e955aa88e8943814323b0abbbd7d35",
+    "pdf_sha256": "261c07582e907ef61cae9c7bb67779278e52192a0a527621fb2aa2cbe99f94df",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D30-S",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 52.15717429015265,
+    "pdf_vector": true,
+    "png_sha256": "5835d0c4ee80038b86b21145888fadd7f6b8ffd6b8169fbff0a75e20b6668544",
+    "pdf_sha256": "a7640b37bfc4690136f025ce44ffa4cae8309853d0d0045be2919384b00cce2a",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D40-L",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 51.133942918244564,
+    "pdf_vector": true,
+    "png_sha256": "8f01d4334272413fccd4d9297dcf7bd30d189bcc8221ca0c9b56044604486eb1",
+    "pdf_sha256": "9a3250945728ddd85c6a161a2dc177828c87e2670b0b8f0480ef6e21627463d7",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D40-R",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 51.29249476207415,
+    "pdf_vector": true,
+    "png_sha256": "052fa34a7c653fa1f92104a3b9d74a60aabceb272a5a7be45cf0a314907e8112",
+    "pdf_sha256": "0303afdbac4bdeedacf89fd2fe4bfbbdaa41c79e9759aca2a82adec52db3639d",
+    "visually_checked": true
+  },
+  {
+    "name": "appendix_D40-S",
+    "png_size": [
+      2600,
+      2000
+    ],
+    "pixel_std": 53.00530583041738,
+    "pdf_vector": true,
+    "png_sha256": "57055ccf7e1b8680a11428fdfb5d1f224fd2d5d40ff5f2e2bbbdde5c4d16630e",
+    "pdf_sha256": "ea258e6aa38980a4b1aed506caa8a9314768ee965c7316dcabac1d734ca78bd1",
+    "visually_checked": true
+  }
+]

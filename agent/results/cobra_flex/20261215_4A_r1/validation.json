@@ -1,0 +1,18 @@
+{
+  "engineering_complete": true,
+  "physical_starts": 10,
+  "completed": 10,
+  "physics_steps": 479700,
+  "wheel_rows": 1918800,
+  "full_frozen_config_equal": true,
+  "source_usd_unchanged": true,
+  "contact_passed_cases": [],
+  "all_contact_pass": false,
+  "qualified_normal_training_data": false,
+  "hardware_validated": false,
+  "only4A": true,
+  "no_controller_changes": true,
+  "tests_pass": true,
+  "figures_visually_checked": true,
+  "meaning": "Engineering completeness != task tracking accuracy != numerical contact qualification. Wait for external review."
+}

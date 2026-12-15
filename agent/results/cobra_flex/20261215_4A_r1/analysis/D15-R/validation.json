@@ -1,0 +1,50 @@
+{
+  "integrity": true,
+  "detail_contact_valid": true,
+  "detail_errors": [],
+  "detail_normal_max_error_n": 1.5795230865478537e-06,
+  "maximum_contact_count": 3,
+  "maximum_friction_anchor_count": 2,
+  "joint_mapping": {
+    "front_left": [
+      0
+    ],
+    "front_right": [
+      1
+    ],
+    "rear_left": [
+      2
+    ],
+    "rear_right": [
+      3
+    ]
+  },
+  "wheel_center_velocity_check": {
+    "front_left": {
+      "velocity_position_rmse_m_s": 0.00021531774351480292
+    },
+    "front_right": {
+      "velocity_position_rmse_m_s": 0.00021952055806846908
+    },
+    "rear_left": {
+      "velocity_position_rmse_m_s": 0.0002161710021680849
+    },
+    "rear_right": {
+      "velocity_position_rmse_m_s": 0.00021754465928914936
+    }
+  },
+  "contact_gate_pass": false,
+  "raw_hashes": {
+    "physics_steps.csv": "a83378704f5a0d5b757b7a35e7afa1becb9adf158d7cd6daaabbb85b4ef6b0e8",
+    "physics_truth.csv": "007133f939bcd5332ae9ed77e3ba2641c75d644ec6fe0440e61747ce1cb03621",
+    "deployment_observations.csv": "2e3c13235f53a8b4fb60b0c2026e82d29da53cd25762913d90a0d3b8967c9bac",
+    "metadata.json": "e5ab4a3d1937e0fdd35d3c96e0d306931e3ede91ecc1642d7a15e56dd0cf0abe",
+    "config.json": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc",
+    "asset_audit.json": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "command_mapping.csv": "1323e2577489ffa8a1a290ca0724cf1101d0248e4c26975780c70a5367cd7e9f",
+    "initial_state.json": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742",
+    "contact_details.csv": "ce2db93c1b74efb332d6905212d426d64adf27dda52cdb53230807cbee6249ec",
+    "contact_detail_audit.csv": "f7ffed14c87362940dc66704b7470079a1491c4a6c692ed462d8601d52dae8fb"
+  },
+  "criteria_version": "cobra-dry-turning-4A-v1"
+}

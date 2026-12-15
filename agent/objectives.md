@@ -2,7 +2,27 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Active objective: Cobra Flex local low-traction protective control
+## Active objective: pump-room patrol, causal interaction anomaly and task risk
+
+2026-12-15 explicit user supersession, actual main@086c4a68efab:
+execute only4A dry straight/turn ability. Temporal proprioception -> abnormal
+wheel-ground response -> known task-demand-conditioned risk -> graded response
+is the new main line. Rear-before-entry stopping is a retained special case.
+See `CobraFlex_pump_room_roadmap_v2.md` for4A/4B/4C/5-9 and historical mapping.
+Freeze full kp_x2/USD, .5ms/1ms/50ms, .159m nominal mapping; ten dry runs.
+No new controller or low-traction study. Contact/motion/model credibility are
+separate gates. Finish analysis/archive then stop for external review.
+
+Completed4A:10 successful physical starts,158 offline tests/zero skips,
+25 inspected PNG/PDF figures. Straight speed tracking is good, but all six
+moving turns fail to establish the requested yaw response; all full-run
+contact audits fail the historical2ms threshold. Radius/track identification
+is NA; these are not qualified normal-turn training data. Do not start4B.
+Next proposed work, NOT authorized: bounded normal-turn execution/contact
+diagnosis, then kinematic calibration only after actual differential motion
+is established. Preserve all physics/gains and negative results for review.
+
+## Historical objectives (preserved, superseded where conflicting)
 
 Updated 2026-12-15. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the

@@ -1,0 +1,7 @@
+{
+  "continuous_turn_in_s": null,
+  "planner_first_nonzero_yaw_send_s": null,
+  "wire_first_nonzero_yaw_send_s": null,
+  "planner_last_nonzero_yaw_end_s": null,
+  "definition": "Interval-average reference can start up to50ms before continuous ramp boundary. All commands known clock schedule, not state triggered. Stage statistics use preregistered continuous boundaries."
+}

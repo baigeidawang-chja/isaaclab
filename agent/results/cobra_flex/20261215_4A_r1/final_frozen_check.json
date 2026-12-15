@@ -1,0 +1,7 @@
+{
+  "changed_files": [],
+  "checked_files": 45,
+  "usd_unchanged": true,
+  "head": "086c4a68efab0f741e6735e9d1cd81026ac40e7d",
+  "status": " M .vscode/browse.vc.db-shm\n M AGENTS.md\n m WheeledLab\n M agent/cobra_progress.md\n M agent/objectives.md\n M scripts/user/eval_cobra_flex.py\n m tdmpc2/tdmpc2\n?? agent/CobraFlex_pump_room_roadmap_v2.md\n?? agent/experiments/2026-12-15_cobra_flex_dry_turning.md\n?? agent/research/cobra_flex/4A_measurement_contract.md\n?? agent/results/cobra_flex/20261215_4A_r1/\n?? scripts/user/analyze_cobra_dry_turning.py\n?? scripts/user/plot_cobra_dry_turning.py\n?? scripts/user/run_cobra_dry_turning.py\n?? scripts/user/summarize_cobra_dry_turning.py\n?? scripts/user/test_cobra_dry_turning.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.json\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning_run.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/turning_recording.py\n"
+}

@@ -1,0 +1,36 @@
+{
+  "task": "CobraFlex-DryTurning-4A-v1",
+  "scenario": "dry_turning",
+  "case": "D30-L",
+  "steps": 423,
+  "physics_steps": 42300,
+  "wheel_physics_rows": 169200,
+  "settling_steps": 2000,
+  "deployment_rows": 423,
+  "duration_s": 21.150000000000002,
+  "physics_dt_s": 0.0005,
+  "servo_update_period_s": 0.001,
+  "control_dt_s": 0.05,
+  "seed": 42,
+  "termination_reason": "evaluation_horizon",
+  "automatic_resets": 0,
+  "mpc_used": false,
+  "policy_used": false,
+  "protection_used": false,
+  "hardware_validated": false,
+  "iq_valid": false,
+  "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "current_source": "derived model torque/Kt, not measured Iq",
+  "command_effect": "ideal simultaneous atsend; servo/ramp discrete1ms; existing async feedback retained",
+  "runtime": {
+    "python": "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "isaac_sim": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "versions": {
+      "isaaclab": "0.34.1",
+      "torch": "2.5.1+cu124",
+      "numpy": "1.26.0"
+    }
+  },
+  "wall_time_s": 186.37195476901252
+}

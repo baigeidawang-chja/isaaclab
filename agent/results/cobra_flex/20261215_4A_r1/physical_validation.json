@@ -1,0 +1,172 @@
+[
+  {
+    "case": "D15-S",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D15-L",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D15-R",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D30-S",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D30-L",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D30-R",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D40-S",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D40-L",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D40-R",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  },
+  {
+    "case": "D30-L-repeat",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "full_config_matches": true,
+    "asset_hash": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1",
+    "ground_collisions": [
+      {
+        "collision": "/World/ground/GroundPlane/CollisionPlane",
+        "material": "/World/ground/physicsMaterial",
+        "static_friction": 0.800000011920929,
+        "dynamic_friction": 0.6000000238418579,
+        "combine": "min"
+      }
+    ],
+    "single_effective_servo": true,
+    "detail_contact_valid": true
+  }
+]

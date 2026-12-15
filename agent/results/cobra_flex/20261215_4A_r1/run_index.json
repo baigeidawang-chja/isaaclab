@@ -1,0 +1,592 @@
+[
+  {
+    "id": "D15-S",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-S",
+    "schedule": {
+      "case": "D15-S",
+      "speed_m_s": 0.15,
+      "direction": 0,
+      "yaw_rad_s": 0.0,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 22.569321089316325
+        },
+        {
+          "name": "turn_out",
+          "start_s": 22.569321089316325,
+          "end_s": 23.069321089316325
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 23.069321089316325,
+          "end_s": 28.735987755982993
+        },
+        {
+          "name": "deceleration",
+          "start_s": 28.735987755982993,
+          "end_s": 30.735987755982993
+        },
+        {
+          "name": "final_hold",
+          "start_s": 30.735987755982993,
+          "end_s": 33.73598775598299
+        }
+      ],
+      "nominal_end_s": 33.73598775598299,
+      "steps": 675
+    }
+  },
+  {
+    "id": "D15-L",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-L",
+    "schedule": {
+      "case": "D15-L",
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 22.569321089316325
+        },
+        {
+          "name": "turn_out",
+          "start_s": 22.569321089316325,
+          "end_s": 23.069321089316325
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 23.069321089316325,
+          "end_s": 28.735987755982993
+        },
+        {
+          "name": "deceleration",
+          "start_s": 28.735987755982993,
+          "end_s": 30.735987755982993
+        },
+        {
+          "name": "final_hold",
+          "start_s": 30.735987755982993,
+          "end_s": 33.73598775598299
+        }
+      ],
+      "nominal_end_s": 33.73598775598299,
+      "steps": 675
+    }
+  },
+  {
+    "id": "D15-R",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D15-R",
+    "schedule": {
+      "case": "D15-R",
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 22.569321089316325
+        },
+        {
+          "name": "turn_out",
+          "start_s": 22.569321089316325,
+          "end_s": 23.069321089316325
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 23.069321089316325,
+          "end_s": 28.735987755982993
+        },
+        {
+          "name": "deceleration",
+          "start_s": 28.735987755982993,
+          "end_s": 30.735987755982993
+        },
+        {
+          "name": "final_hold",
+          "start_s": 30.735987755982993,
+          "end_s": 33.73598775598299
+        }
+      ],
+      "nominal_end_s": 33.73598775598299,
+      "steps": 675
+    }
+  },
+  {
+    "id": "D30-S",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-S",
+    "schedule": {
+      "case": "D30-S",
+      "speed_m_s": 0.3,
+      "direction": 0,
+      "yaw_rad_s": 0.0,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 10.666666666666668
+        },
+        {
+          "name": "turn_in",
+          "start_s": 10.666666666666668,
+          "end_s": 11.166666666666668
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 11.166666666666668,
+          "end_s": 13.284660544658163
+        },
+        {
+          "name": "turn_out",
+          "start_s": 13.284660544658163,
+          "end_s": 13.784660544658163
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 13.784660544658163,
+          "end_s": 16.117993877991495
+        },
+        {
+          "name": "deceleration",
+          "start_s": 16.117993877991495,
+          "end_s": 18.117993877991495
+        },
+        {
+          "name": "final_hold",
+          "start_s": 18.117993877991495,
+          "end_s": 21.117993877991495
+        }
+      ],
+      "nominal_end_s": 21.117993877991495,
+      "steps": 423
+    }
+  },
+  {
+    "id": "D30-L",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-L",
+    "schedule": {
+      "case": "D30-L",
+      "speed_m_s": 0.3,
+      "direction": 1,
+      "yaw_rad_s": 0.6,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 10.666666666666668
+        },
+        {
+          "name": "turn_in",
+          "start_s": 10.666666666666668,
+          "end_s": 11.166666666666668
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 11.166666666666668,
+          "end_s": 13.284660544658163
+        },
+        {
+          "name": "turn_out",
+          "start_s": 13.284660544658163,
+          "end_s": 13.784660544658163
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 13.784660544658163,
+          "end_s": 16.117993877991495
+        },
+        {
+          "name": "deceleration",
+          "start_s": 16.117993877991495,
+          "end_s": 18.117993877991495
+        },
+        {
+          "name": "final_hold",
+          "start_s": 18.117993877991495,
+          "end_s": 21.117993877991495
+        }
+      ],
+      "nominal_end_s": 21.117993877991495,
+      "steps": 423
+    }
+  },
+  {
+    "id": "D30-R",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-R",
+    "schedule": {
+      "case": "D30-R",
+      "speed_m_s": 0.3,
+      "direction": -1,
+      "yaw_rad_s": -0.6,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 10.666666666666668
+        },
+        {
+          "name": "turn_in",
+          "start_s": 10.666666666666668,
+          "end_s": 11.166666666666668
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 11.166666666666668,
+          "end_s": 13.284660544658163
+        },
+        {
+          "name": "turn_out",
+          "start_s": 13.284660544658163,
+          "end_s": 13.784660544658163
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 13.784660544658163,
+          "end_s": 16.117993877991495
+        },
+        {
+          "name": "deceleration",
+          "start_s": 16.117993877991495,
+          "end_s": 18.117993877991495
+        },
+        {
+          "name": "final_hold",
+          "start_s": 18.117993877991495,
+          "end_s": 21.117993877991495
+        }
+      ],
+      "nominal_end_s": 21.117993877991495,
+      "steps": 423
+    }
+  },
+  {
+    "id": "D40-S",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-S",
+    "schedule": {
+      "case": "D40-S",
+      "speed_m_s": 0.4,
+      "direction": 0,
+      "yaw_rad_s": 0.0,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 9.0
+        },
+        {
+          "name": "turn_in",
+          "start_s": 9.0,
+          "end_s": 9.5
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 9.5,
+          "end_s": 10.963495408493621
+        },
+        {
+          "name": "turn_out",
+          "start_s": 10.963495408493621,
+          "end_s": 11.463495408493621
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 11.463495408493621,
+          "end_s": 12.963495408493621
+        },
+        {
+          "name": "deceleration",
+          "start_s": 12.963495408493621,
+          "end_s": 14.963495408493621
+        },
+        {
+          "name": "final_hold",
+          "start_s": 14.963495408493621,
+          "end_s": 17.96349540849362
+        }
+      ],
+      "nominal_end_s": 17.96349540849362,
+      "steps": 360
+    }
+  },
+  {
+    "id": "D40-L",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-L",
+    "schedule": {
+      "case": "D40-L",
+      "speed_m_s": 0.4,
+      "direction": 1,
+      "yaw_rad_s": 0.8,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 9.0
+        },
+        {
+          "name": "turn_in",
+          "start_s": 9.0,
+          "end_s": 9.5
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 9.5,
+          "end_s": 10.963495408493621
+        },
+        {
+          "name": "turn_out",
+          "start_s": 10.963495408493621,
+          "end_s": 11.463495408493621
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 11.463495408493621,
+          "end_s": 12.963495408493621
+        },
+        {
+          "name": "deceleration",
+          "start_s": 12.963495408493621,
+          "end_s": 14.963495408493621
+        },
+        {
+          "name": "final_hold",
+          "start_s": 14.963495408493621,
+          "end_s": 17.96349540849362
+        }
+      ],
+      "nominal_end_s": 17.96349540849362,
+      "steps": 360
+    }
+  },
+  {
+    "id": "D40-R",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D40-R",
+    "schedule": {
+      "case": "D40-R",
+      "speed_m_s": 0.4,
+      "direction": -1,
+      "yaw_rad_s": -0.8,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 9.0
+        },
+        {
+          "name": "turn_in",
+          "start_s": 9.0,
+          "end_s": 9.5
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 9.5,
+          "end_s": 10.963495408493621
+        },
+        {
+          "name": "turn_out",
+          "start_s": 10.963495408493621,
+          "end_s": 11.463495408493621
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 11.463495408493621,
+          "end_s": 12.963495408493621
+        },
+        {
+          "name": "deceleration",
+          "start_s": 12.963495408493621,
+          "end_s": 14.963495408493621
+        },
+        {
+          "name": "final_hold",
+          "start_s": 14.963495408493621,
+          "end_s": 17.96349540849362
+        }
+      ],
+      "nominal_end_s": 17.96349540849362,
+      "steps": 360
+    }
+  },
+  {
+    "id": "D30-L-repeat",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_dry_turning/20261215_4A_r1/D30-L-repeat",
+    "schedule": {
+      "case": "D30-L-repeat",
+      "speed_m_s": 0.3,
+      "direction": 1,
+      "yaw_rad_s": 0.6,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 10.666666666666668
+        },
+        {
+          "name": "turn_in",
+          "start_s": 10.666666666666668,
+          "end_s": 11.166666666666668
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 11.166666666666668,
+          "end_s": 13.284660544658163
+        },
+        {
+          "name": "turn_out",
+          "start_s": 13.284660544658163,
+          "end_s": 13.784660544658163
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 13.784660544658163,
+          "end_s": 16.117993877991495
+        },
+        {
+          "name": "deceleration",
+          "start_s": 16.117993877991495,
+          "end_s": 18.117993877991495
+        },
+        {
+          "name": "final_hold",
+          "start_s": 18.117993877991495,
+          "end_s": 21.117993877991495
+        }
+      ],
+      "nominal_end_s": 21.117993877991495,
+      "steps": 423
+    }
+  }
+]

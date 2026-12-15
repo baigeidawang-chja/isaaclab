@@ -1,0 +1,7 @@
+{
+  "scripts/user/run_cobra_dry_turning.py": "94a97e54db98f99d64b6f4489c9d5caa8040a595f79fe5b91447427312c27ee4",
+  "scripts/user/analyze_cobra_dry_turning.py": "8f9669dba01f6a1f936e34b22b3facdfb2018fe53f7c942f678645ecbe671469",
+  "scripts/user/test_cobra_dry_turning.py": "c5256d724af6a55d6ff05efb967c8c16e4fbab0387b3ad4b1137be2da86601b9",
+  "scripts/user/plot_cobra_dry_turning.py": "02c6fdfd4ebef122450e7ac8067032793f95db19596c608e4e848428e0fd2c86",
+  "scripts/user/summarize_cobra_dry_turning.py": "cf2b41826775aba6678943de4e570272a2254d2b742e982b44e72503cd9896bf"
+}

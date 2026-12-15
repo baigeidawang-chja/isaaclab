@@ -1,0 +1,11 @@
+{
+  "files": {
+    "/home/chja/isaacsim/extsPhysics/omni.physics.tensors/omni/physics/tensors/impl/api.py": "bb5e684dce25e0ad7f3e03ec395ec4729d55203f3b3a58bfa824b8d106c0e54b",
+    "/home/chja/IsaacLab/source/isaaclab/isaaclab/assets/articulation/articulation_data.py": "94ccd1e11643363023885da3b9cfcdb6a12f464a166b7d623a2daa8b8887e977"
+  },
+  "contact_api": "bottom-level RigidContactView.get_contact_data/get_friction_data; cloned arrays; dt=.0005s",
+  "official_issue": "https://github.com/isaac-sim/IsaacSim/issues/122",
+  "issue_scope": "reported on5.0, maintainer did not reproduce; local4.5 source independently inspected",
+  "official_45_page_access": "failed; no claim of verified online4.5 documentation",
+  "normal_unit_crosscheck": "sum support independently compared to actual mass*9.81; not a tangential-force calibration"
+}

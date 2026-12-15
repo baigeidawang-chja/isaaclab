@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-15",
+  "method": "Individual PNG inspection with view_image; PDF exported from the same figures and checked for vector content. No curve smoothing or data alteration.",
+  "inspected": [
+    "01_scene", "02_trajectories", "03_mirror", "04_speed", "05_yaw",
+    "06_heading", "07_wheels", "08_torque", "09_contact", "10_mismatch",
+    "11_task_error", "12_kinematics", "13_deployment", "14_repeat", "15_contact_zoom",
+    "appendix_D15-S", "appendix_D15-L", "appendix_D15-R",
+    "appendix_D30-S", "appendix_D30-L", "appendix_D30-R",
+    "appendix_D40-S", "appendix_D40-L", "appendix_D40-R", "appendix_D30-L-repeat"
+  ],
+  "fixed_layout_issues": [
+    "01 moved approach label above trajectory to prevent X-label overlap",
+    "03 retained equal XY with planned route; added millimeter mirrored-Y difference panel",
+    "12 explicit six-case X positions for all-NA data; NA text moved below legend"
+  ],
+  "checks": {
+    "xy_equal_aspect": true,
+    "units_and_time_basis_visible": true,
+    "phase_markers_and_raw_contact_zoom": true,
+    "all_ten_case_appendices": true,
+    "all_six_invalid_radius_and_track_marked_NA": true,
+    "no_claim_of_completed_turn": true,
+    "physics_data_unchanged": true
+  },
+  "limitations": [
+    "Body overview plots use 50ms display sampling; statistical gates use raw0.5ms physics",
+    "Dense raw normal-force traces retain spikes; figure15 provides a readable local view",
+    "Legends identify overlapping curves; exact technical repeat overlaps intentionally",
+    "Illustrative equipment is offline only and not a collision object"
+  ]
+}

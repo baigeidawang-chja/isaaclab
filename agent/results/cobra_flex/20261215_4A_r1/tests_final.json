@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "scripts/user",
+    "-p",
+    "test_cobra*.py"
+  ],
+  "env_override": {
+    "COBRA_PREENTRY_DATA_ROOT": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_slope_strip/20261210_slope_r1"
+  },
+  "returncode": 0
+}
