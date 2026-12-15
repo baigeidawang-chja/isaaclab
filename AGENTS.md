@@ -27,7 +27,38 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 The current active development phase is:
 
-**Cobra stage 3B-R completed; awaiting review, no automatic 3C**
+**Cobra stage 3C-1 completed: await external review**
+
+Completed2026-12-15 at main@65b0312: five new successful physical starts plus
+one matching historical V2-D reuse; no additional physics authorized. All six
+exited. V1 oil had no confirmed progress failure; V2/V3 oil confirmed16/16.25s,
+recovered28.80/28.85s and exited36.1365/36.2015s. The ramp reduced initial
+wheel-ground mismatch, not observed passage time. Own-reference labels and
+equal-reference physical comparisons must remain separate. V1 dry has an
+original strict contact-audit failure; V2/V3 dry pass. Historical20 refs retain
+10 dry task passes but only6 full strict passes. Preserve these limitations.
+All pre15s matched histories are exact; paired early evidence is NOT a
+single-vehicle alarm, unknown-future prediction or safe braking deadline.
+121 offline tests passed,15 PNG/PDF figures inspected. Record:
+`agent/experiments/2026-12-15_cobra_flex_motion_demand.md`.
+STOP: no3C-2/3C-3, further physics, control/probe/training, commit or push
+without new authorization. Frozen kp_x2 remains a comparison baseline,
+not certified slope position hold. Instructions below describe completed work.
+
+2026-12-15 user review conditionally accepted3B-R and authorized ONLY3C-1,
+superseding the historical waiting clauses below. Baseline main@65b0312.
+Use `eval_cobra_flex.py --scenario motion_demand --motion-demand V1|V2|V3`:
+8percent, original origin, physics0.5ms/servo1ms/control50ms, frozen kp_x2,
+USD/materials/contact/feedback. Six dry/oil results, at most6 NEW starts;
+reuse fully matching historical V2-D. No smoke, retries, braking, probes,
+other origins or tuning. Audit dry fully and seal before oil; keep original
+strict contact failures visible, exploratory evidence is not a qualified
+danger-positive. Preserve actual bbox-radius command mapping. Run at least30s,
+exit+2s up to75s; geometry only manages evaluation end. Analyze actual-time
+tails, 18 shared0-30 reference cross-evaluations and causal pre15s histories.
+No3C-2/3C-3, controller, training, commit or push. Stop after3C-1 for review.
+
+Historical3B-R completion:
 
 3B-R completed exactly four successful new physical starts;20 unbraked
 references analyzed. Historical128 branches remain99 strict/106 final-recovery

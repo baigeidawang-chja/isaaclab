@@ -10,6 +10,7 @@ from analyze_cobra_brake_hold_review import MODULE, read, write_json, digest, fr
 from brake_hold_review import at_time
 from progress_failure import evaluate
 from numerical_reliability import recovery_descriptions, align_common, first_sustained_difference
+from motion_demand import tail_mean
 
 
 def phase_of(t, row):
@@ -157,8 +158,8 @@ def progress_result(path):
         failure_confirm_s=confirmed[0]['confirmation_s'] if confirmed else None,
         original_recovery_s=confirmed[0]['recovery_observed_s'] if confirmed else None,
         all_exited=bool(len(allout)),exit_s=float(f.post_time_s.iloc[allout[0]]) if len(allout) else None,
-        final_1s_progress_m_s=float(actual[end>29+1e-9].sum()),
-        final_5s_progress_m_s=float(actual[end>25+1e-9].sum()/5),total_progress_m=float(actual.sum()),
+        final_1s_progress_m_s=tail_mean(start,end,actual/(end-start),1),
+        final_5s_progress_m_s=tail_mean(start,end,actual/(end-start),5),total_progress_m=float(actual.sum()),
         initial_rollback_m=float(np.max(np.maximum.accumulate(position[t<=3+1e-9])-position[t<=3+1e-9])),
         **geom,**recovery_descriptions(start,end,actual,expected,eligible,events,desc))
     row['first_front_s']=min(geom[q+'_entry_s'] for q in WHEELS[:2])

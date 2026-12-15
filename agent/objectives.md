@@ -8,7 +8,18 @@ Updated 2026-12-15. The active platform is the four-wheel differential-drive
 Cobra Flex, under `traction_protective_control/cobra_flex`. Preserve the
 Car4WD/Ackermann/PPO work below as history, not active configuration.
 
-Completed authorization:3B-R numerical credibility/failure/evidence review,
+Current status:3C-1 completed2026-12-15 at main@65b0312. Five new successful
+physics starts plus matching V2-D reuse; six complete results, all exited.
+No further physical execution is authorized. Await external review before
+3C-2/3C-3 or any controller work. Frozen0.5ms physics/1ms servo is a research
+configuration, not ground truth. V1 is contact-audit-limited; V2/V3 dry pass.
+V2/V3 oil transient progress failure recovered and exited; ramp did not improve
+observed exit time. Same pre15 history cannot identify unreceived future demand.
+See `agent/experiments/2026-12-15_cobra_flex_motion_demand.md` and the latest
+section of `agent/cobra_progress.md`. Historical gate statements below are
+retained as history, superseded only by explicitly authorized completed work.
+
+Historical completed authorization:3B-R numerical credibility/failure/evidence review,
 main@4d0d86cb5569710403788cc44f7066005d9a45f5. User accepted supplemental
 engineering, not hold reliability or convergence. Reuse16 references and128
 brakes, add ONLY four unbraked quarter-step/fixed1ms-servo runs. Correct NA/gap
@@ -360,3 +371,9 @@ After Phase 1 is stable, advance in separate, controlled stages:
 3. Add failure-risk prediction with explicit labels used for supervision, not as policy observations.
 4. Add protective execution behavior such as active slowdown, stopping, reversing, or takeover.
 5. Compare MLP-PPO with GRU-PPO only after the environment and baseline metrics are stable.
+# 当前活动节点：3C-1（2026-12-15授权）
+
+只执行运动需求与低附着失效形成机理研究。冻结kp_x2、USD、坡面及判据，
+使用0.5ms物理/1ms伺服；六组V1/V2/V3干低配对，上限6次新启动。
+按真实时间审计、保留全部失败，完成后停止等待审核。
+旧3B-R及以下阶段说明均作为历史依据，不构成后续节点的自动授权。

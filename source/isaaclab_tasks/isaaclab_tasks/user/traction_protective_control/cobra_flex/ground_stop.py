@@ -165,9 +165,16 @@ def run(args):
     criteria = json.loads((module/"ground_stop_criteria.json").read_text())
     axle_scene = args.scenario in ("axle_traction", "axle_probe")
     probe, strip, seal = None, None, None
-    review = args.scenario == "brake_hold_review"
-    brake = args.scenario in ("brake_window", "brake_hold_review")
-    slope = args.scenario in ("slope_strip", "brake_window", "brake_hold_review")
+    motion = args.scenario == "motion_demand"
+    review = args.scenario in ("brake_hold_review", "motion_demand")
+    brake = args.scenario in ("brake_window", "brake_hold_review", "motion_demand")
+    slope = args.scenario in ("slope_strip", "brake_window", "brake_hold_review", "motion_demand")
+    motion_log, exit_time = None, None
+    if motion:
+        from . import motion_demand
+        from .protocol import WIRE_FIELDS
+        (out/"motion_demand.json").write_bytes((module/"motion_demand.json").read_bytes())
+        motion_log = CsvStream(out/"command_mapping.csv")
     scheduler = None
     if brake:
         from . import brake_window
@@ -216,6 +223,8 @@ def run(args):
             if args.slope_condition == "oil":
                 seal = brake_window.validate_seal(args.dry_seal, args.grade_percent, args.initial_s_offset,
                                                  args.brake_send_s, args.brake_delay_mode)
+                if motion and json.loads(args.dry_seal.read_text())['motion_demand'] != args.motion_demand:
+                    raise RuntimeError('Dry seal belongs to a different motion demand')
                 (out/"dry_approval.json").write_text(json.dumps(seal, indent=2))
         elif slope and (args.slope_condition == "oil" or args.dry_seal is not None):
             seal = slope_strip.validate_seal(args.dry_seal, strip, args.grade_percent, args.initial_s_offset)
@@ -260,6 +269,8 @@ def run(args):
                         if args.brake_send_s is not None else duration)
             if args.brake_smoke:
                 duration = 2.0
+        if motion:
+            duration = motion_demand.settings()['maximum_duration_s']
         events = [{"time_s": float(t), "name": name} for t,name in zip(boundaries, ["stationary_command","straight_command","stop_command","evaluation_end"])]
         if probe:
             events = [{"time_s": float(t), "name": name} for t, name in zip(boundaries, [s["name"] for s in probe["stages"]]+["evaluation_end"])]
@@ -349,6 +360,8 @@ def run(args):
                 recorder.reference = criteria["reference_speed_m_s"] if index == 1 else 0.
                 if strip:
                     recorder.reference = strip["stages"][index]["speed_m_s"]
+                if motion:
+                    recorder.reference = float(motion_demand.reference(args.motion_demand, t))
                 recorder.planner_status = events[index]["name"]
                 requested = dict.fromkeys(WHEELS, recorder.reference/p["geometry"]["wheel_radius_m"])
                 if probe:
@@ -374,6 +387,11 @@ def run(args):
                     recorder.before_write(); scene.write_data_to_sim(); recorder.after_write()
                     sim.step(render=not args.headless and substep==decimation-1); scene.update(dt)
                     recorder.after_physics(step*decimation+substep,step,substep,index,dt)
+                    if motion and exit_time is None:
+                        tangent = slope_strip.frame(args.grade_percent)[:,0]
+                        if all(np.dot([recorder.last[w][k] for k in ('wheel_x_m','wheel_y_m','wheel_z_m')], tangent)
+                               >= strip['geometry']['end_s_m'] for w in WHEELS):
+                            exit_time = (step*decimation+substep+1)*dt
                     if guard:
                         data = robot.data
                         reason = guard.check(float(data.root_lin_vel_b[0,0]), float(data.root_lin_vel_b[0,1]),
@@ -385,6 +403,17 @@ def run(args):
                                 "role": "offline_truth_simulation_guard_not_deployed_protection"}, indent=2))
                             raise RuntimeError(f"Bounded probe safety abort: {reason}")
                 recorder.after_control(step,index,recorder.reference,0.,packet,control_dt)
+                if motion:
+                    mapping = dict(control_step=step,command_time_s=t,post_time_s=(step+1)*control_dt,
+                                   reference_speed_m_s=recorder.reference,command_radius_m=p['geometry']['wheel_radius_m'])
+                    for w in WHEELS:
+                        mapping.update({f'{w}_pre_encoding_rad_s':requested[w], f'{w}_wire_units':packet[WIRE_FIELDS[w]],
+                            f'{w}_decoded_rad_s':recorder.message[w], f'{w}_ramped_rad_s':recorder.last[w]['target_speed_rad_s'],
+                            f'{w}_actual_rad_s':recorder.last[w]['post_speed_rad_s']})
+                    motion_log.append(mapping)
+                    if (step+1)*control_dt >= motion_demand.evaluation_end(exit_time)-1e-10:
+                        duration = (step+1)*control_dt
+                        break
             recorder.flush()
         metadata = {"task": "CobraFlex-5Body-GroundStop-v1", "scenario": "ground_stop", "smoke": args.ground_smoke,
                     "variant": args.variant, "servo_parameter_status": "simulation_assumption_not_factory_parameters",
@@ -450,6 +479,13 @@ def run(args):
                             numerical_coupling="solver_and_servo" if servo_dt==dt else "solver_only_servo_held_1ms",
                             review_config_sha256=brake_window.digest(module/"brake_hold_review.json"))
             (out/"metadata.json").write_text(json.dumps(metadata,indent=2))
+        if motion:
+            metadata.update(task='CobraFlex-MotionDemand-v1',scenario='motion_demand',motion_demand=args.motion_demand,
+                evaluation_end_s=motion_demand.evaluation_end(exit_time),first_all_exit_s=exit_time,
+                command_schedule=motion_demand.settings()['schedule'],offline_brake_scheduler=False,
+                geometry_used_only_for_evaluation_end=True,
+                motion_demand_config_sha256=brake_window.digest(module/'motion_demand.json'))
+            (out/'metadata.json').write_text(json.dumps(metadata,indent=2))
         print(f"COMPLETE {out}: {metadata['steps']} control, {metadata['physics_steps']} physics",flush=True)
     except BaseException:
         (out/"error.txt").write_text(traceback.format_exc())
@@ -458,5 +494,6 @@ def run(args):
             "wheel_physics_rows": recorder.physics.count if recorder else 0}))
         raise
     finally:
+        if motion_log is not None: motion_log.close()
         if recorder is not None: recorder.close()
         if sim is not None: sim.stop()

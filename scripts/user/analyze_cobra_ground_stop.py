@@ -41,7 +41,7 @@ def braking_geometry(truth, initial):
     return stop, displacement, arc
 
 
-def validate(path, truth, wheels, control, deploy, packets, meta, criteria):
+def validate(path, truth, wheels, control, deploy, packets, meta, criteria, servo_period_s=None):
     n,dt,decimation = meta["physics_steps"],meta["physics_dt_s"],meta["decimation"]
     assert len(truth)==n and len(wheels)==4*n and len(control)==len(deploy)==meta["steps"]
     assert np.array_equal(truth.physics_step,np.arange(n))
@@ -76,7 +76,7 @@ def validate(path, truth, wheels, control, deploy, packets, meta, criteria):
         delta=f.post_position_rad-f.pre_position_rad
         assert np.allclose(np.arctan2(np.sin(delta),np.cos(delta)),f.position_delta_rad,atol=1e-12,rtol=0)
         assert np.allclose(f[f.substep==decimation-1].post_speed_rad_s,control[f"actual_{w}_rad_s"],atol=1e-12,rtol=0)
-        assert abs(f.target_speed_rad_s.diff().dropna()).max() <= dt/criteria["command_ramp_s_per_rpm"]*2*np.pi/60+1e-6
+        assert abs(f.target_speed_rad_s.diff().dropna()).max() <= (servo_period_s or dt)/criteria["command_ramp_s_per_rpm"]*2*np.pi/60+1e-6
         p=packets[packets.wheel==w].reset_index(drop=True)
         assert np.allclose(np.diff(p.scheduled_poll_s),criteria["feedback"]["per_wheel_update_s"],atol=1e-10,rtol=0)
         physical=np.rint(p.sample_time_s/dt).astype(int)-1
