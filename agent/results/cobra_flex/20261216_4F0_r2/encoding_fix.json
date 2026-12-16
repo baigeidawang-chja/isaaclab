@@ -1,0 +1,4 @@
+{
+  "launcher_sha256": "1109208114ff18f70ec4603acd55cb24e042862a80f425fd8d80a16eb6818b9d",
+  "reason": "Explicit UTF-8 JSON export only. Original snapshots immutable. Reference failed during local message serialization after 1500 cycles; rerun reference."
+}

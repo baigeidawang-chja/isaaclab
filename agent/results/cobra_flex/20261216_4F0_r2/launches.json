@@ -1,0 +1,146 @@
+[
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r1/baseline",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "baseline",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r1/baseline"
+    ],
+    "at": "2026-12-16T21:56:33.623498+08:00",
+    "end": "2026-12-16T21:58:15.841419+08:00",
+    "os_exit": 0,
+    "seconds": 102.21792006492615,
+    "accepted": false
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/baseline",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "baseline",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/baseline"
+    ],
+    "at": "2026-12-16T21:58:36.051137+08:00",
+    "end": "2026-12-16T22:03:25.694409+08:00",
+    "os_exit": 0,
+    "seconds": 289.64327001571655,
+    "accepted": true
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/grid",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "grid",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/grid"
+    ],
+    "at": "2026-12-16T22:03:28.554469+08:00",
+    "end": "2026-12-16T22:04:33.533476+08:00",
+    "os_exit": 0,
+    "seconds": 64.97900652885437,
+    "accepted": true
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/failed_reference",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "reference",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/reference"
+    ],
+    "at": "2026-12-16T22:04:38.729726+08:00",
+    "end": "2026-12-16T22:09:36.736835+08:00",
+    "os_exit": 0,
+    "seconds": 298.00710821151733,
+    "accepted": false
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/reference",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "reference",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/reference"
+    ],
+    "at": "2026-12-16T22:10:11.152875+08:00",
+    "end": "2026-12-16T22:15:22.499751+08:00",
+    "os_exit": 0,
+    "seconds": 311.3468816280365,
+    "accepted": true
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/train_H",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "train_H",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/train_H"
+    ],
+    "at": "2026-12-16T22:15:29.334487+08:00",
+    "end": "2026-12-16T22:26:10.077454+08:00",
+    "os_exit": 0,
+    "seconds": 640.7429673671722,
+    "accepted": true
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/train_S",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "train_S",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/train_S"
+    ],
+    "at": "2026-12-16T22:26:10.090013+08:00",
+    "end": "2026-12-16T22:36:47.127750+08:00",
+    "os_exit": 0,
+    "seconds": 637.0377337932587,
+    "accepted": true
+  },
+  {
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/play",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_risk.py",
+      "--headless",
+      "--stage",
+      "play",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/play"
+    ],
+    "at": "2026-12-16T22:36:50.806722+08:00",
+    "end": "2026-12-16T22:42:35.490734+08:00",
+    "os_exit": 0,
+    "seconds": 344.68401312828064,
+    "accepted": true
+  }
+]

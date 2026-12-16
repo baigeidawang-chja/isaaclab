@@ -1,0 +1,28 @@
+{
+  "start": 1797430211.152866,
+  "at": "2026-12-16T22:10:11.152875+08:00",
+  "cmd": [
+    "./isaaclab.sh",
+    "-p",
+    "scripts/user/cobra_risk.py",
+    "--headless",
+    "--stage",
+    "reference",
+    "--output",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2/reference"
+  ],
+  "hashes": {
+    "risk_env.py": "a926f0dc69ec0ef8cc966fdad076ab237ac9566a043704818fac5a397f4b1bd4",
+    "risk_stop.py": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "risk_ppo.py": "b75b63e2ad35af7e1ce552ae73bd06924bab30662d19235c091d50f7186223c6",
+    "risk_reward.py": "a839715b947a82d6ff55b3846c2d38d2504b62317aed971713ea4d78295b6aeb",
+    "compare_cobra_risk.py": "e0848cd63b7a8fa909de2b23de15d91d58cbb35a8585d8c327af06f7f821836b",
+    "analyze_cobra_risk.py": "780f165abadcb31ba29c3e52216f9abc56daa4e4cacc62d10ac17ef355d56863",
+    "cobra_risk.py": "74b878bfa4f7cdb6937d804a6b46ccac9628b1353ff51f753674b598d0422c5a",
+    "plot_cobra_risk.py": "f431e077ded10f73153b9225e188767a90055134ca4928174529878dfadb8b73",
+    "audit_cobra_risk.py": "f307945e2fe82d1f27893e37104318377781465d0754f3d918286d21b438975f",
+    "shadow_cobra_risk.py": "1aafff2bf46de40c8b5351fcceec824f9bf4366a7875bd73a1e72fa9cc1ddd4c",
+    "test_cobra_risk.py": "9f4bcc2afce56b896a85a8bdedbe46d2c629734401a143f40b37d9e4195c6743",
+    "run_cobra_risk.py": "1109208114ff18f70ec4603acd55cb24e042862a80f425fd8d80a16eb6818b9d"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "Cobra Flex 4F-0",
+  "previous": "20261216_4E1R_r1",
+  "seed": 42,
+  "media": [
+    "D",
+    "O080",
+    "O070",
+    "O075"
+  ],
+  "clock": "4E-1R B1, tick0 after settle, positive 60, step 149; physical .0005, servo .001, control .05, 1s initial settle",
+  "physics": "original 5-body kp_x2 linear torque, original .08 grade; same geometry, collision filter, materials, timing; no intervention changes hardware",
+  "geometry": "wheel center .30..2.30; truncate before |y|>=1.8 or s<=-2.8 or >=7.8; full 75s unless exit+2 with min30",
+  "cases": {
+    "baseline": [
+      "B1"
+    ],
+    "grid": "O070 send ticks 116..144 inclusive; no additional delay",
+    "reference": "D/O080/O070 R1 RH and uncorrected B0",
+    "train": "H then S from scratch",
+    "play": "all four H/S/H-Z; first three H0; O075 R1/RH. frozen only"
+  },
+  "observation": "FL FR RL RR at cutoff, longitudinal specific force /9.81, body yaw rate, then each received speed /8, age and receive age /.2, valid, fresh, frame mask; no command, nav, time, action or truth; H=40 S=1",
+  "threshold": "D-B1 (4E-1R) all positive valid fresh-any, latest held encoder difference of axle means, abs max plus one 0.1 rpm unit, strict greater; integer half-unit comparisons",
+  "threshold_rad_s": 0.7958701389094142,
+  "max_frame_gap_s": 0.075,
+  "max_sample_gap_s": 0.115,
+  "min_span_s": 0.15,
+  "min_updates": 2,
+  "imu_tolerance": [
+    0.05,
+    0.01
+  ],
+  "tolerance": "encoder exact wire code, IMU SI 3A, quality times 1e-9; prefix raw1e-6 received1e-7 packet1e-8, first torque/target/response1e-7; CPU vs GPU probability2e-5",
+  "queue": "50ms after decision. wait decisions expire; R1/RH/H-Z latch from first positive demand decision only, H/S reevaluate every frame. Ties go. local report on rising request, no external latch",
+  "train": {
+    "slots": {
+      "D": 10,
+      "O080": 10,
+      "O070": 12
+    },
+    "updates": 24,
+    "rollouts": 128,
+    "learning_epochs": 4,
+    "mini_batches": 4,
+    "learning_rate": 0.0003,
+    "discount_factor": 0.999,
+    "lambda": 0.97,
+    "ratio_clip": 0.2,
+    "entropy_loss_scale": 0.001,
+    "grad_norm_clip": 0.5,
+    "initial_stop": 0.01,
+    "network": "separate 64 GRU and 64 tanh head for actor/critic with masked finite window; binary categorical, no carry, fixed scales, final update only",
+    "alignment": "transition for previous decision uses current executed result; exact logged behavior logp, next decision observation for bootstrap; no gradient waiting, unexecuted or reset; O070 short evaluation termination, passable full horizon"
+  },
+  "reward": "All: -20*reverse_m -0.10*switch -120*edge. Passable: +10*clipped progress m -10*deficit m -0.5/requested stop tick +25 first exit. Danger: +10*clipped progress m before front, -1 per early stop tick, -35 first rear crossing, +3 once first timely brake with slowdown, +0.5*positive deceleration fraction while valid stopping, +20+40*clearance_m at first confirmation, +.10 per uninterrupted confirmed tick, -25 first hold break. Requires sustained stop from first request in mixed geometry, until crossing/release; no bonus for commands alone.",
+  "stop": "3B first entry, span>=.5s, plane norm<=.01 yaw<=.05 all |wheel|<=.20; >=2s continued, no interruption, dmin strictly positive; margin 1,2,5,10,20mm. O070 first sent forced zero+6s earliest9.45; if early in window H,S,H-Z extend same trajectory to send+30. No send: full B1 horizon. Geometry pretrigger and release separate failures.",
+  "decision": "Only autonomous H timely decision plus effective response, strict geometric hold without resuming, reported risk and D/O080 exit without requests or new sustained near-stop. Contact qualified separately; O075 stress only. Never claim retreat or deployment.",
+  "audit": "4E-1R contact z>.01N >=95%, longest gap<=2ms, exact both-axle support, dry gates. 50ms full t>=4, near stop10 speed<=.01, deficit20 < half demand. Common 30s else NA."
+}

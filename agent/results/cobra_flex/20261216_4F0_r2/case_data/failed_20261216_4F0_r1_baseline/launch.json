@@ -1,0 +1,20 @@
+{
+  "start": 1797429393.6234953,
+  "at": "2026-12-16T21:56:33.623498+08:00",
+  "cmd": [
+    "./isaaclab.sh",
+    "-p",
+    "scripts/user/cobra_risk.py",
+    "--headless",
+    "--stage",
+    "baseline",
+    "--output",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r1/baseline"
+  ],
+  "hashes": {
+    "risk_env.py": "2ce6c959913371866d080681a73996ad2aacfd3a375f1ed66d132e79a34f3395",
+    "risk_stop.py": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "cobra_risk.py": "d2bc00a2fe386dda997f0f28d11f01996f1bf3e69d60efb352e0b61d33779d1c",
+    "run_cobra_risk.py": "626210e12cdea815d4b5820a0b502a1074034c697e0c240ddb925ef213aaca48"
+  }
+}

@@ -1,0 +1,24 @@
+2026-12-16 22:00:41.813365: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-16 22:00:41.820930: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1797429641.829290 1256987 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1797429641.831838 1256987 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1797429641.838660 1256987 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429641.838707 1256987 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429641.838723 1256987 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429641.838737 1256987 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-12-16 22:00:41.840856: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+test_binary (test_cobra_risk.RiskTest) ... ok
+test_leakage_and_history (test_cobra_risk.RiskTest) ... ok
+test_natural_stop_slide_and_single_sample (test_cobra_risk.RiskTest) ... ok
+test_navigation_and_false_stops (test_cobra_risk.RiskTest) ... ok
+test_queue_no_premature_stop_or_latch (test_cobra_risk.RiskTest) ... ok
+test_repeat_and_gap (test_cobra_risk.RiskTest) ... ok
+test_reward_order (test_cobra_risk.RiskTest) ... ok
+test_scope (test_cobra_risk.RiskTest) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+OK

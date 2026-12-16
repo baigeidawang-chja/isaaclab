@@ -2,7 +2,17 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: 4E-1R wheel coordination, awaiting review
+## Current task: Cobra 4F-0, stop after the registered evaluation
+
+Test whether causal sensor history supports a timely stop on O070 without
+stopping on D/O080. O075 is a post-freeze stress check. Four wheel speed
+loops, original timing and navigation, separate binary decision, one tick
+queue. A local replan request has no authority to hold or move the vehicle.
+Do not use diagnostic timings for actions or training. Preserve negative
+evidence; no expansion of the matrix or transition to retreat or deployment.
+See [4F-0](experiments/2026-12-16_cobra_flex_risk_stop.md).
+
+## Historical 4E-1R wheel coordination
 
 No O070 rescue in 26 full 75 s development evaluations. Actual earlier
 intervention is not itself a successful passage. Keep geometry, support

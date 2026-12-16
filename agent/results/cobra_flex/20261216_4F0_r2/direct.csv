@@ -1,0 +1,5 @@
+control,id,prefix_ticks,prefix_steps,raw_error,settle_error,first_packet_s,ramp_s,torque_s,effect_s,omega_s,response_s,slower_than_reference_s
+D-H,D-H-Z,600,60000,0.0,0.0,NA,NA,NA,NA,NA,NA,NA
+O080-H,O080-H-Z,600,60000,0.0,0.0,NA,NA,NA,NA,NA,NA,NA
+O070-H,O070-H-Z,1500,150000,0.0,0.0,NA,NA,NA,NA,NA,NA,NA
+O075-H,O075-H-Z,506,50598,0.0,0.0,NA,NA,NA,NA,NA,NA,NA

@@ -1,0 +1,704 @@
+{
+  "reference": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2",
+  "full_config_equal": true,
+  "source_USD_equal": true,
+  "reference_hashes": {
+    "config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0",
+    "metadata.json": "f40fc0fb59fa5a3bf203d541f8f71bc02caa3f1172367fa4e037c8c170d30d6b",
+    "asset_audit.json": "3297a5b7bcd72c45a3ecafa1956876ccc0a8dd50644c4ab9c1930ff1d2d58be1"
+  },
+  "source": {
+    "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "default_prim": "/CobraFlex",
+    "meters_per_unit": 1.0,
+    "rigid_body_count": 5,
+    "mass_sum_kg": 2.375,
+    "wheels": {
+      "front_left": {
+        "joint": "wheel_FL_joint",
+        "body": "wheel_FL",
+        "suspension": null,
+        "center_m": [
+          0.07699999999999999,
+          0.07649999999999998,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.021150024607777596,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "front_right": {
+        "joint": "wheel_FR_joint",
+        "body": "wheel_FR",
+        "suspension": null,
+        "center_m": [
+          0.07700000000000033,
+          -0.07650000000000001,
+          0.03724999999999999
+        ],
+        "radius_m": 0.03724474087357521,
+        "width_m": 0.02115003764629364,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "rear_left": {
+        "joint": "wheel_RL_joint",
+        "body": "wheel_RL",
+        "suspension": null,
+        "center_m": [
+          -0.07700000000000001,
+          0.07650000000000001,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.02115003764629364,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "rear_right": {
+        "joint": "wheel_RR_joint",
+        "body": "wheel_RR",
+        "suspension": null,
+        "center_m": [
+          -0.07699999999999999,
+          -0.07650000000000001,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.021150024607777596,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      }
+    },
+    "wheelbase_m": 0.154,
+    "physical_track_m": 0.153
+  },
+  "actuator": {
+    "kp_nm_per_rad_s": 0.012,
+    "ki_nm_per_rad": 0.01,
+    "torque_limit_nm": 0.08,
+    "response_time_s": 0.005,
+    "antiwindup_time_s": 0.05,
+    "no_load_speed_rad_s": 18.84955592153876,
+    "solver_velocity_limit_rad_s": 50.0,
+    "rigid_angular_limit_rad_s": 50.0,
+    "armature_kg_m2": 0.0,
+    "joint_friction": 0.0
+  },
+  "materials_min": {
+    "/World/envs/env_0/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/ground/strip": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_0/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/ground/strip": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_1/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/ground/strip": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_2/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07999999821186066,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_3/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07999999821186066,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_4/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07999999821186066,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_5/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07000000029802322,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_6/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07000000029802322,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_7/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/ground/approach": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/ground/strip": [
+      [
+        0.10000000149011612,
+        0.07000000029802322,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/ground/exit": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/Cobra/wheel_FL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/Cobra/wheel_FR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/Cobra/wheel_RL": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ],
+    "/World/envs/env_8/Cobra/wheel_RR": [
+      [
+        0.800000011920929,
+        0.6000000238418579,
+        0.0
+      ]
+    ]
+  },
+  "cases": [
+    [
+      "R1",
+      "D"
+    ],
+    [
+      "RH",
+      "D"
+    ],
+    [
+      "B0",
+      "D"
+    ],
+    [
+      "R1",
+      "O080"
+    ],
+    [
+      "RH",
+      "O080"
+    ],
+    [
+      "B0",
+      "O080"
+    ],
+    [
+      "R1",
+      "O070"
+    ],
+    [
+      "RH",
+      "O070"
+    ],
+    [
+      "B0",
+      "O070"
+    ]
+  ],
+  "timing": {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value."
+  },
+  "contact_paths": [
+    "/World/envs/env_0/Cobra/wheel_FL",
+    "/World/envs/env_0/Cobra/wheel_FR",
+    "/World/envs/env_0/Cobra/wheel_RL",
+    "/World/envs/env_0/Cobra/wheel_RR",
+    "/World/envs/env_1/Cobra/wheel_FL",
+    "/World/envs/env_1/Cobra/wheel_FR",
+    "/World/envs/env_1/Cobra/wheel_RL",
+    "/World/envs/env_1/Cobra/wheel_RR",
+    "/World/envs/env_2/Cobra/wheel_FL",
+    "/World/envs/env_2/Cobra/wheel_FR",
+    "/World/envs/env_2/Cobra/wheel_RL",
+    "/World/envs/env_2/Cobra/wheel_RR",
+    "/World/envs/env_3/Cobra/wheel_FL",
+    "/World/envs/env_3/Cobra/wheel_FR",
+    "/World/envs/env_3/Cobra/wheel_RL",
+    "/World/envs/env_3/Cobra/wheel_RR",
+    "/World/envs/env_4/Cobra/wheel_FL",
+    "/World/envs/env_4/Cobra/wheel_FR",
+    "/World/envs/env_4/Cobra/wheel_RL",
+    "/World/envs/env_4/Cobra/wheel_RR",
+    "/World/envs/env_5/Cobra/wheel_FL",
+    "/World/envs/env_5/Cobra/wheel_FR",
+    "/World/envs/env_5/Cobra/wheel_RL",
+    "/World/envs/env_5/Cobra/wheel_RR",
+    "/World/envs/env_6/Cobra/wheel_FL",
+    "/World/envs/env_6/Cobra/wheel_FR",
+    "/World/envs/env_6/Cobra/wheel_RL",
+    "/World/envs/env_6/Cobra/wheel_RR",
+    "/World/envs/env_7/Cobra/wheel_FL",
+    "/World/envs/env_7/Cobra/wheel_FR",
+    "/World/envs/env_7/Cobra/wheel_RL",
+    "/World/envs/env_7/Cobra/wheel_RR",
+    "/World/envs/env_8/Cobra/wheel_FL",
+    "/World/envs/env_8/Cobra/wheel_FR",
+    "/World/envs/env_8/Cobra/wheel_RL",
+    "/World/envs/env_8/Cobra/wheel_RR"
+  ],
+  "joint_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "body_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "clock": {
+    "physics": 0.0005,
+    "servo": 0.001,
+    "policy": 0.05,
+    "settle": 1.0
+  },
+  "geometry": {
+    "start_s_m": 0.3,
+    "end_s_m": 2.3,
+    "half_width_m": 2.0,
+    "ground_s_min_m": -3.0,
+    "ground_s_max_m": 8.0,
+    "thickness_m": 0.2,
+    "top_z_m": 0.0,
+    "contact_offset_m": 0.02,
+    "rest_offset_m": 0.0
+  },
+  "iq_valid": false
+}

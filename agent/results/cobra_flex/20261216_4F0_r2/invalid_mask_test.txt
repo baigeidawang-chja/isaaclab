@@ -1,0 +1,40 @@
+2026-12-16 22:00:32.637292: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-16 22:00:32.644893: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1797429632.653254 1256976 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1797429632.655815 1256976 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1797429632.662729 1256976 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429632.662782 1256976 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429632.662795 1256976 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1797429632.662807 1256976 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-12-16 22:00:32.664912: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+test_binary (test_cobra_risk.RiskTest) ... ok
+test_leakage_and_history (test_cobra_risk.RiskTest) ... ERROR
+test_natural_stop_slide_and_single_sample (test_cobra_risk.RiskTest) ... ok
+test_navigation_and_false_stops (test_cobra_risk.RiskTest) ... ok
+test_queue_no_premature_stop_or_latch (test_cobra_risk.RiskTest) ... ok
+test_repeat_and_gap (test_cobra_risk.RiskTest) ... ok
+test_reward_order (test_cobra_risk.RiskTest) ... ok
+test_scope (test_cobra_risk.RiskTest) ... ok
+
+======================================================================
+ERROR: test_leakage_and_history (test_cobra_risk.RiskTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/test_cobra_risk.py", line 55, in test_leakage_and_history
+    q=model.probability(y.flatten(1))[0]
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_ppo.py", line 49, in probability
+    return self.net(x).softmax(-1)[:,1]
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_ppo.py", line 40, in forward
+    return self.head(y[torch.arange(len(y),device=flat.device),lengths-1])
+IndexError: index 3999 is out of bounds for dimension 1 with size 40
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.039s
+
+FAILED (errors=1)

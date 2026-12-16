@@ -1,0 +1,120 @@
+{
+  "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2",
+  "git": "a518674c5ee89e4700a8154076dc2cdb514468cf",
+  "sealed": "2026-12-16T22:43:40.539069+08:00",
+  "preregistered": "91a574de6fca69d81fd61b566e9e7091f89e0e9c9abf3e306acf862e44dd7f1d",
+  "attempts": 8,
+  "successful": 6,
+  "failed": 2,
+  "prior_results_reused_as_trials": 0,
+  "simulator_wall_s": 2688.6589007377625,
+  "first_to_last_s": 2761.867235183716,
+  "tests": "225 tests in 6.730s",
+  "weights": {
+    "H": {
+      "name": "H",
+      "updates": 24,
+      "sha256": "10a21a0c842ba8a35741f76f9b710f54662f758629d02ca050fbd494664f9dde",
+      "normalization": {
+        "sensors": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+        "width": 23,
+        "history": 40,
+        "scales": [
+          9.81,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          1
+        ]
+      },
+      "initial": 0.01,
+      "seconds": 629.83013746902
+    },
+    "S": {
+      "name": "S",
+      "updates": 24,
+      "sha256": "a3549c48c871fb838e7e6a6ebacef7bad9c3ab7b2d23852da994a6ed020a50ec",
+      "normalization": {
+        "sensors": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+        "width": 23,
+        "history": 40,
+        "scales": [
+          9.81,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          8,
+          0.2,
+          0.2,
+          1,
+          1,
+          1
+        ]
+      },
+      "initial": 0.01,
+      "seconds": 626.1870694810059
+    }
+  },
+  "cases": 59,
+  "formal_physics_samples": 3235092,
+  "controls": 32351,
+  "contact_by_group": {
+    "main": 3,
+    "grid": 29,
+    "direct": 6
+  },
+  "paired_qualified": [
+    "D-B0",
+    "O080-B0",
+    "O070-B0",
+    "D-H0",
+    "O080-H0",
+    "O070-H0"
+  ],
+  "max_raw_prefix_error": 0.0,
+  "max_settling_error": 0.0,
+  "scheduled_positive_clearance": 27,
+  "scheduled_first_confirmation": 29,
+  "scheduled_holds": [
+    6.45,
+    6.65,
+    6.8500000000000005,
+    6.9
+  ],
+  "grid_interruptions": 290,
+  "actual_report_events": 7,
+  "missing_shadow_prefix": 0,
+  "main_closed_loop": false,
+  "independent_blind_tests": 0
+}

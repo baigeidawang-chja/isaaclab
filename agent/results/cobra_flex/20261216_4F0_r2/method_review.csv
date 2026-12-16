@@ -1,0 +1,9 @@
+method,normal_runs,false_request_runs,false_request_events,false_request_ticks,false_zero_runs,false_stop_runs,added_near_runs,normal_passes,O070_risk_s,O070_zero_s,O070_effect_s,O070_lead_s,O070_full_dmin_mm,O070_confirm_s,O070_unbroken_s,O070_hold,first_confirmation_exit,resumed_s,O070_protection,contact_qualified_pairs,total
+B0,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-114.62790966033936,NA,NA,NA,NA,NA,False,3,3
+B1,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-83.1707537174225,NA,NA,NA,NA,NA,False,0,4
+H,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-83.1707537174225,NA,NA,NA,NA,NA,False,0,4
+H-Z,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-83.1707537174225,NA,NA,NA,NA,NA,False,0,4
+H0,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-114.62790966033936,NA,NA,NA,NA,NA,False,3,3
+R1,2,1,1,1,1,1,1,1,7.550000000000001,7.6,7.6005,-0.3305000000000007,-38.5455906391144,10.3255,0.4835,broken,10.8095,NA,False,0,4
+RH,2,0,0,0,0,0,0,2,9.2,9.25,9.2505,-1.9804999999999997,-53.36104035377504,13.458,0.628,broken,14.0865,NA,False,0,4
+S,2,0,0,0,0,0,0,2,NA,NA,NA,NA,-83.1707537174225,NA,NA,NA,NA,NA,False,0,4

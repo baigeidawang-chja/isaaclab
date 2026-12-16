@@ -1,0 +1,37 @@
+{
+  "name": "S",
+  "updates": 24,
+  "sha256": "a3549c48c871fb838e7e6a6ebacef7bad9c3ab7b2d23852da994a6ed020a50ec",
+  "normalization": {
+    "sensors": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "width": 23,
+    "history": 40,
+    "scales": [
+      9.81,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      1
+    ]
+  },
+  "initial": 0.01,
+  "seconds": 626.1870694810059
+}

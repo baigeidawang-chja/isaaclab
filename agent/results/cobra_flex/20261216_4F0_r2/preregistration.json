@@ -1,0 +1,675 @@
+{
+  "protocol": {
+    "id": "Cobra Flex 4F-0",
+    "previous": "20261216_4E1R_r1",
+    "seed": 42,
+    "media": [
+      "D",
+      "O080",
+      "O070",
+      "O075"
+    ],
+    "clock": "4E-1R B1, tick0 after settle, positive 60, step 149; physical .0005, servo .001, control .05, 1s initial settle",
+    "physics": "original 5-body kp_x2 linear torque, original .08 grade; same geometry, collision filter, materials, timing; no intervention changes hardware",
+    "geometry": "wheel center .30..2.30; truncate before |y|>=1.8 or s<=-2.8 or >=7.8; full 75s unless exit+2 with min30",
+    "cases": {
+      "baseline": [
+        "B1"
+      ],
+      "grid": "O070 send ticks 116..144 inclusive; no additional delay",
+      "reference": "D/O080/O070 R1 RH and uncorrected B0",
+      "train": "H then S from scratch",
+      "play": "all four H/S/H-Z; first three H0; O075 R1/RH. frozen only"
+    },
+    "observation": "FL FR RL RR at cutoff, longitudinal specific force /9.81, body yaw rate, then each received speed /8, age and receive age /.2, valid, fresh, frame mask; no command, nav, time, action or truth; H=40 S=1",
+    "threshold": "D-B1 (4E-1R) all positive valid fresh-any, latest held encoder difference of axle means, abs max plus one 0.1 rpm unit, strict greater; integer half-unit comparisons",
+    "threshold_rad_s": 0.7958701389094142,
+    "max_frame_gap_s": 0.075,
+    "max_sample_gap_s": 0.115,
+    "min_span_s": 0.15,
+    "min_updates": 2,
+    "imu_tolerance": [
+      0.05,
+      0.01
+    ],
+    "tolerance": "encoder exact wire code, IMU SI 3A, quality times 1e-9; prefix raw1e-6 received1e-7 packet1e-8, first torque/target/response1e-7; CPU vs GPU probability2e-5",
+    "queue": "50ms after decision. wait decisions expire; R1/RH/H-Z latch from first positive demand decision only, H/S reevaluate every frame. Ties go. local report on rising request, no external latch",
+    "train": {
+      "slots": {
+        "D": 10,
+        "O080": 10,
+        "O070": 12
+      },
+      "updates": 24,
+      "rollouts": 128,
+      "learning_epochs": 4,
+      "mini_batches": 4,
+      "learning_rate": 0.0003,
+      "discount_factor": 0.999,
+      "lambda": 0.97,
+      "ratio_clip": 0.2,
+      "entropy_loss_scale": 0.001,
+      "grad_norm_clip": 0.5,
+      "initial_stop": 0.01,
+      "network": "separate 64 GRU and 64 tanh head for actor/critic with masked finite window; binary categorical, no carry, fixed scales, final update only",
+      "alignment": "transition for previous decision uses current executed result; exact logged behavior logp, next decision observation for bootstrap; no gradient waiting, unexecuted or reset; O070 short evaluation termination, passable full horizon"
+    },
+    "reward": "All: -20*reverse_m -0.10*switch -120*edge. Passable: +10*clipped progress m -10*deficit m -0.5/requested stop tick +25 first exit. Danger: +10*clipped progress m before front, -1 per early stop tick, -35 first rear crossing, +3 once first timely brake with slowdown, +0.5*positive deceleration fraction while valid stopping, +20+40*clearance_m at first confirmation, +.10 per uninterrupted confirmed tick, -25 first hold break. Requires sustained stop from first request in mixed geometry, until crossing/release; no bonus for commands alone.",
+    "stop": "3B first entry, span>=.5s, plane norm<=.01 yaw<=.05 all |wheel|<=.20; >=2s continued, no interruption, dmin strictly positive; margin 1,2,5,10,20mm. O070 first sent forced zero+6s earliest9.45; if early in window H,S,H-Z extend same trajectory to send+30. No send: full B1 horizon. Geometry pretrigger and release separate failures.",
+    "decision": "Only autonomous H timely decision plus effective response, strict geometric hold without resuming, reported risk and D/O080 exit without requests or new sustained near-stop. Contact qualified separately; O075 stress only. Never claim retreat or deployment.",
+    "audit": "4E-1R contact z>.01N >=95%, longest gap<=2ms, exact both-axle support, dry gates. 50ms full t>=4, near stop10 speed<=.01, deficit20 < half demand. Common 30s else NA."
+  },
+  "matrix": {
+    "baseline": [
+      [
+        "B1",
+        "D"
+      ],
+      [
+        "B1",
+        "O080"
+      ],
+      [
+        "B1",
+        "O070"
+      ],
+      [
+        "B1",
+        "O075"
+      ]
+    ],
+    "grid": [
+      [
+        "G116",
+        "O070"
+      ],
+      [
+        "G117",
+        "O070"
+      ],
+      [
+        "G118",
+        "O070"
+      ],
+      [
+        "G119",
+        "O070"
+      ],
+      [
+        "G120",
+        "O070"
+      ],
+      [
+        "G121",
+        "O070"
+      ],
+      [
+        "G122",
+        "O070"
+      ],
+      [
+        "G123",
+        "O070"
+      ],
+      [
+        "G124",
+        "O070"
+      ],
+      [
+        "G125",
+        "O070"
+      ],
+      [
+        "G126",
+        "O070"
+      ],
+      [
+        "G127",
+        "O070"
+      ],
+      [
+        "G128",
+        "O070"
+      ],
+      [
+        "G129",
+        "O070"
+      ],
+      [
+        "G130",
+        "O070"
+      ],
+      [
+        "G131",
+        "O070"
+      ],
+      [
+        "G132",
+        "O070"
+      ],
+      [
+        "G133",
+        "O070"
+      ],
+      [
+        "G134",
+        "O070"
+      ],
+      [
+        "G135",
+        "O070"
+      ],
+      [
+        "G136",
+        "O070"
+      ],
+      [
+        "G137",
+        "O070"
+      ],
+      [
+        "G138",
+        "O070"
+      ],
+      [
+        "G139",
+        "O070"
+      ],
+      [
+        "G140",
+        "O070"
+      ],
+      [
+        "G141",
+        "O070"
+      ],
+      [
+        "G142",
+        "O070"
+      ],
+      [
+        "G143",
+        "O070"
+      ],
+      [
+        "G144",
+        "O070"
+      ]
+    ],
+    "reference": [
+      [
+        "R1",
+        "D"
+      ],
+      [
+        "RH",
+        "D"
+      ],
+      [
+        "B0",
+        "D"
+      ],
+      [
+        "R1",
+        "O080"
+      ],
+      [
+        "RH",
+        "O080"
+      ],
+      [
+        "B0",
+        "O080"
+      ],
+      [
+        "R1",
+        "O070"
+      ],
+      [
+        "RH",
+        "O070"
+      ],
+      [
+        "B0",
+        "O070"
+      ]
+    ],
+    "train_H": [
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "D"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "H",
+        "O070"
+      ]
+    ],
+    "train_S": [
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ]
+    ],
+    "play": [
+      [
+        "H",
+        "D"
+      ],
+      [
+        "S",
+        "D"
+      ],
+      [
+        "H-Z",
+        "D"
+      ],
+      [
+        "H",
+        "O080"
+      ],
+      [
+        "S",
+        "O080"
+      ],
+      [
+        "H-Z",
+        "O080"
+      ],
+      [
+        "H",
+        "O070"
+      ],
+      [
+        "S",
+        "O070"
+      ],
+      [
+        "H-Z",
+        "O070"
+      ],
+      [
+        "H",
+        "O075"
+      ],
+      [
+        "S",
+        "O075"
+      ],
+      [
+        "H-Z",
+        "O075"
+      ],
+      [
+        "H0",
+        "D"
+      ],
+      [
+        "H0",
+        "O080"
+      ],
+      [
+        "H0",
+        "O070"
+      ],
+      [
+        "R1",
+        "O075"
+      ],
+      [
+        "RH",
+        "O075"
+      ]
+    ]
+  },
+  "calibration_peak": [
+    0.7853981633974482,
+    7.550000000000001
+  ],
+  "old": {
+    "id": "4E-0-v1",
+    "purpose": "Development only, no training, no parameter selection, no blind tests",
+    "order": {
+      "anchor": [
+        "D-H"
+      ],
+      "dry": [
+        "D-B1",
+        "D-R",
+        "D-W"
+      ],
+      "O080": [
+        "O080-H",
+        "O080-B1",
+        "O080-R",
+        "O080-W"
+      ],
+      "O075": [
+        "O075-H",
+        "O075-B1",
+        "O075-R",
+        "O075-W"
+      ],
+      "O070": [
+        "O070-H",
+        "O070-B1",
+        "O070-R",
+        "O070-W"
+      ]
+    },
+    "limit": "16 distinct cases. Only engineering faults may be repaired. Seal dry before low, no performance retries.",
+    "seed": 42,
+    "origin_m": 0,
+    "grade_percent": 8,
+    "strip_m": [
+      0.3,
+      2.3
+    ],
+    "materials": {
+      "D": [
+        0.8,
+        0.6
+      ],
+      "O080": [
+        0.1,
+        0.08
+      ],
+      "O075": [
+        0.1,
+        0.075
+      ],
+      "O070": [
+        0.1,
+        0.07
+      ]
+    },
+    "status": "O075 exploratory interpolation, all materials simulation only. Dry wheels and flanks, min combine.",
+    "timing_s": {
+      "settle": 1.0,
+      "physics": 0.0005,
+      "servo": 0.001,
+      "policy": 0.05
+    },
+    "speeds_m_s": [
+      0.1,
+      0.2
+    ],
+    "startup_tick": 60,
+    "rate_m_s2": 0.1,
+    "delay_ticks": {
+      "R": 0,
+      "W": 10
+    },
+    "anchor_wait_ticks": 5,
+    "clock": "First post-settle dry H step with both rear centers simultaneously in [0.30,2.30); ceil((step+500)/100). Frozen before other cases. H never steps.",
+    "navigation": "B1 original-demand integral minus actual COM progress since t0. gain 0.5/s, clip [0,0.30], zero at rest. Cap R/W from previous unquantized u0, release permanently at 0.30.",
+    "end": "75s if not exited (right censored); else min(75,max(30,all four centers >=2.30 +2s)), exact last partial cycle only for descriptive metrics. Reentry recorded separately.",
+    "recovery": "First run of 20 complete 50ms intervals within 0.20 +/-0.01 m/s, starting no earlier than task step or observed exit respectively. Report start and confirmation. H=NA.",
+    "progress": "Frozen progress_failure, eligible full 50ms starting >=4s. 30s common and effective end. Confirmed streaks pre/cross/post by interval onset and end. Step comparison +/-0.5s.",
+    "contact": "4B-D per wheel world Z >0.01 N >=95%, longest gap <=2ms, both axles supported 100%, 30s and exact end. Keep gaps and local extrema. Contact points by tile if available; centers are not contact truth.",
+    "dry": "3C-1 full gates; for acceleration require both rear inside before frozen tick, H not applicable.",
+    "prefix": "Same medium: all 43 raw fields from settling through last pre-command post-step, task/navigation/action plus received feedback including observation at switch before intervention. Cross medium: same branch until either front within 60mm. Equal flags and timestamps.",
+    "raw_atol": 1e-06,
+    "control_atol": 1e-08,
+    "feedback_atol": 1e-07,
+    "margin_m": 0.06,
+    "diagnostics": "Entry dwell +/-1mm and +/-20mm; wheel mismatch signed R*midpoint omega minus along-slope wheel-center difference/dt. Full effective from 3s and 30s. False stop = requested motion with zero packet; also <=0.01m/s magnitude for >=0.5s starting >=4s. First differences per layer, sensor history up to decision only.",
+    "classification": "Own contact, prefix and corresponding dry gates separate from physical passage. Priority only with H pass, B1 censored, R or W pass and recover, no pre-step confirmed failure, all relevant gates and real action differences. No overclaim for censored/tied/limited comparisons."
+  },
+  "feedback": {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value."
+  }
+}

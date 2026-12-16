@@ -1,0 +1,33 @@
+{
+  "cases": 59,
+  "formal_physics_samples": 3235092,
+  "controls": 32351,
+  "contact_by_group": {
+    "main": 3,
+    "grid": 29,
+    "direct": 6
+  },
+  "paired_qualified": [
+    "D-B0",
+    "O080-B0",
+    "O070-B0",
+    "D-H0",
+    "O080-H0",
+    "O070-H0"
+  ],
+  "max_raw_prefix_error": 0.0,
+  "max_settling_error": 0.0,
+  "scheduled_positive_clearance": 27,
+  "scheduled_first_confirmation": 29,
+  "scheduled_holds": [
+    6.45,
+    6.65,
+    6.8500000000000005,
+    6.9
+  ],
+  "grid_interruptions": 290,
+  "actual_report_events": 7,
+  "missing_shadow_prefix": 0,
+  "main_closed_loop": false,
+  "independent_blind_tests": 0
+}

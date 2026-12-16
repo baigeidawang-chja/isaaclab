@@ -1,0 +1,8 @@
+id,sequence,decision_s,received_s,rising_probability,decision_ticks,next_packet_s,already_held,front,rear,inference_ms,front_left_samples,front_right_samples,rear_left_samples,rear_right_samples
+O080-R1,1,7.550000000000001,7.550000000000001,NA,1,7.6,False,True,True,0.014495,22,23,22,22
+O070-R1,1,7.550000000000001,7.550000000000001,NA,1,7.6,False,True,True,0.012924,22,23,22,22
+O070-R1,2,8.75,8.75,NA,4,8.8,True,True,True,0.014654,22,23,22,23
+O070-RH,1,9.2,9.200000000000001,NA,3,9.25,False,True,True,0.016172,22,23,22,23
+O075-R1,1,7.550000000000001,7.550000000000001,NA,1,7.6,False,True,True,0.012992,22,23,22,22
+O075-R1,2,9.25,9.25,NA,2,9.3,True,True,True,0.013256,23,22,23,22
+O075-RH,1,10.75,10.75,NA,5,10.8,False,True,True,0.014542,22,23,22,23

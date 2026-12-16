@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/cobra_risk.py", line 114, in <module>
+    evaluate(env)
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/chja/IsaacLab/scripts/user/cobra_risk.py", line 76, in evaluate
+    obs, z = env.advance(decision)
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_env.py", line 129, in advance
+    obs = self._observe()
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_env.py", line 80, in _observe
+    rows = [sensors(x, r.row, max(0., k*CONTROL)) for x, r, k in zip(self.imu, self.receiver, self.tick)]
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_env.py", line 80, in <listcomp>
+    rows = [sensors(x, r.row, max(0., k*CONTROL)) for x, r, k in zip(self.imu, self.receiver, self.tick)]
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_stop.py", line 42, in sensors
+    raise ValueError("Noncausal or inconsistent sensor age")
+ValueError: Noncausal or inconsistent sensor age

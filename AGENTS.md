@@ -25,7 +25,27 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: Cobra 4E-1R, STOP for review
+## Current phase: Cobra 4F-0 completed, STOP for review
+
+59 conditions completed, H/S each 24 updates, 225 tests passed. No autonomous
+stop request on O070, no H false stop on either passable development case.
+Only four clock interventions held with clearance; no reliable deadline.
+All B1 contact gates failed. No new work or training without authorization.
+
+2026-12-16 user authorization at main@a518674 supersedes the 4E-1R stop
+only for this study. No new scenes, tuning, probing, retreat, deployment,
+holdout use, extra training, commit or push. The navigation layer may use
+position. H and S use only received encoder/IMU histories and relative
+quality metadata; never feed navigation, sent commands, absolute clocks,
+geometry, current or paired data into either network. O070 requires an
+autonomous timely request, actual braking, positive rear clearance and
+uninterrupted confirmed hold. Neither natural arrest, scheduled sends nor
+H-Z latching count as learned protection. D/O080 must pass without false
+requests. Preserve the original contact and dry gates separately.
+See agent/experiments/2026-12-16_cobra_flex_risk_stop.md. Stop for review
+after the fixed 59 conditions and two 24-update budgets.
+
+## Historical Cobra 4E-1R
 
 2026-12-16 at main@d5a5fde. The bounded straight development study replaces
 the earlier unexecuted 4E-1 proposal. All 26 O070 conditions were observed
