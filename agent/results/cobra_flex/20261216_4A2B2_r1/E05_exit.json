@@ -1,0 +1,19 @@
+{
+  "id": "E05",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "torque_capacity",
+    "--capacity-case",
+    "E05",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_torque_capacity/20261216_4A2B2_r1/E05"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario torque_capacity --capacity-case E05 --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_torque_capacity/20261216_4A2B2_r1/E05",
+  "start_unix_s": 1797405666.0643516,
+  "exit_code": 0,
+  "end_unix_s": 1797406251.8780472
+}

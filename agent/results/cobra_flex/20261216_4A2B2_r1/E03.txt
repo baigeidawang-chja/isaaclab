@@ -1,0 +1,47 @@
+[3gH    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H   [INFO] Using python from: /home/chja/miniconda3/envs/env_isaaclab/bin/python
+/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.[0m
+  logger.warn(f"Overriding environment {new_spec.id} already in registry.")
+/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.[0m
+  logger.warn(f"Overriding environment {new_spec.id} already in registry.")
+[INFO][AppLauncher]: Loading experience file: /home/chja/IsaacLab/apps/isaaclab.python.headless.kit
+PROGRESS E03 100/907
+PROGRESS E03 200/907
+PROGRESS E03 300/907
+PROGRESS E03 400/907
+PROGRESS E03 500/907
+PROGRESS E03 600/907
+PROGRESS E03 700/907
+PROGRESS E03 800/907
+PROGRESS E03 900/907
+COMPLETE E03 /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_torque_capacity/20261216_4A2B2_r1/E03
+Loading user config located at: '/home/chja/isaacsim/kit/data/Kit/Isaac-Sim/4.5/user.config.json'
+[Info] [carb] Logging to file: /home/chja/isaacsim/kit/logs/Kit/Isaac-Sim/4.5/kit_20261216_145832.log
+2026-12-16 06:58:32 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+2026-12-16 06:58:32 [237ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-16 06:58:32 [502ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-16 06:58:34 [2,093ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)
+2026-12-16 06:58:34 [2,093ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 570.144       | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 4060          | Yes: 0 |     | 8434    MB | 10de      | 0          |
+|     |                                  |        |     |            | 2882      | f12763b0.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | Intel(R) Graphics (RPL-S)        |        |     | 23893   MB | 8086      | 0          |
+|     |                                  |        |     |            | a780      | 868080a7.. |
+|     |                                  |        |     |            | 0         |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 6.8.0-124-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101004 (1.21.1.4)
+| Processor: 13th Gen Intel(R) Core(TM) i5-13600K
+| Cores: 14 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31858 | Free Memory: 19606
+| Total Page/Swap (MB): 2047 | Free Page/Swap: 10
+|---------------------------------------------------------------------------------------------|

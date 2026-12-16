@@ -1,0 +1,120 @@
+{
+  "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "default_prim": "/CobraFlex",
+  "meters_per_unit": 1.0,
+  "rigid_body_count": 5,
+  "mass_sum_kg": 2.375,
+  "wheels": {
+    "front_left": {
+      "joint": "wheel_FL_joint",
+      "body": "wheel_FL",
+      "suspension": null,
+      "center_m": [
+        0.07699999999999999,
+        0.07649999999999998,
+        0.03725
+      ],
+      "radius_m": 0.03724474087357522,
+      "width_m": 0.021150024607777596,
+      "axis_body": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward_sign": 1,
+      "inertia_diagonal_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "source_drive_stiffness": 0.0,
+      "source_drive_damping": 0.00039999998989515007,
+      "source_drive_max_force": 0.15000000596046448
+    },
+    "front_right": {
+      "joint": "wheel_FR_joint",
+      "body": "wheel_FR",
+      "suspension": null,
+      "center_m": [
+        0.07700000000000033,
+        -0.07650000000000001,
+        0.03724999999999999
+      ],
+      "radius_m": 0.03724474087357521,
+      "width_m": 0.02115003764629364,
+      "axis_body": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward_sign": 1,
+      "inertia_diagonal_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "source_drive_stiffness": 0.0,
+      "source_drive_damping": 0.00039999998989515007,
+      "source_drive_max_force": 0.15000000596046448
+    },
+    "rear_left": {
+      "joint": "wheel_RL_joint",
+      "body": "wheel_RL",
+      "suspension": null,
+      "center_m": [
+        -0.07700000000000001,
+        0.07650000000000001,
+        0.03725
+      ],
+      "radius_m": 0.03724474087357522,
+      "width_m": 0.02115003764629364,
+      "axis_body": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward_sign": 1,
+      "inertia_diagonal_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "source_drive_stiffness": 0.0,
+      "source_drive_damping": 0.00039999998989515007,
+      "source_drive_max_force": 0.15000000596046448
+    },
+    "rear_right": {
+      "joint": "wheel_RR_joint",
+      "body": "wheel_RR",
+      "suspension": null,
+      "center_m": [
+        -0.07699999999999999,
+        -0.07650000000000001,
+        0.03725
+      ],
+      "radius_m": 0.03724474087357522,
+      "width_m": 0.021150024607777596,
+      "axis_body": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward_sign": 1,
+      "inertia_diagonal_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "source_drive_stiffness": 0.0,
+      "source_drive_damping": 0.00039999998989515007,
+      "source_drive_max_force": 0.15000000596046448
+    }
+  },
+  "wheelbase_m": 0.154,
+  "physical_track_m": 0.153
+}

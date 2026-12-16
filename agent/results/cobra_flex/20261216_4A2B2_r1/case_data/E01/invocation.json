@@ -1,0 +1,10 @@
+[
+  "scripts/user/eval_cobra_flex.py",
+  "--headless",
+  "--scenario",
+  "differential_sensitivity",
+  "--sensitivity-case",
+  "E01",
+  "--output-dir",
+  "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_sensitivity/20261216_4A2AB_r1/E01"
+]

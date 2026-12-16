@@ -1,0 +1,13 @@
+{
+  "physics_failed_starts": 0,
+  "offline_fixes": [
+    "Historical qualification: NumPy bool JSON serialization corrected to builtin bool",
+    "Historical flat G01 lacks COM Z: use documented XY-only progress, never substitute body-origin Z",
+    "Plot limited wheel torque pivot: pandas tuple column lookup KeyError fixed with explicit wheel column list",
+    "No-data-root test invocation: 195 tests, one dataset-dependent skip; finalization repeats with explicit historical data root",
+    "Empty/all-NA pandas concatenation FutureWarning retained; NA values not filled with zero"
+  ],
+  "classification_note": "E03 stable low-amplitude turn classified C under user definition despite no yaw10percent event; thresholds unchanged",
+  "raw_data_modified": false,
+  "extra_simulator_launches": 0
+}

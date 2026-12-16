@@ -1,0 +1,5 @@
+case,wheel,equal_speed_step_cap_estimate_s,actual_first_limit_s,actual_first_limit_any_after_entry_s,assumption
+E01,front_left,11.412360018369434,11.539166666666663,11.539166666666663,"Estimate: constant full plateau error/common speed/cap, no AW or .5s transition. Primary actual event is entry/platform only; approximation not a measured deadline"
+E01,front_right,11.2365747398668,11.577166666666663,11.577166666666663,"Estimate: constant full plateau error/common speed/cap, no AW or .5s transition. Primary actual event is entry/platform only; approximation not a measured deadline"
+E01,rear_left,11.412377827714765,11.383166666666664,11.383166666666664,"Estimate: constant full plateau error/common speed/cap, no AW or .5s transition. Primary actual event is entry/platform only; approximation not a measured deadline"
+E01,rear_right,11.230648278065193,11.572166666666664,11.572166666666664,"Estimate: constant full plateau error/common speed/cap, no AW or .5s transition. Primary actual event is entry/platform only; approximation not a measured deadline"

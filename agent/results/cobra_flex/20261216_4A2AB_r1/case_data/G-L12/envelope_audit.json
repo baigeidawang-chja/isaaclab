@@ -1,0 +1,11 @@
+{
+  "case": "G-L12",
+  "envelope": "linear",
+  "capacity_max_error_nm": 1.1102230246251565e-16,
+  "limit_max_error_nm": 7.931540743633114e-09,
+  "antiwindup_max_error_nm": 1.9583401740519424e-18,
+  "integral_max_error_nm": 3.725290242952973e-09,
+  "response_max_error_nm": 3.7647694822728894e-09,
+  "maximum_submitted_nm": 0.0753398388624191,
+  "assumption_only": true
+}

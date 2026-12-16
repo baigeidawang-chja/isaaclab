@@ -1,0 +1,56 @@
+{
+  "case": "G-S00",
+  "airborne": false,
+  "speed_m_s": 0.15,
+  "direction": 0,
+  "yaw_rad_s": 0.0,
+  "phases": [
+    {
+      "name": "stationary",
+      "start_s": 0.0,
+      "end_s": 3.0
+    },
+    {
+      "name": "acceleration",
+      "start_s": 3.0,
+      "end_s": 5.0
+    },
+    {
+      "name": "approach",
+      "start_s": 5.0,
+      "end_s": 17.333333333333336
+    },
+    {
+      "name": "turn_in",
+      "start_s": 17.333333333333336,
+      "end_s": 17.833333333333336
+    },
+    {
+      "name": "steady_turn",
+      "start_s": 17.833333333333336,
+      "end_s": 32.833333333333336
+    },
+    {
+      "name": "turn_out",
+      "start_s": 32.833333333333336,
+      "end_s": 33.333333333333336
+    },
+    {
+      "name": "exit_straight",
+      "start_s": 33.333333333333336,
+      "end_s": 38.333333333333336
+    },
+    {
+      "name": "deceleration",
+      "start_s": 38.333333333333336,
+      "end_s": 40.333333333333336
+    },
+    {
+      "name": "final_hold",
+      "start_s": 40.333333333333336,
+      "end_s": 45.333333333333336
+    }
+  ],
+  "nominal_end_s": 45.333333333333336,
+  "steps": 907
+}

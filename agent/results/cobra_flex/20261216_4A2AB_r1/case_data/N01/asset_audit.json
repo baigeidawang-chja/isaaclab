@@ -1,0 +1,344 @@
+{
+  "source": {
+    "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+    "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "default_prim": "/CobraFlex",
+    "meters_per_unit": 1.0,
+    "rigid_body_count": 5,
+    "mass_sum_kg": 2.375,
+    "wheels": {
+      "front_left": {
+        "joint": "wheel_FL_joint",
+        "body": "wheel_FL",
+        "suspension": null,
+        "center_m": [
+          0.07699999999999999,
+          0.07649999999999998,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.021150024607777596,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "front_right": {
+        "joint": "wheel_FR_joint",
+        "body": "wheel_FR",
+        "suspension": null,
+        "center_m": [
+          0.07700000000000033,
+          -0.07650000000000001,
+          0.03724999999999999
+        ],
+        "radius_m": 0.03724474087357521,
+        "width_m": 0.02115003764629364,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "rear_left": {
+        "joint": "wheel_RL_joint",
+        "body": "wheel_RL",
+        "suspension": null,
+        "center_m": [
+          -0.07700000000000001,
+          0.07650000000000001,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.02115003764629364,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      },
+      "rear_right": {
+        "joint": "wheel_RR_joint",
+        "body": "wheel_RR",
+        "suspension": null,
+        "center_m": [
+          -0.07699999999999999,
+          -0.07650000000000001,
+          0.03725
+        ],
+        "radius_m": 0.03724474087357522,
+        "width_m": 0.021150024607777596,
+        "axis_body": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "forward_sign": 1,
+        "inertia_diagonal_kg_m2": [
+          8.973285730462521e-05,
+          0.00016373237303923815,
+          8.973285730462521e-05
+        ],
+        "axle_inertia_kg_m2": 0.00016373237303923815,
+        "source_drive_stiffness": 0.0,
+        "source_drive_damping": 0.00039999998989515007,
+        "source_drive_max_force": 0.15000000596046448
+      }
+    },
+    "wheelbase_m": 0.154,
+    "physical_track_m": 0.153
+  },
+  "fixed_base": false,
+  "joint_names": [
+    "wheel_FL_joint",
+    "wheel_FR_joint",
+    "wheel_RL_joint",
+    "wheel_RR_joint"
+  ],
+  "servo_parameters": {
+    "kp_nm_per_rad_s": 0.012,
+    "ki_nm_per_rad": 0.01,
+    "torque_limit_nm": 0.08,
+    "response_time_s": 0.005,
+    "antiwindup_time_s": 0.05,
+    "no_load_speed_rad_s": 18.84955592153876,
+    "solver_velocity_limit_rad_s": 50.0,
+    "rigid_angular_limit_rad_s": 50.0,
+    "armature_kg_m2": 0.0,
+    "joint_friction": 0.0
+  },
+  "servo_physics_dt_s": 0.001,
+  "body_names": [
+    "base_link",
+    "wheel_FL",
+    "wheel_FR",
+    "wheel_RL",
+    "wheel_RR"
+  ],
+  "mass_sum_kg": 2.375000238418579,
+  "joint_stiffness": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_damping": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wheels": {
+    "front_left": {
+      "joint_name": "wheel_FL_joint",
+      "joint_id": 0,
+      "body_name": "wheel_FL",
+      "body_id": 1,
+      "axis_body": [
+        0,
+        1,
+        0
+      ],
+      "forward_sign": 1,
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "armature_kg_m2": 0.0,
+      "solver_velocity_limit_rad_s": 50.0,
+      "solver_effort_limit_nm": 1.0,
+      "usd_velocity_drive_active": false
+    },
+    "front_right": {
+      "joint_name": "wheel_FR_joint",
+      "joint_id": 1,
+      "body_name": "wheel_FR",
+      "body_id": 2,
+      "axis_body": [
+        0,
+        1,
+        0
+      ],
+      "forward_sign": 1,
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "armature_kg_m2": 0.0,
+      "solver_velocity_limit_rad_s": 50.0,
+      "solver_effort_limit_nm": 1.0,
+      "usd_velocity_drive_active": false
+    },
+    "rear_left": {
+      "joint_name": "wheel_RL_joint",
+      "joint_id": 2,
+      "body_name": "wheel_RL",
+      "body_id": 3,
+      "axis_body": [
+        0,
+        1,
+        0
+      ],
+      "forward_sign": 1,
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "armature_kg_m2": 0.0,
+      "solver_velocity_limit_rad_s": 50.0,
+      "solver_effort_limit_nm": 1.0,
+      "usd_velocity_drive_active": false
+    },
+    "rear_right": {
+      "joint_name": "wheel_RR_joint",
+      "joint_id": 3,
+      "body_name": "wheel_RR",
+      "body_id": 4,
+      "axis_body": [
+        0,
+        1,
+        0
+      ],
+      "forward_sign": 1,
+      "axle_inertia_kg_m2": 0.00016373237303923815,
+      "armature_kg_m2": 0.0,
+      "solver_velocity_limit_rad_s": 50.0,
+      "solver_effort_limit_nm": 1.0,
+      "usd_velocity_drive_active": false
+    }
+  },
+  "collisions": [
+    {
+      "collision": "/World/envs/env_0/Cobra/base_link/collision",
+      "material": "/World/envs/env_0/Cobra/node1_high_traction",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min"
+    },
+    {
+      "collision": "/World/envs/env_0/Cobra/wheel_FL/collision",
+      "material": "/World/envs/env_0/Cobra/node1_high_traction",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min",
+      "wheel": "front_left"
+    },
+    {
+      "collision": "/World/envs/env_0/Cobra/wheel_FR/collision",
+      "material": "/World/envs/env_0/Cobra/node1_high_traction",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min",
+      "wheel": "front_right"
+    },
+    {
+      "collision": "/World/envs/env_0/Cobra/wheel_RL/collision",
+      "material": "/World/envs/env_0/Cobra/node1_high_traction",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min",
+      "wheel": "rear_left"
+    },
+    {
+      "collision": "/World/envs/env_0/Cobra/wheel_RR/collision",
+      "material": "/World/envs/env_0/Cobra/node1_high_traction",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min",
+      "wheel": "rear_right"
+    },
+    {
+      "collision": "/World/ground/GroundPlane/CollisionPlane",
+      "material": "/World/ground/physicsMaterial",
+      "static_friction": 0.800000011920929,
+      "dynamic_friction": 0.6000000238418579,
+      "combine": "min"
+    }
+  ],
+  "physx_wheel_materials": {
+    "front_left": {
+      "link_path": "/World/envs/env_0/Cobra/wheel_FL",
+      "shape_count": 1,
+      "static_dynamic_restitution": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    },
+    "front_right": {
+      "link_path": "/World/envs/env_0/Cobra/wheel_FR",
+      "shape_count": 1,
+      "static_dynamic_restitution": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    },
+    "rear_left": {
+      "link_path": "/World/envs/env_0/Cobra/wheel_RL",
+      "shape_count": 1,
+      "static_dynamic_restitution": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    },
+    "rear_right": {
+      "link_path": "/World/envs/env_0/Cobra/wheel_RR",
+      "shape_count": 1,
+      "static_dynamic_restitution": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  },
+  "frozen_runtime_dynamics_match": true,
+  "envelope": "linear",
+  "solver_dt_s": 0.0005,
+  "servo_dt_s": 0.001,
+  "mapping_track_m": 0.159,
+  "scene": "single seamless infinite horizontal high-traction plane",
+  "conservative_asset_bbox_m": [
+    [
+      -0.11424999684095383,
+      -0.08650003796070815,
+      0.002005270397290579
+    ],
+    [
+      0.12099999934434891,
+      0.08650003796070815,
+      0.10325000313483179
+    ]
+  ]
+}

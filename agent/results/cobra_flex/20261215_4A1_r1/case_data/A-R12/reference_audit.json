@@ -1,0 +1,10 @@
+{
+  "reference": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2",
+  "full_config_equal": true,
+  "source_USD_equal": true,
+  "reference_hashes": {
+    "config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0",
+    "metadata.json": "f40fc0fb59fa5a3bf203d541f8f71bc02caa3f1172367fa4e037c8c170d30d6b",
+    "asset_audit.json": "3297a5b7bcd72c45a3ecafa1956876ccc0a8dd50644c4ab9c1930ff1d2d58be1"
+  }
+}

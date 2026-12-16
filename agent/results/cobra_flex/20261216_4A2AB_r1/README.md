@@ -1,5 +1,9 @@
 # Cobra 4A-2A / 4A-2B第一组审核包
 
+归档修复说明（2026-12-16第二组任务C）：下述研究结果不变；原被忽略的`runs/`
+逐字节恢复到`case_data/`，`.log`另存`.txt`，manifest只列可跟踪文件。
+修复本地完整且可Git跟踪，不等于已经远端提交；原外置数据及本地ignored文件保留。
+
 2026-12-16，本机`main@d023a5823166d09e6a559825120ccd47b7eae260`未提交工作区。
 [完整中文实验记录](../../../experiments/2026-12-16_cobra_flex_differential_sensitivity.md)
 包含26项回答、21图解释、精确命令、失败证据与后续仅规划。
@@ -53,8 +57,8 @@ R保留完整CSV；本包为摘要、50ms时序及原始分辨率局部窗口，
 - `force_capacity.csv`、`theory_balance.csv`、`quasistatic_feasibility.csv`：理论/轮轴估计/离线平衡，非实机启动阈值。
 - `recovery_events.csv`、`internal_recovery.csv`、`holding_motion.csv`：首次与持续恢复、PI记忆、实际回退。
 - `differential_measurement_layers.csv`、`received_feedback_metrics.csv`、`feedback_event_visibility.csv`：原始/角差/50ms/异步回包分开。
-- `runs/<case>/timeseries_50ms.csv`：快速时序；局部`hold_event_*_raw.csv`、`worst_hold_raw.csv`及truth保留native分辨率。
-- `runs/<case>/all_zero_hold_excursions.csv`包含确认前建立阶段，`hold_exits.csv`仅确认后，二者不混淆。
+- `case_data/<case>/timeseries_50ms.csv`：快速时序；局部`hold_event_*_raw.csv`、`worst_hold_raw.csv`及truth保留native分辨率。
+- `case_data/<case>/all_zero_hold_excursions.csv`包含确认前建立阶段，`hold_exits.csv`仅确认后，二者不混淆。
 
 大于1MB的摘要或局部CSV在包内使用无损`.csv.gz`，`pandas.read_csv`可直接读取；
 压缩前原件完整保留在外置R。没有降低局部物理采样频率。`archive_manifest.json`
@@ -74,7 +78,7 @@ R保留完整CSV；本包为摘要、50ms时序及原始分辨率局部窗口，
 `source_snapshot/`为预登记版本；`amendment_source/`为N02之前的出生四元数精度修订；
 `analysis_source_snapshot/`为最终离线处理版本。外置每组也保存实际源码快照及哈希。
 N01当时版本不含修订；用当前源码重新运行N01会施加正roll，不能称为原失败复现。
-`analysis_execution.log`保留N05旧固定航向表示容差断言失败，最终独立审计使用与
+`analysis_execution.txt`保留N05旧固定航向表示容差断言失败，最终独立审计使用与
 float32量级相符的表示误差预算，原运动/接触/停车阈值完全不改。`runtime_warnings.csv`
 保存真实模拟器警告，七次正式运行均无异常退出。
 

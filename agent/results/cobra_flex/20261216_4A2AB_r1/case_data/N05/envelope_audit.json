@@ -1,0 +1,11 @@
+{
+  "case": "N05",
+  "envelope": "linear",
+  "capacity_max_error_nm": 1.1102230246251565e-16,
+  "limit_max_error_nm": 7.786464126247061e-09,
+  "antiwindup_max_error_nm": 1.946481712790382e-18,
+  "integral_max_error_nm": 3.7240982888287313e-09,
+  "response_max_error_nm": 3.729527700557789e-09,
+  "maximum_submitted_nm": 0.0658149868249893,
+  "assumption_only": true
+}

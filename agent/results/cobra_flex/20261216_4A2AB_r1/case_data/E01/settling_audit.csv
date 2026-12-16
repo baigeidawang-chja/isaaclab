@@ -1,0 +1,5 @@
+case,wheel,configured_roll_rad,actual_spawn_roll_rad,configured_yaw_rad,actual_spawn_yaw_rad,initial_center_z_m,initial_clearance_m,first_contact_relative_formal_s,final_settle_roll_rad,initial_pose_applied
+E01,front_left,0.0,0.0,0.0,0.0,0.03924264758825302,0.001992647588253023,-0.981,-2.617659617953905e-07,True
+E01,front_right,0.0,0.0,0.0,0.0,0.03924264758825302,0.001992647588253023,-0.981,-2.617659617953905e-07,True
+E01,rear_left,0.0,0.0,0.0,0.0,0.03924264758825302,0.001992647588253023,-0.981,-2.617659617953905e-07,True
+E01,rear_right,0.0,0.0,0.0,0.0,0.03924264758825302,0.001992647588253023,-0.981,-2.617659617953905e-07,True

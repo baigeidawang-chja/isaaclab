@@ -1,0 +1,8 @@
+{
+  "original_full_reference_check": "required separately",
+  "candidate_equals_historical": false,
+  "only_changed_parameter": "actuator.torque_limit_nm",
+  "old_nm": 0.08,
+  "new_nm": 0.125,
+  "single_variable_pass": true
+}

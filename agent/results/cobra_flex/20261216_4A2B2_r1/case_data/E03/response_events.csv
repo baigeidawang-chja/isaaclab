@@ -1,0 +1,7 @@
+case,kind,fraction,first_s,confirm_s,latency_s
+E03,differential,0.1,20.095,20.2445,2.761666666666663
+E03,yaw,0.1,,,
+E03,differential,0.5,20.8545,21.004,3.521166666666666
+E03,yaw,0.5,,,
+E03,differential,0.9,24.548,24.6975,7.214666666666663
+E03,yaw,0.9,,,

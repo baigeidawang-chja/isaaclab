@@ -17,6 +17,9 @@ def copy_review_file(source, destination):
     """Losslessly compress large generated review CSVs; external raw files stay intact."""
     destination.mkdir(parents=True, exist_ok=True)
     plain = destination / source.name
+    if source.suffix == '.log':
+        shutil.copy2(source, destination / (source.stem + '.txt'))
+        return
     if source.suffix != '.csv' or source.stat().st_size < 1_000_000:
         shutil.copy2(source, plain)
         return
@@ -114,7 +117,7 @@ def main():
         if (r/sub).exists():shutil.copytree(r/sub,bundle/sub,dirs_exist_ok=True)
     for case in ['G-S00','G-L03','G-L12']+task.registry()['order']:
         analysis=r/('history_analysis' if case.startswith('G-') else 'analysis')/case
-        dest=bundle/'runs'/case;dest.mkdir(parents=True,exist_ok=True)
+        dest=bundle/'case_data'/case;dest.mkdir(parents=True,exist_ok=True)
         for f in analysis.iterdir():
             if f.suffix in ('.json','.csv') and f.name!='timeseries_10ms.csv':copy_review_file(f,dest)
         x=pd.read_csv(analysis/'timeseries_10ms.csv');keep=np.isclose(x.post_time_s/.05,np.round(x.post_time_s/.05),atol=1e-9)
@@ -133,6 +136,7 @@ def main():
     inventory=[]
     for f in bundle.rglob('*'):
         if not f.is_file() or f.name=='archive_manifest.json':continue
+        if subprocess.run(['git','check-ignore','-q',str(f)],cwd=REPO).returncode==0:continue
         if f.name.endswith('.csv.gz'):
             # Decode the archived physical-resolution windows, not just their gzip header.
             pd.read_csv(f)

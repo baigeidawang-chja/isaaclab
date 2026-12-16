@@ -1,0 +1,11 @@
+case,phase,rows,received_diff_rad_s,received_yaw_rad_s,max_wheel_skew_s,unique_new_samples,run_level_offline_class,evidence_scope,real_iq_valid
+E02,stationary,58,0.0,6.239123323363237e-06,0.06850000000000023,129,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,acceleration,40,-0.001701696020694561,-1.2258001083877449e-05,0.06850000000000023,89,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,approach,246,-0.00010642251536553016,1.474315513405528e-05,0.068500000000002,543,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,turn_in,10,0.004712388980384707,1.1680765601350005e-05,0.06850000000000023,24,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,steady_turn,300,0.032480577379614455,0.00014081986749809,0.06850000000000023,661,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,turn_out,10,0.03560471674068442,-8.449986235064297e-05,0.06850000000000023,24,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,exit_straight,100,0.011519173063162406,-0.0001114076753808006,0.06850000000000023,222,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,deceleration,40,0.007199483164476628,-0.0005849742688951447,0.06850000000000023,90,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,final_hold,100,0.007592182246175322,9.851026698011331e-06,0.06850000000000023,222,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False
+E02,last2s,40,0.04594579255875072,0.0004593388233842798,0.06850000000000023,89,A,"Causal received traces; run class is offline annotation, NOT a per-frame online classifier or cause identification",False

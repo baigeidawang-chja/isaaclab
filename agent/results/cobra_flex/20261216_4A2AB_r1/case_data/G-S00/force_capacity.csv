@@ -1,0 +1,12 @@
+case,phase,motor_inertia_estimate_yaw_nm,directional_upper_nm,shared_static_lateral_bound_nm,shared_dynamic_lateral_bound_nm,note
+G-S00,whole,6.323389800034497e-05,0.5976106979660728,1.4351454790000548,1.0763255586839897,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,stationary,7.694962345339877e-05,0.643754600663856,1.4351906492516355,1.0763857310133145,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,acceleration,9.078532209381258e-05,0.6153015210377705,1.4350749594444254,1.0762312107613794,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,approach,6.940682715827069e-05,0.5824613078564053,1.435151112237868,1.076332995770273,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,turn_in,6.433824699247936e-05,0.5848561571549574,1.435128994444577,1.0763139080776931,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,steady_turn,6.339530692918977e-05,0.5823804691638328,1.4351468594411896,1.0763269876395538,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,turn_out,7.001870130125319e-05,0.5854615954752316,1.4351352399895414,1.0763119454922838,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,exit_straight,5.014941923158965e-05,0.5819806782598897,1.4351466422815908,1.0763277477290136,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,deceleration,5.1338527501115836e-05,0.6179771357601699,1.4350668075400403,1.076221400228201,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,final_hold,4.540436372256452e-05,0.6556802327363418,1.4351602574593663,1.076345534209744,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+G-S00,last2s,5.621216227955182e-05,0.5833200931388016,1.4351500918779494,1.076329215433168,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth

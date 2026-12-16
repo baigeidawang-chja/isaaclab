@@ -1,5 +1,8 @@
 # Cobra 4A-1轻量审核包
 
+2026-12-16归档补正：历史结果不变，原本地被忽略的`runs/`复制到可跟踪的`case_data/`，
+日志另存`.txt`，清单保留历史版本字段并注明归档补正。未提交或推送此次修复。
+
 2026-12-15预登记并开跑，2026-12-16完成。实际基线
 `main@442673666d95ea56a69bb55784b3f7a30af277ca`，本轮未提交或推送。
 
@@ -43,7 +46,7 @@
 |figures/|全部18张PNG、manifest；完整PDF在外置盘|
 |timeseries/|13组50ms抽样展示数据，不可替代.5ms变号/接触验收|
 |G-L03_hold_exit_window.csv、G-R09_hold_exit_window.csv|两例保持退出原始.5ms局部窗口|
-|runs/|逐组参数、资产、协议、初态及实际运行源码哈希|
+|case_data/|逐组参数、资产、协议、初态及实际运行源码哈希；修复全局runs忽略遗漏|
 |run_inventory.csv、*_launch.json、*_exit.json|实际目录、完整命令、开始结束及退出码|
 |complete_raw_hashes.json|每组原始文件SHA-256|
 |input_audit.json、preregistration.json|实际HEAD、原有修改、GPU及冻结登记|

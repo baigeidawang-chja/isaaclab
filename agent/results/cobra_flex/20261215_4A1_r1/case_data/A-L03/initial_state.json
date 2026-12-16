@@ -1,0 +1,41 @@
+{
+  "root": [
+    0.0,
+    0.0,
+    1.03725004196167,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "com_position_w_m": [
+    0.0,
+    0.0,
+    1.061750054359436
+  ],
+  "joint_pos": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_vel": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "contacts_n": {
+    "front_left": 0.0,
+    "front_right": 0.0,
+    "rear_left": 0.0,
+    "rear_right": 0.0
+  },
+  "initialization": "1s zero-speed settling, no post-settle reset or teleport"
+}

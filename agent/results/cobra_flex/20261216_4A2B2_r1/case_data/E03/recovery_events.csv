@@ -1,0 +1,6 @@
+case,kind,start_s,first_s,confirm_s,permanent_s,exits_after_confirmation,exceedance_s,longest_exceedance_s
+E03,speed,33.333333333333336,33.3335,33.483000000000004,33.3335,0.0,0.0,0.0
+E03,yaw,33.333333333333336,33.3335,33.483000000000004,33.3335,0.0,0.0,0.0
+E03,differential,33.333333333333336,,,,,,
+E03,joint,33.333333333333336,,,,,,
+E03,stop,40.333333333333336,,,,,,

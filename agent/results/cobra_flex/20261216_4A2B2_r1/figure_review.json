@@ -1,0 +1,24 @@
+{
+  "review_date": "2026-12-16",
+  "method": "Viewed each PNG with view_image; inspected corrected figures again. Scientific plots from actual CSV, not generated imagery.",
+  "visually_checked_pngs": [
+    "01_matrix", "02_capacity_theory", "03_pi_buildup", "04_normal90_vs_long",
+    "05_wheel_speeds", "06_differential", "07_yaw_response", "08_body_speeds",
+    "09_xy_trajectory", "10_pi_aw_torque", "11_contact_moments", "12_wheel_ground",
+    "13_contact_quality", "14_onset_native", "15_recovery", "16_residual",
+    "17_holding", "18_deployment", "19_summary", "20_history_qualification"
+  ],
+  "corrections": [
+    "03: move threshold labels inside axes and legend to upper left",
+    "06: denominator-based ratio only during constant platform; full difference preserved above",
+    "09: common equal XY limits; move legend off reference path",
+    "10: add actual limited torque half-difference",
+    "13: native window around actual longest low-load gap, not arbitrary initial interval",
+    "14: initial differential onset labelled separately from yaw10percent; missing E02 event stays NA",
+    "19: no-confirmation hold shown NA, not nan/zero/pass",
+    "E04/E05 exact trajectory overlap explicitly identified in captions"
+  ],
+  "units_and_time_bases_checked": true,
+  "native_acceptance_not_replaced_by_plot_subsampling": true,
+  "no_claim_of_hardware_or_numerical_convergence": true
+}

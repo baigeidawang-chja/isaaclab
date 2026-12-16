@@ -1,0 +1,12 @@
+case,phase,motor_inertia_estimate_yaw_nm,directional_upper_nm,shared_static_lateral_bound_nm,shared_dynamic_lateral_bound_nm,note
+N03,whole,0.26080305373970825,0.5036954733095796,1.3806324379438923,0.997192910380905,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,stationary,1.797665213246985e-05,0.6072552323309178,1.4351868908592642,1.0763816282173957,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,acceleration,2.5472996172958667e-05,0.5371684224625773,1.4349626529471242,1.0760867709721982,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,approach,3.348295096550856e-05,0.5037382366924655,1.435095801905687,1.0762625461499997,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,turn_in,0.03487298663089306,0.4972599573757588,1.434024332741115,1.0748587297544316,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,steady_turn,0.3978846125654941,0.48832697486871524,1.3529833657557337,0.9568376507851165,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,turn_out,0.5102538154263044,0.447416978816541,1.321669042375846,0.9115079251599829,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,exit_straight,0.4754432854063196,0.47013787363258225,1.3319833527656655,0.9268375633454454,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,deceleration,0.46401968196362203,0.48479784896602396,1.336983264083945,0.9338786882943371,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,final_hold,0.4546505640879709,0.5215465887805995,1.3415683403809258,0.9408158591101801,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth
+N03,last2s,0.5331842568623449,0.4790874255865176,1.3081001197838913,0.8875556987426414,Fx=(T-Jalpha)/R; unknown losses and3D coupling omitted; not independent truth

@@ -1,0 +1,40 @@
+{
+  "task": "CobraFlex-DifferentialDiagnosis-4A1-v1",
+  "scenario": "differential_diagnosis",
+  "case": "G-L03",
+  "airborne": false,
+  "minimum_clearance_m": -0.0014693774872747423,
+  "maximum_contact_n": 282.98443603515625,
+  "maximum_root_displacement_m": 5.162335395812988,
+  "steps": 907,
+  "physics_steps": 90700,
+  "wheel_physics_rows": 362800,
+  "settling_steps": 2000,
+  "deployment_rows": 907,
+  "duration_s": 45.35,
+  "physics_dt_s": 0.0005,
+  "servo_update_period_s": 0.001,
+  "control_dt_s": 0.05,
+  "seed": 42,
+  "termination_reason": "evaluation_horizon",
+  "automatic_resets": 0,
+  "mpc_used": false,
+  "policy_used": false,
+  "protection_used": false,
+  "hardware_validated": false,
+  "iq_valid": false,
+  "usd_path": "/home/chja/myproject/CobraFlex_5Body.usd",
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "current_source": "derived model torque/Kt, not measured Iq",
+  "command_effect": "ideal simultaneous atsend; servo/ramp discrete1ms; existing async feedback retained",
+  "runtime": {
+    "python": "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "isaac_sim": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "versions": {
+      "isaaclab": "0.34.1",
+      "torch": "2.5.1+cu124",
+      "numpy": "1.26.0"
+    }
+  },
+  "wall_time_s": 475.6733583280002
+}

@@ -1,0 +1,5 @@
+case,feature,first_s,confirm_s,turn_fraction,post_confirm_below_fraction,diagnostic_only
+E01,diff10,,,0.026806451612903227,,False
+E01,yaw10,,,0.0,,False
+E01,longitudinal_mismatch_over005,,,0.00012903225806451613,,True
+E01,lateral_scrub_over001,,,0.0,,True

@@ -1,0 +1,32 @@
+{
+  "capacity_nm": 0.15,
+  "explicit_effort_limit_nm": [
+    [
+      0.15000000596046448,
+      0.15000000596046448,
+      0.15000000596046448,
+      0.15000000596046448
+    ]
+  ],
+  "configured_effort_limit_sim_nm": 1.0,
+  "actual_solver_limits_nm": {
+    "front_left": 1.0,
+    "front_right": 1.0,
+    "rear_left": 1.0,
+    "rear_right": 1.0
+  },
+  "servo_parameters": {
+    "kp_nm_per_rad_s": 0.012,
+    "ki_nm_per_rad": 0.01,
+    "torque_limit_nm": 0.15,
+    "response_time_s": 0.005,
+    "antiwindup_time_s": 0.05,
+    "no_load_speed_rad_s": 18.84955592153876,
+    "solver_velocity_limit_rad_s": 50.0,
+    "rigid_angular_limit_rad_s": 50.0,
+    "armature_kg_m2": 0.0,
+    "joint_friction": 0.0
+  },
+  "historical_reference_pass": true,
+  "candidate_single_variable_pass": true
+}

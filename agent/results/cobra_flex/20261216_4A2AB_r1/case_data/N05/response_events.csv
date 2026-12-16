@@ -1,0 +1,7 @@
+case,kind,fraction,first_s,confirm_s,latency_s
+N05,differential,0.1,,,
+N05,yaw,0.1,,,
+N05,differential,0.5,,,
+N05,yaw,0.5,,,
+N05,differential,0.9,,,
+N05,yaw,0.9,,,

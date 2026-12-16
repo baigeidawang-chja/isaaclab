@@ -1,0 +1,9 @@
+{
+  "bundle": "/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2B2_r1",
+  "manifest_file_count_before_delivery_audit": 500,
+  "all_manifest_files_exist_and_trackable": true,
+  "git_ls_files_candidates_match": true,
+  "local_archive_complete": true,
+  "remote_committed": false,
+  "head_unchanged": true
+}

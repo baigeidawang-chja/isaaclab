@@ -115,7 +115,7 @@ def inspect(run,out):
             reference_minus_progress_m=float(np.sum((truth.reference_speed_m_s.to_numpy()[m]-vx)*dt)),
             speed_loss_fraction=1-vx.mean()/.15 if phase['name'] in ('steady_turn','last2s') else None))
     # Audit actual capacity and its use in clipping/AW, including held substeps.
-    if meta.get('envelope')=='low_speed_constant_torque_008':u,l=candidate.bounds(pre,p['torque_limit_nm'],p['no_load_speed_rad_s'])
+    if meta.get('envelope') in ('low_speed_constant_torque_008','low_speed_constant_torque'):u,l=candidate.bounds(pre,p['torque_limit_nm'],p['no_load_speed_rad_s'])
     else:u=p['torque_limit_nm']*np.clip(1-pre/p['no_load_speed_rad_s'],0,1);l=-p['torque_limit_nm']*np.clip(1+pre/p['no_load_speed_rad_s'],0,1)
     caperr=max(float(abs(get('dynamic_upper_nm')[updated]-u[updated]).max()),float(abs(get('dynamic_lower_nm')[updated]-l[updated]).max()))
     cliperr=float(abs(get('limited_torque_nm')[updated]-np.clip(request,l,u)[updated]).max())

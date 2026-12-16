@@ -1,0 +1,43 @@
+{
+  "physical_runs": 218,
+  "aliases": 223,
+  "unique_recorded_trajectories": 205,
+  "technical_duplicate_runs": 13,
+  "direct_normal_count": 13,
+  "direct_normal_ids": [
+    "G01_kp_x2",
+    "G00_D",
+    "G06_D",
+    "G08_D",
+    "G08_D_shift",
+    "REPLAY_D",
+    "REF_0500_N_D",
+    "REF_0500_N_D_servo1ms",
+    "REF_0500_S_D",
+    "REF_0500_S_D_servo1ms",
+    "REF_1000_S_D",
+    "V3-D",
+    "G07-D"
+  ],
+  "distinct_normal_trajectories": 11,
+  "fully_qualified_oil_pairs": [
+    "REF_0500_N_O",
+    "REF_0500_N_O_servo1ms",
+    "REF_0500_S_O",
+    "REF_0500_S_O_servo1ms"
+  ],
+  "fully_qualified_oil_pair_count": 4,
+  "distinct_qualified_oil_trajectories": 4,
+  "classes": {
+    "S1": 13,
+    "S2": 10,
+    "S3": 218,
+    "S4": 206,
+    "S5": 2
+  },
+  "blind_holdout_count": 0,
+  "contact_basis": "Every formal physics step, vertical N>.01, each>=95%, each maxgap<=2ms, both axles100%; retrospective purpose gate, no historical relabeling",
+  "causal_scope": "Existing simulated timing; no hardware-validation claim",
+  "history_read_only": true,
+  "no_new_straight_physics": true
+}

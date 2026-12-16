@@ -1,0 +1,2 @@
+case,planner_theory_half_nm,message_theory_half_nm,ramp_theory_half_nm,actual_speed_correction_half_nm,aw_correction_half_nm,measured_I_increment_half_nm,integral_exit_half_nm,integral_final_half_nm,theory_note
+G-S00,0.0,0.0,0.0,-8.591449277006724e-07,0.0,-8.590646984885106e-07,7.306551538022176e-06,4.295760845707264e-06,Time-integrated half(right-left); no-slip equal-side-speed approximation is not a measured motor identification

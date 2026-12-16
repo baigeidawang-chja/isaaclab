@@ -1,0 +1,14 @@
+{
+  "case": "E02",
+  "log_alignment": true,
+  "pi_balance_max_error_nm": 1.864433246939729e-09,
+  "frozen_complete_config_match": true,
+  "candidate_single_variable_match": false,
+  "held_servo_state_exact": true,
+  "real_iq_invalid": true,
+  "contact_gate_pass": false,
+  "contact_detail_errors": [],
+  "detail_capacity_reached": false,
+  "detail_aggregate_error_n": 1.6540288925170956e-06,
+  "air_no_contact": null
+}

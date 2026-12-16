@@ -1,0 +1,5 @@
+case,event,start_s,end_s,duration_s,raw_wheel_peak_rad_s,body_planar_peak_m_s,transmitted_fresh_samples,transmitted_samples_over_wheel_gate,received_rows_showing_same_event,note
+G-L03,0,43.638999999999996,43.6395,0.0005000000000023874,0.2053896784782409,0.0001971383291503329,0,0,0,Causal simulated packet timing/quantization; held repeats not independent samples; no real-Iq evidence
+G-L03,1,44.137499999999996,44.138,0.0005000000000023874,0.2051958292722702,6.69496074323299e-05,0,0,0,Causal simulated packet timing/quantization; held repeats not independent samples; no real-Iq evidence
+G-L03,2,44.376,44.377,0.0010000000000047748,0.2248989045619964,0.0002735294831857189,0,0,0,Causal simulated packet timing/quantization; held repeats not independent samples; no real-Iq evidence
+G-L03,3,44.3775,44.379,0.0015000000000000568,0.2860315442085266,0.00025026318812580706,0,0,0,Causal simulated packet timing/quantization; held repeats not independent samples; no real-Iq evidence

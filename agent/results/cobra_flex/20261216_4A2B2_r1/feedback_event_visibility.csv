@@ -1,0 +1,2 @@
+case,event,start_s,end_s,duration_s,raw_wheel_peak_rad_s,body_planar_peak_m_s,transmitted_fresh_samples,transmitted_samples_over_wheel_gate,received_rows_showing_same_event,note
+E02,0,44.3915,44.392,0.0005000000000023,0.2124971896409988,0.0002071748529634,0,0,0,Causal simulated packet timing/quantization; held repeats not independent samples; no real-Iq evidence

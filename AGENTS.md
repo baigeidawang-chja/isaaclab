@@ -25,7 +25,34 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current development phase:4A-2A / first4A-2B complete; STOP for review
+## Current development phase:4A-2B second group completed, STOP for review
+
+2026-12-16 completion: exactly3 new starts, all exit0, E02 read-only. E03/E04/E05
+last2s differential ratios87.847/100.003/100.003percent but yaw only8.074/9.616/
+9.616percent; all C-class partial stable turning, no qualified normal model.
+E04/E05 actual trajectories identical; max request.118102 and submitted.114327Nm,
+so added.150 capacity unused. Both contain4 FL forward-command reversal events.
+Whole-run contact5.5ms gaps fail; no new case confirms stop/hold. Preserve failures.
+Historical218 runs qualified offline:13 S1 runs/11 distinct normal trajectories,
+10 basic low-traction pairs,4 pass additional conservative common-prefix audit,
+zero independent blind holdouts. Review archives repaired with case_data.
+See agent/experiments/2026-12-16_cobra_flex_torque_capacity.md and the separate
+straight_data_qualification record. No default actuator adoption, next-node
+run, controller, training, commit or push without new authorization.
+
+2026-12-16 authorization at main@8bcfa19a6dce: exactly THREE new physical
+starts E03/E04/E05, in order, with candidate T0=.100/.125/.150Nm. Read-only
+E02 is .080Nm. Reuse its low-speed constant envelope, full G-L12 clock,
+USD, PI/AW/response, .5ms physics/1ms servo/50ms control and dry contact.
+The candidate is isolated; baseline.json, original reference_check and all
+historical defaults remain unchanged. No low-yaw runs, N01 rerun, smoke,
+repeat, tuning, new controller or learning. Also audit historical straight
+data offline and repair ignored review archives using case_data, not runs.
+Complete evidence, figures, tests and archive; then STOP for external review.
+No automatic4A-2C/4A-3/4B or Git commit/push. Capacity values are simulation
+sensitivity assumptions, not DDSM400 specifications or calibrated limits.
+
+## Historical4A-2A / first4A-2B completion
 
 2026-12-16 user authorization supersedes the historical waiting clauses ONLY
 for seven differential_sensitivity runs: N01/N02 roll +/-1e-5 on G-S00;

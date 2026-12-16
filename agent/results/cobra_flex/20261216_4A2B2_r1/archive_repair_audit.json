@@ -1,0 +1,5192 @@
+{
+  "bundle": "/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1",
+  "before": [
+    {
+      "path": "historical_hash_audit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "contact_offset_frames.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "spawn_correction_amendment.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E02_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "wheel_angle_consistency.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N01_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "single_variable_audit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N04_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N05_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N01_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "artifact_readability.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "contact_statistics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "spawn_precision_audit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "numerical_consistency.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N02_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "run_index.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "support_balance.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "response_events.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E02_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N01.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/N01.log",
+      "tracked": false
+    },
+    {
+      "path": "N02.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/N02.log",
+      "tracked": false
+    },
+    {
+      "path": "N02_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "theory_balance.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N05_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "complete_raw_hashes.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N04_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "review_core_table.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "runtime_warnings.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "historical_capacity_counterfactual.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "cap_time_estimates.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "time_alignment_audit.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N01_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E02.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/E02.log",
+      "tracked": false
+    },
+    {
+      "path": "E01.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/E01.log",
+      "tracked": false
+    },
+    {
+      "path": "analysis_source_hashes.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "tests.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/tests.log",
+      "tracked": false
+    },
+    {
+      "path": "history_regression.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "input_audit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "preregistration.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "kinematic_consistency.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "settling_audit.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "run_inventory.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N05_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "validation.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N03.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/N03.log",
+      "tracked": false
+    },
+    {
+      "path": "summary.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "holding_motion.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E02_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "internal_recovery.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N03_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "recovery_events.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N04_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_execution.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/analysis_execution.log",
+      "tracked": false
+    },
+    {
+      "path": "N02_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "force_capacity.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "envelope_validation.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "phase_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E01_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "contact_anchor_distribution.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "wheel_integrals.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N03_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "angular_momentum_summary.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "historical_15_claims.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N04.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/N04.log",
+      "tracked": false
+    },
+    {
+      "path": "received_feedback_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "wheel_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "pi_decomposition.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N03_exit.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "N05.log",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:5:**/*.log*\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/N05.log",
+      "tracked": false
+    },
+    {
+      "path": "historical_recomputed_summary.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "paired_comparison.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "README.md",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "contact_point_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "body_frame_audit.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E01_launch.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figure_review.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "E01_planned_reference.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figure_manifest.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/wheel_angle_consistency.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/support_balance.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/kinematic_consistency.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/contact_gap_events.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/contact_anchor_distribution.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/received_feedback_metrics.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "history_evidence/body_frame_audit.csv",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/register_cobra_spawn_correction.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/test_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/audit_cobra_sensitivity_evidence.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/audit_cobra_sensitivity_history.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/follow_cobra_sensitivity_analysis.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/audit_cobra_sensitivity_spawn.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/summarize_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/run_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/audit_cobra_sensitivity_numerics.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/plot_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/finalize_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/compare_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/analyze_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "analysis_source_snapshot/summarize_cobra_sensitivity_history.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/15_contact_moments.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/03_load_distribution.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/04_contact_points.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/05_yaw_contact_frame.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/11_envelope.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/15_contact_moments.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/08_kinematic_consistency.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/08_kinematic_consistency.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/05_yaw_contact_frame.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/13_pi_aw.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/14_dynamic_capacity.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/04_contact_points.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/02_roll_settling.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/16_speed_coupling.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/19_hold.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/19_hold.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/12_candidate_wheels.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/07_yaw_heading.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/17_recovery.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/21_native_hold_peaks.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/18_residual.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/20_summary.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/14_dynamic_capacity.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/21_native_hold_peaks.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/10_contact_gaps.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/13_pi_aw.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/06_timestep_wheels.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/09_wheel_integrals.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/10_contact_gaps.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/18_residual.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/03_load_distribution.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/12_candidate_wheels.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/07_yaw_heading.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/11_envelope.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/06_timestep_wheels.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/01_matrix.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/16_speed_coupling.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/09_wheel_integrals.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/20_summary.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/17_recovery.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/02_roll_settling.pdf",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "figures/01_matrix.png",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "runs/E01/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E01/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E01/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_01_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_01_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_02_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_02_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_00_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_00_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_03_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_03_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_02_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_02_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_01_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_01_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_00_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_00_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/hold_event_03_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/hold_event_03_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L12/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L12/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/worst_hold_truth.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/worst_hold_truth.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N03/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N03/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N01/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N01/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-S00/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-S00/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/hold_event_00_truth.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/hold_event_00_truth.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/hold_event_00_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/hold_event_00_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/worst_hold_truth.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/worst_hold_truth.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N04/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N04/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_01_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_01_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_02_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_02_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_00_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_00_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_03_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_03_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_02_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_02_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_01_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_01_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_00_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_00_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/hold_event_03_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/hold_event_03_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/G-L03/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/G-L03/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_01_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_01_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_06_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_06_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_02_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_02_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_00_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_00_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_09_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_09_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_07_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_07_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_03_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_03_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_02_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_02_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_06_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_06_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_09_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_09_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_07_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_07_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_08_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_08_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_01_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_01_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_04_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_04_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_00_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_00_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_04_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_04_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_05_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_05_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_05_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_05_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_03_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_03_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/hold_event_08_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/hold_event_08_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N05/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N05/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/hold_event_00_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/hold_event_00_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/hold_event_00_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/hold_event_00_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/E02/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/E02/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_offset_frames.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_offset_frames.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/attitude_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/attitude_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/feedback_event_visibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/feedback_event_visibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/initial_frame_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/initial_frame_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/summary.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/summary.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/quasistatic_feasibility.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/quasistatic_feasibility.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_statistics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_statistics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/numerical_consistency.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/numerical_consistency.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/worst_hold_truth.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/worst_hold_truth.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/initial_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/initial_state.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/response_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/response_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/startup_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/startup_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/timeseries_50ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/timeseries_50ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/differential_measurement_layers.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/differential_measurement_layers.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_moments_10ms.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_moments_10ms.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/cap_time_estimates.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/cap_time_estimates.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/metadata.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/metadata.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/worst_hold_raw.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/worst_hold_raw.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_capability.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_capability.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/asset_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/asset_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/settling_audit.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/settling_audit.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/envelope_audit.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/envelope_audit.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/validation.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/validation.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_moment_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_moment_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/internal_recovery.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/internal_recovery.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/recovery_events.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/recovery_events.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/stationary_contact_points.csv.gz",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/stationary_contact_points.csv.gz",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/force_capacity.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/force_capacity.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/phase_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/phase_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/angular_momentum_windows.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/angular_momentum_windows.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/wheel_integrals.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/wheel_integrals.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/hold_exits.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/hold_exits.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/wheel_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/wheel_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/force_estimates_10ms.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/force_estimates_10ms.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/scene_config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/scene_config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/pi_decomposition.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/pi_decomposition.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/command_mapping.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/command_mapping.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/all_zero_hold_excursions.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/all_zero_hold_excursions.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/source_hashes.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/source_hashes.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/contact_point_metrics.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/contact_point_metrics.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/longitudinal_coupling.csv",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/longitudinal_coupling.csv",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/config.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/config.json",
+      "tracked": false
+    },
+    {
+      "path": "runs/N02/spawn_state.json",
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:76:runs/\t/home/chja/IsaacLab/agent/results/cobra_flex/20261216_4A2AB_r1/runs/N02/spawn_state.json",
+      "tracked": false
+    },
+    {
+      "path": "source_snapshot/AGENTS.md",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/scripts/user/eval_cobra_flex.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/scripts/user/run_cobra_differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/agent/CobraFlex_pump_room_roadmap_v3.md",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/agent/objectives.md",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/asset.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load_criteria.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_recording.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_analysis.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_recording.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/recording.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/progress_failure.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_audit.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_run.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_recording.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop_criteria.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/turning_recording.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/__init__.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_servo.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning_run.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.json",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_geometry.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    },
+    {
+      "path": "amendment_source/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py",
+      "exists": true,
+      "ignored": false,
+      "rule": "",
+      "tracked": true
+    }
+  ],
+  "copied": [
+    "case_data/E01/all_zero_hold_excursions.csv",
+    "case_data/E01/angular_momentum_windows.csv",
+    "case_data/E01/asset_audit.json",
+    "case_data/E01/attitude_10ms.csv",
+    "case_data/E01/cap_time_estimates.csv",
+    "case_data/E01/command_mapping.csv",
+    "case_data/E01/config.json",
+    "case_data/E01/contact_capability.json",
+    "case_data/E01/contact_moment_metrics.csv",
+    "case_data/E01/contact_moments_10ms.csv.gz",
+    "case_data/E01/contact_offset_frames.csv",
+    "case_data/E01/contact_point_metrics.csv",
+    "case_data/E01/contact_statistics.csv",
+    "case_data/E01/differential_measurement_layers.csv",
+    "case_data/E01/envelope_audit.json",
+    "case_data/E01/feedback_event_visibility.csv",
+    "case_data/E01/force_capacity.csv",
+    "case_data/E01/force_estimates_10ms.csv",
+    "case_data/E01/hold_exits.csv",
+    "case_data/E01/initial_frame_10ms.csv.gz",
+    "case_data/E01/initial_state.json",
+    "case_data/E01/internal_recovery.csv",
+    "case_data/E01/longitudinal_coupling.csv",
+    "case_data/E01/metadata.json",
+    "case_data/E01/numerical_consistency.csv",
+    "case_data/E01/phase_metrics.csv",
+    "case_data/E01/pi_decomposition.csv",
+    "case_data/E01/quasistatic_feasibility.csv",
+    "case_data/E01/recovery_events.csv",
+    "case_data/E01/response_events.csv",
+    "case_data/E01/scene_config.json",
+    "case_data/E01/settling_audit.csv",
+    "case_data/E01/source_hashes.json",
+    "case_data/E01/spawn_state.json",
+    "case_data/E01/startup_raw.csv.gz",
+    "case_data/E01/stationary_contact_points.csv.gz",
+    "case_data/E01/summary.json",
+    "case_data/E01/timeseries_50ms.csv",
+    "case_data/E01/validation.json",
+    "case_data/E01/wheel_integrals.csv",
+    "case_data/E01/wheel_metrics.csv",
+    "case_data/E01/worst_hold_raw.csv.gz",
+    "case_data/E01/worst_hold_truth.csv",
+    "case_data/E02/all_zero_hold_excursions.csv",
+    "case_data/E02/angular_momentum_windows.csv",
+    "case_data/E02/asset_audit.json",
+    "case_data/E02/attitude_10ms.csv",
+    "case_data/E02/cap_time_estimates.csv",
+    "case_data/E02/command_mapping.csv",
+    "case_data/E02/config.json",
+    "case_data/E02/contact_capability.json",
+    "case_data/E02/contact_moment_metrics.csv",
+    "case_data/E02/contact_moments_10ms.csv.gz",
+    "case_data/E02/contact_offset_frames.csv",
+    "case_data/E02/contact_point_metrics.csv",
+    "case_data/E02/contact_statistics.csv",
+    "case_data/E02/differential_measurement_layers.csv",
+    "case_data/E02/envelope_audit.json",
+    "case_data/E02/feedback_event_visibility.csv",
+    "case_data/E02/force_capacity.csv",
+    "case_data/E02/force_estimates_10ms.csv",
+    "case_data/E02/hold_event_00_raw.csv.gz",
+    "case_data/E02/hold_event_00_truth.csv",
+    "case_data/E02/hold_exits.csv",
+    "case_data/E02/initial_frame_10ms.csv.gz",
+    "case_data/E02/initial_state.json",
+    "case_data/E02/internal_recovery.csv",
+    "case_data/E02/longitudinal_coupling.csv",
+    "case_data/E02/metadata.json",
+    "case_data/E02/numerical_consistency.csv",
+    "case_data/E02/phase_metrics.csv",
+    "case_data/E02/pi_decomposition.csv",
+    "case_data/E02/quasistatic_feasibility.csv",
+    "case_data/E02/recovery_events.csv",
+    "case_data/E02/response_events.csv",
+    "case_data/E02/scene_config.json",
+    "case_data/E02/settling_audit.csv",
+    "case_data/E02/source_hashes.json",
+    "case_data/E02/spawn_state.json",
+    "case_data/E02/startup_raw.csv.gz",
+    "case_data/E02/stationary_contact_points.csv.gz",
+    "case_data/E02/summary.json",
+    "case_data/E02/timeseries_50ms.csv",
+    "case_data/E02/validation.json",
+    "case_data/E02/wheel_integrals.csv",
+    "case_data/E02/wheel_metrics.csv",
+    "case_data/E02/worst_hold_raw.csv.gz",
+    "case_data/E02/worst_hold_truth.csv",
+    "case_data/G-L03/all_zero_hold_excursions.csv",
+    "case_data/G-L03/angular_momentum_windows.csv",
+    "case_data/G-L03/asset_audit.json",
+    "case_data/G-L03/attitude_10ms.csv",
+    "case_data/G-L03/cap_time_estimates.csv",
+    "case_data/G-L03/command_mapping.csv",
+    "case_data/G-L03/config.json",
+    "case_data/G-L03/contact_capability.json",
+    "case_data/G-L03/contact_moment_metrics.csv",
+    "case_data/G-L03/contact_moments_10ms.csv.gz",
+    "case_data/G-L03/contact_offset_frames.csv",
+    "case_data/G-L03/contact_point_metrics.csv",
+    "case_data/G-L03/contact_statistics.csv",
+    "case_data/G-L03/differential_measurement_layers.csv",
+    "case_data/G-L03/envelope_audit.json",
+    "case_data/G-L03/feedback_event_visibility.csv",
+    "case_data/G-L03/force_capacity.csv",
+    "case_data/G-L03/force_estimates_10ms.csv",
+    "case_data/G-L03/hold_event_00_raw.csv.gz",
+    "case_data/G-L03/hold_event_00_truth.csv",
+    "case_data/G-L03/hold_event_01_raw.csv.gz",
+    "case_data/G-L03/hold_event_01_truth.csv",
+    "case_data/G-L03/hold_event_02_raw.csv.gz",
+    "case_data/G-L03/hold_event_02_truth.csv",
+    "case_data/G-L03/hold_event_03_raw.csv.gz",
+    "case_data/G-L03/hold_event_03_truth.csv",
+    "case_data/G-L03/hold_exits.csv",
+    "case_data/G-L03/initial_frame_10ms.csv.gz",
+    "case_data/G-L03/initial_state.json",
+    "case_data/G-L03/internal_recovery.csv",
+    "case_data/G-L03/longitudinal_coupling.csv",
+    "case_data/G-L03/metadata.json",
+    "case_data/G-L03/numerical_consistency.csv",
+    "case_data/G-L03/phase_metrics.csv",
+    "case_data/G-L03/pi_decomposition.csv",
+    "case_data/G-L03/quasistatic_feasibility.csv",
+    "case_data/G-L03/recovery_events.csv",
+    "case_data/G-L03/response_events.csv",
+    "case_data/G-L03/scene_config.json",
+    "case_data/G-L03/settling_audit.csv",
+    "case_data/G-L03/source_hashes.json",
+    "case_data/G-L03/startup_raw.csv.gz",
+    "case_data/G-L03/stationary_contact_points.csv.gz",
+    "case_data/G-L03/summary.json",
+    "case_data/G-L03/timeseries_50ms.csv",
+    "case_data/G-L03/validation.json",
+    "case_data/G-L03/wheel_integrals.csv",
+    "case_data/G-L03/wheel_metrics.csv",
+    "case_data/G-L03/worst_hold_raw.csv.gz",
+    "case_data/G-L03/worst_hold_truth.csv",
+    "case_data/G-L12/all_zero_hold_excursions.csv",
+    "case_data/G-L12/angular_momentum_windows.csv",
+    "case_data/G-L12/asset_audit.json",
+    "case_data/G-L12/attitude_10ms.csv",
+    "case_data/G-L12/cap_time_estimates.csv",
+    "case_data/G-L12/command_mapping.csv",
+    "case_data/G-L12/config.json",
+    "case_data/G-L12/contact_capability.json",
+    "case_data/G-L12/contact_moment_metrics.csv",
+    "case_data/G-L12/contact_moments_10ms.csv.gz",
+    "case_data/G-L12/contact_offset_frames.csv",
+    "case_data/G-L12/contact_point_metrics.csv",
+    "case_data/G-L12/contact_statistics.csv",
+    "case_data/G-L12/differential_measurement_layers.csv",
+    "case_data/G-L12/envelope_audit.json",
+    "case_data/G-L12/feedback_event_visibility.csv",
+    "case_data/G-L12/force_capacity.csv",
+    "case_data/G-L12/force_estimates_10ms.csv",
+    "case_data/G-L12/hold_event_00_raw.csv.gz",
+    "case_data/G-L12/hold_event_00_truth.csv",
+    "case_data/G-L12/hold_event_01_raw.csv.gz",
+    "case_data/G-L12/hold_event_01_truth.csv",
+    "case_data/G-L12/hold_event_02_raw.csv.gz",
+    "case_data/G-L12/hold_event_02_truth.csv",
+    "case_data/G-L12/hold_event_03_raw.csv.gz",
+    "case_data/G-L12/hold_event_03_truth.csv",
+    "case_data/G-L12/hold_exits.csv",
+    "case_data/G-L12/initial_frame_10ms.csv.gz",
+    "case_data/G-L12/initial_state.json",
+    "case_data/G-L12/internal_recovery.csv",
+    "case_data/G-L12/longitudinal_coupling.csv",
+    "case_data/G-L12/metadata.json",
+    "case_data/G-L12/numerical_consistency.csv",
+    "case_data/G-L12/phase_metrics.csv",
+    "case_data/G-L12/pi_decomposition.csv",
+    "case_data/G-L12/quasistatic_feasibility.csv",
+    "case_data/G-L12/recovery_events.csv",
+    "case_data/G-L12/response_events.csv",
+    "case_data/G-L12/scene_config.json",
+    "case_data/G-L12/settling_audit.csv",
+    "case_data/G-L12/source_hashes.json",
+    "case_data/G-L12/startup_raw.csv.gz",
+    "case_data/G-L12/stationary_contact_points.csv.gz",
+    "case_data/G-L12/summary.json",
+    "case_data/G-L12/timeseries_50ms.csv",
+    "case_data/G-L12/validation.json",
+    "case_data/G-L12/wheel_integrals.csv",
+    "case_data/G-L12/wheel_metrics.csv",
+    "case_data/G-L12/worst_hold_raw.csv.gz",
+    "case_data/G-L12/worst_hold_truth.csv",
+    "case_data/G-S00/all_zero_hold_excursions.csv",
+    "case_data/G-S00/angular_momentum_windows.csv",
+    "case_data/G-S00/asset_audit.json",
+    "case_data/G-S00/attitude_10ms.csv",
+    "case_data/G-S00/cap_time_estimates.csv",
+    "case_data/G-S00/command_mapping.csv",
+    "case_data/G-S00/config.json",
+    "case_data/G-S00/contact_capability.json",
+    "case_data/G-S00/contact_moment_metrics.csv",
+    "case_data/G-S00/contact_moments_10ms.csv.gz",
+    "case_data/G-S00/contact_offset_frames.csv",
+    "case_data/G-S00/contact_point_metrics.csv",
+    "case_data/G-S00/contact_statistics.csv",
+    "case_data/G-S00/differential_measurement_layers.csv",
+    "case_data/G-S00/envelope_audit.json",
+    "case_data/G-S00/feedback_event_visibility.csv",
+    "case_data/G-S00/force_capacity.csv",
+    "case_data/G-S00/force_estimates_10ms.csv",
+    "case_data/G-S00/hold_exits.csv",
+    "case_data/G-S00/initial_frame_10ms.csv.gz",
+    "case_data/G-S00/initial_state.json",
+    "case_data/G-S00/internal_recovery.csv",
+    "case_data/G-S00/longitudinal_coupling.csv",
+    "case_data/G-S00/metadata.json",
+    "case_data/G-S00/numerical_consistency.csv",
+    "case_data/G-S00/phase_metrics.csv",
+    "case_data/G-S00/pi_decomposition.csv",
+    "case_data/G-S00/quasistatic_feasibility.csv",
+    "case_data/G-S00/recovery_events.csv",
+    "case_data/G-S00/response_events.csv",
+    "case_data/G-S00/scene_config.json",
+    "case_data/G-S00/settling_audit.csv",
+    "case_data/G-S00/source_hashes.json",
+    "case_data/G-S00/startup_raw.csv.gz",
+    "case_data/G-S00/stationary_contact_points.csv.gz",
+    "case_data/G-S00/summary.json",
+    "case_data/G-S00/timeseries_50ms.csv",
+    "case_data/G-S00/validation.json",
+    "case_data/G-S00/wheel_integrals.csv",
+    "case_data/G-S00/wheel_metrics.csv",
+    "case_data/G-S00/worst_hold_raw.csv.gz",
+    "case_data/G-S00/worst_hold_truth.csv",
+    "case_data/N01/all_zero_hold_excursions.csv",
+    "case_data/N01/angular_momentum_windows.csv",
+    "case_data/N01/asset_audit.json",
+    "case_data/N01/attitude_10ms.csv",
+    "case_data/N01/cap_time_estimates.csv",
+    "case_data/N01/command_mapping.csv",
+    "case_data/N01/config.json",
+    "case_data/N01/contact_capability.json",
+    "case_data/N01/contact_moment_metrics.csv",
+    "case_data/N01/contact_moments_10ms.csv.gz",
+    "case_data/N01/contact_offset_frames.csv",
+    "case_data/N01/contact_point_metrics.csv",
+    "case_data/N01/contact_statistics.csv",
+    "case_data/N01/differential_measurement_layers.csv",
+    "case_data/N01/envelope_audit.json",
+    "case_data/N01/feedback_event_visibility.csv",
+    "case_data/N01/force_capacity.csv",
+    "case_data/N01/force_estimates_10ms.csv",
+    "case_data/N01/hold_exits.csv",
+    "case_data/N01/initial_frame_10ms.csv.gz",
+    "case_data/N01/initial_state.json",
+    "case_data/N01/internal_recovery.csv",
+    "case_data/N01/longitudinal_coupling.csv",
+    "case_data/N01/metadata.json",
+    "case_data/N01/numerical_consistency.csv",
+    "case_data/N01/phase_metrics.csv",
+    "case_data/N01/pi_decomposition.csv",
+    "case_data/N01/quasistatic_feasibility.csv",
+    "case_data/N01/recovery_events.csv",
+    "case_data/N01/response_events.csv",
+    "case_data/N01/scene_config.json",
+    "case_data/N01/settling_audit.csv",
+    "case_data/N01/source_hashes.json",
+    "case_data/N01/spawn_state.json",
+    "case_data/N01/startup_raw.csv.gz",
+    "case_data/N01/stationary_contact_points.csv.gz",
+    "case_data/N01/summary.json",
+    "case_data/N01/timeseries_50ms.csv",
+    "case_data/N01/validation.json",
+    "case_data/N01/wheel_integrals.csv",
+    "case_data/N01/wheel_metrics.csv",
+    "case_data/N01/worst_hold_raw.csv.gz",
+    "case_data/N01/worst_hold_truth.csv",
+    "case_data/N02/all_zero_hold_excursions.csv",
+    "case_data/N02/angular_momentum_windows.csv",
+    "case_data/N02/asset_audit.json",
+    "case_data/N02/attitude_10ms.csv",
+    "case_data/N02/cap_time_estimates.csv",
+    "case_data/N02/command_mapping.csv",
+    "case_data/N02/config.json",
+    "case_data/N02/contact_capability.json",
+    "case_data/N02/contact_moment_metrics.csv",
+    "case_data/N02/contact_moments_10ms.csv.gz",
+    "case_data/N02/contact_offset_frames.csv",
+    "case_data/N02/contact_point_metrics.csv",
+    "case_data/N02/contact_statistics.csv",
+    "case_data/N02/differential_measurement_layers.csv",
+    "case_data/N02/envelope_audit.json",
+    "case_data/N02/feedback_event_visibility.csv",
+    "case_data/N02/force_capacity.csv",
+    "case_data/N02/force_estimates_10ms.csv",
+    "case_data/N02/hold_exits.csv",
+    "case_data/N02/initial_frame_10ms.csv.gz",
+    "case_data/N02/initial_state.json",
+    "case_data/N02/internal_recovery.csv",
+    "case_data/N02/longitudinal_coupling.csv",
+    "case_data/N02/metadata.json",
+    "case_data/N02/numerical_consistency.csv",
+    "case_data/N02/phase_metrics.csv",
+    "case_data/N02/pi_decomposition.csv",
+    "case_data/N02/quasistatic_feasibility.csv",
+    "case_data/N02/recovery_events.csv",
+    "case_data/N02/response_events.csv",
+    "case_data/N02/scene_config.json",
+    "case_data/N02/settling_audit.csv",
+    "case_data/N02/source_hashes.json",
+    "case_data/N02/spawn_state.json",
+    "case_data/N02/startup_raw.csv.gz",
+    "case_data/N02/stationary_contact_points.csv.gz",
+    "case_data/N02/summary.json",
+    "case_data/N02/timeseries_50ms.csv",
+    "case_data/N02/validation.json",
+    "case_data/N02/wheel_integrals.csv",
+    "case_data/N02/wheel_metrics.csv",
+    "case_data/N02/worst_hold_raw.csv.gz",
+    "case_data/N02/worst_hold_truth.csv",
+    "case_data/N03/all_zero_hold_excursions.csv",
+    "case_data/N03/angular_momentum_windows.csv",
+    "case_data/N03/asset_audit.json",
+    "case_data/N03/attitude_10ms.csv",
+    "case_data/N03/cap_time_estimates.csv",
+    "case_data/N03/command_mapping.csv",
+    "case_data/N03/config.json",
+    "case_data/N03/contact_capability.json",
+    "case_data/N03/contact_moment_metrics.csv",
+    "case_data/N03/contact_moments_10ms.csv.gz",
+    "case_data/N03/contact_offset_frames.csv",
+    "case_data/N03/contact_point_metrics.csv",
+    "case_data/N03/contact_statistics.csv",
+    "case_data/N03/differential_measurement_layers.csv",
+    "case_data/N03/envelope_audit.json",
+    "case_data/N03/feedback_event_visibility.csv",
+    "case_data/N03/force_capacity.csv",
+    "case_data/N03/force_estimates_10ms.csv",
+    "case_data/N03/hold_exits.csv",
+    "case_data/N03/initial_frame_10ms.csv.gz",
+    "case_data/N03/initial_state.json",
+    "case_data/N03/internal_recovery.csv",
+    "case_data/N03/longitudinal_coupling.csv",
+    "case_data/N03/metadata.json",
+    "case_data/N03/numerical_consistency.csv",
+    "case_data/N03/phase_metrics.csv",
+    "case_data/N03/pi_decomposition.csv",
+    "case_data/N03/quasistatic_feasibility.csv",
+    "case_data/N03/recovery_events.csv",
+    "case_data/N03/response_events.csv",
+    "case_data/N03/scene_config.json",
+    "case_data/N03/settling_audit.csv",
+    "case_data/N03/source_hashes.json",
+    "case_data/N03/spawn_state.json",
+    "case_data/N03/startup_raw.csv.gz",
+    "case_data/N03/stationary_contact_points.csv.gz",
+    "case_data/N03/summary.json",
+    "case_data/N03/timeseries_50ms.csv",
+    "case_data/N03/validation.json",
+    "case_data/N03/wheel_integrals.csv",
+    "case_data/N03/wheel_metrics.csv",
+    "case_data/N03/worst_hold_raw.csv.gz",
+    "case_data/N03/worst_hold_truth.csv.gz",
+    "case_data/N04/all_zero_hold_excursions.csv",
+    "case_data/N04/angular_momentum_windows.csv",
+    "case_data/N04/asset_audit.json",
+    "case_data/N04/attitude_10ms.csv",
+    "case_data/N04/cap_time_estimates.csv",
+    "case_data/N04/command_mapping.csv",
+    "case_data/N04/config.json",
+    "case_data/N04/contact_capability.json",
+    "case_data/N04/contact_moment_metrics.csv",
+    "case_data/N04/contact_moments_10ms.csv.gz",
+    "case_data/N04/contact_offset_frames.csv",
+    "case_data/N04/contact_point_metrics.csv",
+    "case_data/N04/contact_statistics.csv",
+    "case_data/N04/differential_measurement_layers.csv",
+    "case_data/N04/envelope_audit.json",
+    "case_data/N04/feedback_event_visibility.csv",
+    "case_data/N04/force_capacity.csv",
+    "case_data/N04/force_estimates_10ms.csv",
+    "case_data/N04/hold_event_00_raw.csv.gz",
+    "case_data/N04/hold_event_00_truth.csv.gz",
+    "case_data/N04/hold_exits.csv",
+    "case_data/N04/initial_frame_10ms.csv.gz",
+    "case_data/N04/initial_state.json",
+    "case_data/N04/internal_recovery.csv",
+    "case_data/N04/longitudinal_coupling.csv",
+    "case_data/N04/metadata.json",
+    "case_data/N04/numerical_consistency.csv",
+    "case_data/N04/phase_metrics.csv",
+    "case_data/N04/pi_decomposition.csv",
+    "case_data/N04/quasistatic_feasibility.csv",
+    "case_data/N04/recovery_events.csv",
+    "case_data/N04/response_events.csv",
+    "case_data/N04/scene_config.json",
+    "case_data/N04/settling_audit.csv",
+    "case_data/N04/source_hashes.json",
+    "case_data/N04/spawn_state.json",
+    "case_data/N04/startup_raw.csv.gz",
+    "case_data/N04/stationary_contact_points.csv.gz",
+    "case_data/N04/summary.json",
+    "case_data/N04/timeseries_50ms.csv",
+    "case_data/N04/validation.json",
+    "case_data/N04/wheel_integrals.csv",
+    "case_data/N04/wheel_metrics.csv",
+    "case_data/N04/worst_hold_raw.csv.gz",
+    "case_data/N04/worst_hold_truth.csv.gz",
+    "case_data/N05/all_zero_hold_excursions.csv",
+    "case_data/N05/angular_momentum_windows.csv",
+    "case_data/N05/asset_audit.json",
+    "case_data/N05/attitude_10ms.csv",
+    "case_data/N05/cap_time_estimates.csv",
+    "case_data/N05/command_mapping.csv",
+    "case_data/N05/config.json",
+    "case_data/N05/contact_capability.json",
+    "case_data/N05/contact_moment_metrics.csv",
+    "case_data/N05/contact_moments_10ms.csv.gz",
+    "case_data/N05/contact_offset_frames.csv",
+    "case_data/N05/contact_point_metrics.csv",
+    "case_data/N05/contact_statistics.csv",
+    "case_data/N05/differential_measurement_layers.csv",
+    "case_data/N05/envelope_audit.json",
+    "case_data/N05/feedback_event_visibility.csv",
+    "case_data/N05/force_capacity.csv",
+    "case_data/N05/force_estimates_10ms.csv",
+    "case_data/N05/hold_event_00_raw.csv.gz",
+    "case_data/N05/hold_event_00_truth.csv",
+    "case_data/N05/hold_event_01_raw.csv.gz",
+    "case_data/N05/hold_event_01_truth.csv",
+    "case_data/N05/hold_event_02_raw.csv.gz",
+    "case_data/N05/hold_event_02_truth.csv",
+    "case_data/N05/hold_event_03_raw.csv.gz",
+    "case_data/N05/hold_event_03_truth.csv",
+    "case_data/N05/hold_event_04_raw.csv.gz",
+    "case_data/N05/hold_event_04_truth.csv",
+    "case_data/N05/hold_event_05_raw.csv.gz",
+    "case_data/N05/hold_event_05_truth.csv",
+    "case_data/N05/hold_event_06_raw.csv.gz",
+    "case_data/N05/hold_event_06_truth.csv",
+    "case_data/N05/hold_event_07_raw.csv.gz",
+    "case_data/N05/hold_event_07_truth.csv",
+    "case_data/N05/hold_event_08_raw.csv.gz",
+    "case_data/N05/hold_event_08_truth.csv",
+    "case_data/N05/hold_event_09_raw.csv.gz",
+    "case_data/N05/hold_event_09_truth.csv",
+    "case_data/N05/hold_exits.csv",
+    "case_data/N05/initial_frame_10ms.csv.gz",
+    "case_data/N05/initial_state.json",
+    "case_data/N05/internal_recovery.csv",
+    "case_data/N05/longitudinal_coupling.csv",
+    "case_data/N05/metadata.json",
+    "case_data/N05/numerical_consistency.csv",
+    "case_data/N05/phase_metrics.csv",
+    "case_data/N05/pi_decomposition.csv",
+    "case_data/N05/quasistatic_feasibility.csv",
+    "case_data/N05/recovery_events.csv",
+    "case_data/N05/response_events.csv",
+    "case_data/N05/scene_config.json",
+    "case_data/N05/settling_audit.csv",
+    "case_data/N05/source_hashes.json",
+    "case_data/N05/spawn_state.json",
+    "case_data/N05/startup_raw.csv.gz",
+    "case_data/N05/stationary_contact_points.csv.gz",
+    "case_data/N05/summary.json",
+    "case_data/N05/timeseries_50ms.csv",
+    "case_data/N05/validation.json",
+    "case_data/N05/wheel_integrals.csv",
+    "case_data/N05/wheel_metrics.csv",
+    "case_data/N05/worst_hold_raw.csv.gz",
+    "case_data/N05/worst_hold_truth.csv"
+  ],
+  "manifest_files": 673,
+  "manifest_has_ignored_files": false,
+  "local_restored": true,
+  "git_trackable": true,
+  "remote_committed": false,
+  "original_ignored_runs_preserved": true,
+  "no_global_ignore_change": true
+}

@@ -1,0 +1,9 @@
+{
+  "version": "4A2B2-v1",
+  "order": ["E03", "E04", "E05"],
+  "max_physical_starts": 3,
+  "caps_nm": {"E03": 0.100, "E04": 0.125, "E05": 0.150},
+  "historical_case": "E02",
+  "historical_root": "cobra_flex_differential_sensitivity/20261216_4A2AB_r1",
+  "scope": "Only absolute torque capacity varies. No repeat, smoke, retuning, or history rewrite."
+}

@@ -1,0 +1,11 @@
+case,phase,rows,received_diff_rad_s,received_yaw_rad_s,max_wheel_skew_s,unique_new_samples,observed_class,evidence_scope,real_iq_valid
+E01,stationary,58,0.0,6.239123323363237e-06,0.06850000000000023,129,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,acceleration,40,-0.001701696020694561,-1.2258001083877449e-05,0.06850000000000023,89,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,approach,246,-0.00010642251536553016,1.474315513405528e-05,0.068500000000002,543,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,turn_in,10,4.4408920985006264e-17,-4.075252436450579e-05,0.06850000000000023,24,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,steady_turn,300,0.022602013813326636,2.849340086413007e-05,0.06850000000000023,661,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,turn_out,10,0.02251474735072705,0.0006865291506982999,0.06850000000000023,24,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,exit_straight,100,0.030787608005179976,0.00028476927587234047,0.06850000000000023,222,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,deceleration,40,0.016624261125245964,0.00025643273213516956,0.06850000000000023,90,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,final_hold,100,0.023876104167282412,0.0002523594505532662,0.06850000000000023,222,A_no_effective_diff,causal received traces only; no classifier or cause identification,False
+E01,last2s,40,0.03324852225049193,8.945425288401713e-05,0.06850000000000023,89,A_no_effective_diff,causal received traces only; no classifier or cause identification,False

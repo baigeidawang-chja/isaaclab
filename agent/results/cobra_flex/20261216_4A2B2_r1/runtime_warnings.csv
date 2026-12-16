@@ -1,0 +1,25 @@
+case,line
+E02,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.[0m
+E02,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.[0m
+E02,"2026-12-16 04:10:24 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+E02,2026-12-16 04:10:25 [248ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+E02,2026-12-16 04:10:25 [504ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+E02,"2026-12-16 04:10:26 [2,117ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+E03,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.[0m
+E03,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.[0m
+E03,"2026-12-16 06:58:32 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+E03,2026-12-16 06:58:32 [237ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+E03,2026-12-16 06:58:32 [502ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+E03,"2026-12-16 06:58:34 [2,093ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+E04,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.[0m
+E04,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.[0m
+E04,"2026-12-16 07:11:52 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+E04,2026-12-16 07:11:52 [334ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+E04,2026-12-16 07:11:52 [659ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+E04,"2026-12-16 07:11:54 [2,389ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+E05,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-v0 already in registry.[0m
+E05,/home/chja/isaacsim/exts/omni.isaac.ml_archive/pip_prebundle/gymnasium/envs/registration.py:694: UserWarning: [33mWARN: Overriding environment Isaac-Velocity-Flat-Unitree-A1-Play-v0 already in registry.[0m
+E05,"2026-12-16 07:21:06 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+E05,2026-12-16 07:21:06 [251ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+E05,2026-12-16 07:21:06 [514ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+E05,"2026-12-16 07:21:08 [2,138ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"

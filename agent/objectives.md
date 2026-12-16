@@ -2,7 +2,33 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current status:4A-2A / first4A-2B completed, waiting review, 2026-12-16
+## Current task:4A-2B second group completed, awaiting review
+
+Three starts/three exit0, no extra physics. Increased capacity establishes wheel
+differential, not normal yaw tracking: E03/E04/E05 yaw8.074/9.616/9.616percent.
+All are C-class; contact and recovery/holding still fail. .150 adds no actual
+output over .125 in this clock; E04/E05 identical traces are not independent
+random replication. Keep original default. Normal90 PI buildup only.040-.050Nm
+under stated approximation; do not infer normal-turn success from long plateaus.
+Historical straight qualification:218 runs,13 S1/11 distinct trajectories,
+4 low-traction pairs pass all added evidence layers, no independent holdout.
+Archive repaired locally/trackable, not committed. Next PI/contact investigation
+or bounded straight holdout design needs authorization; no4A-3/4B advancement.
+Reports: experiments/2026-12-16_cobra_flex_torque_capacity.md and
+experiments/2026-12-16_cobra_flex_straight_data_qualification.md.
+
+Explicitly authorized only E03/E04/E05 on the E02/G-L12 clock, T0=.100/.125/.150
+Nm, all other physical parameters frozen. Three physical starts maximum, no
+smoke/repeat/low-yaw run. Independently compute friction-circle capacity and
+PI buildup for long platforms and actual90degree schedules before physics.
+Audit complete parameter propagation, actual capacity use, turning, contact,
+recovery and deployment observability separately. In parallel qualify historical
+straight data by physical run and restore trackable case_data review bundles.
+Root: cobra_flex_torque_capacity/20261216_4A2B2_r1. Finish then stop for review;
+no next-node physics, controllers, training, commit or push. Historical defaults
+and raw data remain unchanged. All proposed next matrices are plans only.
+
+## Historical4A-2A / first4A-2B status
 
 Execute exactly seven registered single-variable differential_sensitivity runs.
 N01/N02 initial roll, N03/N04 fixed-servo finer physics, N05 initial yaw,

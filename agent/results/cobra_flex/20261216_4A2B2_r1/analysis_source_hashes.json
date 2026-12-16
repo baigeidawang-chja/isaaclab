@@ -1,0 +1,12 @@
+{
+  "scripts/user/test_cobra_torque_capacity.py": "26bd501dcb0e8f0e4d73d16f37cb28141d163b80ff72fe6fd622484acaeacfa3",
+  "scripts/user/analyze_cobra_torque_capacity.py": "ac2d5f32d74c4440aee8dd179dfcd4dac8e8ec986db64fa9d2a82ff8ca87e639",
+  "scripts/user/finalize_cobra_torque_capacity.py": "dd3d34d6c57c9c72fce1850b93261ba25c43ea504ffbedabc63fd1dd134f229b",
+  "scripts/user/run_cobra_torque_capacity.py": "d5d8c4563cfe391a5216d84557e083a9c3e22b2674430caf927f48b9cb532012",
+  "scripts/user/plot_cobra_torque_capacity.py": "edd3b70900d1e7f547936286d50459f7fbe1a80e9e2adcb0c494ea5f995bd6f1",
+  "scripts/user/qualify_cobra_straight_history.py": "6736400d185f7a973754be27781c8057d27a11c4a0d776ef7754cdff39d51c72",
+  "scripts/user/repair_cobra_review_archive.py": "782f8d922d8ed95386dab1cfdc36e6ca41499e79aa29ca940dbb4d062ef95adf",
+  "scripts/user/audit_cobra_capacity_history.py": "36900a39459a7a6ce610a1b50ab7a00afb16b7fc58306b7c7395a345cf9dab46",
+  "scripts/user/analyze_cobra_differential_sensitivity.py": "463a9ce55a1aa33bc5e85369c79c3a126bb7fb03250522b6de0da859cff23d3a",
+  "scripts/user/audit_cobra_sensitivity_numerics.py": "bf5792f124c56f1d15b1dd6d5bf2f801d1ea7e75b111b18786a6307ebec9fcae"
+}

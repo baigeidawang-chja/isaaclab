@@ -1,0 +1,14 @@
+run,reference,common_body_trajectory_equal,wheel_time_target_speed_torque_load_equal,causal_feedback_equal
+REPLAY_D,G08_D,True,True,True
+REPLAY_O,G08_O,True,True,True
+REF_1000_S_D,G08_D_shift,True,True,True
+REF_1000_S_O,G08_O_shift,True,True,True
+REP_N_0500_2,M_N_0915_0500_O,True,True,True
+REP_N_0500_3,M_N_0915_0500_O,True,True,True
+REP_N_1000_2,B02_O,True,True,True
+REP_N_1000_3,B02_O,True,True,True
+REP_S_0500_2,M_S_1015_0500_O,True,True,True
+REP_S_0500_3,M_S_1015_0500_O,True,True,True
+REP_S_1000_2,SHIFT1015_O,True,True,True
+REP_S_1000_3,SHIFT1015_O,True,True,True
+N01,G-S00,True,True,True

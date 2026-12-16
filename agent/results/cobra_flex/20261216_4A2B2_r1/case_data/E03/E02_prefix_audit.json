@@ -1,0 +1,8 @@
+{
+  "case": "E03",
+  "pre_turn_max_difference": 0.0,
+  "first_body_difference_s": 19.4935,
+  "common_physical_times": true,
+  "clock_command_match": "checked separately from complete command_mapping.csv",
+  "threshold_note": "1e-8 numerical identity only, not a motion acceptance threshold"
+}

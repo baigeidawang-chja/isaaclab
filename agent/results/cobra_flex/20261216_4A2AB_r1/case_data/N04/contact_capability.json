@@ -1,0 +1,7 @@
+{
+  "errors": [],
+  "detail_sample_period_s": 0.01,
+  "aggregate_period_s": 0.00025,
+  "source": "PhysX tensor API get_contact_data/get_friction_data(dt); last completed step, N, world coordinates",
+  "limits": "No persistent contact ID, no material-specific tire patch truth. Friction anchors are solver outputs. Detailed10ms samples cannot resolve sub-ms spikes."
+}

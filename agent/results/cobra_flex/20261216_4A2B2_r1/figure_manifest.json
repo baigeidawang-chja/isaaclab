@@ -1,0 +1,102 @@
+[
+  {
+    "name": "01_matrix",
+    "png_sha256": "0fa3e86f756a3aa7113db1c250db45c3abe7c950785af59f6d31dc18cb50646b",
+    "pdf_sha256": "00eef6d623b71fccf1bf8ece5265745b2e0fa27fabefb262a5fcda673e005502"
+  },
+  {
+    "name": "02_capacity_theory",
+    "png_sha256": "a04b8bd7a2450ec29c654d0fb7d07c8ac467148ee6afbe4f34c44ffc29a8050d",
+    "pdf_sha256": "8596a851e6d054f12e6cbab45e24d160ff0d9fee92eacd135035947bf1b6a11e"
+  },
+  {
+    "name": "03_pi_buildup",
+    "png_sha256": "1f5936fde137aedcdeefe34c2d64cff0057cbf3558beca68c2bcd4d45205c984",
+    "pdf_sha256": "f9f407f706db98621f7226e000490e866763e5d23be463b9a1c49dc2e5695b95"
+  },
+  {
+    "name": "04_normal90_vs_long",
+    "png_sha256": "aefc31720955d5f35a5cd8990b028a7e6da648f2b6b5ba32fc99c3bf5dd0be88",
+    "pdf_sha256": "2151c8ec0ca84215e088ae09f0e74b83c9bb54fce91ba9581d0617470a2252a5"
+  },
+  {
+    "name": "05_wheel_speeds",
+    "png_sha256": "3c02b87bcb7db8d2d04f1272f670aa3a54dbe972ff58a32bf05b92785281a35c",
+    "pdf_sha256": "7d2d05a39ee3f0c6769fde9ed4aa9776b29485e81ccd495e390145d806a0addc"
+  },
+  {
+    "name": "06_differential",
+    "png_sha256": "8f33696bfe79ed7409346f8688344eaea22e23f59eaa40ff09a8ff3a19c299ae",
+    "pdf_sha256": "0ed8a0d9d9bf9229fab9e4d65f695163d62c780a3bba2be077624a2ca01006f5"
+  },
+  {
+    "name": "07_yaw_response",
+    "png_sha256": "a472a052d437a0b5b353ac82be7f7e317d88f77a53a3b49c855a6568c26547e3",
+    "pdf_sha256": "289f2a79994a888e2459899fa09f78ef187c5c65d04382c6aa9cb23fa79a28c5"
+  },
+  {
+    "name": "08_body_speeds",
+    "png_sha256": "745328271ffe70a247b9e590bb150e91fbba3be0b83e7955bbbe471dfa7f212c",
+    "pdf_sha256": "7aee79b5b5ce5ac1ff31e72c5f4300eb936a947b7c2c9ea5a2988ee1f8de7559"
+  },
+  {
+    "name": "09_xy_trajectory",
+    "png_sha256": "dd091fce802a02b64aa1de527fa44464618371e8bcf749573450c8b9d438edce",
+    "pdf_sha256": "fbb96ff180fe2eed3ec0e9f6a1615379c72967a1b29e1a9ff34789a7b94f16c4"
+  },
+  {
+    "name": "10_pi_aw_torque",
+    "png_sha256": "2e3d3008fbbf3b2df541ba1491a4387cdff59ef019b218dac38914b0d63fada2",
+    "pdf_sha256": "322b1f5986e416a7c0ebc54a4a960cacb929d53bbaab723b3320e136cd6911c4"
+  },
+  {
+    "name": "11_contact_moments",
+    "png_sha256": "a1a519e3c826e174cac51078908c3c48fba8d675098f3aee21f1712a5ba06fe6",
+    "pdf_sha256": "c708a1a9b0a817640816d69d34ef4fedda8c2fc8f3c8369fdc1eaec0ec6a1f98"
+  },
+  {
+    "name": "12_wheel_ground",
+    "png_sha256": "359729228bdf56c6a26a949275fb89e4ea1efd696d98f2bab70550ea6bc642b2",
+    "pdf_sha256": "8b85c7a471f44e850395b9235a5ffedb5326b03e2e52b814ca7cea9d6e0d1abc"
+  },
+  {
+    "name": "13_contact_quality",
+    "png_sha256": "57adc8a3a7dcd1291198e9a694345fcf57efc6ded93a95c402e99698a4620b93",
+    "pdf_sha256": "4b4f69e79b945636d8f7391d5e65adb298285b5be7abf86b413b1772f0555e36"
+  },
+  {
+    "name": "14_onset_native",
+    "png_sha256": "c942b29fcb7214c0c83c74ecc036cfc10e7143ce6f6b89618917019016942d9b",
+    "pdf_sha256": "0d44c410ada5d823dae54323ca084e6a7570d630972078829ec370a6793a3b5a"
+  },
+  {
+    "name": "15_recovery",
+    "png_sha256": "b1e0be7b1da0b9340adceb95200068aeafd24176a5d4649cba88fecec0f21f32",
+    "pdf_sha256": "e4ec768dbe8ee3967630e18c584eccdc55cf612a321c82b2cb28b1754f620fa5"
+  },
+  {
+    "name": "16_residual",
+    "png_sha256": "fe62b29dd30e66ff0a58b2fa9e5e71b6b371cc01b3814fb859dddb97df91e227",
+    "pdf_sha256": "614a5c39cb854a91e1d2939ec594baa5e7ee1e351bdbf23c66a087a36fe0fd50"
+  },
+  {
+    "name": "17_holding",
+    "png_sha256": "04851b845200dc5bfb9a5e41f47b87a179abc603cb2ae65d969e913406d60e5b",
+    "pdf_sha256": "8435115d14fd4e1519472454cf2139e9e14c701a2d9a13469ef3683e004bb043"
+  },
+  {
+    "name": "18_deployment",
+    "png_sha256": "4f5600231766ff1d06df9b89ab6df839d226dc694a651603e4f5ab8f1a10c3a7",
+    "pdf_sha256": "0f7a9d664b6ccacc574e2788a40b9c8750a535e7cc0cfeae1c61bfbbe7c3a931"
+  },
+  {
+    "name": "19_summary",
+    "png_sha256": "8e6d4bf6c90d618f6ce135e0a926dff116e5cd6eaa6c54ea1fc55fc021b742e8",
+    "pdf_sha256": "d5e3a42b7bd7f3fe318823afa85d166e230ff3d9b2ccca1888f13c20acc5decf"
+  },
+  {
+    "name": "20_history_qualification",
+    "png_sha256": "7b05620e540636692f64259b07d059ca3afe2c0c0cd1f86238e0197f258e0f6e",
+    "pdf_sha256": "acec52ad90d2f85b3d64b25598125eb37ce201ad6195a62b36ce473dbf1932e9"
+  }
+]

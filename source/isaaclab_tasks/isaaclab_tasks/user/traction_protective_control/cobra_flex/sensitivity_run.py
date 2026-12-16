@@ -41,7 +41,8 @@ def spawn_precise_orientation(prim_path,cfg,translation=None,orientation=None):
     return prim
 
 
-def run(args):
+def run(args, contract=None):
+    task = contract if contract is not None else globals()['task']
     start=time.monotonic();out=args.output_dir.resolve();out.mkdir(parents=True,exist_ok=False)
     module=Path(__file__).parent;repo=module.parents[5];c=task.settings(args.sensitivity_case);s=task.schedule(args.sensitivity_case)
     def save(name,value): (out/name).write_text(json.dumps(value,indent=2,default=str))
@@ -68,7 +69,12 @@ def run(args):
             physical_track_m=source['physical_track_m'],total_mass_kg=source['mass_sum_kg'],
             source='supplied_USD_not_procedural_asset'),observation_timing=criteria['feedback'],current_status=criteria['current_status'])
         normalized=copy.deepcopy(p);normalized['simulation']['physics_dt_s']=.001
-        save('reference_audit.json',reference_check(normalized,source,args.actuator_reference));save('config.json',p)
+        save('reference_audit.json',reference_check(normalized,source,args.actuator_reference))
+        if contract is not None:
+            historical_parameters = copy.deepcopy(p)
+            p = contract.candidate_config(p, args.sensitivity_case)
+            save('single_variable_audit.json', contract.single_variable_audit(historical_parameters,p,args.sensitivity_case))
+        save('config.json',p)
         dt,control_dt,servo_dt=c['physics_dt_s'],c['control_dt_s'],c['servo_dt_s']
         decimation=round(control_dt/dt);stride=round(servo_dt/dt)
         torch.manual_seed(c['seed']);np.random.seed(c['seed'])
@@ -100,10 +106,24 @@ def run(args):
         expected=dict.fromkeys(WHEELS,[.8,.6]);audit=air_runtime_audit(robot,rec,source) if s['airborne'] else runtime_audit(robot,rec,source,expected)
         audit['physx_wheel_materials']=audit_physx_materials(robot,expected)
         historical=json.loads((args.actuator_reference/'asset_audit.json').read_text())
+        if contract is not None:
+            historical['servo_parameters']['torque_limit_nm'] = c['torque_limit_nm']
         for key,value in historical.items():
             if key not in ('collisions','fixed_base') and audit[key]!=value:raise RuntimeError(f'Frozen runtime differs: {key}')
-        audit.update(frozen_runtime_dynamics_match=True,envelope=c['envelope'],solver_dt_s=dt,servo_dt_s=servo_dt,
+        audit.update(frozen_runtime_dynamics_match=contract is None,candidate_runtime_match=contract is not None,
+                     envelope=c['envelope'],solver_dt_s=dt,servo_dt_s=servo_dt,
                      mapping_track_m=c['mapping_track_m'],scene='single seamless infinite horizontal high-traction plane')
+        if contract is not None:
+            actuator = robot.actuators['wheels']
+            capacity = c['torque_limit_nm']
+            assert torch.allclose(actuator.effort_limit, torch.full_like(actuator.effort_limit,capacity))
+            assert all(w['solver_effort_limit_nm'] >= capacity for w in audit['wheels'].values())
+            save('torque_capacity_audit.json',dict(capacity_nm=capacity,
+                explicit_effort_limit_nm=actuator.effort_limit.cpu().tolist(),
+                configured_effort_limit_sim_nm=cfg.robot.actuators['wheels'].effort_limit_sim,
+                actual_solver_limits_nm={w:v['solver_effort_limit_nm'] for w,v in audit['wheels'].items()},
+                servo_parameters=actuator.cfg.parameters, historical_reference_pass=True,
+                candidate_single_variable_pass=True))
         stage=get_current_stage();root=stage.GetPrimAtPath('/World/envs/env_0/Cobra')
         bbox=UsdGeom.BBoxCache(Usd.TimeCode.Default(),['default','render','proxy']).ComputeLocalBound(root).ComputeAlignedBox()
         audit['conservative_asset_bbox_m']=[list(bbox.GetMin()),list(bbox.GetMax())]
@@ -151,7 +171,7 @@ def run(args):
                 rec.after_control(step,index,v,yaw,packet,control_dt)
                 if step%100==99:print(f'PROGRESS {args.sensitivity_case} {step+1}/{s["steps"]}',flush=True)
             rec.flush()
-        save('metadata.json',dict(task='CobraFlex-DifferentialSensitivity-4A2AB-v1',scenario='differential_sensitivity',
+        save('metadata.json',dict(task='CobraFlex-TorqueCapacity-4A2B2-v1' if contract else 'CobraFlex-DifferentialSensitivity-4A2AB-v1',scenario=c.get('scenario','differential_sensitivity'),
             baseline=c['baseline'],envelope=c['envelope'],initial_roll_rad=c['roll_rad'],initial_yaw_rad=c['yaw_rad'],case=args.sensitivity_case,
             airborne=s['airborne'],minimum_clearance_m=rec.min_clearance,maximum_contact_n=rec.max_contact,
             maximum_root_displacement_m=rec.max_root_displacement,steps=rec.control.count,physics_steps=rec.truth.count,wheel_physics_rows=rec.physics.count,

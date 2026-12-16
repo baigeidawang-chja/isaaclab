@@ -1,0 +1,7 @@
+case,kind,fraction,first_s,confirm_s,latency_s
+E01,differential,0.1,,,
+E01,yaw,0.1,,,
+E01,differential,0.5,,,
+E01,yaw,0.5,,,
+E01,differential,0.9,,,
+E01,yaw,0.9,,,

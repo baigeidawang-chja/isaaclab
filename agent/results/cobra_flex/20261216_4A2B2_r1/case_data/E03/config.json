@@ -1,0 +1,59 @@
+{
+  "variant": "kp_x2",
+  "actuator": {
+    "kp_nm_per_rad_s": 0.012,
+    "ki_nm_per_rad": 0.01,
+    "torque_limit_nm": 0.1,
+    "response_time_s": 0.005,
+    "antiwindup_time_s": 0.05,
+    "no_load_speed_rad_s": 18.84955592153876,
+    "solver_velocity_limit_rad_s": 50.0,
+    "rigid_angular_limit_rad_s": 50.0,
+    "armature_kg_m2": 0.0,
+    "joint_friction": 0.0
+  },
+  "simulation": {
+    "control_dt_s": 0.05,
+    "physics_dt_s": 0.0005,
+    "settle_s": 1.0,
+    "seed": 42,
+    "static_friction": 0.8,
+    "dynamic_friction": 0.6,
+    "contact_offset_m": 0.001,
+    "rest_offset_m": 0.0,
+    "solver_position_iterations": 8,
+    "solver_velocity_iterations": 4,
+    "max_vehicle_reference_m_s": 0.53
+  },
+  "feedback": {
+    "period_s": 0.05,
+    "voltage_v": 12.0,
+    "firmware_odometry_diameter_m": 0.0739,
+    "firmware_position_counts_per_turn": 32767,
+    "firmware_slot_s": 0.01,
+    "iq_available": false,
+    "timing_model": "50ms synchronous T=1001 emulator; actual sequential 6-slot LIN polling latency and stale field ages are NOT simulated in v1"
+  },
+  "geometry": {
+    "wheel_radius_m": 0.03724474087357522,
+    "wheel_width_m": 0.021150024607777596,
+    "wheelbase_m": 0.154,
+    "physical_track_m": 0.153,
+    "total_mass_kg": 2.375,
+    "source": "supplied_USD_not_procedural_asset"
+  },
+  "observation_timing": {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value."
+  },
+  "current_status": "model torque/Kt derived only; actual Iq unavailable and iq_valid=0"
+}

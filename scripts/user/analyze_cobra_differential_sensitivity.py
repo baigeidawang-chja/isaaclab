@@ -94,7 +94,7 @@ def contact_diagnostics(path,truth,per,output,phases):
     return moments,pd.DataFrame(summaries),pd.DataFrame(points)
 
 
-def inspect(path,output):
+def inspect(path,output,expected_config=None):
     output.mkdir(parents=True,exist_ok=True)
     meta=read(path/'metadata.json');c=task.settings();case=meta['case'];s=task.schedule(meta.get('baseline',case));air=s['airborne']
     cfg=read(path/'config.json');servo=cfg['actuator'];audit=read(path/'asset_audit.json')
@@ -127,6 +127,10 @@ def inspect(path,output):
         assert (deploy.loc[valid,f'{w}_receive_time_s']<=deploy.loc[valid,'observation_time_s']+1e-10).all()
     assert not any(any(x in col for x in ('world','contact','friction','material','body_v','heading')) for col in deploy)
     reference=read(DATA/'cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json')
+    if expected_config is not None:
+        from torque_capacity import single_variable_audit
+        single_variable_audit(reference,expected_config,case)
+        reference=expected_config
     normalized=json.loads(json.dumps(cfg));normalized['simulation']['physics_dt_s']=.001
     assert normalized==reference and audit['servo_parameters']==reference['actuator']
     td=2*task.half_difference(message);ad=2*task.half_difference(speed)
@@ -278,7 +282,8 @@ def inspect(path,output):
         pd.DataFrame(rows).to_csv(output/(name+'.csv'),index=False)
     details=pd.read_csv(path/'contact_detail_audit.csv')
     validity=dict(case=case,log_alignment=True,pi_balance_max_error_nm=float(abs(integ-ibefore-get('pi_error_increment_nm')-aw).max()),
-        frozen_complete_config_match=True,held_servo_state_exact=True,real_iq_invalid=True,contact_gate_pass=summary['contact_pass'],
+        frozen_complete_config_match=expected_config is None,candidate_single_variable_match=expected_config is not None,
+        held_servo_state_exact=True,real_iq_invalid=True,contact_gate_pass=summary['contact_pass'],
         contact_detail_errors=read(path/'contact_capability.json')['errors'],
         detail_capacity_reached=bool(details.capacity_reached.any()),detail_aggregate_error_n=float(details.normal_unfiltered_error_n.max()),
         air_no_contact=bool(meta['maximum_contact_n']<=1e-5 and meta['minimum_clearance_m']>.1 and meta['maximum_root_displacement_m']<=1e-5) if air else None)
@@ -310,4 +315,3 @@ def main():
     print(pd.DataFrame(summaries).to_string(index=False))
 
 if __name__=='__main__':main()
-

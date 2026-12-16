@@ -1,0 +1,11 @@
+{
+  "case": "E05",
+  "envelope": "low_speed_constant_torque",
+  "capacity_max_error_nm": 5.960464399823451e-09,
+  "limit_max_error_nm": 0.0,
+  "antiwindup_max_error_nm": 0.0,
+  "integral_max_error_nm": 3.726482419109988e-09,
+  "response_max_error_nm": 3.864249947804765e-09,
+  "maximum_submitted_nm": 0.1143272146582603,
+  "assumption_only": true
+}
