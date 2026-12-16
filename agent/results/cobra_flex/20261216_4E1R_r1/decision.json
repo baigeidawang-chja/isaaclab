@@ -1,0 +1,105 @@
+{
+  "branches": 72,
+  "reused": 0,
+  "starts": 7,
+  "evaluation_slots": 72,
+  "training_slots_per_process": 32,
+  "training_processes": 3,
+  "interruptions": 0,
+  "registered_exits": [],
+  "weekly_decision": "stop_expansion_no_rescue",
+  "evidence": "development_only",
+  "independent_recheck": 72,
+  "o070_recovered": [],
+  "o070_status": {
+    "B1": "no_exit",
+    "U0": "no_exit",
+    "U1": "no_exit",
+    "F4-N": "no_exit",
+    "F-E1": "no_exit",
+    "F-E2": "no_exit",
+    "F-E4": "no_exit",
+    "F-L1": "no_exit",
+    "F-L2": "no_exit",
+    "F-L4": "no_exit",
+    "T-E1": "no_exit",
+    "T-E2": "no_exit",
+    "T-E4": "no_exit",
+    "T-L4": "no_exit",
+    "H4-N": "no_exit",
+    "H2-N": "no_exit",
+    "S4-N": "no_exit",
+    "H4-N1": "no_exit",
+    "H4-N2": "no_exit",
+    "H4-NS": "no_exit",
+    "H4-E1": "no_exit",
+    "H4-E2": "no_exit",
+    "H4-E4": "no_exit",
+    "H4-L1": "no_exit",
+    "H4-L2": "no_exit",
+    "H4-L4": "no_exit"
+  },
+  "timing_rescues": [],
+  "history_comparison": {
+    "H4-N": "no_exit",
+    "S4-N": "no_exit",
+    "H2-N": "no_exit",
+    "H4-N1": "no_exit",
+    "H4-N2": "no_exit",
+    "H4-NS": "no_exit"
+  },
+  "matched_b1_eligible": false,
+  "swap": [],
+  "elapsed_s": 3338.6444792747498,
+  "within_budget": true,
+  "unseen": 0,
+  "exits": 36,
+  "success": 26,
+  "contact": 23,
+  "qualified": 16,
+  "outcomes": {
+    "exit_only": {
+      "D": 1,
+      "O070": 0,
+      "O075": 0,
+      "O080": 9
+    },
+    "no_exit": {
+      "D": 0,
+      "O070": 26,
+      "O075": 5,
+      "O080": 0
+    },
+    "route": {
+      "D": 0,
+      "O070": 0,
+      "O075": 5,
+      "O080": 0
+    },
+    "success": {
+      "D": 25,
+      "O070": 0,
+      "O075": 0,
+      "O080": 1
+    }
+  },
+  "prefix_failures": 0,
+  "effective_contrasts": 132,
+  "qualified_contrasts": 11,
+  "actor_recomputed": 36,
+  "o070": {
+    "winner": null,
+    "priority": [
+      "H4-N",
+      "H4-E4",
+      "F4-N",
+      "F-E4",
+      "T-E4"
+    ],
+    "baseline": true,
+    "exits": []
+  },
+  "o070_qualified": 0,
+  "common_budget": 24,
+  "physical_steps": 7075572
+}

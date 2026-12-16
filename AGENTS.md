@@ -25,7 +25,19 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: Cobra 4E-0 completed, STOP for review
+## Current phase: Cobra 4E-1R, STOP for review
+
+2026-12-16 at main@d5a5fde. The bounded straight development study replaces
+the earlier unexecuted 4E-1 proposal. All 26 O070 conditions were observed
+for 75 s without a four-wheel exit, including autonomous H4/H2/S4, projections,
+early/late permission controls and truth-aided T. No conditional swap triggered.
+Keep contact failures: O070-B1 has 149999/150000 supported steps, D-B1 also
+fails. Do not expand rescue training, retune, add scenarios, open holdouts,
+run further physics, commit or push. No controller or hardware validation
+claim. Traditional controls are contrasts only, never policy labels.
+See agent/experiments/2026-12-16_cobra_flex_wheel_coordination.md.
+
+## Historical Cobra 4E-0
 
 2026-12-16 at main@53b645e. The user authorized only the 16 critical-passage
 development cases. Keep the 3C-1 linear envelope, kp_x2, clock and all gates.

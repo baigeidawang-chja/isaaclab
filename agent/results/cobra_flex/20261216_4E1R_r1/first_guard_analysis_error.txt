@@ -1,0 +1,6 @@
+First offline play_guard analysis: exit 1. O075-S4-N, 54267 valid physical steps.
+analyze_cobra_coordination.py:32 wheel_check
+np.testing.assert_array_equal(x[::2,23:],x[1::2,23:])
+AssertionError: Arrays are not equal (shapes (27134, 20), (27133, 20) mismatch)
+Truncated after an update and before its hold step. Compare only complete
+update/hold pairs, still recompute every valid update. No physics rerun.

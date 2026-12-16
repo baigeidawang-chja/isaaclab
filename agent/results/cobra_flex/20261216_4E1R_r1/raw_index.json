@@ -1,0 +1,16 @@
+{
+  "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/raw_hashes.json",
+  "sha256": "51e89da463568d787bba41fb9b007e6b3cb8d3c924371ce0c23ebd2f2a0104ff",
+  "files": 919,
+  "weights": {
+    "train_H2/agent_12.pt": "4dc4768a2c8abb8097dc3a7acaf763909f68cf1e84423c627a2adc8dad4c87b7",
+    "train_H2/agent_16.pt": "8501a0761599707591761ef52b666078556c15049f0bbacb28ed85385d0c5264",
+    "train_H2/agent_24.pt": "ed8564ef6a0937401e12c733b624f7d6f6f498f569519dd6ac5f20c93f80260c",
+    "train_H4/agent_12.pt": "b4dc5e72da51fb339621b4c9b6280c2f37e516314a48b6439ff524bae00952cd",
+    "train_H4/agent_16.pt": "de2fc771b7bfc827c15703164bda631f53a6647b69c9f1b29442d4ee605976b2",
+    "train_H4/agent_24.pt": "78f87afce07d4ab6386a6ad6d43f0f2e25ba1e1b8513c746c7a7c633d161fe9c",
+    "train_S4/agent_12.pt": "5fc06093ed80d9455f7102eba357f21692de96b6606c6dbc705c3c5bfc791134",
+    "train_S4/agent_16.pt": "ef60d2b1febc54e3f872bf217e026da4fc543be49ad40c4c85be4851eec1fa0e",
+    "train_S4/agent_24.pt": "656a783db4c2d6cf11558f9a7ba229ece58e3d6ead2703654a89daeff29fd356"
+  }
+}

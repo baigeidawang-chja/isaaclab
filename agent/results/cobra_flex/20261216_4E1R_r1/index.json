@@ -1,0 +1,138 @@
+[
+  {
+    "stage": "base_main",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "base_main",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/base_main"
+    ],
+    "start": "2026-12-16T20:19:36.273009+08:00",
+    "end": "2026-12-16T20:25:05.058526+08:00",
+    "elapsed_s": 328.7855134010315,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/base_main"
+  },
+  {
+    "stage": "base_guard",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "base_guard",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/base_guard"
+    ],
+    "start": "2026-12-16T20:25:05.064043+08:00",
+    "end": "2026-12-16T20:30:31.682448+08:00",
+    "elapsed_s": 326.6184039115906,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/base_guard"
+  },
+  {
+    "stage": "train_H4",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "train_H4",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_H4",
+      "--updates",
+      "24"
+    ],
+    "start": "2026-12-16T20:30:38.026976+08:00",
+    "end": "2026-12-16T20:41:37.870475+08:00",
+    "elapsed_s": 659.8434958457947,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_H4"
+  },
+  {
+    "stage": "train_H2",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "train_H2",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_H2",
+      "--updates",
+      "24"
+    ],
+    "start": "2026-12-16T20:41:37.876442+08:00",
+    "end": "2026-12-16T20:51:56.399897+08:00",
+    "elapsed_s": 618.5234537124634,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_H2"
+  },
+  {
+    "stage": "train_S4",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "train_S4",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_S4",
+      "--updates",
+      "24"
+    ],
+    "start": "2026-12-16T20:51:56.404888+08:00",
+    "end": "2026-12-16T21:02:13.512894+08:00",
+    "elapsed_s": 617.1080043315887,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_S4"
+  },
+  {
+    "stage": "play_main",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "play_main",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/play_main",
+      "--updates",
+      "24"
+    ],
+    "start": "2026-12-16T21:02:13.519641+08:00",
+    "end": "2026-12-16T21:09:04.321307+08:00",
+    "elapsed_s": 410.80166268348694,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/play_main"
+  },
+  {
+    "stage": "play_guard",
+    "cmd": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_coordination.py",
+      "--headless",
+      "--stage",
+      "play_guard",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/play_guard",
+      "--updates",
+      "24"
+    ],
+    "start": "2026-12-16T21:09:04.327094+08:00",
+    "end": "2026-12-16T21:15:14.917123+08:00",
+    "elapsed_s": 370.5900282859802,
+    "code": 0,
+    "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/play_guard"
+  }
+]

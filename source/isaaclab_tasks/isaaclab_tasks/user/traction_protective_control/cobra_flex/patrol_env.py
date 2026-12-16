@@ -229,7 +229,10 @@ class PatrolEnv(gym.Env):
         rows = []
         for j in range(SUB):
             if j % 2 == 0:
-                r.set_joint_velocity_target(gpu[j//2,:,None].expand(-1,4))
+                if gpu.ndim == 3:
+                    r.set_joint_velocity_target(gpu[j//2], joint_ids=self.jids)
+                else:
+                    r.set_joint_velocity_target(gpu[j//2,:,None].expand(-1,4))
             self.scene.write_data_to_sim()
             self.sim.step(render=False)
             self.scene.update(DT)

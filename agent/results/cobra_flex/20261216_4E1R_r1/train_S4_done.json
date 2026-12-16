@@ -1,0 +1,9 @@
+{
+  "name": "S4",
+  "updates": 24,
+  "checkpoint": "656a783db4c2d6cf11558f9a7ba229ece58e3d6ead2703654a89daeff29fd356",
+  "normalization": "06e1ec3515859add8577d72a51e5f66801a95115b650ba84ca91f873ec84fb5a",
+  "initial_deterministic": 0.96,
+  "initial_saturation": 0.0,
+  "seconds": 606.2241095609788
+}

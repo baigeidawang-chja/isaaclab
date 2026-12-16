@@ -1,0 +1,10 @@
+model,dimensions,early,early_result,late,late_result,early_lead_s,late_lead_s,direct_action_effect,between_first_wheels,rescue_observed,qualified
+F,1,F-E1,no_exit,F-L1,no_exit,1.3260000000000003,-0.2560000000000002,True,True,False,False
+F,2,F-E2,no_exit,F-L2,no_exit,1.419499999999999,-0.2560000000000002,True,True,False,False
+F,4,F-E4,no_exit,F-L4,no_exit,1.4189999999999996,-0.2549999999999999,True,True,False,False
+T,1,T-E1,no_exit,NA,NA,1.4750000000000003,NA,NA,True,NA,NA
+T,2,T-E2,no_exit,NA,NA,1.4685000000000006,NA,NA,True,NA,NA
+T,4,T-E4,no_exit,T-L4,no_exit,1.4695,-0.2519999999999998,True,True,False,False
+H4,1,H4-E1,no_exit,H4-L1,no_exit,1.5205000000000002,-0.2540000000000004,True,True,False,False
+H4,2,H4-E2,no_exit,H4-L2,no_exit,1.5125000000000002,-0.2540000000000004,True,True,False,False
+H4,4,H4-E4,no_exit,H4-L4,no_exit,1.5120000000000005,-0.2530000000000001,True,True,False,False

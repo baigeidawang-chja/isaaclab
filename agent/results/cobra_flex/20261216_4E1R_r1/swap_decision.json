@@ -1,0 +1,12 @@
+{
+  "winner": null,
+  "priority": [
+    "H4-N",
+    "H4-E4",
+    "F4-N",
+    "F-E4",
+    "T-E4"
+  ],
+  "baseline": true,
+  "exits": []
+}

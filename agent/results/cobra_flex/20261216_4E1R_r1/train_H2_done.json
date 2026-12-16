@@ -1,0 +1,9 @@
+{
+  "name": "H2",
+  "updates": 24,
+  "checkpoint": "ed8564ef6a0937401e12c733b624f7d6f6f498f569519dd6ac5f20c93f80260c",
+  "normalization": "06e1ec3515859add8577d72a51e5f66801a95115b650ba84ca91f873ec84fb5a",
+  "initial_deterministic": 0.96,
+  "initial_saturation": 0.0,
+  "seconds": 607.6449484009936
+}

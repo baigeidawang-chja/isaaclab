@@ -2,7 +2,17 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: 4E-0 critical passage completed, awaiting review
+## Current task: 4E-1R wheel coordination, awaiting review
+
+No O070 rescue in 26 full 75 s development evaluations. Actual earlier
+intervention is not itself a successful passage. Keep geometry, support
+and matched-dry exclusions separate from outcomes. Stop expansion of
+rescue training. Preserve the original 4E-0 archive, all negative results,
+unused holdouts and the distinction between external navigation, traditional
+comparators, diagnostic permissions and autonomous policies.
+See experiments/2026-12-16_cobra_flex_wheel_coordination.md.
+
+## Historical 4E-0 critical passage
 
 All 16 straight development cases ran. D and O080 passed through under
 ordinary navigation; neither O075 nor O070 passed under low demand.

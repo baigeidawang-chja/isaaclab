@@ -1,0 +1,15 @@
+{
+  "cmd": [
+    "./isaaclab.sh",
+    "-p",
+    "scripts/user/cobra_coordination.py",
+    "--headless",
+    "--stage",
+    "base_guard",
+    "--output",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/base_guard"
+  ],
+  "start": 1797423905.064041,
+  "at": "2026-12-16T20:25:05.064043+08:00",
+  "available": 6871.20870923996
+}

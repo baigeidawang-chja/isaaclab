@@ -153,7 +153,7 @@ def classify(frame, actions):
             outcome="both_exit" if branch.all_exited else "only_navigation_exits"
         elif not branch.all_exited:
             outcome="neither_exits"
-        elif pd.isna(branch.recovery_confirm_s):
+        elif branch.reentry or not branch.full_exit_tail or pd.isna(branch.post_exit_confirm_s):
             outcome="exit_without_observed_recovery"
         else:
             outcome="intervention_exits_and_recovers"

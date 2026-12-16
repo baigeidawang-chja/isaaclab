@@ -20,7 +20,8 @@ class BoundaryTests(unittest.TestCase):
     def test_limits_cannot_be_credited_to_control(self):
         rows=pd.DataFrame([dict(id="D-"+branch,all_exited=branch!="B1",geometry_ok=True,
                                 qualified=True,confirmed_pre=0,cross=0,deficit30_m=.2,bad30_s=1.,
-                                exit_s=12.,recovery_confirm_s=10.,rollback_step_mm=1.)
+                                exit_s=12.,recovery_confirm_s=10.,post_exit_confirm_s=14.,
+                                full_exit_tail=True,reentry=False,rollback_step_mm=1.)
                            for branch in ("H","B1","R")])
         action=dict(medium="D",base="B1",branch="R",effective=True,same_history=True,same_feedback=True)
         self.assertTrue(classify(rows,[action])[0]["priority"])
@@ -31,5 +32,7 @@ class BoundaryTests(unittest.TestCase):
             self.assertFalse(classify(change,[action])[0]["priority"])
         for key in ("effective","same_history","same_feedback"):
             self.assertFalse(classify(rows,[{**action,key:False}])[0]["priority"])
-        rows.loc[2,"recovery_confirm_s"]=np.nan
-        self.assertEqual(classify(rows,[action])[0]["outcome"],"exit_without_observed_recovery")
+        for field,value in [("post_exit_confirm_s",np.nan),("reentry",True),("full_exit_tail",False)]:
+            changed=rows.copy()
+            changed.loc[2,field]=value
+            self.assertEqual(classify(changed,[action])[0]["outcome"],"exit_without_observed_recovery")

@@ -1,0 +1,17 @@
+{
+  "cmd": [
+    "./isaaclab.sh",
+    "-p",
+    "scripts/user/cobra_coordination.py",
+    "--headless",
+    "--stage",
+    "train_S4",
+    "--output",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_wheel_coordination/20261216_4E1R_r1/train_S4",
+    "--updates",
+    "24"
+  ],
+  "start": 1797425516.4048862,
+  "at": "2026-12-16T20:51:56.404888+08:00",
+  "available": 3759.8680152893066
+}
