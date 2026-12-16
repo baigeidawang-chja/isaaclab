@@ -1,0 +1,11 @@
+case,window_s,windows,residual_rms_nm,residual_max_abs_nm,note
+G-S00,0.1,453,0.016888604451984694,0.0510663693696294,"10ms instantaneous contact samples, not complete external impulse"
+G-L03,0.1,453,0.01691391417857356,0.0586652472175246,"10ms instantaneous contact samples, not complete external impulse"
+G-L12,0.1,453,0.01820941877496654,0.0540006149242512,"10ms instantaneous contact samples, not complete external impulse"
+N01,0.1,453,0.016888604451984694,0.0510663693696294,"10ms instantaneous contact samples, not complete external impulse"
+N02,0.1,453,0.01595825073514753,0.0522705150004196,"10ms instantaneous contact samples, not complete external impulse"
+N03,0.1,453,0.02884275923288065,0.1122936753831734,"10ms instantaneous contact samples, not complete external impulse"
+N04,0.1,453,0.032111142863171335,0.1284899393707123,"10ms instantaneous contact samples, not complete external impulse"
+N05,0.1,453,0.016175003345183212,0.0668185351352668,"10ms instantaneous contact samples, not complete external impulse"
+E01,0.1,453,0.01708153422811893,0.0586652472175246,"10ms instantaneous contact samples, not complete external impulse"
+E02,0.1,453,0.017446878892988394,0.060137779944853,"10ms instantaneous contact samples, not complete external impulse"

@@ -1,0 +1,17 @@
+{
+  "id": "N03",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "differential_sensitivity",
+    "--sensitivity-case",
+    "N03",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_sensitivity/20261216_4A2AB_r1/N03"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario differential_sensitivity --sensitivity-case N03 --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_sensitivity/20261216_4A2AB_r1/N03",
+  "start_unix_s": 1797391209.0825372
+}

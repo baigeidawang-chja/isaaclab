@@ -1,0 +1,19 @@
+{
+  "version": "cobra_20261209_preregistered_v1",
+  "positive_target_threshold_rad_s": 1.0,
+  "zero_speed_tolerance_rad_s": 0.05,
+  "raw_negative": "post-step unfiltered omega<0 during positive target>=1; also evaluate sign(target)*omega<0 for all nonzero commanded directions",
+  "events": "Maximal consecutive violating physics-step samples. Do not merge across a non-violating sample; one isolated negative sample is one raw event.",
+  "significant": "direction-adjusted omega < -0.05 rad/s. Report raw and significant counts separately; never erase small negatives.",
+  "angle_check": "Continuous PhysX joint-position increment, projected into commanded direction; negative increments integrated without replacing velocity data. Report total and maximum contiguous-event reverse angle.",
+  "transitions": "For commanded sign reversal, old-direction velocity until first new-direction nonzero sample is expected transition inertia, reported separately. Air/ACC positive-target windows have no reversal exclusion.",
+  "steady_interval_s": 1.0,
+  "steady_definition": "(stage_end-1,stage_end] by post-physics timestamp, all raw samples",
+  "rise_time": "first10%-to-first90% crossing of signed requested target step; missing crossing=null. Overshoot is maximum signed excess past new target.",
+  "air": {"sequence_rad_s": [0, 5.37, 9.40, 5.37, 0], "segment_s": 4, "duration_s": 20, "excite": "one wheel per run; all others zero"},
+  "acc": {"reference_m_s": [0.20, 0.35], "switch_s": 6, "duration_s": 20, "seed": 42, "yaw_rate_rad_s": 0},
+  "turn": {"segment_s": 4, "commands_v_yaw": [[0,0],[0.12,0.5],[0.12,-0.5],[0,0.5],[0,0],[0,-0.5],[0,0]], "duration_s": 28},
+  "body_error": "reference - post-step body vx (offline simulator truth). Band abs(error)<=0.05m/s. Entire run and each plateau separately.",
+  "no_contact": "fixed chassis; wheel center minus conservative cylinder bounding radius>0.1m and net contact-force norm<=1e-5N every physics step",
+  "sensitivity": "Same Cobra asset and command sequence, separately double Kp, halve wheel inertia, halve torque limit, or double torque-response time. Run front-left air and ACC for each. No controller retuning from results."
+}

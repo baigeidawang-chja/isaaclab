@@ -1,0 +1,2832 @@
+[
+  {
+    "path": "analysis_source_hashes.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "angular_momentum_summary.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 10,
+    "columns": 6
+  },
+  {
+    "path": "artifact_readability.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "body_frame_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 7
+  },
+  {
+    "path": "cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 28,
+    "columns": 6
+  },
+  {
+    "path": "complete_raw_hashes.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "contact_anchor_distribution.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 560,
+    "columns": 13
+  },
+  {
+    "path": "contact_gap_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 97771,
+    "columns": 8
+  },
+  {
+    "path": "contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 448,
+    "columns": 23
+  },
+  {
+    "path": "contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 150,
+    "columns": 6
+  },
+  {
+    "path": "contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 448,
+    "columns": 8
+  },
+  {
+    "path": "contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 440,
+    "columns": 17
+  },
+  {
+    "path": "differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 110,
+    "columns": 8
+  },
+  {
+    "path": "E01_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "E01_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "E01_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "E02_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "E02_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N01_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "N02_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N02_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N02_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "N03_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N03_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N03_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "N04_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N04_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N04_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "N05_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N05_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "N05_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "paired_comparison.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 11
+  },
+  {
+    "path": "phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 112,
+    "columns": 23
+  },
+  {
+    "path": "pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 10
+  },
+  {
+    "path": "preregistration.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 20,
+    "columns": 11
+  },
+  {
+    "path": "received_feedback_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 70,
+    "columns": 25
+  },
+  {
+    "path": "recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 50,
+    "columns": 9
+  },
+  {
+    "path": "response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 42,
+    "columns": 6
+  },
+  {
+    "path": "review_core_table.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 10,
+    "columns": 28
+  },
+  {
+    "path": "runtime_warnings.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 42,
+    "columns": 2
+  },
+  {
+    "path": "run_index.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "run_inventory.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 16
+  },
+  {
+    "path": "settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 28,
+    "columns": 11
+  },
+  {
+    "path": "single_variable_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "spawn_correction_amendment.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "spawn_precision_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "summary.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 38
+  },
+  {
+    "path": "support_balance.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 70,
+    "columns": 11
+  },
+  {
+    "path": "theory_balance.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 5
+  },
+  {
+    "path": "time_alignment_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 7
+  },
+  {
+    "path": "validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "wheel_angle_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 280,
+    "columns": 10
+  },
+  {
+    "path": "wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 440,
+    "columns": 9
+  },
+  {
+    "path": "wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 448,
+    "columns": 32
+  },
+  {
+    "path": "envelope_validation.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 10,
+    "columns": 9
+  },
+  {
+    "path": "feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 32,
+    "columns": 11
+  },
+  {
+    "path": "figure_manifest.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "figure_review.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 110,
+    "columns": 7
+  },
+  {
+    "path": "historical_15_claims.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 5
+  },
+  {
+    "path": "historical_capacity_counterfactual.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 8,
+    "columns": 8
+  },
+  {
+    "path": "historical_hash_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "historical_recomputed_summary.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 13,
+    "columns": 38
+  },
+  {
+    "path": "history_regression.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "holding_motion.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 20,
+    "columns": 18
+  },
+  {
+    "path": "input_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 68,
+    "columns": 18
+  },
+  {
+    "path": "kinematic_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 77,
+    "columns": 9
+  },
+  {
+    "path": "longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 110,
+    "columns": 11
+  },
+  {
+    "path": "N01_exit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "E02_planned_reference.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 907,
+    "columns": 7
+  },
+  {
+    "path": "N01_launch.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 187,
+    "columns": 18
+  },
+  {
+    "path": "analysis/E01/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E01/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E01/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/E01/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/E01/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/E01/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/E01/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/E01/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E01/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/E01/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/E01/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/E01/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/E02/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E02/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E02/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/E02/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/E02/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/E02/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/E02/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/E02/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/E02/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/E02/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/E02/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/E02/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/N01/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N01/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N01/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/N01/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/N01/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/N01/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/N01/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/N01/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N01/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N01/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/N01/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N01/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/N02/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N02/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N02/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/N02/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/N02/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/N02/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/N02/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/N02/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N02/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N02/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/N02/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N02/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/N03/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N03/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N03/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/N03/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/N03/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/N03/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/N03/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/N03/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N03/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N03/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/N03/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N03/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/N04/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N04/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N04/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/N04/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/N04/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/N04/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/N04/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/N04/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N04/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N04/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/N04/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N04/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "analysis/N05/angular_momentum_windows.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 453,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N05/cap_time_estimates.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N05/contact_moments_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 18140,
+    "columns": 21
+  },
+  {
+    "path": "analysis/N05/contact_moment_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 22
+  },
+  {
+    "path": "analysis/N05/contact_point_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 7
+  },
+  {
+    "path": "analysis/N05/phase_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 16,
+    "columns": 23
+  },
+  {
+    "path": "analysis/N05/pi_decomposition.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 10
+  },
+  {
+    "path": "analysis/N05/response_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 6
+  },
+  {
+    "path": "analysis/N05/summary.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N05/timeseries_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 114
+  },
+  {
+    "path": "analysis/N05/validation.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "analysis/N05/wheel_metrics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 64,
+    "columns": 32
+  },
+  {
+    "path": "numerics/E01/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 131,
+    "columns": 3
+  },
+  {
+    "path": "numerics/E01/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E01/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/E01/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/E01/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/E01/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/E01/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/E01/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/E01/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/E01/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/E01/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/E01/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 18
+  },
+  {
+    "path": "numerics/E01/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E01/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/E01/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E01/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E01/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E01/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/E01/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/E01/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E01/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/E01/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/E02/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 3
+  },
+  {
+    "path": "numerics/E02/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E02/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/E02/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/E02/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/E02/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/E02/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E02/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/E02/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/E02/hold_event_00_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/E02/hold_event_00_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 48
+  },
+  {
+    "path": "numerics/E02/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 3
+  },
+  {
+    "path": "numerics/E02/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/E02/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/E02/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E02/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/E02/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E02/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E02/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/E02/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/E02/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/E02/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/E02/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/E02/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/G-L03/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 63,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-L03/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L03/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/G-L03/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/G-L03/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/G-L03/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/G-L03/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L03/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/G-L03/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/G-L03/hold_event_00_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/hold_event_00_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L03/hold_event_01_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/hold_event_01_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L03/hold_event_02_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4012,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/hold_event_02_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1003,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L03/hold_event_03_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4016,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/hold_event_03_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1004,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L03/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-L03/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 47
+  },
+  {
+    "path": "numerics/G-L03/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-L03/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L03/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-L03/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L03/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L03/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/G-L03/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/G-L03/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L03/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L03/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L12/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 19,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-L12/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L12/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/G-L12/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/G-L12/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/G-L12/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/G-L12/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L12/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/G-L12/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/G-L12/hold_event_00_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/hold_event_00_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L12/hold_event_01_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/hold_event_01_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L12/hold_event_02_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4016,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/hold_event_02_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1004,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L12/hold_event_03_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/hold_event_03_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-L12/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-L12/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 47
+  },
+  {
+    "path": "numerics/G-L12/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-L12/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L12/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-L12/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-L12/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L12/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/G-L12/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/G-L12/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-L12/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-L12/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 40
+  },
+  {
+    "path": "numerics/G-S00/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-S00/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-S00/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/G-S00/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/G-S00/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/G-S00/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/G-S00/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/G-S00/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/G-S00/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/G-S00/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/G-S00/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 47
+  },
+  {
+    "path": "numerics/G-S00/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-S00/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-S00/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 18
+  },
+  {
+    "path": "numerics/G-S00/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/G-S00/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-S00/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/G-S00/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-S00/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/G-S00/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/G-S00/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/G-S00/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 40
+  },
+  {
+    "path": "numerics/N01/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N01/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N01/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/N01/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/N01/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/N01/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/N01/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/N01/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/N01/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/N01/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N01/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/N01/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N01/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N01/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N01/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N01/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N01/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N01/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N01/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/N01/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N01/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N01/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N02/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N02/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N02/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/N02/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/N02/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/N02/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/N02/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/N02/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/N02/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/N02/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N02/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/N02/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N02/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N02/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N02/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N02/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N02/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N02/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N02/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/N02/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N02/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N02/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N03/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 465,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N03/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N03/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/N03/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/N03/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/N03/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/N03/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 0,
+    "note": "No applicable records"
+  },
+  {
+    "path": "numerics/N03/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/N03/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/N03/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 0,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N03/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/N03/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N03/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N03/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N03/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N03/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N03/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N03/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4800,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N03/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/N03/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N03/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 8004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N03/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N04/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 230,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N04/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N04/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/N04/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/N04/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/N04/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/N04/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N04/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/N04/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/N04/hold_event_00_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 6000,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N04/hold_event_00_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1500,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N04/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N04/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/N04/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N04/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N04/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N04/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N04/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N04/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N04/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4800,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N04/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/N04/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N04/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 8004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N04/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2001,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_05_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/all_zero_hold_excursions.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 56,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N05/attitude_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N05/contact_offset_frames.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 15,
+    "columns": 6
+  },
+  {
+    "path": "numerics/N05/contact_statistics.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 17
+  },
+  {
+    "path": "numerics/N05/differential_measurement_layers.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 8
+  },
+  {
+    "path": "numerics/N05/envelope_audit.json",
+    "format": "json",
+    "readable": true
+  },
+  {
+    "path": "numerics/N05/feedback_event_visibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N05/force_capacity.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 7
+  },
+  {
+    "path": "numerics/N05/force_estimates_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 2
+  },
+  {
+    "path": "numerics/N05/hold_event_00_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_00_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_01_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4012,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_01_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1003,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_02_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4012,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_02_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1003,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_03_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_03_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_04_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4016,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_04_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1004,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_05_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_06_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4012,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_06_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1003,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_07_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4016,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_07_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1004,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_08_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4016,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_08_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1004,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_event_09_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4008,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/hold_event_09_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1002,
+    "columns": 48
+  },
+  {
+    "path": "numerics/N05/hold_exits.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 3
+  },
+  {
+    "path": "numerics/N05/initial_frame_10ms.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4535,
+    "columns": 55
+  },
+  {
+    "path": "numerics/N05/internal_recovery.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 7,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N05/longitudinal_coupling.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 11,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N05/numerical_consistency.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 22,
+    "columns": 18
+  },
+  {
+    "path": "numerics/N05/quasistatic_feasibility.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N05/recovery_events.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 5,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N05/settling_audit.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4,
+    "columns": 11
+  },
+  {
+    "path": "numerics/N05/startup_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 2400,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/stationary_contact_points.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 3600,
+    "columns": 21
+  },
+  {
+    "path": "numerics/N05/wheel_integrals.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 44,
+    "columns": 9
+  },
+  {
+    "path": "numerics/N05/worst_hold_raw.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 4004,
+    "columns": 63
+  },
+  {
+    "path": "numerics/N05/worst_hold_truth.csv",
+    "format": "csv",
+    "readable": true,
+    "rows": 1001,
+    "columns": 48
+  }
+]

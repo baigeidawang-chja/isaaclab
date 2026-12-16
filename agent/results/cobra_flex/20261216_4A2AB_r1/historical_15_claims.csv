@@ -1,0 +1,45 @@
+question,metric,value,unit,source
+1,A-L03 last2 ratio,1.0000000370825337,1,historical_recomputed_summary.csv
+1,A-R03 last2 ratio,1.0000000370825337,1,historical_recomputed_summary.csv
+1,A-L12 last2 ratio,1.0000000326580198,1,historical_recomputed_summary.csv
+1,A-R12 last2 ratio,1.0000000326580198,1,historical_recomputed_summary.csv
+2,ground turns minimum ratio,0.0053322536175485,1,historical_recomputed_summary.csv
+2,maximum,0.0199512075777674,1,historical_recomputed_summary.csv
+3,sustained10percent confirmations,0.0,count,history_analysis/*/response_events.csv
+4,G-L03 vx,0.1270527058281004,m/s,historical_recomputed_summary.csv
+5,G-L12 vx,0.0553278324520215,m/s,historical_recomputed_summary.csv
+6,G-L03 vx minus inner command,0.001074303184136316,m/s,historical_recomputed_summary.csv
+6,G-R03 vx minus inner command,0.0011801566672172137,m/s,historical_recomputed_summary.csv
+6,G-L06 vx minus inner command,0.0005288129315375034,m/s,historical_recomputed_summary.csv
+6,G-R06 vx minus inner command,0.0006368051149545917,m/s,historical_recomputed_summary.csv
+6,G-L09 vx minus inner command,0.0005957498595716981,m/s,historical_recomputed_summary.csv
+6,G-R09 vx minus inner command,0.0005602494411768993,m/s,historical_recomputed_summary.csv
+6,G-L12 vx minus inner command,0.0007241904391578,m/s,historical_recomputed_summary.csv
+6,G-R12 vx minus inner command,0.0012833161932087056,m/s,historical_recomputed_summary.csv
+7,G-L03 first outer limit,8.834166666666665,s from yaw-in,history_analysis/G-L03/cap_time_estimates.csv
+9,G-L03 drive_nm,0.5330628831192066,N*m,history_analysis/G-L03/contact_moment_metrics.csv
+9,G-L03 resist_nm,-0.530306036136067,N*m,history_analysis/G-L03/contact_moment_metrics.csv
+8,G-L12 first outer limit,1.5041666666666629,s from yaw-in,history_analysis/G-L12/cap_time_estimates.csv
+10,G-L12 drive_nm,0.5950806052215802,N*m,history_analysis/G-L12/contact_moment_metrics.csv
+10,G-L12 resist_nm,-0.6019695181559325,N*m,history_analysis/G-L12/contact_moment_metrics.csv
+11,weighted_contact_offset_y_m,0.0089141989934766,m,history_evidence/support_balance.csv
+11,left_load_fraction,0.441325232803333,1,history_evidence/support_balance.csv
+12,G-L03 native heading minus body-wz,0.0084988906670199,rad,history_evidence/kinematic_consistency.csv
+13,G-S00 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-L03 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-R03 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-L06 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-R06 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-L09 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-R09 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-L12 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+13,G-R12 longest low-load gap,0.0055,s,history_evidence/contact_gap_events.csv
+14,G-L03 final/withdraw integral half ratio,0.9850589221689953,1,history_analysis/G-L03/pi_decomposition.csv
+14,G-R03 final/withdraw integral half ratio,0.9820032973278183,1,history_analysis/G-R03/pi_decomposition.csv
+14,G-L06 final/withdraw integral half ratio,0.9898198538846201,1,history_analysis/G-L06/pi_decomposition.csv
+14,G-R06 final/withdraw integral half ratio,0.9869768871420377,1,history_analysis/G-R06/pi_decomposition.csv
+14,G-L09 final/withdraw integral half ratio,0.9834972611170613,1,history_analysis/G-L09/pi_decomposition.csv
+14,G-R09 final/withdraw integral half ratio,0.98308127405825,1,history_analysis/G-R09/pi_decomposition.csv
+14,G-L12 final/withdraw integral half ratio,0.9873908266407677,1,history_analysis/G-L12/pi_decomposition.csv
+14,G-R12 final/withdraw integral half ratio,0.9843196871092265,1,history_analysis/G-R12/pi_decomposition.csv
+15,strict hold interrupted among8 turns,6.0,count,historical_recomputed_summary.csv

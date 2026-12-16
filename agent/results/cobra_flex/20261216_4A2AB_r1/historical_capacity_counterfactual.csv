@@ -1,0 +1,9 @@
+case,wheel,old_upper_nm,new_upper_same_state_nm,capacity_increase_nm,old_lower_nm,new_lower_same_state_nm,interpretation
+G-L03,front_left,0.06558999077718344,0.08,0.014410009222816563,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L03,front_right,0.06550205441388383,0.08,0.014497945586116159,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L03,rear_left,0.06555585976789664,0.08,0.014444140232103352,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L03,rear_right,0.06547310611571157,0.08,0.014526893884288416,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L12,front_left,0.07379365808511139,0.08,0.0062063419148886,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L12,front_right,0.07366427826292343,0.08,0.006335721737076571,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L12,rear_left,0.0737331831454789,0.08,0.006266816854521098,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"
+G-L12,rear_right,0.07361970000295866,0.08,0.006380299997041344,-0.08,-0.08,"instantaneous capacity at historical state, not a closed-loop prediction"

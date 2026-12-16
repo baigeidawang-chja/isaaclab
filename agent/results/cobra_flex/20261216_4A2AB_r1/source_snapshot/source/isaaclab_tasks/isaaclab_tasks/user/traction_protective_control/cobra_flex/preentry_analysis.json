@@ -1,0 +1,23 @@
+{
+  "version": "cobra_preentry_3A_20261214_review_v2",
+  "hypothesis": "Command-corrected axle residuals or IMU/candidate-current differences survive causal sampling before FIRST rear entry in both 8-percent pairs. Paired differences are not single-vehicle alarms.",
+  "runs": ["G00_D", "G00_O", "G06_D", "G06_O", "G08_D", "G08_O", "G08_D_shift", "G08_O_shift"],
+  "visibility_thresholds": {"wheel_rad_s": 0.05, "imu_ax_m_s2": 0.05, "imu_yaw_rate_rad_s": 0.01, "model_current_a": 0.003},
+  "visibility_min_span_s": 0.15,
+  "visibility_min_fresh_samples_per_wheel": 2,
+  "control_dt_s": 0.05,
+  "max_valid_age_s": 0.2,
+  "max_observation_gap_s": 0.075,
+  "max_imu_sample_gap_s": 0.075,
+  "max_wheel_sample_gap_s": 0.115,
+  "continuity_status": "Quality guards, not retuned signal thresholds: 75ms permits timestamp jitter around 50ms but rejects a missing control/IMU cycle; 115ms covers the registered 91ms wheel polling period, not two cycles. Invalidity breaks window history; timestamp high-water marks survive recovery.",
+  "wheel_radius_m": 0.03725,
+  "proxy_window_s": 0.2,
+  "standard_age_bound_s": 0.115,
+  "standard_packet_period_s": 0.05,
+  "sampling_phase_offsets_s": [0.0, 0.02275, 0.0455, 0.06825],
+  "standard_status": "Conservative simulated whole packets bundle held asynchronous values at 50ms. No exact per-wheel times/freshness used. Age bound assumes registered polling without loss, not measured firmware. Disjoint age intervals certify independent updates only under this assumption.",
+  "proxy_status": "0.2s causal wheel-speed increment minus IMU specific-force integral. Prior disjoint 0.2s baseline removes a constant component, NOT true gravity. Absolute slip/ground velocity unknown; no new detection threshold.",
+  "decision_status": "Observation row is written after its command. Earliest nonzero-compute decision sends next 50ms boundary. No stopping feasibility conclusion before 3B.",
+  "scope": "Offline only; eight exploratory trajectories; no tuning, new simulation, training, probing, or protection. All historical inputs read-only."
+}

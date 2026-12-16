@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-12-16",
+  "method": "All 21 PNGs opened and visually inspected; revised figures re-opened after regeneration. PDFs exported from the same figure objects and file headers checked.",
+  "hash_manifest": "figure_manifest.json",
+  "visually_checked_pngs": [
+    "01_matrix", "02_roll_settling", "03_load_distribution",
+    "04_contact_points", "05_yaw_contact_frame", "06_timestep_wheels",
+    "07_yaw_heading", "08_kinematic_consistency", "09_wheel_integrals",
+    "10_contact_gaps", "11_envelope", "12_candidate_wheels", "13_pi_aw",
+    "14_dynamic_capacity", "15_contact_moments", "16_speed_coupling",
+    "17_recovery", "18_residual", "19_hold", "20_summary", "21_native_hold_peaks"
+  ],
+  "checks": [
+    "N01 ineffective perturbation prominently labelled; no fabricated positive-roll result",
+    "Common physical time, units, case and numerical configuration labels",
+    "Equal-scale XY frame comparison; weighted mean distinguished from raw contact point cloud",
+    "First limit and recovery confirmation distinguished from command transitions and first entry",
+    "Figure14 legend moved away from the torque ramp",
+    "NA for straight differential ratio and absent stopping confirmation, not zero",
+    "No filtered signal replaces native-step acceptance; native hold spikes retained",
+    "Figure21 worst zero-hold event is not mislabelled as post-confirmation-only"
+  ],
+  "limits": [
+    "10ms overview curves cannot display every native-step excursion; raw event tables remain authoritative",
+    "Vector PDFs share the inspected plot objects; they were not each separately rendered for visual inspection",
+    "Single realization per registered case, not statistical confidence intervals"
+  ]
+}

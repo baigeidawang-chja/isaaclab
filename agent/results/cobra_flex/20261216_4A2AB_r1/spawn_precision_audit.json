@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "requested_roll_rad": 1e-05,
+      "mode": "float32_promoted",
+      "w": 1.0,
+      "USD_rotation_quaternion": "(1, 0, 0, 0)",
+      "left_minus_right_height_m": 0.0
+    },
+    {
+      "requested_roll_rad": 1e-05,
+      "mode": "double_preserved",
+      "w": 0.9999999999875,
+      "USD_rotation_quaternion": "(0.9999999999875, 0.000005000000206835298, 0, 0)",
+      "left_minus_right_height_m": 1.5300000632684219e-06
+    },
+    {
+      "requested_roll_rad": -1e-05,
+      "mode": "float32_promoted",
+      "w": 1.0,
+      "USD_rotation_quaternion": "(1, 0, 0, 0)",
+      "left_minus_right_height_m": 0.0
+    },
+    {
+      "requested_roll_rad": -1e-05,
+      "mode": "double_preserved",
+      "w": 0.9999999999875,
+      "USD_rotation_quaternion": "(0.9999999999875, -0.000005000000206835298, 0, 0)",
+      "left_minus_right_height_m": -1.5300000632684219e-06
+    }
+  ],
+  "physical_runs": 0,
+  "note": "N01 original failure preserved. Correct root quaternion before physics, no settled-state rewrite."
+}

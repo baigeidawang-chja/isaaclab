@@ -1,0 +1,3367 @@
+[
+  {
+    "path": "historical_hash_audit.json",
+    "bytes": 36528,
+    "sha256": "3ee06532f68265bd58a7f8302173595aac1622e5bd069873fa7ff27659472dd1"
+  },
+  {
+    "path": "contact_offset_frames.csv",
+    "bytes": 12385,
+    "sha256": "d9f89ec1b65b1cb9b2c35ef1e7068ddb99bc3cc39f14c03e10adf9143797150b"
+  },
+  {
+    "path": "spawn_correction_amendment.json",
+    "bytes": 859,
+    "sha256": "43d9758090bd0947dd7943273d308f9000e5b1580d4cfd3634d5b29cc8422600"
+  },
+  {
+    "path": "feedback_event_visibility.csv",
+    "bytes": 6158,
+    "sha256": "cc0c4e11b497f4237e972eac7c3cb6bc515e951f504754867f9a0b00555d7efc"
+  },
+  {
+    "path": "E02_launch.json",
+    "bytes": 675,
+    "sha256": "0ac2da1f15064d2f857cafc1398cf8a74184d5656a3e0ac7b2c71ee5d5711ee1"
+  },
+  {
+    "path": "wheel_angle_consistency.csv",
+    "bytes": 60992,
+    "sha256": "82591f0f05fa23095ee207adebddc92b8230700e699f360fbc82cd8c0033d92f"
+  },
+  {
+    "path": "N01_exit.json",
+    "bytes": 728,
+    "sha256": "2dbb4c72a5e2604201310b64c6b120f7547bfd3d250e3e0f4d62ec2cbb1bff5d"
+  },
+  {
+    "path": "single_variable_audit.json",
+    "bytes": 1708,
+    "sha256": "0a1348ada13940776d392b62b3d6f5d35480316592bfd77828407afbfae21f19"
+  },
+  {
+    "path": "N04_launch.json",
+    "bytes": 675,
+    "sha256": "5982520b5f5228a9fb486655e25ae3e57bfcdf993d62b5617eb544599f989dc4"
+  },
+  {
+    "path": "N05_exit.json",
+    "bytes": 729,
+    "sha256": "00c247af34608b84c8e85d7a6babfc32d514a03486b7100408a484e03683ae1f"
+  },
+  {
+    "path": "N01_launch.json",
+    "bytes": 674,
+    "sha256": "0749242706cc7d98eb757243eeb8b3d6a1c4ba11ca3c1fc342be8af94a9433a2"
+  },
+  {
+    "path": "artifact_readability.json",
+    "bytes": 54914,
+    "sha256": "b7e94137be75dcc5fc7cd897e052163a94356d3d05a5cab9ea90ffc7dad2ade1"
+  },
+  {
+    "path": "quasistatic_feasibility.csv",
+    "bytes": 8306,
+    "sha256": "7af646f31c33082e65c5ba505b5e84e91a18fe9f39c53d01b585e64c8729471e"
+  },
+  {
+    "path": "contact_statistics.csv",
+    "bytes": 108162,
+    "sha256": "af4b8a10654f4c3b42a937c2fd6a82a416add1cf446d9e49e2237c209333f426"
+  },
+  {
+    "path": "spawn_precision_audit.json",
+    "bytes": 1033,
+    "sha256": "56dec503aa63d093649be1da9aff84ce50d77e0a064044acaa0f8eae9ebec494"
+  },
+  {
+    "path": "numerical_consistency.csv",
+    "bytes": 58623,
+    "sha256": "a1782f01f6d5d37c970c566865f5b919c4c696db41a645d0f61757dee5262176"
+  },
+  {
+    "path": "N02_launch.json",
+    "bytes": 675,
+    "sha256": "88b92082ac9e77a17733a591f56ba96e82d0ff1d9d2cbac2faea13df367b831f"
+  },
+  {
+    "path": "run_index.json",
+    "bytes": 27618,
+    "sha256": "33b0df8716214a00806d7866393d1d45febc77c100545ba6a381f4faf8cc56c5"
+  },
+  {
+    "path": "support_balance.csv",
+    "bytes": 20447,
+    "sha256": "c7d501a216d46c4bd465dd0ff10d64677f3639dea07d59ef5a7f7f02d3f868e7"
+  },
+  {
+    "path": "response_events.csv",
+    "bytes": 866,
+    "sha256": "3ea136d0027948878d810daccd91312c6b15626b4ce7dfc526fc84e466e8b00c"
+  },
+  {
+    "path": "E02_planned_reference.csv",
+    "bytes": 159037,
+    "sha256": "110c14373fe620d855bf6558de026586cc68907df6117d1648619a07d03fb3e1"
+  },
+  {
+    "path": "N01.log",
+    "bytes": 3971,
+    "sha256": "2bb0d33d4233c94d04caac80dcb5f6298f3b0d15d96bcc61e727b6523d178643"
+  },
+  {
+    "path": "N02.log",
+    "bytes": 3969,
+    "sha256": "2719dbc42810ff18d216332ce455da2ff14c6a6afea6303209d2d389914fb44a"
+  },
+  {
+    "path": "N02_exit.json",
+    "bytes": 729,
+    "sha256": "10c9df80e30d009706eed30a6dad1fd85538324844fe2eba6b9a9ced572fd7e2"
+  },
+  {
+    "path": "theory_balance.csv",
+    "bytes": 816,
+    "sha256": "d8810b9dd18d324fdec8397c26ff7f304a068ddf9ab23221fe672f8bac14415a"
+  },
+  {
+    "path": "differential_measurement_layers.csv",
+    "bytes": 11704,
+    "sha256": "e28cf85cdd7563fd15e2afb400538109bf1d4da70bffa0a36938f3c05870d2cc"
+  },
+  {
+    "path": "N05_launch.json",
+    "bytes": 675,
+    "sha256": "f3400cee5148441e50288e9a34b28e16425f476621208e564d3a3bc4c690efe0"
+  },
+  {
+    "path": "complete_raw_hashes.json",
+    "bytes": 21184,
+    "sha256": "edfaa25144b7b0c64dd30cb85dd8eb6399310ac726d2b30d3491701cee8f280b"
+  },
+  {
+    "path": "N04_planned_reference.csv",
+    "bytes": 159037,
+    "sha256": "110c14373fe620d855bf6558de026586cc68907df6117d1648619a07d03fb3e1"
+  },
+  {
+    "path": "review_core_table.csv",
+    "bytes": 4521,
+    "sha256": "bbc05b6bf8fb3c7bf7862ce13fb51bcba6bf1599d801436dd95677ac5d04bc2a"
+  },
+  {
+    "path": "runtime_warnings.csv",
+    "bytes": 6793,
+    "sha256": "3cd0e420c34db058f0c3949085ef0c5c691d9112828bb59b23492333eda1099c"
+  },
+  {
+    "path": "historical_capacity_counterfactual.csv",
+    "bytes": 1318,
+    "sha256": "4e1c525fff62de872e0b9c9859f7ab0826cd248511c30ac716ecb226e87c9641"
+  },
+  {
+    "path": "cap_time_estimates.csv",
+    "bytes": 6099,
+    "sha256": "f721d0d30b5bdb3fac533c2a17b616714959f8a188a322ce2121ad2e0b63482c"
+  },
+  {
+    "path": "time_alignment_audit.csv",
+    "bytes": 463,
+    "sha256": "8aad0700a169396b65d9c080c4a030c57bc7566bbac433e1977395b207cd06c7"
+  },
+  {
+    "path": "N01_planned_reference.csv",
+    "bytes": 158793,
+    "sha256": "b52d3c7544d7af9485ba412f510a6d4e76ddb792cb60806fe2c8e8fba7ddf9fa"
+  },
+  {
+    "path": "E02.log",
+    "bytes": 3969,
+    "sha256": "2ad10f32513b4eedf5f25f3951d2af3d7e7854c135d023d123f8a17c6b87f60a"
+  },
+  {
+    "path": "E01.log",
+    "bytes": 3969,
+    "sha256": "7246fcff2e25c98d985a94d322f2b1b7b2f521f015dbe6bc257c74bee46dbb17"
+  },
+  {
+    "path": "analysis_source_hashes.json",
+    "bytes": 1744,
+    "sha256": "15e59b928116c9e7cbd7fccac116733dab882d088daa0766a5452c4f0a8c2f3f"
+  },
+  {
+    "path": "tests.log",
+    "bytes": 313,
+    "sha256": "d4b7b268e666e3ed4ddc411459ff4a7bbc767592686feb2724f642f864a1655d"
+  },
+  {
+    "path": "history_regression.json",
+    "bytes": 165,
+    "sha256": "3aa418a97da05a21c2dbbd94e654d0755d3ef152daf4839e4168917766b8da41"
+  },
+  {
+    "path": "input_audit.json",
+    "bytes": 3891,
+    "sha256": "a61cd96363bd4129a295fd7d7a23f808e4b49deb5bab11174203d233bd039d0e"
+  },
+  {
+    "path": "preregistration.json",
+    "bytes": 41532,
+    "sha256": "e301c871ce8303d8cc0cfbaa3d308c29d3707bea22138f3501a5df7a135cb8fe"
+  },
+  {
+    "path": "kinematic_consistency.csv",
+    "bytes": 20540,
+    "sha256": "627b66e7ef052376ce8c8013ac7c625acae3df1dcc50502069ab01fd3a2e2fad"
+  },
+  {
+    "path": "settling_audit.csv",
+    "bytes": 3335,
+    "sha256": "6d621c64074e8099e3354e44c823dabe19a8fd3f960e065af339e515b08c94d6"
+  },
+  {
+    "path": "run_inventory.csv",
+    "bytes": 3625,
+    "sha256": "8f86ef24a64a082faf8f9424b5538d3c0856c15ba95e357945a0a2480b5e49dc"
+  },
+  {
+    "path": "N05_planned_reference.csv",
+    "bytes": 158968,
+    "sha256": "6ab6d715d5aa0db60c9272675a9dd8f6ec6d883c4742cb4c6140f7f552d91ed6"
+  },
+  {
+    "path": "validation.json",
+    "bytes": 1965,
+    "sha256": "9aad01f4eeb7126ed64ee4e8694cef4f7160c2b9847bacb7f210fa3b57a07e37"
+  },
+  {
+    "path": "N03.log",
+    "bytes": 3969,
+    "sha256": "4d80839db5808cdc8da5988c26fae4b7f7450c86c08cc698d5fe505e45fa473a"
+  },
+  {
+    "path": "summary.csv",
+    "bytes": 4408,
+    "sha256": "712fdb8b68935dabf59ed103e8dd42cc16767194f313dc85765f762af9c776cb"
+  },
+  {
+    "path": "holding_motion.csv",
+    "bytes": 4692,
+    "sha256": "dfc6ee419f0f839b461faaa1ca3e2e4a6268d4d38ec484f5b85c8f803304a856"
+  },
+  {
+    "path": "E02_exit.json",
+    "bytes": 729,
+    "sha256": "bdc5e9b191b0f7ca30fb190517f71f5c6d455f391361a2cd5f7a42baf06b52eb"
+  },
+  {
+    "path": "contact_moment_metrics.csv",
+    "bytes": 169285,
+    "sha256": "02845e988ecbf1243a424fb45436a84e02525ed6a12ef815d37fa736bbb5e8ba"
+  },
+  {
+    "path": "internal_recovery.csv",
+    "bytes": 19765,
+    "sha256": "7f2b2ef3f7e8c4998165dae9582ee26d99ff5761ff48fad954d434635dea9cb3"
+  },
+  {
+    "path": "N03_planned_reference.csv",
+    "bytes": 158968,
+    "sha256": "6ab6d715d5aa0db60c9272675a9dd8f6ec6d883c4742cb4c6140f7f552d91ed6"
+  },
+  {
+    "path": "recovery_events.csv",
+    "bytes": 3835,
+    "sha256": "681e306aa1f77bae1a144c8e11a7a1efed8ef4dbc933e1646a234e5fc928e76c"
+  },
+  {
+    "path": "N04_exit.json",
+    "bytes": 727,
+    "sha256": "0151be83b741d615ee2d80741fe6c876c1738bf99ed296d070001c3b1b537f5e"
+  },
+  {
+    "path": "analysis_execution.log",
+    "bytes": 35882,
+    "sha256": "fe89c9b225dfdc59dc92b235e315e1b164d03ea7c3c23a3250b2f3680b7b2c32"
+  },
+  {
+    "path": "N02_planned_reference.csv",
+    "bytes": 158793,
+    "sha256": "b52d3c7544d7af9485ba412f510a6d4e76ddb792cb60806fe2c8e8fba7ddf9fa"
+  },
+  {
+    "path": "force_capacity.csv",
+    "bytes": 18783,
+    "sha256": "c3567537dc568f45434934075126a9decc89b191486e40ea346bfb55134abed8"
+  },
+  {
+    "path": "envelope_validation.csv",
+    "bytes": 1574,
+    "sha256": "cc5a3937d30083389ab617cdf5126548303556eeb32dadee3a8f5dfebf452c7f"
+  },
+  {
+    "path": "phase_metrics.csv",
+    "bytes": 40010,
+    "sha256": "7d9331e39b4f464c3a6846975f5360ce15db1bbbb124636befedb5d4dc52f7eb"
+  },
+  {
+    "path": "E01_exit.json",
+    "bytes": 729,
+    "sha256": "91227c60e931c4e628bc5a43c77987a0046294eb8f25d132064410bf03f3c575"
+  },
+  {
+    "path": "contact_anchor_distribution.csv",
+    "bytes": 87864,
+    "sha256": "3df764afb97cee2089aa82334c2e0bce7af5130af59b091ec011adc6e70a4cc5"
+  },
+  {
+    "path": "wheel_integrals.csv",
+    "bytes": 60924,
+    "sha256": "c8a4b97ab5574f09c67d354587fa7a23f8e591063aa6fa0b1ec432c92cc100e1"
+  },
+  {
+    "path": "N03_launch.json",
+    "bytes": 675,
+    "sha256": "06c108e395aefb5240f3c3b6bdfc48db3774a00efed292c3bde766c9e43cd6b5"
+  },
+  {
+    "path": "angular_momentum_summary.csv",
+    "bytes": 1263,
+    "sha256": "0e02feed9500a79cd6714e7430f20e2136e11c931e456c9ccec7e04b483ca7f9"
+  },
+  {
+    "path": "historical_15_claims.csv",
+    "bytes": 3938,
+    "sha256": "371c0e06eee5e59a473012989d9608d107b0f861a68baa16582f628cfa476127"
+  },
+  {
+    "path": "N04.log",
+    "bytes": 3969,
+    "sha256": "326ca29ff4d17f31547282d981add5535da70e6e18fbfcd82f0bb69d36c4d623"
+  },
+  {
+    "path": "received_feedback_metrics.csv",
+    "bytes": 28054,
+    "sha256": "fe4e827251fecbc09669f79335cacd7e5a098abd06d0c26fbfa47cbd30464ce4"
+  },
+  {
+    "path": "wheel_metrics.csv",
+    "bytes": 196365,
+    "sha256": "f011b9db89a1f24df1e5ebce6ec096f1583ed3f65d94f6a723331e32390b1a5e"
+  },
+  {
+    "path": "pi_decomposition.csv",
+    "bytes": 2000,
+    "sha256": "c7677d1858520d76783477b5ed9c25a2ddfee90facf61cdf8365f6c6e6741392"
+  },
+  {
+    "path": "N03_exit.json",
+    "bytes": 729,
+    "sha256": "1e77fd81852863267bec0283e96d1720c3d1ffd93bddcd736d7f257b157bd23f"
+  },
+  {
+    "path": "N05.log",
+    "bytes": 3969,
+    "sha256": "3f669a6a0a82d87cbfd1dc21e00cd5ee59b0147363c5fcbecbf87fea57b62940"
+  },
+  {
+    "path": "historical_recomputed_summary.csv",
+    "bytes": 6623,
+    "sha256": "eb4cce479e1279a3ff9af0b1d714be7a250a768f4e4b1aefd8e47a94c4ccb647"
+  },
+  {
+    "path": "paired_comparison.csv",
+    "bytes": 1541,
+    "sha256": "776c45c2fd26e5911a901339ef7be3264b9132f6e2063d346752d86060cbf3c4"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6399,
+    "sha256": "f53c9c656512abeb4a40566acad5d6f1b40dd8c092c21e81d67013680cbd1978"
+  },
+  {
+    "path": "contact_point_metrics.csv",
+    "bytes": 49648,
+    "sha256": "8257702d2de98490c1042502682482fedbb0b2643c94823bc8ed463772d6f12c"
+  },
+  {
+    "path": "body_frame_audit.csv",
+    "bytes": 1569,
+    "sha256": "d56be7ebea9a0dd8cec1ae813305def18a66d631dfd6f48a40e85ed9338bb141"
+  },
+  {
+    "path": "E01_launch.json",
+    "bytes": 675,
+    "sha256": "526367d3ce43d2f48f244a19271eac50b175eae5c436ad06abf9d4bc1020224a"
+  },
+  {
+    "path": "longitudinal_coupling.csv",
+    "bytes": 18735,
+    "sha256": "64b3bd8fc19ff37b0dd179eb10921163bd7c4a8792819885b3ff295fd6567eb5"
+  },
+  {
+    "path": "figure_review.json",
+    "bytes": 1733,
+    "sha256": "472187644a18cc914d224ec872badaf6fc22328558447678fe6b071b7184feac"
+  },
+  {
+    "path": "E01_planned_reference.csv",
+    "bytes": 158968,
+    "sha256": "6ab6d715d5aa0db60c9272675a9dd8f6ec6d883c4742cb4c6140f7f552d91ed6"
+  },
+  {
+    "path": "figure_manifest.json",
+    "bytes": 4440,
+    "sha256": "b1219129fe225f7e70472fc37aba24047334ecc1f89725856a6237afbe8462ad"
+  },
+  {
+    "path": "history_evidence/wheel_angle_consistency.csv",
+    "bytes": 79132,
+    "sha256": "28325eaed8cc931d87386ab92f8a2c4daf77b4ea828297ad471a27e26133679f"
+  },
+  {
+    "path": "history_evidence/support_balance.csv",
+    "bytes": 26403,
+    "sha256": "676e761113ff77197746edcb8f2d6738fba5be885ee747f095beacdc3e33e042"
+  },
+  {
+    "path": "history_evidence/kinematic_consistency.csv",
+    "bytes": 26612,
+    "sha256": "eab712500f0fe6d350afeaa225300a3e7295e7f5d10f8c4c0f3fea0d960de040"
+  },
+  {
+    "path": "history_evidence/contact_gap_events.csv",
+    "bytes": 604931,
+    "sha256": "e803e1e6f679308933b062bc46b4e7924bd158d91fbcd148b4814693fee111f7"
+  },
+  {
+    "path": "history_evidence/contact_anchor_distribution.csv",
+    "bytes": 114367,
+    "sha256": "2655035137f6b1e7bc13fd652f4bd8abc0cb613c83c8978967936e63db8784ed"
+  },
+  {
+    "path": "history_evidence/received_feedback_metrics.csv",
+    "bytes": 51133,
+    "sha256": "c66ab71e34437c17e75d8acea6a7243f920e4027d81368f12ade0f8ad0040a23"
+  },
+  {
+    "path": "history_evidence/body_frame_audit.csv",
+    "bytes": 1645,
+    "sha256": "4ea0307da7862f1ef8bb6dff45126e72b6d1dcfa5c18690b276c9acbd52a45a4"
+  },
+  {
+    "path": "analysis_source_snapshot/register_cobra_spawn_correction.py",
+    "bytes": 1374,
+    "sha256": "ee9a44b32eaa9b537aece7430653a30e686a6c0c33c218e391c60e5f1e4a5bae"
+  },
+  {
+    "path": "analysis_source_snapshot/test_cobra_differential_sensitivity.py",
+    "bytes": 9461,
+    "sha256": "1a755a2b00c8e36758c8a08218b5ccd05970b987e463fc1c2b54ed807db888df"
+  },
+  {
+    "path": "analysis_source_snapshot/audit_cobra_sensitivity_evidence.py",
+    "bytes": 11373,
+    "sha256": "f8e27105066523eafe79210183bc2036f2faaf0dc136836033fa288ecc3d78fc"
+  },
+  {
+    "path": "analysis_source_snapshot/audit_cobra_sensitivity_history.py",
+    "bytes": 2224,
+    "sha256": "5e7114e5525faa21068c4443dce79ff46328ba2e9571ad1995b09fd163a73d7b"
+  },
+  {
+    "path": "analysis_source_snapshot/follow_cobra_sensitivity_analysis.py",
+    "bytes": 1535,
+    "sha256": "4b9d73d10692bb23d8f2380233a0e60ad3280998f5f05fb7f395b7819a6d86f3"
+  },
+  {
+    "path": "analysis_source_snapshot/audit_cobra_sensitivity_spawn.py",
+    "bytes": 1511,
+    "sha256": "8a3d734c6a0791234a01ba5031f418f5502f26fc7ba7fecb889d8d2cdffd90e6"
+  },
+  {
+    "path": "analysis_source_snapshot/summarize_cobra_differential_sensitivity.py",
+    "bytes": 4323,
+    "sha256": "751c32a3960a244ef3cd4f3ddba4e81d98783d8eb04de1f820b22135019f4b32"
+  },
+  {
+    "path": "analysis_source_snapshot/run_cobra_differential_sensitivity.py",
+    "bytes": 6387,
+    "sha256": "0c7bff102c487b0225adf6bc9fbf116521b68be64c2a9511cf4c13b331e9cb36"
+  },
+  {
+    "path": "analysis_source_snapshot/audit_cobra_sensitivity_numerics.py",
+    "bytes": 22072,
+    "sha256": "b7b3f1b454fbdb23d5a23cbaf77a834b402b0623739f2283b8963972143a1f71"
+  },
+  {
+    "path": "analysis_source_snapshot/plot_cobra_differential_sensitivity.py",
+    "bytes": 17253,
+    "sha256": "1e8b06462d1d89ba3a1b31873d43078d24eb7947eecfdce012089c9579dfbbae"
+  },
+  {
+    "path": "analysis_source_snapshot/finalize_cobra_differential_sensitivity.py",
+    "bytes": 10004,
+    "sha256": "5d76b748e18a9afe5f2ee0eb8edd77a2a01fd27da287db0a541fc416940ed225"
+  },
+  {
+    "path": "analysis_source_snapshot/compare_cobra_differential_sensitivity.py",
+    "bytes": 5307,
+    "sha256": "45bacdf4235a1b5229053b838ab5b1958cb7f5f178ab9969bf1354966760ea91"
+  },
+  {
+    "path": "analysis_source_snapshot/analyze_cobra_differential_sensitivity.py",
+    "bytes": 24726,
+    "sha256": "892c0fad285fbe948c6e9a7052a2d3340d16e0b658c0e25305d6c6baf18f9ea1"
+  },
+  {
+    "path": "analysis_source_snapshot/summarize_cobra_sensitivity_history.py",
+    "bytes": 3470,
+    "sha256": "fc109d945318c347d2c4523e505ff3beedf032a2507f98ef9eb2f091f159502a"
+  },
+  {
+    "path": "figures/15_contact_moments.pdf",
+    "bytes": 636943,
+    "sha256": "861eb9ac5036ff95c94e8e7a4c68985bc0c80c262792d2fa01887085b0b7ea3d"
+  },
+  {
+    "path": "figures/03_load_distribution.png",
+    "bytes": 286011,
+    "sha256": "bbb5b9fc0e4e827c5edeb4bbf34ab65bf70fbac5f4d0d05e412de79ee5586532"
+  },
+  {
+    "path": "figures/04_contact_points.pdf",
+    "bytes": 92129,
+    "sha256": "e1c6511dbdcc7d0036fcdfe31b6c9e53c93beedd53ebe7db1bea8f62de05ed16"
+  },
+  {
+    "path": "figures/05_yaw_contact_frame.pdf",
+    "bytes": 14852,
+    "sha256": "baad5f8350b1910aa42a36257a3c7b2d1c67c42124d06c655866774e69ff38c9"
+  },
+  {
+    "path": "figures/11_envelope.pdf",
+    "bytes": 15027,
+    "sha256": "bd42d9ba37f8f1d85f8e51d20c202d3c984ff80b693b37ecc6a83b5761d6c08e"
+  },
+  {
+    "path": "figures/15_contact_moments.png",
+    "bytes": 1662841,
+    "sha256": "cb68b7a928476477845444be33384a6ea1a6849ad615337fc0323b7b5baae2e7"
+  },
+  {
+    "path": "figures/08_kinematic_consistency.png",
+    "bytes": 302644,
+    "sha256": "7ae7c43d8644de91dc43aa9049bf4420654bd927f8afc3f102c983b1f2f67170"
+  },
+  {
+    "path": "figures/08_kinematic_consistency.pdf",
+    "bytes": 67778,
+    "sha256": "56828012da23362f14fb4adc04ac0a6e4ad09e841e7deecfa81453bb2697f39c"
+  },
+  {
+    "path": "figures/05_yaw_contact_frame.png",
+    "bytes": 122082,
+    "sha256": "a7610feface0cea74c4613db17fb151d88d058a9d12fee2c2140b0359429914a"
+  },
+  {
+    "path": "figures/13_pi_aw.png",
+    "bytes": 327575,
+    "sha256": "833ffedddab794230b524b09ded375f9b403a7cee661968f55bb5d078c864a77"
+  },
+  {
+    "path": "figures/14_dynamic_capacity.pdf",
+    "bytes": 181382,
+    "sha256": "1ebb5c3db756921e18354847164b17fea2f6a8f8c98bfa1b5169a7bfec8e7cda"
+  },
+  {
+    "path": "figures/04_contact_points.png",
+    "bytes": 189270,
+    "sha256": "56733dcb57c39b07148b654a12113b7bfe478c776fa51d8f29add9d3c8e3724f"
+  },
+  {
+    "path": "figures/02_roll_settling.png",
+    "bytes": 198448,
+    "sha256": "3affebe955ef51f48dd2563d01048e61e7766f6459c3832718c98c2ea8ceb6d2"
+  },
+  {
+    "path": "figures/16_speed_coupling.pdf",
+    "bytes": 78384,
+    "sha256": "24c3a55065404c7e423f152252ea9fe67cd7b5d26fcb3f3e43786c47961464a9"
+  },
+  {
+    "path": "figures/19_hold.pdf",
+    "bytes": 650635,
+    "sha256": "1d02c3bd2b338cee49fd0a0f2e57296c887c148dc281d4071fad757260b6d8ba"
+  },
+  {
+    "path": "figures/19_hold.png",
+    "bytes": 545506,
+    "sha256": "9aa0c3752f357e4ecb74ddc90d3fc83871726dd5e0674eb3f66cc88d41b7e2c6"
+  },
+  {
+    "path": "figures/12_candidate_wheels.pdf",
+    "bytes": 220280,
+    "sha256": "a1a914274d952fe39e8b152d5a4b72dc33d6a82901f94c44e854472d8a639e13"
+  },
+  {
+    "path": "figures/07_yaw_heading.png",
+    "bytes": 468379,
+    "sha256": "0814fdcb7ad033b00c792f900e23271209f5e71e9d76fd0c2d567f6700c3d8e7"
+  },
+  {
+    "path": "figures/17_recovery.png",
+    "bytes": 1183355,
+    "sha256": "4730050cba129f27044c5d7b4db76ad37db815c86b30669dd77dc3c122bbefc3"
+  },
+  {
+    "path": "figures/21_native_hold_peaks.pdf",
+    "bytes": 31216,
+    "sha256": "8aad1aacb9b9032363afe36fdf2469e238b20d07629fc1846d43a6b2bb26b135"
+  },
+  {
+    "path": "figures/18_residual.pdf",
+    "bytes": 64693,
+    "sha256": "1b496a4051dada22079b16f0a151540f05f4a7a17c3d3e2ffdcab6869ef759f1"
+  },
+  {
+    "path": "figures/20_summary.pdf",
+    "bytes": 17163,
+    "sha256": "f4b33118be3ffbccddcbb0a58af420c319ecaf8af05f994527283398f7497117"
+  },
+  {
+    "path": "figures/14_dynamic_capacity.png",
+    "bytes": 394412,
+    "sha256": "4f810301c79fb579ff528298e67793a7a7aea5c2220c0eb8c80fef15d787fbb9"
+  },
+  {
+    "path": "figures/21_native_hold_peaks.png",
+    "bytes": 768722,
+    "sha256": "8bce08d3a3f5fc4c6add079029641177e5e7e45b8088f01027b5254947f013d2"
+  },
+  {
+    "path": "figures/10_contact_gaps.pdf",
+    "bytes": 22091,
+    "sha256": "30d11d170cb4e30e1939f8261b82c545516608924f3882a98c9cc8a1f4c1761d"
+  },
+  {
+    "path": "figures/13_pi_aw.pdf",
+    "bytes": 23438,
+    "sha256": "311a0c8b604550d347c0a1f383d1d03ce272e80a1a6c4dad304344510df4593c"
+  },
+  {
+    "path": "figures/06_timestep_wheels.pdf",
+    "bytes": 177769,
+    "sha256": "43841e52e4bedee7efbe03da6abad711fb7f809c83685652a10823d451224dfb"
+  },
+  {
+    "path": "figures/09_wheel_integrals.png",
+    "bytes": 474373,
+    "sha256": "c03d2f8f9b5931cf5e451aca0a396d883632830085da3e5461227a07033c5bf6"
+  },
+  {
+    "path": "figures/10_contact_gaps.png",
+    "bytes": 540124,
+    "sha256": "fdbdf36a6a3c6ab208032bceb69e158e2b8018de61eb73ef8b39b79cfdc1de89"
+  },
+  {
+    "path": "figures/18_residual.png",
+    "bytes": 343913,
+    "sha256": "c8a9358a70bcebefe5676119f30e63fc14121bd394ecead07cf40ba4c4224482"
+  },
+  {
+    "path": "figures/03_load_distribution.pdf",
+    "bytes": 18791,
+    "sha256": "9c650de7c6707b5aad674f978c7f2c3d323deb1a5702ea18a1b6143efed3734d"
+  },
+  {
+    "path": "figures/12_candidate_wheels.png",
+    "bytes": 435987,
+    "sha256": "27aa173b9790cbb31adbf22ef10897e7253915938afb507315deee1340d5d82c"
+  },
+  {
+    "path": "figures/07_yaw_heading.pdf",
+    "bytes": 174242,
+    "sha256": "1d6d521c396c3a7659f95f2ec43acaa720df6ae940ec856a135f0a9c05563a7d"
+  },
+  {
+    "path": "figures/11_envelope.png",
+    "bytes": 166899,
+    "sha256": "72859cb3dd9554b2ee2fd43385b1ad94c42c37341d613a62176cf8d866622f71"
+  },
+  {
+    "path": "figures/06_timestep_wheels.png",
+    "bytes": 405461,
+    "sha256": "5ed080faca20ac959c22d651dfe51cbc813d75c8c252af7d28ee38fab7abf897"
+  },
+  {
+    "path": "figures/01_matrix.pdf",
+    "bytes": 15387,
+    "sha256": "c86361962e9795907bf36bbf5d3a42ae3bc7d4e0d7a2acb0bbf4fe120754fb21"
+  },
+  {
+    "path": "figures/16_speed_coupling.png",
+    "bytes": 535906,
+    "sha256": "364c0af6e770d2ad9aebdf8a09165dfa4aa353857a56566aa7a136695b8abcdd"
+  },
+  {
+    "path": "figures/09_wheel_integrals.pdf",
+    "bytes": 21790,
+    "sha256": "aee94ac0f808e189cf665fd0616e79e8a3940f7a4f26dfd764529a855ef6b9ab"
+  },
+  {
+    "path": "figures/20_summary.png",
+    "bytes": 213324,
+    "sha256": "5ffc7f4e3e386b26dbc810724fd60b06b5fc84be1d635bb3991c658a859c4751"
+  },
+  {
+    "path": "figures/17_recovery.pdf",
+    "bytes": 95648,
+    "sha256": "d6fe1bbfa64a02c9a69dc864f76ff8cf4b959bb0cf3e7703bd265b188b23182c"
+  },
+  {
+    "path": "figures/02_roll_settling.pdf",
+    "bytes": 21630,
+    "sha256": "c9c60dec47667b0b72628aeeaa544f058fe2a64a40eb049b03d01e331b93cb46"
+  },
+  {
+    "path": "figures/01_matrix.png",
+    "bytes": 220057,
+    "sha256": "2ee816b6d4a5f981eef015633c4aef5c5715e70d158560f3888ccbe72899afbd"
+  },
+  {
+    "path": "runs/E01/contact_offset_frames.csv",
+    "bytes": 1293,
+    "sha256": "aa3d08e84ecb23a2dcf3ae2e67852a481949529597aa846b57fe0f632eec8cf3"
+  },
+  {
+    "path": "runs/E01/attitude_10ms.csv",
+    "bytes": 789010,
+    "sha256": "f69b86508f06184a23eb5dc6ca7b2c40586dde3bb8863b67c77a69e3c13d3860"
+  },
+  {
+    "path": "runs/E01/feedback_event_visibility.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/E01/initial_frame_10ms.csv.gz",
+    "bytes": 1606187,
+    "sha256": "3f4ca63776dcaa53df55accc58b02e4eba44463b70cfd36d662e70ceec3cee1a"
+  },
+  {
+    "path": "runs/E01/summary.json",
+    "bytes": 1639,
+    "sha256": "e55fa7b80cd2464afe5d4983eb1b03f2dfcdeabff7cf4ec20bb6a357e67d6e8e"
+  },
+  {
+    "path": "runs/E01/quasistatic_feasibility.csv",
+    "bytes": 941,
+    "sha256": "27bbe090212986ba5bb2cf881dc4a0c0d99c02c9297e12f95a6a0a772403ff68"
+  },
+  {
+    "path": "runs/E01/contact_statistics.csv",
+    "bytes": 11217,
+    "sha256": "13983327559ba99c39cacc8cbc961282843074c17e3e9c32440f70e4051af9c6"
+  },
+  {
+    "path": "runs/E01/numerical_consistency.csv",
+    "bytes": 7584,
+    "sha256": "1703f2f604e90e90b94b90eaa122e6f0b444a0ec5cb1173b3c8d247886b9a3ab"
+  },
+  {
+    "path": "runs/E01/worst_hold_truth.csv",
+    "bytes": 871650,
+    "sha256": "b2173a00772f745ee8675c5170f115235dab496d21d2f678241a534e4fc96e33"
+  },
+  {
+    "path": "runs/E01/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/E01/response_events.csv",
+    "bytes": 164,
+    "sha256": "706f5839148e7c61925664e0eae6ca22446b4878eeec0c4d88f85200d45b01c6"
+  },
+  {
+    "path": "runs/E01/startup_raw.csv.gz",
+    "bytes": 467555,
+    "sha256": "a6813b7cb38fa53257a8d1564da638397c5118f3c9a95241cc7e6c38d1d53acf"
+  },
+  {
+    "path": "runs/E01/timeseries_50ms.csv",
+    "bytes": 1874391,
+    "sha256": "00f1131f47f44b2435af6003ffc9736e7102bd5c48bd0785a42d7024d52b4387"
+  },
+  {
+    "path": "runs/E01/differential_measurement_layers.csv",
+    "bytes": 1376,
+    "sha256": "7dccc2b8771ec5e77e2f5214df5a57f4706cf734343c8046a34fa26ca1f8eafc"
+  },
+  {
+    "path": "runs/E01/contact_moments_10ms.csv.gz",
+    "bytes": 2860048,
+    "sha256": "1bc45f91bd0ca26bd38ea2299134b97c400b0f27a8bc8c0eb702fff7c12ee27f"
+  },
+  {
+    "path": "runs/E01/cap_time_estimates.csv",
+    "bytes": 1062,
+    "sha256": "a7f235564c23cf1151f0875da52f069edcefbb530b1e5c7e86229398cb77ac46"
+  },
+  {
+    "path": "runs/E01/metadata.json",
+    "bytes": 1448,
+    "sha256": "6219624d9cc7d6edd3c16148cbfd3e5f7ab6ecc2ce0ddb78ba81a60fceb1347c"
+  },
+  {
+    "path": "runs/E01/worst_hold_raw.csv.gz",
+    "bytes": 807064,
+    "sha256": "43afad10b3f117d529307ca9e23a636758bfc3454169011b933532ec0ecd1fdb"
+  },
+  {
+    "path": "runs/E01/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/E01/asset_audit.json",
+    "bytes": 9095,
+    "sha256": "0c5033297abd1687fbcd7ff42e56778eba519ac61159cb1ca6caa46125300b84"
+  },
+  {
+    "path": "runs/E01/settling_audit.csv",
+    "bytes": 635,
+    "sha256": "01ef617ecdc1f2a318cacdc731abe8339b26d04b90d4b9fc9536e8b28fdde4ef"
+  },
+  {
+    "path": "runs/E01/envelope_audit.json",
+    "bytes": 392,
+    "sha256": "ac648cc010cff88dcd902bfe4efe0e03fade52349a4faf1e6020362f8b08e3a0"
+  },
+  {
+    "path": "runs/E01/validation.json",
+    "bytes": 373,
+    "sha256": "f3360331cce36d7070ba28efc9a0e0cdd092601dc752f721d43450eae0e079b9"
+  },
+  {
+    "path": "runs/E01/contact_moment_metrics.csv",
+    "bytes": 24875,
+    "sha256": "a3e113be540025f776bd74b9490c39a543164af5866bcc81f4b459d6369624b7"
+  },
+  {
+    "path": "runs/E01/internal_recovery.csv",
+    "bytes": 2115,
+    "sha256": "4b2a8d86ee45e258aa401d129395b888b4a0d0c887be003e72c979c689980ec3"
+  },
+  {
+    "path": "runs/E01/recovery_events.csv",
+    "bytes": 482,
+    "sha256": "91db0d486a3b901297848daa82054fdf378ccbfb3ac80a1801022c2d22c4e516"
+  },
+  {
+    "path": "runs/E01/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/E01/force_capacity.csv",
+    "bytes": 1988,
+    "sha256": "3b1a19ca79e1ae51d8f6b0949791e2b492bb93683062ff85c9fab28ada312d67"
+  },
+  {
+    "path": "runs/E01/phase_metrics.csv",
+    "bytes": 6382,
+    "sha256": "a61c042524b3c2cf2b114c0eb77d0a7a97ab23cfe5aa7d08bea7b1ce390c0c44"
+  },
+  {
+    "path": "runs/E01/angular_momentum_windows.csv",
+    "bytes": 73991,
+    "sha256": "782bb4c48375eae6d045edf33cc77ed11f4a9b9904a9f5265eb10d904f21fe60"
+  },
+  {
+    "path": "runs/E01/wheel_integrals.csv",
+    "bytes": 6369,
+    "sha256": "47898f11a264603cfd85de93518a27a1539caaa327c844d75caa8cecd1baf939"
+  },
+  {
+    "path": "runs/E01/hold_exits.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/E01/wheel_metrics.csv",
+    "bytes": 29595,
+    "sha256": "ace4e8926a109913d8662f9e8753dd11c88a1229a5fc122da536971506d3c175"
+  },
+  {
+    "path": "runs/E01/force_estimates_10ms.csv",
+    "bytes": 118948,
+    "sha256": "5c4831d70e2f1e621d3643a441885a9ebb8760ffc4a9ccffe7702da4eab8d3b2"
+  },
+  {
+    "path": "runs/E01/scene_config.json",
+    "bytes": 6444,
+    "sha256": "86686c518e1c6d764a0d6e1a726d03df213ebf45f5dd77bb809405aed0c874f0"
+  },
+  {
+    "path": "runs/E01/pi_decomposition.csv",
+    "bytes": 491,
+    "sha256": "510f91468d4ec37d0485c19a69cf589e3211bc6adc5d48152d1b4b98fee74891"
+  },
+  {
+    "path": "runs/E01/command_mapping.csv",
+    "bytes": 282245,
+    "sha256": "3305f87656f7b77f73280def829a1b57dfca64d0e3d6f5da5a45a7bed95e9e74"
+  },
+  {
+    "path": "runs/E01/all_zero_hold_excursions.csv",
+    "bytes": 2687,
+    "sha256": "fa9bb0daeb03199d3b0c7a9d685763a81d1b0c0f4f82e3e15e3e7eb61e3ff1a9"
+  },
+  {
+    "path": "runs/E01/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/E01/contact_point_metrics.csv",
+    "bytes": 7297,
+    "sha256": "3537920198072962b4a1474aa0edbf4b852314779403270799c6b068ad2f7b02"
+  },
+  {
+    "path": "runs/E01/longitudinal_coupling.csv",
+    "bytes": 2132,
+    "sha256": "e9797037421b99e46fcc9fdf3248314b5ca0f02406efb8bc83f9c1df82bf6bc0"
+  },
+  {
+    "path": "runs/E01/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/E01/spawn_state.json",
+    "bytes": 1019,
+    "sha256": "bb5e16f3f4a69cfc5a99a21ee05e2d8e5d05c0c38f86d66707ef78e142237cfc"
+  },
+  {
+    "path": "runs/G-L12/contact_offset_frames.csv",
+    "bytes": 1323,
+    "sha256": "7b73cdcecbe356b9d4b14c263ec35aa43ac4fd478ef38b4c493dc021d369696e"
+  },
+  {
+    "path": "runs/G-L12/hold_event_01_raw.csv.gz",
+    "bytes": 775870,
+    "sha256": "327de1afc3a98534c2a4a8e7f15331d026ed86f7b595d2659af2beb35b9fd1cf"
+  },
+  {
+    "path": "runs/G-L12/attitude_10ms.csv",
+    "bytes": 788274,
+    "sha256": "1bde962f936c13f2295144d712df7d8e9c2a70a0ad01761d37ec0d6385143349"
+  },
+  {
+    "path": "runs/G-L12/feedback_event_visibility.csv",
+    "bytes": 979,
+    "sha256": "558d69d3fedd26c43200f1e3e8e14e53594fe282efa8e7f44abd0eedc36f887b"
+  },
+  {
+    "path": "runs/G-L12/initial_frame_10ms.csv.gz",
+    "bytes": 1320533,
+    "sha256": "6fdec577751e8018bc495348c938de114e42b8b1d7890adfe86089a053f9eb5b"
+  },
+  {
+    "path": "runs/G-L12/summary.json",
+    "bytes": 1656,
+    "sha256": "00a7573a6d4cb912655d8c21dd50c7572b57b15abd0e2682354a45c8752aafae"
+  },
+  {
+    "path": "runs/G-L12/quasistatic_feasibility.csv",
+    "bytes": 974,
+    "sha256": "deb3e81164ee6fedd218626e2d209cd5e7ba0caef6873ef071bba6f17b84b3b5"
+  },
+  {
+    "path": "runs/G-L12/contact_statistics.csv",
+    "bytes": 11306,
+    "sha256": "bb3211b5682363e1cd657489b7880c04911e8e4d66abc6127c7ae69b2a61fc08"
+  },
+  {
+    "path": "runs/G-L12/numerical_consistency.csv",
+    "bytes": 3966,
+    "sha256": "bb8c0075c587a09753a575fb0d2f6cbb21266b7adf98f33d379f852ca3c2aac3"
+  },
+  {
+    "path": "runs/G-L12/worst_hold_truth.csv",
+    "bytes": 707433,
+    "sha256": "93dc5363d888d32694f8b133638cfacd68a01c450a8e9faa0104a3b2b2354ab7"
+  },
+  {
+    "path": "runs/G-L12/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/G-L12/hold_event_02_raw.csv.gz",
+    "bytes": 783446,
+    "sha256": "2dd5a356e56fe911aef9350b7b15b192dc6ae03fc993e68a57f5f51c05a256ec"
+  },
+  {
+    "path": "runs/G-L12/response_events.csv",
+    "bytes": 176,
+    "sha256": "fb6987601656ec906787ddd0a5fa4f4f9f358117a08ccdb2c127db73648a5dbf"
+  },
+  {
+    "path": "runs/G-L12/hold_event_00_raw.csv.gz",
+    "bytes": 816914,
+    "sha256": "ed57c45933acdeae6d73cf3e7342d92daf7827f723e40cbd0ac1df243bda510a"
+  },
+  {
+    "path": "runs/G-L12/startup_raw.csv.gz",
+    "bytes": 476154,
+    "sha256": "c9b3083d31d409013aed696672a9224849e863db7cb1e0a4deec2d0acaf64d96"
+  },
+  {
+    "path": "runs/G-L12/timeseries_50ms.csv",
+    "bytes": 1676481,
+    "sha256": "2a94045120c600370bbebdbef037320cff302939bee3d580469854fc94545f12"
+  },
+  {
+    "path": "runs/G-L12/differential_measurement_layers.csv",
+    "bytes": 1422,
+    "sha256": "95907d157f36f6cfbd0e75bf7f109fcaaf63dd7a843ab91026bf5a8b43360cb1"
+  },
+  {
+    "path": "runs/G-L12/contact_moments_10ms.csv.gz",
+    "bytes": 2860929,
+    "sha256": "e893ea32497825769849a99a6b7d8984da0276e7b8f5ea2f5f73eee2b8e2d7e5"
+  },
+  {
+    "path": "runs/G-L12/cap_time_estimates.csv",
+    "bytes": 997,
+    "sha256": "71f04bb7478733579c3f1731b1ec1862d96919044a4350a12145d05df5fba73c"
+  },
+  {
+    "path": "runs/G-L12/hold_event_03_truth.csv",
+    "bytes": 708200,
+    "sha256": "a972aed99e8191000502787de43a9ce0626a1b9410bc5c3a776bf90f8794b903"
+  },
+  {
+    "path": "runs/G-L12/metadata.json",
+    "bytes": 1324,
+    "sha256": "39f7aa89a60b8b7ae22c1e7ac635930bebaa46ffa19d58d293c26452eae1a81e"
+  },
+  {
+    "path": "runs/G-L12/hold_event_02_truth.csv",
+    "bytes": 709547,
+    "sha256": "8cfd7fa9def7b1c847b7c22c9baf1160b1280e12c03ed626bdef73548ea38737"
+  },
+  {
+    "path": "runs/G-L12/worst_hold_raw.csv.gz",
+    "bytes": 781071,
+    "sha256": "f4bdc8ecac1a4e172898375abdecb447892f27f77283c3b77944b0639b30ce9c"
+  },
+  {
+    "path": "runs/G-L12/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/G-L12/asset_audit.json",
+    "bytes": 9048,
+    "sha256": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1"
+  },
+  {
+    "path": "runs/G-L12/settling_audit.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/G-L12/envelope_audit.json",
+    "bytes": 370,
+    "sha256": "3d8c8df80d7bd9d2a26810e4f1d053497208ab14600c893c56def713751b755f"
+  },
+  {
+    "path": "runs/G-L12/validation.json",
+    "bytes": 376,
+    "sha256": "e9cd0adb9d1f7999ee1afe731de5310de8ce91e911d658b1555a1828ec9e0861"
+  },
+  {
+    "path": "runs/G-L12/contact_moment_metrics.csv",
+    "bytes": 24829,
+    "sha256": "57323e20bfea003b110a953a473a9c1caef6b71ce4bff7a419bb4b0cb52b0332"
+  },
+  {
+    "path": "runs/G-L12/internal_recovery.csv",
+    "bytes": 2437,
+    "sha256": "3f377f29c3b1596e417759725314ec412420a7292d76d9d0ae59de36a3b6277e"
+  },
+  {
+    "path": "runs/G-L12/hold_event_01_truth.csv",
+    "bytes": 706621,
+    "sha256": "7533430603438afe01e41e1a9758739c6f63b7b21923d323c9bb9fd9021e08d8"
+  },
+  {
+    "path": "runs/G-L12/recovery_events.csv",
+    "bytes": 560,
+    "sha256": "4152c6b165830a1bfcd5d17e4f362c2f75b7e15ebe6f5bc0a8161039d858efbb"
+  },
+  {
+    "path": "runs/G-L12/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/G-L12/force_capacity.csv",
+    "bytes": 2003,
+    "sha256": "8242aafb1b667ceed967d5707e373245ab471e187e668cb8e292265baccdf151"
+  },
+  {
+    "path": "runs/G-L12/phase_metrics.csv",
+    "bytes": 6398,
+    "sha256": "2bd20a85d6e28accede1223496c3efd29c75a96cede51264e82a0b93cd041df6"
+  },
+  {
+    "path": "runs/G-L12/hold_event_00_truth.csv",
+    "bytes": 707492,
+    "sha256": "f57fdf68309f40d38377e562b6cd67f1ff617bd5fc430ebb5850dd7e866d5c2a"
+  },
+  {
+    "path": "runs/G-L12/angular_momentum_windows.csv",
+    "bytes": 73981,
+    "sha256": "6bfe225089a936f45f1d8cb999344aba7273bfff9ed364cccc740bd3edaa22bf"
+  },
+  {
+    "path": "runs/G-L12/wheel_integrals.csv",
+    "bytes": 6485,
+    "sha256": "1bbe6be4aa760d9ab48f6767f793db32ea4050ebc098ebc4ac02eb0eaa4ca1d0"
+  },
+  {
+    "path": "runs/G-L12/hold_exits.csv",
+    "bytes": 109,
+    "sha256": "5639b83ba373c41cc71f85dd6e0f78a48d73d16cc0c38500b8963cfe684eabe8"
+  },
+  {
+    "path": "runs/G-L12/wheel_metrics.csv",
+    "bytes": 29627,
+    "sha256": "83f3a0ff94b759879dbb369de4ed5f6a0f3d9a8d8093196e31bdb0ff419d6033"
+  },
+  {
+    "path": "runs/G-L12/force_estimates_10ms.csv",
+    "bytes": 119047,
+    "sha256": "5125a8f7b7cdcdb90f91bcd5d6e924da0b1b9ebdf91b85208e6b74668bc18021"
+  },
+  {
+    "path": "runs/G-L12/scene_config.json",
+    "bytes": 6413,
+    "sha256": "bee3b1c57f2064ec992781afd30cf499564182409e120955446c06476d68ef27"
+  },
+  {
+    "path": "runs/G-L12/pi_decomposition.csv",
+    "bytes": 493,
+    "sha256": "0cba433cb2b0d3dd135e44ab8469cb42627c1964d3c6787195a0e3b40348d0a7"
+  },
+  {
+    "path": "runs/G-L12/hold_event_03_raw.csv.gz",
+    "bytes": 781891,
+    "sha256": "35783452461bda6d6175c0c39ee323ccf4a6accdfb21eea57094244259d95aae"
+  },
+  {
+    "path": "runs/G-L12/command_mapping.csv",
+    "bytes": 282291,
+    "sha256": "1237b0b0159e6705d8d4c112e0d53f42eba3a7aee2ce3ac57c97ad9807fc7a22"
+  },
+  {
+    "path": "runs/G-L12/all_zero_hold_excursions.csv",
+    "bytes": 410,
+    "sha256": "e6276349286971ac12de1b55020d1a860feca14e466c76b2698a50efaacd4587"
+  },
+  {
+    "path": "runs/G-L12/source_hashes.json",
+    "bytes": 8541,
+    "sha256": "122da60a0de985431acf7c6fb40af7afd5a56f74e807a2bd2ffc5a640e14a6c4"
+  },
+  {
+    "path": "runs/G-L12/contact_point_metrics.csv",
+    "bytes": 7325,
+    "sha256": "59941d81f19fe1d507ee614e2590504cedb73bebc8d97e259cb64a83143bf40f"
+  },
+  {
+    "path": "runs/G-L12/longitudinal_coupling.csv",
+    "bytes": 2132,
+    "sha256": "d2aec26b715f6ba96a8e277c59eb4d13cf5b25be70f6fafe5a62bf2a211e84c5"
+  },
+  {
+    "path": "runs/G-L12/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N03/contact_offset_frames.csv",
+    "bytes": 1329,
+    "sha256": "00d8d5667971af6f00cc99fdc8f504d3608aaf5153cf6b55723dcd483c03d49a"
+  },
+  {
+    "path": "runs/N03/attitude_10ms.csv",
+    "bytes": 784495,
+    "sha256": "8dca50c3d4ed313997c1b6769cbab5c4371822ba8b0e19d98ea106bf270a3833"
+  },
+  {
+    "path": "runs/N03/feedback_event_visibility.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/N03/initial_frame_10ms.csv.gz",
+    "bytes": 1425924,
+    "sha256": "36661287795c03d3fd597fe68d29833fcf90a7861410271cd779a3ad30ba0c8d"
+  },
+  {
+    "path": "runs/N03/summary.json",
+    "bytes": 1648,
+    "sha256": "75841a7c67f0d682a344a399aa5f3195684e80daead034886d7d1511dcddefc3"
+  },
+  {
+    "path": "runs/N03/quasistatic_feasibility.csv",
+    "bytes": 946,
+    "sha256": "ae613553f96b7d97957c5b05c7ec151b57c4e49f81ef61898ab6283dde9938f0"
+  },
+  {
+    "path": "runs/N03/contact_statistics.csv",
+    "bytes": 11272,
+    "sha256": "2085d2d2567e6c95c11024d669025e96d1e9d4c4100c96c07b56d8f28090488c"
+  },
+  {
+    "path": "runs/N03/numerical_consistency.csv",
+    "bytes": 7619,
+    "sha256": "f122dde18562003c665d54e371bc386f4b8b43bc85977aec94602e5d5fd5a0b4"
+  },
+  {
+    "path": "runs/N03/initial_state.json",
+    "bytes": 996,
+    "sha256": "48609788794fed9b9d8eb3af10538ffeba136246c63743181b1d29f56d8a9382"
+  },
+  {
+    "path": "runs/N03/response_events.csv",
+    "bytes": 164,
+    "sha256": "62b054149cb84490fb3e664bf81ba7c826694a18699dc4f1d876d45dd8870ce7"
+  },
+  {
+    "path": "runs/N03/startup_raw.csv.gz",
+    "bytes": 812366,
+    "sha256": "bde0ebb19bec93adea6b977a6433e61248b58e0215f48e637cd9c19fe6141172"
+  },
+  {
+    "path": "runs/N03/timeseries_50ms.csv",
+    "bytes": 1838629,
+    "sha256": "70d633192d9267003d369736a7606166c49f04985296d35c089c4c27e0c5c9f9"
+  },
+  {
+    "path": "runs/N03/differential_measurement_layers.csv",
+    "bytes": 1378,
+    "sha256": "ba0bfbca990d0048463ac04d5ea757d63d9f0e2f19cd2ff5ca9d0906f731878d"
+  },
+  {
+    "path": "runs/N03/worst_hold_truth.csv.gz",
+    "bytes": 467348,
+    "sha256": "5c2655af8ccefe535cad48117041f04f8a0f82bf59060cf4ee03a24e95e02aef"
+  },
+  {
+    "path": "runs/N03/contact_moments_10ms.csv.gz",
+    "bytes": 2768624,
+    "sha256": "edc460558fe6785faa6694013c8804c336e1363eebd3b0afbb016cfa5824ee39"
+  },
+  {
+    "path": "runs/N03/cap_time_estimates.csv",
+    "bytes": 985,
+    "sha256": "dece1c85f078f2c30589d63cdaebc9c60df6fb7bb822bf494c2a16967a20feae"
+  },
+  {
+    "path": "runs/N03/metadata.json",
+    "bytes": 1427,
+    "sha256": "d42c49919a5a86b0a35389119237e9e0557125d440a2c7007323d6ea516b6db7"
+  },
+  {
+    "path": "runs/N03/worst_hold_raw.csv.gz",
+    "bytes": 1386206,
+    "sha256": "69428fa565505f84b8b06944208195f85b162b2897976baf6db8683b87c6ff40"
+  },
+  {
+    "path": "runs/N03/contact_capability.json",
+    "bytes": 367,
+    "sha256": "a1734b7ee2ae2df01f7d2ca5899610cf666a58873f21219186b0d776705047dc"
+  },
+  {
+    "path": "runs/N03/asset_audit.json",
+    "bytes": 9073,
+    "sha256": "89d290062eb71767aa49d01b556af9b61e64de8fbdef70825ead934df82157f9"
+  },
+  {
+    "path": "runs/N03/settling_audit.csv",
+    "bytes": 647,
+    "sha256": "7b12eb8fb197fc22db62fe83816939642e283541476679f4cb963b96165d000b"
+  },
+  {
+    "path": "runs/N03/envelope_audit.json",
+    "bytes": 368,
+    "sha256": "ab2d3a2fef1e45d1761cc8d9582781264cbaed767cf15ed03fbe96d0dc73b762"
+  },
+  {
+    "path": "runs/N03/validation.json",
+    "bytes": 374,
+    "sha256": "48afcfe5627fd22632a390f16cf3764e64cce959cfbd4dbc062e1e7594084942"
+  },
+  {
+    "path": "runs/N03/contact_moment_metrics.csv",
+    "bytes": 25025,
+    "sha256": "b83b3e576b5fbf10df9aeb3cdf7a5401e9caafea4ad8275156502d4fc557bf6b"
+  },
+  {
+    "path": "runs/N03/internal_recovery.csv",
+    "bytes": 2100,
+    "sha256": "c75ae26f9fac3cd769cc91374c3ff1b520631421e02c19e4bfe3031babd66a94"
+  },
+  {
+    "path": "runs/N03/recovery_events.csv",
+    "bytes": 348,
+    "sha256": "af9ea333ae08e1a2dfc4b8f7c4fbeb3da466e03c5f0e94394afefd612ad30961"
+  },
+  {
+    "path": "runs/N03/stationary_contact_points.csv.gz",
+    "bytes": 237372,
+    "sha256": "b7dda88533d2f3514d48a4550ccb6974a9332f62fcc52b5a6c97241f2e1646f7"
+  },
+  {
+    "path": "runs/N03/force_capacity.csv",
+    "bytes": 1991,
+    "sha256": "470f5237a1240d29db245104bdb13888683ded987f0b960da08ae359bc6cb42c"
+  },
+  {
+    "path": "runs/N03/phase_metrics.csv",
+    "bytes": 6378,
+    "sha256": "37a955d147d90db5a8e5176ba9d481777fd698cd01f58049e77ea6a888582c0f"
+  },
+  {
+    "path": "runs/N03/angular_momentum_windows.csv",
+    "bytes": 73779,
+    "sha256": "192184ef49a4e2fd15112d563ad4dba633674dc3e3e0487146304f7f34a6f573"
+  },
+  {
+    "path": "runs/N03/wheel_integrals.csv",
+    "bytes": 6375,
+    "sha256": "2251f60b52a48f755c408842baa8b27bd785b73887ece546f75e5f4e7141feb4"
+  },
+  {
+    "path": "runs/N03/hold_exits.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/N03/wheel_metrics.csv",
+    "bytes": 29624,
+    "sha256": "9529909063f490eed84a69978a8bb6c028a4351c303a158e93f5958e6b30b647"
+  },
+  {
+    "path": "runs/N03/force_estimates_10ms.csv",
+    "bytes": 119311,
+    "sha256": "5b662cd9a2c2f4e5061b8da20b6c03165fa35f07986e374342089461e996029b"
+  },
+  {
+    "path": "runs/N03/scene_config.json",
+    "bytes": 6414,
+    "sha256": "9353da7c773f3e7a9d5ba9af874192aea4cc36d8fd193239f68f52e7ce7b3d6f"
+  },
+  {
+    "path": "runs/N03/pi_decomposition.csv",
+    "bytes": 488,
+    "sha256": "5f75302292ba4daa0e4a1bd33a88542a6045fa55eb57818a51526a5df46f119a"
+  },
+  {
+    "path": "runs/N03/command_mapping.csv",
+    "bytes": 282245,
+    "sha256": "3305f87656f7b77f73280def829a1b57dfca64d0e3d6f5da5a45a7bed95e9e74"
+  },
+  {
+    "path": "runs/N03/all_zero_hold_excursions.csv",
+    "bytes": 9464,
+    "sha256": "3f4c92837c838990939538f567b098bc4e8e651c44458dfd5188c54cfa8a2dfa"
+  },
+  {
+    "path": "runs/N03/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/N03/contact_point_metrics.csv",
+    "bytes": 7343,
+    "sha256": "53d5009607dfc96bffce52249035144ddac45d8b06b02af312d1d3ca695342ed"
+  },
+  {
+    "path": "runs/N03/longitudinal_coupling.csv",
+    "bytes": 2113,
+    "sha256": "941f9498db0c888290dca37a8e649a6fb8885e996eb0f749bfb11354db5017c6"
+  },
+  {
+    "path": "runs/N03/config.json",
+    "bytes": 1922,
+    "sha256": "67c1e434dd5bb0095c8b11e5607cb67b720ddc0b2785e893ee5d2276cde9567b"
+  },
+  {
+    "path": "runs/N03/spawn_state.json",
+    "bytes": 1017,
+    "sha256": "d359c830b645cbea6c39eeae65ae6f96563ec3d306701ba0e4fbb5d2881d9830"
+  },
+  {
+    "path": "runs/N01/contact_offset_frames.csv",
+    "bytes": 1293,
+    "sha256": "cd0fddce1c9fbdf4907a68b5e29f2a1c5a303442e99a63f4c631529a5df2b434"
+  },
+  {
+    "path": "runs/N01/attitude_10ms.csv",
+    "bytes": 803852,
+    "sha256": "d6a4ac3c67919ba37fa676c7d11f47b816d29f0c71d6678a84c9b500c3f35821"
+  },
+  {
+    "path": "runs/N01/feedback_event_visibility.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/N01/initial_frame_10ms.csv.gz",
+    "bytes": 1594720,
+    "sha256": "dd8bd3c4d01a38350a798380ada699519b37ae9a4955193dc431ce0138fef6e1"
+  },
+  {
+    "path": "runs/N01/summary.json",
+    "bytes": 1596,
+    "sha256": "184e0026bc8b734350f571f2f32d86a7a4af49303ffddcaf98d164fbc35f9001"
+  },
+  {
+    "path": "runs/N01/quasistatic_feasibility.csv",
+    "bytes": 1014,
+    "sha256": "1b38920dd0bd3236ed6cd06607b7a4bce4f3d8d1aac05e1baef2968be6600ae5"
+  },
+  {
+    "path": "runs/N01/contact_statistics.csv",
+    "bytes": 11091,
+    "sha256": "5ef31d3323f0bc1324b9abea30b02906ab592217c870541fd3c7e2819fdb2fc0"
+  },
+  {
+    "path": "runs/N01/numerical_consistency.csv",
+    "bytes": 7626,
+    "sha256": "51b98a7d39e4a7f233e88c5fab7d583f8af28644874a4408182954f00c6ab0a0"
+  },
+  {
+    "path": "runs/N01/worst_hold_truth.csv",
+    "bytes": 864821,
+    "sha256": "3c7b8e2dfed95e1d3939879e90f5cdb74cc127b4641e1ddccc96817713299d09"
+  },
+  {
+    "path": "runs/N01/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/N01/response_events.csv",
+    "bytes": 164,
+    "sha256": "b84bef802da034c1159840d6bdca4e266e9c0b8f58970a415b25c9c68c0e1c8f"
+  },
+  {
+    "path": "runs/N01/startup_raw.csv.gz",
+    "bytes": 476154,
+    "sha256": "c9b3083d31d409013aed696672a9224849e863db7cb1e0a4deec2d0acaf64d96"
+  },
+  {
+    "path": "runs/N01/timeseries_50ms.csv",
+    "bytes": 1821842,
+    "sha256": "8d30cc99bd68cd4e9a2d339ce2ac4092aa1b849a35e42937192ef397f40cb34b"
+  },
+  {
+    "path": "runs/N01/differential_measurement_layers.csv",
+    "bytes": 1344,
+    "sha256": "58fad2e74e5ab69c361986d5e3e5725e1a1987f795ea4c427df7eb78fc36e85d"
+  },
+  {
+    "path": "runs/N01/contact_moments_10ms.csv.gz",
+    "bytes": 2878131,
+    "sha256": "1f0d16e32d479d5632311b0b49eeacb5b81fb63ae50a25ae0cd1832480003123"
+  },
+  {
+    "path": "runs/N01/cap_time_estimates.csv",
+    "bytes": 848,
+    "sha256": "1e38411346f84f7ff4bb9a9986366d5c360147caf2cb626d683054c8501d6a31"
+  },
+  {
+    "path": "runs/N01/metadata.json",
+    "bytes": 1428,
+    "sha256": "a4a3721fd38fe6bbe608474dc90384400b257412c7eae6db4b8df2202191389d"
+  },
+  {
+    "path": "runs/N01/worst_hold_raw.csv.gz",
+    "bytes": 804540,
+    "sha256": "39c2c2c2a6ecbe083e5a4ae05904f8d7d7fa8f1b27a7e0371b5c8bc46b107b7b"
+  },
+  {
+    "path": "runs/N01/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/N01/asset_audit.json",
+    "bytes": 9072,
+    "sha256": "314bdeceeda8b761cf0da6e7f46eaf2737079e7d8bb150ad810e05c6aca63e0f"
+  },
+  {
+    "path": "runs/N01/settling_audit.csv",
+    "bytes": 647,
+    "sha256": "f5cfb9bbbed796359bf5c24d5d0ef5a214bd698ae20fb6c1c1e3bd5699a5dd2d"
+  },
+  {
+    "path": "runs/N01/envelope_audit.json",
+    "bytes": 331,
+    "sha256": "cb3db7e87de97c72b2440e26ea90c14a680c087b964d7693245d604f94586fb0"
+  },
+  {
+    "path": "runs/N01/validation.json",
+    "bytes": 374,
+    "sha256": "f7c993101fa6ac5a86a5f1b9916686d3c2f32bd41358917650a60d000a0dfc89"
+  },
+  {
+    "path": "runs/N01/contact_moment_metrics.csv",
+    "bytes": 25390,
+    "sha256": "c69f7fc1f880c0eda2d35f8db7283aaa4cad88f5e9174c9b48c1b97f139b5e0f"
+  },
+  {
+    "path": "runs/N01/internal_recovery.csv",
+    "bytes": 2241,
+    "sha256": "89e3b2a9db0a14ec632b9e5f0b642f99e21b5624bf25b0d699dde2342c83ec42"
+  },
+  {
+    "path": "runs/N01/recovery_events.csv",
+    "bytes": 459,
+    "sha256": "2f2415d04384d0404b7d792cf14e087084279c55e70a72937f259184a7b34f74"
+  },
+  {
+    "path": "runs/N01/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/N01/force_capacity.csv",
+    "bytes": 2008,
+    "sha256": "8d0f0d8c27951b0bb38f825a5495274a9f6b2a577b269c3df2e0ca9f4b1af63f"
+  },
+  {
+    "path": "runs/N01/phase_metrics.csv",
+    "bytes": 5908,
+    "sha256": "0fe2a8b1988eb48efced7c959fef2a7e647600f18590838b795d693bdbdb810d"
+  },
+  {
+    "path": "runs/N01/angular_momentum_windows.csv",
+    "bytes": 73953,
+    "sha256": "69066d5654f7ded346a22ca91291f157bbab28fd48f27407db053e0b2491aec2"
+  },
+  {
+    "path": "runs/N01/wheel_integrals.csv",
+    "bytes": 6374,
+    "sha256": "2b08d5c54ad2bf8181105b62d69648a1fd8219969584eca28d4a7063e4ec707d"
+  },
+  {
+    "path": "runs/N01/hold_exits.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/N01/wheel_metrics.csv",
+    "bytes": 29614,
+    "sha256": "aca42633064c25eb22f9f1b00b6e4c965fce39f5c97e8134fe653cdb318c8fdc"
+  },
+  {
+    "path": "runs/N01/force_estimates_10ms.csv",
+    "bytes": 126389,
+    "sha256": "0a7d2cb9de9fa5db53719e4d3aeee94d629be8efa05138512d7427e21006f6ee"
+  },
+  {
+    "path": "runs/N01/scene_config.json",
+    "bytes": 6443,
+    "sha256": "a69f8703856dd213e9232fdf6ae34d69475a9ff90de2b618be5698c1c2df3c82"
+  },
+  {
+    "path": "runs/N01/pi_decomposition.csv",
+    "bytes": 433,
+    "sha256": "8173d7774d43c5bee8f1effe1dca963465766a84177f1719d55422dd255ba02a"
+  },
+  {
+    "path": "runs/N01/command_mapping.csv",
+    "bytes": 271455,
+    "sha256": "972e7562971fd340f0647786c58f9a530f912da0ca9f04c76e470bdba89fe7e5"
+  },
+  {
+    "path": "runs/N01/all_zero_hold_excursions.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/N01/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "94b34eb0d0f7125c61feb92643279506b206dbe752fcb6e3e2004bf9e8cf27ed"
+  },
+  {
+    "path": "runs/N01/contact_point_metrics.csv",
+    "bytes": 7304,
+    "sha256": "d6c3ce8ece6f22d5f2dadff3a4d460cd70b16fbb0e3afcdb30a8c3ee81846c80"
+  },
+  {
+    "path": "runs/N01/longitudinal_coupling.csv",
+    "bytes": 2143,
+    "sha256": "1e14cb84f1cc6bb9cd5dde4c185a38b454e45803031b071c0d18d370f3ae96ae"
+  },
+  {
+    "path": "runs/N01/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N01/spawn_state.json",
+    "bytes": 1049,
+    "sha256": "b38e61bea9844588a1af41b7a90bfef9bb5442cdf607082ce0e2e7fbafc1dbc0"
+  },
+  {
+    "path": "runs/G-S00/contact_offset_frames.csv",
+    "bytes": 1323,
+    "sha256": "23e4e1a04f4aec09ff7545d926dfa99cd67ef8d45d5341947d219c18f9fa5560"
+  },
+  {
+    "path": "runs/G-S00/attitude_10ms.csv",
+    "bytes": 803852,
+    "sha256": "d6a4ac3c67919ba37fa676c7d11f47b816d29f0c71d6678a84c9b500c3f35821"
+  },
+  {
+    "path": "runs/G-S00/feedback_event_visibility.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/G-S00/initial_frame_10ms.csv.gz",
+    "bytes": 1308846,
+    "sha256": "af52c1b2a8e6cbd62c752522869d6165b7b7f304c9ebe43452cf4bd264558b17"
+  },
+  {
+    "path": "runs/G-S00/summary.json",
+    "bytes": 1598,
+    "sha256": "51f02865ed6167ba2e923fb2eaf1f8cbf4fa944f8fc8ce404b81770f6f663846"
+  },
+  {
+    "path": "runs/G-S00/quasistatic_feasibility.csv",
+    "bytes": 1018,
+    "sha256": "6d8387fa438299b6f514f57aa8fa4b1f26208062778a28250b7cd59b4cec99db"
+  },
+  {
+    "path": "runs/G-S00/contact_statistics.csv",
+    "bytes": 11179,
+    "sha256": "d32e3fb04baf87708e7f38b09d664be85e53679e6eaac889409a4e547fbae374"
+  },
+  {
+    "path": "runs/G-S00/numerical_consistency.csv",
+    "bytes": 4000,
+    "sha256": "b6498b95357bf59886795fec2a48f74af5bfefe02339ae50384edd6b80e509fa"
+  },
+  {
+    "path": "runs/G-S00/worst_hold_truth.csv",
+    "bytes": 697517,
+    "sha256": "f074e6f43a350991ed0e0c9f1faba2ba7bf5c504266ab5913daee957609572a1"
+  },
+  {
+    "path": "runs/G-S00/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/G-S00/response_events.csv",
+    "bytes": 176,
+    "sha256": "a588df23b027914e686ccedc3c975daba235c957f7826b88ba34b6206155049b"
+  },
+  {
+    "path": "runs/G-S00/startup_raw.csv.gz",
+    "bytes": 476154,
+    "sha256": "c9b3083d31d409013aed696672a9224849e863db7cb1e0a4deec2d0acaf64d96"
+  },
+  {
+    "path": "runs/G-S00/timeseries_50ms.csv",
+    "bytes": 1670192,
+    "sha256": "700d235cbf4d1614545793770374169af891f61b5a4d26513298f4655c28e855"
+  },
+  {
+    "path": "runs/G-S00/differential_measurement_layers.csv",
+    "bytes": 1366,
+    "sha256": "b8c819331df54e1e20d5cd3ed66039832f7cc0ae1b0c59a2959c32196133a0a3"
+  },
+  {
+    "path": "runs/G-S00/contact_moments_10ms.csv.gz",
+    "bytes": 2878131,
+    "sha256": "1f0d16e32d479d5632311b0b49eeacb5b81fb63ae50a25ae0cd1832480003123"
+  },
+  {
+    "path": "runs/G-S00/cap_time_estimates.csv",
+    "bytes": 856,
+    "sha256": "d3db786a6ecdb00236d06e2c70f1b6bd40935966e4350185fc7a4c1a2667ae72"
+  },
+  {
+    "path": "runs/G-S00/metadata.json",
+    "bytes": 1323,
+    "sha256": "3910f35efe1e55c2120f53a760f2256cd7f96da71aaac01c19b8d9c481a733b3"
+  },
+  {
+    "path": "runs/G-S00/worst_hold_raw.csv.gz",
+    "bytes": 804540,
+    "sha256": "39c2c2c2a6ecbe083e5a4ae05904f8d7d7fa8f1b27a7e0371b5c8bc46b107b7b"
+  },
+  {
+    "path": "runs/G-S00/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/G-S00/asset_audit.json",
+    "bytes": 9048,
+    "sha256": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1"
+  },
+  {
+    "path": "runs/G-S00/settling_audit.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/G-S00/envelope_audit.json",
+    "bytes": 333,
+    "sha256": "65077a6294baeb5d32aa18dc2017e0a9acccba608347123d1c271ab11bd73d8d"
+  },
+  {
+    "path": "runs/G-S00/validation.json",
+    "bytes": 376,
+    "sha256": "c4a753706a6cd304ae6e44f38674bbaf432fe6184ffc82b5305de81a316495ec"
+  },
+  {
+    "path": "runs/G-S00/contact_moment_metrics.csv",
+    "bytes": 25390,
+    "sha256": "c69f7fc1f880c0eda2d35f8db7283aaa4cad88f5e9174c9b48c1b97f139b5e0f"
+  },
+  {
+    "path": "runs/G-S00/internal_recovery.csv",
+    "bytes": 2255,
+    "sha256": "d829edbce9f6d576370fab13f05ce6a662fad3dd8bf8d1f720cec122e7697718"
+  },
+  {
+    "path": "runs/G-S00/recovery_events.csv",
+    "bytes": 469,
+    "sha256": "d1a3e53919544c703dd3792e876751e92702bb66484260ec982fa0a7e4c4f2ab"
+  },
+  {
+    "path": "runs/G-S00/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/G-S00/force_capacity.csv",
+    "bytes": 2030,
+    "sha256": "b25c8da87f55a74552be2c43419acdbed346427c28426303efffe634729d8d88"
+  },
+  {
+    "path": "runs/G-S00/phase_metrics.csv",
+    "bytes": 5940,
+    "sha256": "62fc4a9c0991603fb20b43ac146168cbc96452e192e8dffc827e21ba45730507"
+  },
+  {
+    "path": "runs/G-S00/angular_momentum_windows.csv",
+    "bytes": 73953,
+    "sha256": "69066d5654f7ded346a22ca91291f157bbab28fd48f27407db053e0b2491aec2"
+  },
+  {
+    "path": "runs/G-S00/wheel_integrals.csv",
+    "bytes": 6462,
+    "sha256": "f803b2ec15afa1419421feeaf6e011a7a1d812af294d841b9f316950c7634889"
+  },
+  {
+    "path": "runs/G-S00/hold_exits.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/G-S00/wheel_metrics.csv",
+    "bytes": 29742,
+    "sha256": "65f20d05e75b2f47fac1551e0882a115ac3eafe6a21095c6fa603b7680a03dc6"
+  },
+  {
+    "path": "runs/G-S00/force_estimates_10ms.csv",
+    "bytes": 126389,
+    "sha256": "0a7d2cb9de9fa5db53719e4d3aeee94d629be8efa05138512d7427e21006f6ee"
+  },
+  {
+    "path": "runs/G-S00/scene_config.json",
+    "bytes": 6413,
+    "sha256": "bee3b1c57f2064ec992781afd30cf499564182409e120955446c06476d68ef27"
+  },
+  {
+    "path": "runs/G-S00/pi_decomposition.csv",
+    "bytes": 435,
+    "sha256": "20eb243d1361e3f5c90ffc966b3a2a05fc8a9161f88eb90f617e6df8e4969acb"
+  },
+  {
+    "path": "runs/G-S00/command_mapping.csv",
+    "bytes": 271455,
+    "sha256": "972e7562971fd340f0647786c58f9a530f912da0ca9f04c76e470bdba89fe7e5"
+  },
+  {
+    "path": "runs/G-S00/all_zero_hold_excursions.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/G-S00/source_hashes.json",
+    "bytes": 8541,
+    "sha256": "122da60a0de985431acf7c6fb40af7afd5a56f74e807a2bd2ffc5a640e14a6c4"
+  },
+  {
+    "path": "runs/G-S00/contact_point_metrics.csv",
+    "bytes": 7304,
+    "sha256": "d6c3ce8ece6f22d5f2dadff3a4d460cd70b16fbb0e3afcdb30a8c3ee81846c80"
+  },
+  {
+    "path": "runs/G-S00/longitudinal_coupling.csv",
+    "bytes": 2165,
+    "sha256": "9cd42b872ea5b920e5b3302a1e6c85654366e59153c8f4bfaf7dec3d8b19f1bd"
+  },
+  {
+    "path": "runs/G-S00/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N04/contact_offset_frames.csv",
+    "bytes": 1329,
+    "sha256": "9603fe8167c531806baca5577cc1aa96b8d14ab1cba829ac6a63d46ce75119f0"
+  },
+  {
+    "path": "runs/N04/attitude_10ms.csv",
+    "bytes": 773054,
+    "sha256": "2f46bfdd373d7c39172cf744d36662680df39a2837ab053e4920eef46997da27"
+  },
+  {
+    "path": "runs/N04/feedback_event_visibility.csv",
+    "bytes": 383,
+    "sha256": "a3ec6a81ce2dc443893cc4feb6e3e8464ffb4919b888869e3dce51c4ee0b3d74"
+  },
+  {
+    "path": "runs/N04/initial_frame_10ms.csv.gz",
+    "bytes": 1440889,
+    "sha256": "1babc978917dfa68364df536ae4315e137c2d5be6cc85fe99e79634014527965"
+  },
+  {
+    "path": "runs/N04/summary.json",
+    "bytes": 1650,
+    "sha256": "5251e54736713886e2a69c9a82051f33669116629993551c3f36b9f601e73fc4"
+  },
+  {
+    "path": "runs/N04/quasistatic_feasibility.csv",
+    "bytes": 949,
+    "sha256": "cf6bfcb72f4832a17405cc0fd56213ec153902b2c2f59f692daa3b5c9b45b66e"
+  },
+  {
+    "path": "runs/N04/hold_event_00_truth.csv.gz",
+    "bytes": 354668,
+    "sha256": "003bda68075172005e92e442a37f14cdd3c8162b7eb058b0acc629195cd2ac1f"
+  },
+  {
+    "path": "runs/N04/contact_statistics.csv",
+    "bytes": 11312,
+    "sha256": "396f312736eb532e8e3e6192877a3dfa4cc370070427accbade6db395adf58e5"
+  },
+  {
+    "path": "runs/N04/numerical_consistency.csv",
+    "bytes": 7632,
+    "sha256": "0f74050d2833b437e0c4123b9efa3e7172eff67b94505b09de06500a94c79487"
+  },
+  {
+    "path": "runs/N04/initial_state.json",
+    "bytes": 996,
+    "sha256": "48609788794fed9b9d8eb3af10538ffeba136246c63743181b1d29f56d8a9382"
+  },
+  {
+    "path": "runs/N04/response_events.csv",
+    "bytes": 164,
+    "sha256": "20bb03c7af74287079b51e13cd961287e1c5058886fafbd1cb34cc5e0205d43f"
+  },
+  {
+    "path": "runs/N04/hold_event_00_raw.csv.gz",
+    "bytes": 1010328,
+    "sha256": "f8f2e608bc01ef653c02393645a8b4f162ad43e774069a7e892af07f46cd5b7f"
+  },
+  {
+    "path": "runs/N04/startup_raw.csv.gz",
+    "bytes": 812366,
+    "sha256": "bde0ebb19bec93adea6b977a6433e61248b58e0215f48e637cd9c19fe6141172"
+  },
+  {
+    "path": "runs/N04/timeseries_50ms.csv",
+    "bytes": 1835051,
+    "sha256": "1352fb438d4c449581f691ba23d4f36f871c616af9efd71225b3237bd8062445"
+  },
+  {
+    "path": "runs/N04/differential_measurement_layers.csv",
+    "bytes": 1373,
+    "sha256": "547c4625d84f9920b35b99a1c4ded7a5a9c83c97142bb9d5e39f933db1632eb8"
+  },
+  {
+    "path": "runs/N04/worst_hold_truth.csv.gz",
+    "bytes": 470919,
+    "sha256": "d928e9b353320d0af495f64895ebf20261862d96315305c95e6aad5d7fd061d5"
+  },
+  {
+    "path": "runs/N04/contact_moments_10ms.csv.gz",
+    "bytes": 2761320,
+    "sha256": "0e62e34abb39dae3c6a5d23c38063fd7153edcada814403868ddfc5b9133cfe1"
+  },
+  {
+    "path": "runs/N04/cap_time_estimates.csv",
+    "bytes": 989,
+    "sha256": "280ab26372577ff2cefe21f1ed7b6ce3eb2d2325e94065842a23a040079bf998"
+  },
+  {
+    "path": "runs/N04/metadata.json",
+    "bytes": 1426,
+    "sha256": "25d3520b2633133a1fc18dbcae8cf629f45faa45a030a0504eacea57dc14df08"
+  },
+  {
+    "path": "runs/N04/worst_hold_raw.csv.gz",
+    "bytes": 1353376,
+    "sha256": "12b2d358356d99db2847418262884aaa234f4bc40d6e0d6aeff5eaf28e335207"
+  },
+  {
+    "path": "runs/N04/contact_capability.json",
+    "bytes": 367,
+    "sha256": "a1734b7ee2ae2df01f7d2ca5899610cf666a58873f21219186b0d776705047dc"
+  },
+  {
+    "path": "runs/N04/asset_audit.json",
+    "bytes": 9073,
+    "sha256": "89d290062eb71767aa49d01b556af9b61e64de8fbdef70825ead934df82157f9"
+  },
+  {
+    "path": "runs/N04/settling_audit.csv",
+    "bytes": 647,
+    "sha256": "b0721dd63b5fc25f08c4624a79f4030405f0f1e60cadcae3101a515bc21e05c9"
+  },
+  {
+    "path": "runs/N04/envelope_audit.json",
+    "bytes": 364,
+    "sha256": "3dc343007ba6fc2ece5ab4b38fa663b7b471f55f065c896514b74cec59da3551"
+  },
+  {
+    "path": "runs/N04/validation.json",
+    "bytes": 374,
+    "sha256": "638672d71694cd59778e7458e4f9ee2d2cf127807c1bbc951bab450d8a6927c3"
+  },
+  {
+    "path": "runs/N04/contact_moment_metrics.csv",
+    "bytes": 24949,
+    "sha256": "eb8ba45a8e9504da97ea2399065ed4406d0927bd794c543ac5b8497f0bd0bf7f"
+  },
+  {
+    "path": "runs/N04/internal_recovery.csv",
+    "bytes": 2400,
+    "sha256": "eac733bc7967900755e67cfa9b734cb1077a7d063c818dd784f7be8c1ce9a403"
+  },
+  {
+    "path": "runs/N04/recovery_events.csv",
+    "bytes": 406,
+    "sha256": "08a1c3fef60fd507dbb9cd7aad8640d4efec2faacba8ff446250adb2b88a3267"
+  },
+  {
+    "path": "runs/N04/stationary_contact_points.csv.gz",
+    "bytes": 237372,
+    "sha256": "b7dda88533d2f3514d48a4550ccb6974a9332f62fcc52b5a6c97241f2e1646f7"
+  },
+  {
+    "path": "runs/N04/force_capacity.csv",
+    "bytes": 1990,
+    "sha256": "2fdb2e0bf55dbc515a0580700c293bdd1d7b80918d9e3cf9ba9e41612609ffa1"
+  },
+  {
+    "path": "runs/N04/phase_metrics.csv",
+    "bytes": 6348,
+    "sha256": "59002893991bce67a8e148e413d24c50e630efa44b47334053c7c89abad9846e"
+  },
+  {
+    "path": "runs/N04/angular_momentum_windows.csv",
+    "bytes": 73753,
+    "sha256": "a380d4a80876cd992b12566b2654bdbc1d3deabc73f49c9b32042431baff9219"
+  },
+  {
+    "path": "runs/N04/wheel_integrals.csv",
+    "bytes": 6386,
+    "sha256": "5096f5c9ebd9f039263ab831038dbeb6f886d06a017aaf5f7053b76d5652a1f8"
+  },
+  {
+    "path": "runs/N04/hold_exits.csv",
+    "bytes": 51,
+    "sha256": "f13dd4b85ddff69b9fe4df607942a64c9c715a7f01a871786538468daeb889a9"
+  },
+  {
+    "path": "runs/N04/wheel_metrics.csv",
+    "bytes": 30172,
+    "sha256": "75f43793b705d99bd34eea2bbd090f53e652a86f5800f6b12e04076b346717a2"
+  },
+  {
+    "path": "runs/N04/force_estimates_10ms.csv",
+    "bytes": 119036,
+    "sha256": "826a8fa162229b778fc765406c281ecf321d4a159c7e7b53fb9aee4b27510951"
+  },
+  {
+    "path": "runs/N04/scene_config.json",
+    "bytes": 6414,
+    "sha256": "9353da7c773f3e7a9d5ba9af874192aea4cc36d8fd193239f68f52e7ce7b3d6f"
+  },
+  {
+    "path": "runs/N04/pi_decomposition.csv",
+    "bytes": 488,
+    "sha256": "665b1b0e76d0e27c8a3bdf2d5c50b5a6302bdf9dc98b449b225ea4478ce8a2d5"
+  },
+  {
+    "path": "runs/N04/command_mapping.csv",
+    "bytes": 282291,
+    "sha256": "1237b0b0159e6705d8d4c112e0d53f42eba3a7aee2ce3ac57c97ad9807fc7a22"
+  },
+  {
+    "path": "runs/N04/all_zero_hold_excursions.csv",
+    "bytes": 4641,
+    "sha256": "f01b3c78d443d4d52b741783d95db7e8b0f2a5dc8fc6d6942459206944566f98"
+  },
+  {
+    "path": "runs/N04/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/N04/contact_point_metrics.csv",
+    "bytes": 7365,
+    "sha256": "ae959b1b17ad8ccada63100955f8f9df25c810e455d108737d033b83a400cab2"
+  },
+  {
+    "path": "runs/N04/longitudinal_coupling.csv",
+    "bytes": 2104,
+    "sha256": "5516518d25b3903a143a8dbdf1c1993629b6b9353274fdeddfa1dfccf539c47a"
+  },
+  {
+    "path": "runs/N04/config.json",
+    "bytes": 1922,
+    "sha256": "67c1e434dd5bb0095c8b11e5607cb67b720ddc0b2785e893ee5d2276cde9567b"
+  },
+  {
+    "path": "runs/N04/spawn_state.json",
+    "bytes": 1017,
+    "sha256": "d359c830b645cbea6c39eeae65ae6f96563ec3d306701ba0e4fbb5d2881d9830"
+  },
+  {
+    "path": "runs/G-L03/contact_offset_frames.csv",
+    "bytes": 1323,
+    "sha256": "6cf166173f2dd6739ae8aa013a69497e0ee239db1980a3d29f389eb4bb4cb142"
+  },
+  {
+    "path": "runs/G-L03/hold_event_01_raw.csv.gz",
+    "bytes": 821490,
+    "sha256": "b5e7bdd2f59d52b009eb27f162dc948853239f5c53d0eecd805a68d3da53d6c3"
+  },
+  {
+    "path": "runs/G-L03/attitude_10ms.csv",
+    "bytes": 789561,
+    "sha256": "78805b6d628b053896fa7e72d06e8c245583ed4a7983a2120c727ec7989930ce"
+  },
+  {
+    "path": "runs/G-L03/feedback_event_visibility.csv",
+    "bytes": 980,
+    "sha256": "c51e8d64dfec87207864b4574d42ff280c85d54c3a079bc1f8ac0d2cb6c2721a"
+  },
+  {
+    "path": "runs/G-L03/initial_frame_10ms.csv.gz",
+    "bytes": 1319511,
+    "sha256": "8aae5d577a8eef921838941f997257094ba071e8c56798836fc19d8f2ce23b67"
+  },
+  {
+    "path": "runs/G-L03/summary.json",
+    "bytes": 1668,
+    "sha256": "8fd98eea2749c6f022b0fd3395152999069cf35034e73efd82fab6a8a3655ed6"
+  },
+  {
+    "path": "runs/G-L03/quasistatic_feasibility.csv",
+    "bytes": 949,
+    "sha256": "31f222b555eb6f179a5bfc33e9078c03efecced30051496862a134b941927718"
+  },
+  {
+    "path": "runs/G-L03/contact_statistics.csv",
+    "bytes": 11418,
+    "sha256": "70e92eb1a8081a4310c46d922a89d67eb3ebda63056c3662fd1fa232d6120db3"
+  },
+  {
+    "path": "runs/G-L03/numerical_consistency.csv",
+    "bytes": 3969,
+    "sha256": "c46e4a0c495eed8b5d3d3863dac4b55b4101f0d0d46fc410ca309ebee6522491"
+  },
+  {
+    "path": "runs/G-L03/worst_hold_truth.csv",
+    "bytes": 706405,
+    "sha256": "65dfa448ae265c3b09b043fa0b7c7431935a52bbf4f23f0cc183d64fc9a0cad0"
+  },
+  {
+    "path": "runs/G-L03/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/G-L03/hold_event_02_raw.csv.gz",
+    "bytes": 824592,
+    "sha256": "5b5242ff878c8302de0317c4788ad68a74eb5ab348badf052473e6097d5223a2"
+  },
+  {
+    "path": "runs/G-L03/response_events.csv",
+    "bytes": 176,
+    "sha256": "48c78e06c1a579ba3e756ba4e0a996412bbc8f33e114f709bb0c54341b223a34"
+  },
+  {
+    "path": "runs/G-L03/hold_event_00_raw.csv.gz",
+    "bytes": 816788,
+    "sha256": "1db75526d7020cfdedf8b8a78593b9048a8d75e930e27bdced9fb5e36004f4d5"
+  },
+  {
+    "path": "runs/G-L03/startup_raw.csv.gz",
+    "bytes": 476154,
+    "sha256": "c9b3083d31d409013aed696672a9224849e863db7cb1e0a4deec2d0acaf64d96"
+  },
+  {
+    "path": "runs/G-L03/timeseries_50ms.csv",
+    "bytes": 1673963,
+    "sha256": "48299ee2cef93949da697dd49be8fca24bfc70ef5ea758c9d6b3971a5fe04ea6"
+  },
+  {
+    "path": "runs/G-L03/differential_measurement_layers.csv",
+    "bytes": 1403,
+    "sha256": "1d34b84626d90cd6e6345b75fc85679fd781a3ec1a23d7f3e401042e89d0c927"
+  },
+  {
+    "path": "runs/G-L03/contact_moments_10ms.csv.gz",
+    "bytes": 2861903,
+    "sha256": "9d28ff226c68f1cb1a901a2589fcffbe59ce9b3b45d57cbfd9a200e1396bb24b"
+  },
+  {
+    "path": "runs/G-L03/cap_time_estimates.csv",
+    "bytes": 993,
+    "sha256": "fdcb5d9f01a672309b3e68a254d002d9b686507d50a2ca4c35538227a3a02408"
+  },
+  {
+    "path": "runs/G-L03/hold_event_03_truth.csv",
+    "bytes": 713133,
+    "sha256": "73983ab91dd5a37d84d7664119174f56eaabb3196715fd31c43e30b3ab6f1940"
+  },
+  {
+    "path": "runs/G-L03/metadata.json",
+    "bytes": 1322,
+    "sha256": "a384706ba0b1b5fca94928f553728e0ca7d77b52a3801e5ec1c88167504bea0f"
+  },
+  {
+    "path": "runs/G-L03/hold_event_02_truth.csv",
+    "bytes": 712327,
+    "sha256": "ecd2cbf43f5076df839c5e8d0112769abdb2d625b2aa4e6c570bd8eb147ab915"
+  },
+  {
+    "path": "runs/G-L03/worst_hold_raw.csv.gz",
+    "bytes": 841305,
+    "sha256": "1d5c0b8ee5c0dfe1cad250d09a305fd99cbe29979f37bf4d75502377defa3f07"
+  },
+  {
+    "path": "runs/G-L03/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/G-L03/asset_audit.json",
+    "bytes": 9048,
+    "sha256": "a883327a237ede9c830ae0e1344e4123db4158084d4d54977abcb8266ddd31f1"
+  },
+  {
+    "path": "runs/G-L03/settling_audit.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/G-L03/envelope_audit.json",
+    "bytes": 369,
+    "sha256": "a68b83e6e23bc5e73992e0e058ef423db367e7f0cb94ff35ef8d4f00bd2b5211"
+  },
+  {
+    "path": "runs/G-L03/validation.json",
+    "bytes": 377,
+    "sha256": "2783e0776b81cdd6c5c1687fbb2788e55da4f1ced73683e97ef331d001d00b12"
+  },
+  {
+    "path": "runs/G-L03/contact_moment_metrics.csv",
+    "bytes": 24868,
+    "sha256": "fbd627ed7c301d1b6cd31371fa45888a2073c91d36a8503d3339fd0eadc76769"
+  },
+  {
+    "path": "runs/G-L03/internal_recovery.csv",
+    "bytes": 2435,
+    "sha256": "cca8c90ac7595a1185f9ad04f0950fc4e0bffe60dba8ba4723e3b6acdbe33c9a"
+  },
+  {
+    "path": "runs/G-L03/hold_event_01_truth.csv",
+    "bytes": 709482,
+    "sha256": "c8f0c4a38002c3c07f895f26585f30f97618febef10601aa0321dbac78b74be1"
+  },
+  {
+    "path": "runs/G-L03/recovery_events.csv",
+    "bytes": 534,
+    "sha256": "d177d800658e88caa3525c71a50a569bc6cdf7dfb095f4cc2e4e51a56e00eaff"
+  },
+  {
+    "path": "runs/G-L03/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/G-L03/force_capacity.csv",
+    "bytes": 2006,
+    "sha256": "b2766afc1f3b24248f8be94822a18106ee0a6c73382a210d6926101f86cade32"
+  },
+  {
+    "path": "runs/G-L03/phase_metrics.csv",
+    "bytes": 6418,
+    "sha256": "c0acef22ff2a9dd3b605383c10c5acc57a2c0baeacf8c440aed4663cc436f39e"
+  },
+  {
+    "path": "runs/G-L03/hold_event_00_truth.csv",
+    "bytes": 706217,
+    "sha256": "9eecbaea8ba5916e80a6735c39cb92ccdda4fcacc1f5d398219ef46ceb86f4db"
+  },
+  {
+    "path": "runs/G-L03/angular_momentum_windows.csv",
+    "bytes": 73980,
+    "sha256": "809abac727cea9dc049a725b0d7b03fbfee403562eb65b31402d63367c95511b"
+  },
+  {
+    "path": "runs/G-L03/wheel_integrals.csv",
+    "bytes": 6461,
+    "sha256": "0cf2713e8c4969d95029f5a17ac5574ee021c6f58e4baad0ae3abead8a9bcd51"
+  },
+  {
+    "path": "runs/G-L03/hold_exits.csv",
+    "bytes": 112,
+    "sha256": "3a898acdc38e2664b0b5e49936b933b9a6788a4342cee80416a835bcc4cf51fd"
+  },
+  {
+    "path": "runs/G-L03/wheel_metrics.csv",
+    "bytes": 29611,
+    "sha256": "7453f98ff11766bd3e16a2371a872ffc3c27828f06687843300917fcaae93122"
+  },
+  {
+    "path": "runs/G-L03/force_estimates_10ms.csv",
+    "bytes": 119429,
+    "sha256": "8e87379b267223698503e8d7d097aefaec467a3e0dde5f3713af60290aad45c0"
+  },
+  {
+    "path": "runs/G-L03/scene_config.json",
+    "bytes": 6413,
+    "sha256": "bee3b1c57f2064ec992781afd30cf499564182409e120955446c06476d68ef27"
+  },
+  {
+    "path": "runs/G-L03/pi_decomposition.csv",
+    "bytes": 492,
+    "sha256": "4e987f422188ac24671e10f81655ebf8e17cd1b0ee154fbea935f356cff270d6"
+  },
+  {
+    "path": "runs/G-L03/hold_event_03_raw.csv.gz",
+    "bytes": 825333,
+    "sha256": "ffdf51e99a068d068c16f35a607efa6b0dce56311f9abd07075f6d4befa7213f"
+  },
+  {
+    "path": "runs/G-L03/command_mapping.csv",
+    "bytes": 282245,
+    "sha256": "3305f87656f7b77f73280def829a1b57dfca64d0e3d6f5da5a45a7bed95e9e74"
+  },
+  {
+    "path": "runs/G-L03/all_zero_hold_excursions.csv",
+    "bytes": 1404,
+    "sha256": "9aea8463481ddcdef2ad90338a8b4dff828b906a1ce30aa3da249dd8a7958afa"
+  },
+  {
+    "path": "runs/G-L03/source_hashes.json",
+    "bytes": 8541,
+    "sha256": "122da60a0de985431acf7c6fb40af7afd5a56f74e807a2bd2ffc5a640e14a6c4"
+  },
+  {
+    "path": "runs/G-L03/contact_point_metrics.csv",
+    "bytes": 7298,
+    "sha256": "4b782c3480900536745fc493e8a57ed172bdfc94f329464ec866f13df844632f"
+  },
+  {
+    "path": "runs/G-L03/longitudinal_coupling.csv",
+    "bytes": 2141,
+    "sha256": "5f7e899699330beee1d9490ffe5c59c7bb62479355728310a59bda292d2e5c5d"
+  },
+  {
+    "path": "runs/G-L03/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N05/contact_offset_frames.csv",
+    "bytes": 1308,
+    "sha256": "1b570219fd95b891191e10486c53598e18dbc4b36535f4880af12649ad2d4c5f"
+  },
+  {
+    "path": "runs/N05/hold_event_01_raw.csv.gz",
+    "bytes": 846738,
+    "sha256": "a432b2c96699b095438ce9ddd847a63018e9d883030b0de8992763e807c241dc"
+  },
+  {
+    "path": "runs/N05/attitude_10ms.csv",
+    "bytes": 787233,
+    "sha256": "e97740137bea92a210dd135875f511729bf81ca89eb23acddf8164d344a4f9de"
+  },
+  {
+    "path": "runs/N05/feedback_event_visibility.csv",
+    "bytes": 4548,
+    "sha256": "8236768fae08df584e58323520523bf6e41c0747e810691150bb2b3b1d8a3ff2"
+  },
+  {
+    "path": "runs/N05/initial_frame_10ms.csv.gz",
+    "bytes": 1621374,
+    "sha256": "b22af7751d4b6a58be919385b2cfb79c908b0b58c4a087314d0086237a50f5fd"
+  },
+  {
+    "path": "runs/N05/summary.json",
+    "bytes": 1658,
+    "sha256": "1b0094281b51c3e55bc4c57a90f017bec57c3981c282a099f4f7a09f90130148"
+  },
+  {
+    "path": "runs/N05/quasistatic_feasibility.csv",
+    "bytes": 938,
+    "sha256": "1bbb36c56bd16491a361780aefb8509a675c424c0021168976554069df764a95"
+  },
+  {
+    "path": "runs/N05/contact_statistics.csv",
+    "bytes": 11191,
+    "sha256": "188200853185bdab40a3f7c54081ec124ae26370eda43b663cccd4935f2d131f"
+  },
+  {
+    "path": "runs/N05/numerical_consistency.csv",
+    "bytes": 7552,
+    "sha256": "b12239360c87a5fc1b01df488b126f85bce464d74bd95381e514b72a8e0d5ff6"
+  },
+  {
+    "path": "runs/N05/hold_event_06_raw.csv.gz",
+    "bytes": 829669,
+    "sha256": "eb14291d62b7816e826a3ee7d041186eded965e725fe1f1981ff59363505415d"
+  },
+  {
+    "path": "runs/N05/worst_hold_truth.csv",
+    "bytes": 880963,
+    "sha256": "c507204f1b5900c19cfbda960c1e1593c14a03e8dd34cf01c12fa4b200189818"
+  },
+  {
+    "path": "runs/N05/initial_state.json",
+    "bytes": 995,
+    "sha256": "d584e50afe729c2405685f5ab5b6cd47203500a94997c505fe29d7b9fcd07ed7"
+  },
+  {
+    "path": "runs/N05/hold_event_02_raw.csv.gz",
+    "bytes": 846687,
+    "sha256": "ae1bad7b983cac033df082fde03f82a8c1f985739dd8f8fede73bab520eae89c"
+  },
+  {
+    "path": "runs/N05/response_events.csv",
+    "bytes": 164,
+    "sha256": "3b34cb276d5054bae60329abf0d71b77e89e2fb1494bf3b25928920f53cce662"
+  },
+  {
+    "path": "runs/N05/hold_event_00_raw.csv.gz",
+    "bytes": 845726,
+    "sha256": "aac22a74d7b09727c3a3b1b459dc913efb7a139e997b9ca52a6fab7775617fc5"
+  },
+  {
+    "path": "runs/N05/startup_raw.csv.gz",
+    "bytes": 477772,
+    "sha256": "9e23e8767099fb2be3a9eafe3737e8b105780eef39651e7337803cd8d61c540c"
+  },
+  {
+    "path": "runs/N05/timeseries_50ms.csv",
+    "bytes": 1830723,
+    "sha256": "16b23087efc98de697a9f49e1354f16a955304bbb5673eaee710111d76f360e7"
+  },
+  {
+    "path": "runs/N05/hold_event_09_raw.csv.gz",
+    "bytes": 828637,
+    "sha256": "b781ada15b48df4e2cdb940b29004c2ca182b12e50edd10af909f17c898ed8d8"
+  },
+  {
+    "path": "runs/N05/differential_measurement_layers.csv",
+    "bytes": 1426,
+    "sha256": "bc16a95027016e085a375ba055d53f8cddc7140f33fbdc4838b7e5ff66d0189e"
+  },
+  {
+    "path": "runs/N05/contact_moments_10ms.csv.gz",
+    "bytes": 2861231,
+    "sha256": "4fe9b4822f44df4a4ab7e9352cc9224984f5fdc2bf86a0ea931dafcab58f76a1"
+  },
+  {
+    "path": "runs/N05/hold_event_07_truth.csv",
+    "bytes": 880806,
+    "sha256": "9ef51dd706dfd7f9124d08b5a8a0b3c7389490a7117c8c3fa2795a1273f478fa"
+  },
+  {
+    "path": "runs/N05/cap_time_estimates.csv",
+    "bytes": 983,
+    "sha256": "627a4d1377b42ff44914c0f86a61e063b0510bf7bd31057eca886838431bc091"
+  },
+  {
+    "path": "runs/N05/hold_event_03_truth.csv",
+    "bytes": 876059,
+    "sha256": "f6685acad0ef9de007c60a4845ece5949a1ec72922e47b4c73fbbf4b8e496603"
+  },
+  {
+    "path": "runs/N05/metadata.json",
+    "bytes": 1440,
+    "sha256": "b7e25f1a3660d24a935fe901d4e0050eac3782fd760bc92d0808ab15ab9d5d75"
+  },
+  {
+    "path": "runs/N05/hold_event_02_truth.csv",
+    "bytes": 876905,
+    "sha256": "7ed4bbda1a3ae97e5e33583e6c2a29ea045afdd9e52e3de5e24e480fcce1e59d"
+  },
+  {
+    "path": "runs/N05/hold_event_06_truth.csv",
+    "bytes": 878648,
+    "sha256": "343dd8bf882183612c3bad3a4208cf3a62d50457c2b8736fd5979aff15ca5618"
+  },
+  {
+    "path": "runs/N05/worst_hold_raw.csv.gz",
+    "bytes": 831928,
+    "sha256": "f6b17fb26bfc5b153183e28ad34be8a505e738529d8748900ac0b9ae2e78e358"
+  },
+  {
+    "path": "runs/N05/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/N05/hold_event_09_truth.csv",
+    "bytes": 879688,
+    "sha256": "3c1dbc1ae693f98e8f7e232efc02e28737a196f7aac8136e4396358d45f6cf39"
+  },
+  {
+    "path": "runs/N05/asset_audit.json",
+    "bytes": 9072,
+    "sha256": "3a18f6424c40688b5684d35c350298bee902618920e9749e769fa445aa3fdf19"
+  },
+  {
+    "path": "runs/N05/hold_event_07_raw.csv.gz",
+    "bytes": 828264,
+    "sha256": "8a01c6d003ab5ead611be6b7845ae167b8aca5df74acac9d8fcca8b0c31970b8"
+  },
+  {
+    "path": "runs/N05/settling_audit.csv",
+    "bytes": 759,
+    "sha256": "a8b7d0c1c7dc5f8dba81b28bdafd40fb411601900f2bbed3479b0537999aa10f"
+  },
+  {
+    "path": "runs/N05/envelope_audit.json",
+    "bytes": 367,
+    "sha256": "9546baf4a1abcf77b66318c6506d9863a7583d2ebf29b84da47fc2b7a7c18a66"
+  },
+  {
+    "path": "runs/N05/validation.json",
+    "bytes": 374,
+    "sha256": "660e876647db36421484fa7c20331334e9607b0e58dff24b13ee3fe35c2abe1c"
+  },
+  {
+    "path": "runs/N05/hold_event_08_truth.csv",
+    "bytes": 880812,
+    "sha256": "3ddaf793e6ceedc44615a2317a60c78227cc625fe2aaa3b382b3aa493365f8ea"
+  },
+  {
+    "path": "runs/N05/contact_moment_metrics.csv",
+    "bytes": 24826,
+    "sha256": "96683074fbb0c8ef47fcf211b7cdb064021a60a4bb5036580033e99bb956f3ff"
+  },
+  {
+    "path": "runs/N05/internal_recovery.csv",
+    "bytes": 2442,
+    "sha256": "146993df67ba08f06e189f8eced721823a211ad67084b5d71d19f6443b5a3588"
+  },
+  {
+    "path": "runs/N05/hold_event_01_truth.csv",
+    "bytes": 876772,
+    "sha256": "3bc8865c8ae52ea717fc54284defe2a0c147fe0ee1b0395aef373f3e7c5ca1a3"
+  },
+  {
+    "path": "runs/N05/recovery_events.csv",
+    "bytes": 530,
+    "sha256": "4e87cd0af3b7e98ba927c5d04dd610211e3275466ba4945b370bd2ee75ae5541"
+  },
+  {
+    "path": "runs/N05/hold_event_04_truth.csv",
+    "bytes": 878555,
+    "sha256": "ee1a4ca7b5c8ea319787d24aee6d0104941e103bc20c60638657e9f99b02d8f6"
+  },
+  {
+    "path": "runs/N05/stationary_contact_points.csv.gz",
+    "bytes": 270775,
+    "sha256": "235b4055e7502a3f794f7665b4a4ffc61e676f6f5c25ac3835b36621daad107e"
+  },
+  {
+    "path": "runs/N05/force_capacity.csv",
+    "bytes": 1988,
+    "sha256": "4d82496a0ff0071fed42389080776b03f6eae778142cb0dcc06a46d156e1cced"
+  },
+  {
+    "path": "runs/N05/phase_metrics.csv",
+    "bytes": 6398,
+    "sha256": "008c5f2888a7c00f74acec321fd87e5eac838061351b4f34260e1fb385957d2f"
+  },
+  {
+    "path": "runs/N05/hold_event_00_truth.csv",
+    "bytes": 875888,
+    "sha256": "a1a2155f6e3591ce2bfc034f75f5d03f443a3d174474713cad46bffddd435ab9"
+  },
+  {
+    "path": "runs/N05/angular_momentum_windows.csv",
+    "bytes": 74020,
+    "sha256": "795b6eb95cfca9b954314bad3e546ce77f7cb743bd9d90020bd4b7b9beb5d89a"
+  },
+  {
+    "path": "runs/N05/hold_event_04_raw.csv.gz",
+    "bytes": 845702,
+    "sha256": "3c635e75ab4d8de14e34322daf2d3deddcea8e3cbb87db435e3b7484ba8894da"
+  },
+  {
+    "path": "runs/N05/wheel_integrals.csv",
+    "bytes": 6394,
+    "sha256": "b98cf7fb12635922ecf44caeb0f518e839bcb2c34467ae05e3db2c26fe2297da"
+  },
+  {
+    "path": "runs/N05/hold_exits.csv",
+    "bytes": 509,
+    "sha256": "d0cec39d8e9b926fa0a098e3c82fc7c77b2dd300cc67c85d32e73db74559ffc2"
+  },
+  {
+    "path": "runs/N05/wheel_metrics.csv",
+    "bytes": 29438,
+    "sha256": "70ac78243cada4e3c403360ba11bdc5fa6fcaca71cb0f17dc1c1578bafd9b5f1"
+  },
+  {
+    "path": "runs/N05/force_estimates_10ms.csv",
+    "bytes": 119483,
+    "sha256": "4a8bd1dd691410a9bc8a5d1ed170b02de8e61723e9da143e8fc3050c287e7ac6"
+  },
+  {
+    "path": "runs/N05/hold_event_05_raw.csv.gz",
+    "bytes": 843017,
+    "sha256": "7a91c06c518f8a8582b478728efe3a8d5d72ea7cfd1128ca3cbe85108688cc72"
+  },
+  {
+    "path": "runs/N05/scene_config.json",
+    "bytes": 6446,
+    "sha256": "61428cbe7c1ca5bfb7ed8fc229bc9abc6a4cf7288d350845fc0a178316fec522"
+  },
+  {
+    "path": "runs/N05/pi_decomposition.csv",
+    "bytes": 488,
+    "sha256": "1b188128d4b7e8d49a2cce79cc277a957d373b18756c27e151fc96a0acc19e0f"
+  },
+  {
+    "path": "runs/N05/hold_event_05_truth.csv",
+    "bytes": 877113,
+    "sha256": "3b6cc9096ddd680679d18320736b22422b19b7bc304f8930be2e2fab5f1fd41a"
+  },
+  {
+    "path": "runs/N05/hold_event_03_raw.csv.gz",
+    "bytes": 845687,
+    "sha256": "96bd709513d91269d13fd0db277d2948b04a2a13544e8059934ce1b18aa93bed"
+  },
+  {
+    "path": "runs/N05/hold_event_08_raw.csv.gz",
+    "bytes": 828387,
+    "sha256": "6e0b2212e12baf31f8c8b4dc55c707cfb5033a5959aa2ac25d585e5241b837f8"
+  },
+  {
+    "path": "runs/N05/command_mapping.csv",
+    "bytes": 282245,
+    "sha256": "3305f87656f7b77f73280def829a1b57dfca64d0e3d6f5da5a45a7bed95e9e74"
+  },
+  {
+    "path": "runs/N05/all_zero_hold_excursions.csv",
+    "bytes": 1197,
+    "sha256": "da99c909e88c3f8b7d42556a1e5b953ab467f7dcda4e771e8724f4f5cc4f3a4f"
+  },
+  {
+    "path": "runs/N05/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/N05/contact_point_metrics.csv",
+    "bytes": 7294,
+    "sha256": "7fbce799697569a48f09c8429861a5102036009e6f4016a5ae438ec075c3b0a3"
+  },
+  {
+    "path": "runs/N05/longitudinal_coupling.csv",
+    "bytes": 2122,
+    "sha256": "b72026fa288dd48f7053e41783570315975c1d55ce8f6d18abe741c8c10b630f"
+  },
+  {
+    "path": "runs/N05/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N05/spawn_state.json",
+    "bytes": 1140,
+    "sha256": "19d393978818bc63892b27c00a76af4cbe48604821787ce140c4b5356566cfc3"
+  },
+  {
+    "path": "runs/E02/contact_offset_frames.csv",
+    "bytes": 1293,
+    "sha256": "963c98899aaf9b513420d24ca27536457baf80ffc9d9453d8f8dfe6f2d707589"
+  },
+  {
+    "path": "runs/E02/attitude_10ms.csv",
+    "bytes": 781718,
+    "sha256": "b1de78d51774e52e9e367a2763fbc2c9e669666478c1e9b7c8960866e42d5330"
+  },
+  {
+    "path": "runs/E02/feedback_event_visibility.csv",
+    "bytes": 371,
+    "sha256": "90af930cb62fa94c686c2bcf21132cf354bb032ba0e389f005b61f6971fda15e"
+  },
+  {
+    "path": "runs/E02/initial_frame_10ms.csv.gz",
+    "bytes": 1605623,
+    "sha256": "885a57234638a044723a4e45c386f23ea5ddec3bda2dc83910fee16eb0d1698d"
+  },
+  {
+    "path": "runs/E02/summary.json",
+    "bytes": 1658,
+    "sha256": "e1f1fa2987768788b3d21f0a9ee3fb6dc962f8c4bc1aec4bd85bd8122e9073ad"
+  },
+  {
+    "path": "runs/E02/quasistatic_feasibility.csv",
+    "bytes": 948,
+    "sha256": "4b086f113e5920ae701f6a5024e1a1316f50f61a9b984ea0f7df40002bb6ebd6"
+  },
+  {
+    "path": "runs/E02/contact_statistics.csv",
+    "bytes": 11226,
+    "sha256": "b8d0ac54858ccbb205e6bfd7bb71b88271b97ef1ab28fdcf51cb1885f6ebf57f"
+  },
+  {
+    "path": "runs/E02/numerical_consistency.csv",
+    "bytes": 7571,
+    "sha256": "8d65ee01425438f482e906a432ff4bcb54d385b5030d81042239bc6af344775e"
+  },
+  {
+    "path": "runs/E02/worst_hold_truth.csv",
+    "bytes": 872613,
+    "sha256": "d5f85601eea43ad7496717534b54e3fd3accd78ed044e836eaa5d30cc94f9d98"
+  },
+  {
+    "path": "runs/E02/initial_state.json",
+    "bytes": 988,
+    "sha256": "29b9f86c1be64678df92b818ab5684209976a77ba1dbb5f0c88c3b86865d3742"
+  },
+  {
+    "path": "runs/E02/response_events.csv",
+    "bytes": 164,
+    "sha256": "cbda86fcedc0eefb75404a6dc9693a5c14b514947e3f4f66673108fbce8ecff9"
+  },
+  {
+    "path": "runs/E02/hold_event_00_raw.csv.gz",
+    "bytes": 774873,
+    "sha256": "9dfd44c1f8016cc819c1521cefba06743396065b25e24f050c04db53e16ddcea"
+  },
+  {
+    "path": "runs/E02/startup_raw.csv.gz",
+    "bytes": 467555,
+    "sha256": "a6813b7cb38fa53257a8d1564da638397c5118f3c9a95241cc7e6c38d1d53acf"
+  },
+  {
+    "path": "runs/E02/timeseries_50ms.csv",
+    "bytes": 1878768,
+    "sha256": "3e3aa1141903c83c899d74287e390d411f5eb843a728403733d762608cdd43a1"
+  },
+  {
+    "path": "runs/E02/differential_measurement_layers.csv",
+    "bytes": 1394,
+    "sha256": "d1fedb08eccbbfa0b36f440fdfa37309df8b6d892971dc09d96fe66727c332a6"
+  },
+  {
+    "path": "runs/E02/contact_moments_10ms.csv.gz",
+    "bytes": 2859732,
+    "sha256": "8d182ee3118051b7b4ec323f002975b3db4c778e3e237baab518e6d7e262b782"
+  },
+  {
+    "path": "runs/E02/cap_time_estimates.csv",
+    "bytes": 1060,
+    "sha256": "fabcaa7dde98b1b64fda08848b60d139b365a05bba219dbcbcd7f4527abfc5d6"
+  },
+  {
+    "path": "runs/E02/metadata.json",
+    "bytes": 1449,
+    "sha256": "1a8804e32f766d525b8f8f7a9bd6aa47ada5ef1e0e543f8c33f030f233c8f13a"
+  },
+  {
+    "path": "runs/E02/worst_hold_raw.csv.gz",
+    "bytes": 806156,
+    "sha256": "149341b57ecb641dc003f1b4fd401f976fd348ecfff095ee952e944aa4c69d59"
+  },
+  {
+    "path": "runs/E02/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/E02/asset_audit.json",
+    "bytes": 9095,
+    "sha256": "0c5033297abd1687fbcd7ff42e56778eba519ac61159cb1ca6caa46125300b84"
+  },
+  {
+    "path": "runs/E02/settling_audit.csv",
+    "bytes": 635,
+    "sha256": "6202b76616ef78bc80ca80e99c297fca10c59b364437eda85c25c7cf1c911169"
+  },
+  {
+    "path": "runs/E02/envelope_audit.json",
+    "bytes": 391,
+    "sha256": "32555d01fe71ce701fb9223022bd0bd844496ef9dac08efe88781a6f89db5978"
+  },
+  {
+    "path": "runs/E02/validation.json",
+    "bytes": 374,
+    "sha256": "ef7d7c86f9e75079176b6c1450882e6aec739d0c20e8f311a96e5650795daf81"
+  },
+  {
+    "path": "runs/E02/contact_moment_metrics.csv",
+    "bytes": 24800,
+    "sha256": "b5f0748f6820a46e2c81446638b611a238471fb3963fb87b289064b153ba221e"
+  },
+  {
+    "path": "runs/E02/internal_recovery.csv",
+    "bytes": 2421,
+    "sha256": "b9b5924024d7cde2f0807e6c050b26a457e075faf06c2cdb05a3faa69cda5f0e"
+  },
+  {
+    "path": "runs/E02/recovery_events.csv",
+    "bytes": 537,
+    "sha256": "8cd2b1a28ed7993f8a7eefb537e0fe8202a07c011e6cb52aa8715ef0ff7ebde5"
+  },
+  {
+    "path": "runs/E02/stationary_contact_points.csv.gz",
+    "bytes": 282355,
+    "sha256": "1664d3ebf42d529a6afc0027d817697e6c0e6773cc232ad382d9d4bc2c046a11"
+  },
+  {
+    "path": "runs/E02/force_capacity.csv",
+    "bytes": 1986,
+    "sha256": "c00791ff060e0d9231ebb3cd3080470d5710349e8e2dffe11a93389f7bd308fb"
+  },
+  {
+    "path": "runs/E02/phase_metrics.csv",
+    "bytes": 6353,
+    "sha256": "003ed8f315772d670f6bb43d100d845004135dfc525480815f9fcf488d99ab3f"
+  },
+  {
+    "path": "runs/E02/hold_event_00_truth.csv",
+    "bytes": 879750,
+    "sha256": "373c1e6d0287bb0333783012e3409d1ce52876b042d76076c9c0eb1c9215a05c"
+  },
+  {
+    "path": "runs/E02/angular_momentum_windows.csv",
+    "bytes": 74030,
+    "sha256": "ca66894372f5b6a3a11e7fe58b033005ea90dae8c2303a177629cbf100e2bad9"
+  },
+  {
+    "path": "runs/E02/wheel_integrals.csv",
+    "bytes": 6377,
+    "sha256": "77bdccfee149ce93166de8e23b9f24337e39ebb7cd0efd7e14ade23dc788b053"
+  },
+  {
+    "path": "runs/E02/hold_exits.csv",
+    "bytes": 39,
+    "sha256": "75bf3d83b6a6f587e79a5d237063736ecdff3fe83fa3f5f52522eb1f687fdcd0"
+  },
+  {
+    "path": "runs/E02/wheel_metrics.csv",
+    "bytes": 29926,
+    "sha256": "a0ebec05fff6c620f15b8c774057013f11bd007f348af5de55f440eb210fa915"
+  },
+  {
+    "path": "runs/E02/force_estimates_10ms.csv",
+    "bytes": 118995,
+    "sha256": "cd7de7c6b0d3d48f9568dbd85fbb77e5c9a7c619debf163064b75a69e30f2047"
+  },
+  {
+    "path": "runs/E02/scene_config.json",
+    "bytes": 6444,
+    "sha256": "86686c518e1c6d764a0d6e1a726d03df213ebf45f5dd77bb809405aed0c874f0"
+  },
+  {
+    "path": "runs/E02/pi_decomposition.csv",
+    "bytes": 491,
+    "sha256": "0ef00849e7983cfaca132775b7dac4147c7bc1afddafc1973b78dce1bd7fc440"
+  },
+  {
+    "path": "runs/E02/command_mapping.csv",
+    "bytes": 282291,
+    "sha256": "1237b0b0159e6705d8d4c112e0d53f42eba3a7aee2ce3ac57c97ad9807fc7a22"
+  },
+  {
+    "path": "runs/E02/all_zero_hold_excursions.csv",
+    "bytes": 473,
+    "sha256": "28f8d24c95827c515e6f386083312e0bf6e41067107525777d9d813c62e0bcaf"
+  },
+  {
+    "path": "runs/E02/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/E02/contact_point_metrics.csv",
+    "bytes": 7293,
+    "sha256": "01c3f31aa9c1bbdca89a6ed169af4432843b79eb971117ee7b789096882b767b"
+  },
+  {
+    "path": "runs/E02/longitudinal_coupling.csv",
+    "bytes": 2133,
+    "sha256": "0f31e43c3ee3b1f9ca0e21360643ab1cf6cc92793fc6e277eacaf01ced74956a"
+  },
+  {
+    "path": "runs/E02/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/E02/spawn_state.json",
+    "bytes": 1019,
+    "sha256": "bb5e16f3f4a69cfc5a99a21ee05e2d8e5d05c0c38f86d66707ef78e142237cfc"
+  },
+  {
+    "path": "runs/N02/contact_offset_frames.csv",
+    "bytes": 1305,
+    "sha256": "7ce12fd21bb7501f205d328d94c54d4eb0a5d5504cedf069ee1d5e51977ada30"
+  },
+  {
+    "path": "runs/N02/attitude_10ms.csv",
+    "bytes": 811012,
+    "sha256": "28b7b7e81131e037a95525434348b72c72fc95762d0d7b4f563c6b453f745b95"
+  },
+  {
+    "path": "runs/N02/feedback_event_visibility.csv",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "runs/N02/initial_frame_10ms.csv.gz",
+    "bytes": 1594343,
+    "sha256": "f4ee6c507fbbec23a312e2bcf555f833186f116511c8b9b5470e04192a630495"
+  },
+  {
+    "path": "runs/N02/summary.json",
+    "bytes": 1599,
+    "sha256": "5c414cd201da372dd22987de43ec4f71c5386360e1d9d6e5d519713169c3d386"
+  },
+  {
+    "path": "runs/N02/quasistatic_feasibility.csv",
+    "bytes": 1012,
+    "sha256": "668b7f4b1e21f51181b06ff87f3661f63f033de19510aa35383332d35aee1ce3"
+  },
+  {
+    "path": "runs/N02/contact_statistics.csv",
+    "bytes": 11133,
+    "sha256": "5d2df418a6be24f5538d8c3609c7d73fcb311e9ad53c2509ee0881a5368568d5"
+  },
+  {
+    "path": "runs/N02/numerical_consistency.csv",
+    "bytes": 7631,
+    "sha256": "e234a8e1172ce2c41b3eda7e047819c79c0ba19c36f71f3544d22f477306b180"
+  },
+  {
+    "path": "runs/N02/worst_hold_truth.csv",
+    "bytes": 865725,
+    "sha256": "016d6e7605bfbd21818f18d50f9b0cac79d3ff423f6a82f01260d9078b67a00c"
+  },
+  {
+    "path": "runs/N02/initial_state.json",
+    "bytes": 991,
+    "sha256": "689666c265929d3e0f295863565e796545e0f990cade0d5771916e13c0d1920e"
+  },
+  {
+    "path": "runs/N02/response_events.csv",
+    "bytes": 164,
+    "sha256": "2be3c0ae87adc41cb8696002795e1dfd58c2c419459e4a1901c84c8017120e7f"
+  },
+  {
+    "path": "runs/N02/startup_raw.csv.gz",
+    "bytes": 460326,
+    "sha256": "ef2068892aac15eb58d0597ff0549a04d9fd0f8dd8fc6007a68cb6eef540ee25"
+  },
+  {
+    "path": "runs/N02/timeseries_50ms.csv",
+    "bytes": 1823081,
+    "sha256": "6c17254adfb9ea7a267fed3cf62293a7712e76e5a9bbd29c43059be1d21c00df"
+  },
+  {
+    "path": "runs/N02/differential_measurement_layers.csv",
+    "bytes": 1370,
+    "sha256": "1852e215950bc841ed2c8d71481b0b0ba91a5963be46e5cc7081d5637c7fdb44"
+  },
+  {
+    "path": "runs/N02/contact_moments_10ms.csv.gz",
+    "bytes": 2877149,
+    "sha256": "7aea5a3f45c1e62ef042d9db42f274cce750167868056ede58ebb816342aaf4e"
+  },
+  {
+    "path": "runs/N02/cap_time_estimates.csv",
+    "bytes": 848,
+    "sha256": "218883b35d49953b6b5242569474e77ea5b882f31f834edef6a83f16b30aada0"
+  },
+  {
+    "path": "runs/N02/metadata.json",
+    "bytes": 1428,
+    "sha256": "fb83158fab98fd4dff26f0291a7e2f1e8312706c0d93d88364b9e4fece1d1d8c"
+  },
+  {
+    "path": "runs/N02/worst_hold_raw.csv.gz",
+    "bytes": 806178,
+    "sha256": "f63e15db66e3e72ebeaf8292ebae6a42959e3cc37b4ef8f057f191648ae482e4"
+  },
+  {
+    "path": "runs/N02/contact_capability.json",
+    "bytes": 366,
+    "sha256": "bf4ecf743c707c7825d0e9e4b54c4925591fbb317214a943ea7c531d219d68f1"
+  },
+  {
+    "path": "runs/N02/asset_audit.json",
+    "bytes": 9073,
+    "sha256": "0d58ae671e9eacb430b1db4784cdd5ad37d75b2330c2eec287ddbb843fa300ae"
+  },
+  {
+    "path": "runs/N02/settling_audit.csv",
+    "bytes": 731,
+    "sha256": "1dc52b13b1183f33923a5cd7e1c623e82eb344252ec0557b209b8ab90a8a792a"
+  },
+  {
+    "path": "runs/N02/envelope_audit.json",
+    "bytes": 329,
+    "sha256": "7b6561f6cb5e6723783d5266884167bf25f114e439991dde883b5b75ee83c941"
+  },
+  {
+    "path": "runs/N02/validation.json",
+    "bytes": 372,
+    "sha256": "1509b67f8bea30b9964804873e004b2a4ad3cd26be28d1c5fef6a29768769a84"
+  },
+  {
+    "path": "runs/N02/contact_moment_metrics.csv",
+    "bytes": 25348,
+    "sha256": "88a675e3c641efa7049f4c2f64f4aa10cf414ff61de5b839d7ab175315f7fa22"
+  },
+  {
+    "path": "runs/N02/internal_recovery.csv",
+    "bytes": 2264,
+    "sha256": "12a82d66abb882640c1e49e3e80f73b85dd36ba57be45876a29576e41a6a0cb0"
+  },
+  {
+    "path": "runs/N02/recovery_events.csv",
+    "bytes": 459,
+    "sha256": "71aca4642633cd2cd0e862f377890036d1603db7a7274e798ac241ad99367cb9"
+  },
+  {
+    "path": "runs/N02/stationary_contact_points.csv.gz",
+    "bytes": 280069,
+    "sha256": "ac0f9f03ac4772725e2b9adaea79218df65d19df2ad56d4b16959995b22b8c36"
+  },
+  {
+    "path": "runs/N02/force_capacity.csv",
+    "bytes": 2017,
+    "sha256": "b0f000eab14dc46a52a22a0df0e7f09783973b44f5feefe70fdca73bc6270897"
+  },
+  {
+    "path": "runs/N02/phase_metrics.csv",
+    "bytes": 5952,
+    "sha256": "c63c19d7c509263ed4900ade0a372eba5b2ae31b58d651eb618b3ee8bf9ac158"
+  },
+  {
+    "path": "runs/N02/angular_momentum_windows.csv",
+    "bytes": 73945,
+    "sha256": "f408bf325efae3c4ea1ed9ce19d6ec67c305b43e3aeb1cb09647bb9f9d9b04b7"
+  },
+  {
+    "path": "runs/N02/wheel_integrals.csv",
+    "bytes": 6377,
+    "sha256": "69fc08c5deb9c92c5781892580f46b994a5ba70b042561bf4197b0b94a80fc5a"
+  },
+  {
+    "path": "runs/N02/hold_exits.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/N02/wheel_metrics.csv",
+    "bytes": 29605,
+    "sha256": "518df83a6c63bf4cd46e73a9570848a5e8e4dfd6df16a0fe9e2833156fb7c1c5"
+  },
+  {
+    "path": "runs/N02/force_estimates_10ms.csv",
+    "bytes": 126546,
+    "sha256": "db369d855a1522701273c23b55698bfa8446c6fc325075d272c05f4309b76457"
+  },
+  {
+    "path": "runs/N02/scene_config.json",
+    "bytes": 6448,
+    "sha256": "33b248abfeacd3709da7366dc1758655189a0fdb2af3852f53a81e0678d8d06e"
+  },
+  {
+    "path": "runs/N02/pi_decomposition.csv",
+    "bytes": 436,
+    "sha256": "d98f303e9e4f53014f84d4bcae1caf44368331f9d8238aba16944361e1162371"
+  },
+  {
+    "path": "runs/N02/command_mapping.csv",
+    "bytes": 271455,
+    "sha256": "972e7562971fd340f0647786c58f9a530f912da0ca9f04c76e470bdba89fe7e5"
+  },
+  {
+    "path": "runs/N02/all_zero_hold_excursions.csv",
+    "bytes": 22,
+    "sha256": "d0167a9a2e68ee2f46c013facf56dcf6347e5c74ba0fd3c373b6e8db85a04468"
+  },
+  {
+    "path": "runs/N02/source_hashes.json",
+    "bytes": 9434,
+    "sha256": "692144ada0ebb96f4c0a9a5444c377092b9fb636239dead8ed772f240144b942"
+  },
+  {
+    "path": "runs/N02/contact_point_metrics.csv",
+    "bytes": 7279,
+    "sha256": "539da47cf9d9f2befd189a302d413b8ab93b28c221bd11d347ad77869932f1e8"
+  },
+  {
+    "path": "runs/N02/longitudinal_coupling.csv",
+    "bytes": 2142,
+    "sha256": "6d9303553aea363a8804ba340148b9c529fb35292edc1b5830fe6915ff180f25"
+  },
+  {
+    "path": "runs/N02/config.json",
+    "bytes": 1921,
+    "sha256": "09949f37ddba579c260f3287c4b07b7a1800dab437c086cf65b070dd69dcd2fc"
+  },
+  {
+    "path": "runs/N02/spawn_state.json",
+    "bytes": 1126,
+    "sha256": "62e7220126041c68ccb40303c11d65ac82e131e54686e5b5e036395d04acebe6"
+  },
+  {
+    "path": "source_snapshot/AGENTS.md",
+    "bytes": 42247,
+    "sha256": "ca7a7857b31e75d08929e820f677e10a3813272061bb50f4378ac9c13ccc63c9"
+  },
+  {
+    "path": "source_snapshot/scripts/user/eval_cobra_flex.py",
+    "bytes": 22529,
+    "sha256": "369efd5ccdc9e23f7f250817441f47efffed0210edc3a58c13f46694fc7a4d24"
+  },
+  {
+    "path": "source_snapshot/scripts/user/run_cobra_differential_sensitivity.py",
+    "bytes": 6387,
+    "sha256": "0c7bff102c487b0225adf6bc9fbf116521b68be64c2a9511cf4c13b331e9cb36"
+  },
+  {
+    "path": "source_snapshot/agent/CobraFlex_pump_room_roadmap_v3.md",
+    "bytes": 2800,
+    "sha256": "497d39995d6bc1d6427769da413b70f498429ee06af655dafba31aad0d1ecf32"
+  },
+  {
+    "path": "source_snapshot/agent/objectives.md",
+    "bytes": 29797,
+    "sha256": "6ca7f15bbd9973e25888342bea05189030d3fe8851eb81482f1ffc266851a2b0"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/asset.py",
+    "bytes": 7530,
+    "sha256": "1cfe7b284f708cee24f22a781d25d2b435b2c8ca8af4c35b54e5ff20f0c12657"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.json",
+    "bytes": 741,
+    "sha256": "b565e648af3fd34cd601e0bdc341f4dda54381d3e92fcf0c5bdf3a09cff88eed"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load_criteria.json",
+    "bytes": 2973,
+    "sha256": "ce17fef0fb8fa3ab7695a028380e7cf577805564804a8b82860d0d3b70e1a441"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py",
+    "bytes": 1278,
+    "sha256": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py",
+    "bytes": 2051,
+    "sha256": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py",
+    "bytes": 11700,
+    "sha256": "8fcf44d541e510897a0a6dcf1f6f8b7ddb27b5454047432b191ecf61ddde328a"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_recording.py",
+    "bytes": 3016,
+    "sha256": "24b6b6fded8e95dbdcc34cf71ad2c2a576569192164e4122314b53abe528e914"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py",
+    "bytes": 5217,
+    "sha256": "2ba2116f665db67e035b2e3be085df6ee92eb597fee1d483e8e64cb671830334"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_analysis.json",
+    "bytes": 2073,
+    "sha256": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_recording.py",
+    "bytes": 3578,
+    "sha256": "ad176b270ccd52cb16ff56db449bbde5ed968a680ec0cbf16c8b5817d70e9a37"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.json",
+    "bytes": 1743,
+    "sha256": "976e85ec1c29cfa725dbe7aaa88c8a9f2d217b19cdb296ff96e49d1cf400bf55"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/recording.py",
+    "bytes": 9883,
+    "sha256": "900d053168c7ba7d101d8f208f150b1275f7d183844f416352049238f63dfd8d"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.json",
+    "bytes": 1296,
+    "sha256": "070ebb152495b166ee831812862517da837b8407fea76a11409bd98a76f83b06"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.py",
+    "bytes": 4153,
+    "sha256": "e8c21711bc60d6e706feba28abcc4b15fae4ae6bb59caca61873f9ddda0e21b3"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/progress_failure.py",
+    "bytes": 2182,
+    "sha256": "d89ea94fe04fd56b86497e72f38937b9cb0693a3f59acef53cde76ed9482116a"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py",
+    "bytes": 4795,
+    "sha256": "0f0cfca9edb3503d24e045045d5386b0f6d4648b90a17a2c82aeee7379cb1761"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.json",
+    "bytes": 4484,
+    "sha256": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json",
+    "bytes": 2185,
+    "sha256": "218cdb0632a36b9fe8b3bae9663cc4ecb6ae43d4d9dc5a61adcd16c6d09ff1e1"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.py",
+    "bytes": 2216,
+    "sha256": "f7f148c3e02ad8ad4b5d8e67b2066aaf06d4e62678d9dc5ffb15f43b0c34fdb5"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_audit.py",
+    "bytes": 4257,
+    "sha256": "2c6e57e47ebaac79c96e0d58f745c644cea1621595190bf2d7600a4b398d165e"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_run.py",
+    "bytes": 10757,
+    "sha256": "87548f1ab6ae151cfb0788403dd25f347b3020cbc684499842369c04d6094377"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load.py",
+    "bytes": 14097,
+    "sha256": "3b229ea0282436d956c9ff94e0fe4349f014cc30a175a92362191c556cc663b9"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_recording.py",
+    "bytes": 2413,
+    "sha256": "0aff14355ea2469420a8620058c2de204dccea36214450eed9f5ccad5ed4a327"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop_criteria.json",
+    "bytes": 2616,
+    "sha256": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py",
+    "bytes": 14448,
+    "sha256": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.py",
+    "bytes": 3564,
+    "sha256": "79691c4114c9fa3a22ce0488410190b69a28e8bdeddeb2bb05142d7c70500717"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.py",
+    "bytes": 3356,
+    "sha256": "87f247e1b8b38676f904b0be48c1ac5efeaba9948a11f538cd291174f6589779"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.json",
+    "bytes": 2102,
+    "sha256": "e2034cfa1748ae162de8315e093bdd5e0d7ebb88f676c77c981556aa738dd4a6"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json",
+    "bytes": 4180,
+    "sha256": "e7b9749cd56f432261f21b3b5415081c5e9124703e1fd2a04b1a8eb30add5a7f"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.py",
+    "bytes": 6114,
+    "sha256": "ceae2b4d74d61434ea20582b21d452b71647751367c19f0d59cf474265f3016d"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.json",
+    "bytes": 1580,
+    "sha256": "1ba5aa6d8373828ec2603fb7eafd14575818f3474ed4361cd5606e542acb2b15"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.json",
+    "bytes": 1074,
+    "sha256": "a8cc395adf1ac1ec4af80fcbfc0f617b1c3c98bce93d77de5bac7866546cacac"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.py",
+    "bytes": 6319,
+    "sha256": "784df761a59d8c98dcf33e8d9a66bed08b3003c3752e2fa2331ddd3089f91460"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py",
+    "bytes": 37172,
+    "sha256": "2755ef1192314d1ba68283a1f5427d5f449a65366814eafe0e82f8f6dc7eced0"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.json",
+    "bytes": 4098,
+    "sha256": "72640bd9849e999aaf6b9d54c8e9e866e906ad7a9c29f8e13a5ab0cb4b4f0132"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.py",
+    "bytes": 2568,
+    "sha256": "6f85a3cbc2f80cf4400cee5a0f31a6e44464569a413766a04b3a2454289816ab"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/turning_recording.py",
+    "bytes": 7644,
+    "sha256": "f2b2c86199cd0147445c8429a95c09dcc625de9a2740ddef241dff9b2064d5c3"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py",
+    "bytes": 4203,
+    "sha256": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.py",
+    "bytes": 5562,
+    "sha256": "69f134cb9924e6a9c96db0af7e739c5339e752108e352e39b06e929feb85d20c"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.py",
+    "bytes": 2705,
+    "sha256": "474eb34069c0b098ed6f139837dd2510c02e8b2c3c4d7c128adee93cd957dac4"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.py",
+    "bytes": 1960,
+    "sha256": "59ef5a695cb3ef333e020e1d8d78affee17956e525b31c8261f15ac6189595b7"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/__init__.py",
+    "bytes": 167,
+    "sha256": "9f26a5febb9a4cb84379166e41bef21c00113e80abda4834a15c80e88bf67ead"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_servo.py",
+    "bytes": 1697,
+    "sha256": "8df96049efa379e6d9c54695a35b333bccfec314a9a8c439b921b0a66a16d341"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.py",
+    "bytes": 4982,
+    "sha256": "027072b8f2bceccf2b47c39e6d9965a45f9e83cdfc7a35c15825655c3eaed0e5"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.py",
+    "bytes": 1952,
+    "sha256": "abf0b1a3151a34cffe263fc93873d86fe35d7110f1be8c0b3765890a70a845ba"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning_run.py",
+    "bytes": 9963,
+    "sha256": "d020b2399d4b5985f782a795c26a456e0e1396a0afa3c5e343ad92a5cdf3f4ac"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.json",
+    "bytes": 2277,
+    "sha256": "c94f1eb2f7de63895cb620854cf690026805aa17dcc580808bb695b3654e1da0"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py",
+    "bytes": 3414,
+    "sha256": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.py",
+    "bytes": 4899,
+    "sha256": "da3a9c3512fdc86f89a405fecdea8c97d0d0722b4a336cdb50172920e4cf7e65"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.json",
+    "bytes": 1609,
+    "sha256": "5d62bb691af454b371c423337e08d7e131937368f613779091a0107f641fd746"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.json",
+    "bytes": 2623,
+    "sha256": "53e95e8cebe47ced17e3bcba234283baa824a1adc298b810d6db90eda4713139"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.json",
+    "bytes": 1533,
+    "sha256": "69ac38021385d0d41b4f9c161d27a74278badced0915c39eb881ce665d24e4eb"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.json",
+    "bytes": 3273,
+    "sha256": "527213616fddf0599725682d7408fe989adec9a64ab57824f09fe6dc8064889b"
+  },
+  {
+    "path": "source_snapshot/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_geometry.py",
+    "bytes": 3164,
+    "sha256": "32fd68dae5bc63563a13d9966d6f89abd6e1e08e52ddc8162a0d3e695ffb38dd"
+  },
+  {
+    "path": "amendment_source/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py",
+    "bytes": 12401,
+    "sha256": "b5db11aafd8145336ec59636834cc8bed2f90428118450464ab5220ce3178dff"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "cases": 13,
+  "raw_recomputed": true,
+  "all_summary_metrics_match": true,
+  "no_historical_write": true,
+  "original_sha_audit": "historical_hash_audit.json"
+}

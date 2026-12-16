@@ -1,0 +1,107 @@
+[
+  {
+    "name": "01_matrix",
+    "png_sha256": "2ee816b6d4a5f981eef015633c4aef5c5715e70d158560f3888ccbe72899afbd",
+    "pdf_sha256": "c86361962e9795907bf36bbf5d3a42ae3bc7d4e0d7a2acb0bbf4fe120754fb21"
+  },
+  {
+    "name": "02_roll_settling",
+    "png_sha256": "3affebe955ef51f48dd2563d01048e61e7766f6459c3832718c98c2ea8ceb6d2",
+    "pdf_sha256": "c9c60dec47667b0b72628aeeaa544f058fe2a64a40eb049b03d01e331b93cb46"
+  },
+  {
+    "name": "03_load_distribution",
+    "png_sha256": "bbb5b9fc0e4e827c5edeb4bbf34ab65bf70fbac5f4d0d05e412de79ee5586532",
+    "pdf_sha256": "9c650de7c6707b5aad674f978c7f2c3d323deb1a5702ea18a1b6143efed3734d"
+  },
+  {
+    "name": "04_contact_points",
+    "png_sha256": "56733dcb57c39b07148b654a12113b7bfe478c776fa51d8f29add9d3c8e3724f",
+    "pdf_sha256": "e1c6511dbdcc7d0036fcdfe31b6c9e53c93beedd53ebe7db1bea8f62de05ed16"
+  },
+  {
+    "name": "05_yaw_contact_frame",
+    "png_sha256": "a7610feface0cea74c4613db17fb151d88d058a9d12fee2c2140b0359429914a",
+    "pdf_sha256": "baad5f8350b1910aa42a36257a3c7b2d1c67c42124d06c655866774e69ff38c9"
+  },
+  {
+    "name": "06_timestep_wheels",
+    "png_sha256": "5ed080faca20ac959c22d651dfe51cbc813d75c8c252af7d28ee38fab7abf897",
+    "pdf_sha256": "43841e52e4bedee7efbe03da6abad711fb7f809c83685652a10823d451224dfb"
+  },
+  {
+    "name": "07_yaw_heading",
+    "png_sha256": "0814fdcb7ad033b00c792f900e23271209f5e71e9d76fd0c2d567f6700c3d8e7",
+    "pdf_sha256": "1d6d521c396c3a7659f95f2ec43acaa720df6ae940ec856a135f0a9c05563a7d"
+  },
+  {
+    "name": "08_kinematic_consistency",
+    "png_sha256": "7ae7c43d8644de91dc43aa9049bf4420654bd927f8afc3f102c983b1f2f67170",
+    "pdf_sha256": "56828012da23362f14fb4adc04ac0a6e4ad09e841e7deecfa81453bb2697f39c"
+  },
+  {
+    "name": "09_wheel_integrals",
+    "png_sha256": "c03d2f8f9b5931cf5e451aca0a396d883632830085da3e5461227a07033c5bf6",
+    "pdf_sha256": "aee94ac0f808e189cf665fd0616e79e8a3940f7a4f26dfd764529a855ef6b9ab"
+  },
+  {
+    "name": "10_contact_gaps",
+    "png_sha256": "fdbdf36a6a3c6ab208032bceb69e158e2b8018de61eb73ef8b39b79cfdc1de89",
+    "pdf_sha256": "30d11d170cb4e30e1939f8261b82c545516608924f3882a98c9cc8a1f4c1761d"
+  },
+  {
+    "name": "11_envelope",
+    "png_sha256": "72859cb3dd9554b2ee2fd43385b1ad94c42c37341d613a62176cf8d866622f71",
+    "pdf_sha256": "bd42d9ba37f8f1d85f8e51d20c202d3c984ff80b693b37ecc6a83b5761d6c08e"
+  },
+  {
+    "name": "12_candidate_wheels",
+    "png_sha256": "27aa173b9790cbb31adbf22ef10897e7253915938afb507315deee1340d5d82c",
+    "pdf_sha256": "a1a914274d952fe39e8b152d5a4b72dc33d6a82901f94c44e854472d8a639e13"
+  },
+  {
+    "name": "13_pi_aw",
+    "png_sha256": "833ffedddab794230b524b09ded375f9b403a7cee661968f55bb5d078c864a77",
+    "pdf_sha256": "311a0c8b604550d347c0a1f383d1d03ce272e80a1a6c4dad304344510df4593c"
+  },
+  {
+    "name": "14_dynamic_capacity",
+    "png_sha256": "4f810301c79fb579ff528298e67793a7a7aea5c2220c0eb8c80fef15d787fbb9",
+    "pdf_sha256": "1ebb5c3db756921e18354847164b17fea2f6a8f8c98bfa1b5169a7bfec8e7cda"
+  },
+  {
+    "name": "15_contact_moments",
+    "png_sha256": "cb68b7a928476477845444be33384a6ea1a6849ad615337fc0323b7b5baae2e7",
+    "pdf_sha256": "861eb9ac5036ff95c94e8e7a4c68985bc0c80c262792d2fa01887085b0b7ea3d"
+  },
+  {
+    "name": "16_speed_coupling",
+    "png_sha256": "364c0af6e770d2ad9aebdf8a09165dfa4aa353857a56566aa7a136695b8abcdd",
+    "pdf_sha256": "24c3a55065404c7e423f152252ea9fe67cd7b5d26fcb3f3e43786c47961464a9"
+  },
+  {
+    "name": "17_recovery",
+    "png_sha256": "4730050cba129f27044c5d7b4db76ad37db815c86b30669dd77dc3c122bbefc3",
+    "pdf_sha256": "d6fe1bbfa64a02c9a69dc864f76ff8cf4b959bb0cf3e7703bd265b188b23182c"
+  },
+  {
+    "name": "18_residual",
+    "png_sha256": "c8a9358a70bcebefe5676119f30e63fc14121bd394ecead07cf40ba4c4224482",
+    "pdf_sha256": "1b496a4051dada22079b16f0a151540f05f4a7a17c3d3e2ffdcab6869ef759f1"
+  },
+  {
+    "name": "19_hold",
+    "png_sha256": "9aa0c3752f357e4ecb74ddc90d3fc83871726dd5e0674eb3f66cc88d41b7e2c6",
+    "pdf_sha256": "1d02c3bd2b338cee49fd0a0f2e57296c887c148dc281d4071fad757260b6d8ba"
+  },
+  {
+    "name": "20_summary",
+    "png_sha256": "5ffc7f4e3e386b26dbc810724fd60b06b5fc84be1d635bb3991c658a859c4751",
+    "pdf_sha256": "f4b33118be3ffbccddcbb0a58af420c319ecaf8af05f994527283398f7497117"
+  },
+  {
+    "name": "21_native_hold_peaks",
+    "png_sha256": "8bce08d3a3f5fc4c6add079029641177e5e7e45b8088f01027b5254947f013d2",
+    "pdf_sha256": "8aad1aacb9b9032363afe36fdf2469e238b20d07629fc1846d43a6b2bb26b135"
+  }
+]

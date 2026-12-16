@@ -1,0 +1,8 @@
+case,body_yaw_transform_max_error_rad_s,maximum_body_roll_rate_rad_s,maximum_body_pitch_rate_rad_s,source,heading_representation_error_rad,float32_representation_budget_rad
+N01,5.808144798447046e-10,0.006388592892260924,0.00319069368328889,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",2.672900586303019e-11,1e-07
+N02,3.476456583544063e-10,0.006422909293781601,0.0029602722397425183,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",2.680960789198765e-11,1e-07
+N03,3.6456601418266565e-09,0.003962386392008284,0.0028306607780390278,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",1.649133179191034e-11,1e-07
+N04,7.45173078797734e-09,0.004496618984209235,0.004032613085540426,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",4.0488171842989473e-10,1e-07
+N05,1.1245727101275027e-09,0.006459728289312122,0.0032349583110076402,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",1.2762056500470464e-07,4.76837158203125e-07
+E01,1.4086373387178774e-09,0.005929778922265904,0.002909500039156762,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",8.099429174221462e-10,1e-07
+E02,2.7040812974193917e-09,0.005372286968270289,0.0026970196316303025,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples",1.2394748925143029e-09,1e-07

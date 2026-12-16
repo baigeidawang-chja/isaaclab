@@ -1,0 +1,32 @@
+{
+  "version": "cobra_3C2_20261215_v1",
+  "physical_start_cap": 4,
+  "physics_dt_s": 0.0005,
+  "servo_dt_s": 0.001,
+  "control_dt_s": 0.05,
+  "seed": 42,
+  "settle_s": 1.0,
+  "offset_m": 0.0,
+  "motion_demand": "V2",
+  "cases": {
+    "G08-D": {"grade": 8, "condition": "dry", "material": [0.8, 0.6], "reuse": "V2-D"},
+    "G08-O07": {"grade": 8, "condition": "oil", "material": [0.1, 0.07], "reuse": null},
+    "G08-O08": {"grade": 8, "condition": "oil", "material": [0.1, 0.08], "reuse": "V2-O"},
+    "G08-O09": {"grade": 8, "condition": "oil", "material": [0.1, 0.09], "reuse": null},
+    "G07-D": {"grade": 7, "condition": "dry", "material": [0.8, 0.6], "reuse": null},
+    "G07-O08": {"grade": 7, "condition": "oil", "material": [0.1, 0.08], "reuse": null}
+  },
+  "run_order": ["G08-D", "G08-O08", "G08-O07", "G08-O09", "G07-D", "G07-O08"],
+  "observation": {"minimum_s": 30.0, "post_exit_s": 2.0, "maximum_s": 75.0},
+  "safety": "Preserve finite-value guard; additionally stop with preserved partial logs if any wheel center leaves the unchanged tile footprint or drops >0.1m below its top. Not a traction failure or online protection.",
+  "windows": "Recorded, effective=min(75,max(30,forward_all_exit+2)), complete50ms floor(effective/.05), historical0-30. Exact interval overlap, no tail extrapolation.",
+  "seam_half_width_m": 0.06,
+  "dynamics_windows_s": [0.05, 0.2],
+  "recovery": "Reuse motion_demand/numerical_reliability descriptive definitions and original progress_failure; no threshold changes.",
+  "hypotheses": [
+    "Negative/zero/positive ideal sliding margin may change motion capability, not necessarily monotonically or permanently.",
+    "Equal dynamic margin from grade or material need not yield equal response: static margin, load and history differ.",
+    "Early low-traction presence evidence need not identify severity or future danger. No paired reference online."
+  ],
+  "limitations": "Sensitivity assumptions, not measured oil/tire calibration. One deterministic run per condition, shared dry counted once. No further physics, tuning, protection, training or3C3."
+}

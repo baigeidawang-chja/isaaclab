@@ -25,7 +25,35 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current development phase:4A-1 completed, await external review
+## Current development phase:4A-2A / first4A-2B complete; STOP for review
+
+2026-12-16 user authorization supersedes the historical waiting clauses ONLY
+for seven differential_sensitivity runs: N01/N02 roll +/-1e-5 on G-S00;
+N03/N04 physics .25ms on G-L03/L12 with fixed1ms servo; N05 yaw+90deg on
+G-L03; E01/E02 candidate low-speed constant .080Nm envelope on G-L03/L12.
+Keep complete historical clocks, USD, kp_x2, contact and solver. No extra smoke,
+repeats, torque increase, controller or training. Independent candidate only;
+historical defaults remain unchanged. Preserve dirty submodules. Finish all
+analysis and archive, then STOP for external review; no commit/push or next node.
+
+Completed2026-12-16 at main@d023a5823166: exactly7 starts, all exit0;
+816300 formal physics steps,3265200 wheel rows,188 offline tests/zero skips,
+21 inspected PNG/vector-PDF figures. Historical13 runs reprocessed read-only.
+N01's positive roll was lost in float32/USD initialization: INVALID variable,
+not evidence of roll insensitivity. Preserve failure, no eighth run. A recorded
+pre-N02 double-quaternion runtime-spawn correction made N02/N05 effective;
+source USD and historical defaults remain unchanged. Thus only6 valid variables.
+E01/E02 actual outer torque increased but differential tracking remains only
+2.897/.689percent and yaw near zero. Full-run contact passes N05 only; half-step
+physics increased contact gaps and did not establish convergence. Motion recovery
+does not remove PI/torque memory. N03/E01 never confirm stopping: post-confirm
+metrics are NA, not zero. No normal-turn calibration or hardware validation.
+See agent/experiments/2026-12-16_cobra_flex_differential_sensitivity.md and
+agent/results/cobra_flex/20261216_4A2AB_r1/README.md. Do not run further physics,
+4A-2Bsecond/4A-2C/4A-3/4B, controllers or training without new authorization.
+The .100/.125/.150Nm proposals and correct-positive-roll repeat are plans only.
+
+## Historical4A-1 completion
 
 Thesis: 《基于本体状态反馈的轮式机器人局部地形适应与恢复策略研究》.
 Industrial circulating-water pump-room skid-steer patrol. Historical commands

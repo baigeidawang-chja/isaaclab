@@ -2,7 +2,27 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current status:4A-1 completed; await external review
+## Current status:4A-2A / first4A-2B completed, waiting review, 2026-12-16
+
+Execute exactly seven registered single-variable differential_sensitivity runs.
+N01/N02 initial roll, N03/N04 fixed-servo finer physics, N05 initial yaw,
+E01/E02 independent envelope-only candidate, no torque increase. Recompute
+historical13 cases read-only; keep separate engineering, numerical, motion and
+hardware credibility gates. No4A-2Bsecond/4A-2C/4A-3/4B/controller/training.
+Output cobra_flex_differential_sensitivity/20261216_4A2AB_r1; stop for review.
+
+Seven launches exited0, but N01 requested positive roll did not reach physics.
+Preserve its failure and pre-N02 initialization-precision amendment; six valid
+single-variable cases, no unregistered rerun.188 tests pass/zero skips,21 figures
+inspected.13 historical cases and frozen sources/USD regressed unchanged.
+E01/E02 increased drive torque and recovered longitudinal speed, NOT turning.
+Smaller physics dt worsened full-run gaps and does not establish convergence.
+Current model remains unsuitable for normal-turn calibration. Only plan bounded
+maximum-torque contrasts and measured-contact-model candidates; no implementation
+of those stages until new approval. Keep complete G01_kp_x2 default unchanged.
+Report: experiments/2026-12-16_cobra_flex_differential_sensitivity.md.
+
+## Historical4A-1 status
 
 Actual start main@442673666d95ea56a69bb55784b3f7a30af277ca; preserve dirty submodules.
 Thesis 《基于本体状态反馈的轮式机器人局部地形适应与恢复策略研究》.

@@ -1,0 +1,72 @@
+[
+  {
+    "case": "N01",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "linear",
+    "planned": {
+      "baseline": "G-S00",
+      "roll_rad": 1e-05
+    },
+    "pose_variable_applied": false
+  },
+  {
+    "case": "N02",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "linear",
+    "planned": {
+      "baseline": "G-S00",
+      "roll_rad": -1e-05
+    },
+    "pose_variable_applied": true
+  },
+  {
+    "case": "N03",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "linear",
+    "planned": {
+      "baseline": "G-L03",
+      "physics_dt_s": 0.00025
+    },
+    "pose_variable_applied": true
+  },
+  {
+    "case": "N04",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "linear",
+    "planned": {
+      "baseline": "G-L12",
+      "physics_dt_s": 0.00025
+    },
+    "pose_variable_applied": true
+  },
+  {
+    "case": "N05",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "linear",
+    "planned": {
+      "baseline": "G-L03",
+      "yaw_rad": 1.5707963267948966
+    },
+    "pose_variable_applied": true
+  },
+  {
+    "case": "E01",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "low_speed_constant_torque_008",
+    "planned": {
+      "baseline": "G-L03",
+      "envelope": "low_speed_constant_torque_008"
+    },
+    "pose_variable_applied": true
+  },
+  {
+    "case": "E02",
+    "complete_config_match_except_registered_dt": true,
+    "actual_envelope": "low_speed_constant_torque_008",
+    "planned": {
+      "baseline": "G-L12",
+      "envelope": "low_speed_constant_torque_008"
+    },
+    "pose_variable_applied": true
+  }
+]

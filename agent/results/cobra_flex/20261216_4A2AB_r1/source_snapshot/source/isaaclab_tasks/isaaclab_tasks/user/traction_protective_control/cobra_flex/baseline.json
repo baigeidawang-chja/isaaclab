@@ -1,0 +1,72 @@
+{
+  "version": "cobra_flex_spec_baseline_20261209_v1",
+  "status": "simulation_assumptions_not_hardware_identification",
+  "geometry": {
+    "wheel_radius_m": 0.03725,
+    "wheelbase_m": 0.154,
+    "physical_track_m": 0.158,
+    "effective_track_m": 0.159,
+    "wheel_width_m": 0.020,
+    "wheel_center_z_in_base_m": 0.003,
+    "body_collision_size_m": [0.200, 0.106, 0.060],
+    "body_com_z_m": 0.030,
+    "total_mass_kg": 2.375,
+    "wheel_mass_kg": 0.0773754,
+    "wheel_inertia_kg_m2": [0.0000614167, 0.0000967193, 0.0000614167],
+    "carrier_mass_kg": 0.020,
+    "carrier_inertia_kg_m2": 0.000001
+  },
+  "actuator": {
+    "kp_nm_per_rad_s": 0.006,
+    "ki_nm_per_rad": 0.010,
+    "torque_limit_nm": 0.080,
+    "response_time_s": 0.005,
+    "antiwindup_time_s": 0.050,
+    "no_load_speed_rad_s": 18.84955592153876,
+    "solver_velocity_limit_rad_s": 50.0,
+    "rigid_angular_limit_rad_s": 50.0,
+    "armature_kg_m2": 0.0,
+    "joint_friction": 0.0
+  },
+  "suspension": {
+    "travel_each_direction_m": 0.015,
+    "stiffness_n_m": 1500.0,
+    "damping_n_s_m": 30.0
+  },
+  "simulation": {
+    "control_dt_s": 0.050,
+    "physics_dt_s": 0.010,
+    "settle_s": 1.0,
+    "seed": 42,
+    "static_friction": 0.8,
+    "dynamic_friction": 0.6,
+    "contact_offset_m": 0.001,
+    "rest_offset_m": 0.0,
+    "solver_position_iterations": 8,
+    "solver_velocity_iterations": 4,
+    "max_vehicle_reference_m_s": 0.53
+  },
+  "feedback": {
+    "period_s": 0.050,
+    "voltage_v": 12.0,
+    "firmware_odometry_diameter_m": 0.0739,
+    "firmware_position_counts_per_turn": 32767,
+    "firmware_slot_s": 0.010,
+    "iq_available": false,
+    "timing_model": "50ms synchronous T=1001 emulator; actual sequential 6-slot LIN polling latency and stale field ages are NOT simulated in v1"
+  },
+  "sources_and_assumptions": {
+    "radius_wheelbase_mass": "Wiki and 2025-04-18 dimension drawing: diameter74.5mm, axle154mm, chassis2375g. 12kg is payload, not total mass.",
+    "physical_track": "Official ROS xacro joint y=+-89mm; wheel STL tread occupies z=0..20mm (left) and -20..0mm(right), rotated roll=pi/2. Tread-center y=+-79mm. Wiki228mm and drawing-derived153mm disagree; actual vehicle measurement pending.",
+    "effective_track": "Cobra_Flex0519/Cobra_Driver/ugv_config.h TRACK_WIDTH=0.159. A nominal firmware value, not identified skid-steer effective track.",
+    "wheel_inertia": "Official ROS wheel macro mass/inertia as initial guess, rotated local-Z axle to simulator +Y. Hardware wheel/rotor inertia unverified; no extra rotor inertia.",
+    "body_mass_inertia": "Official URDF mass sum is only ~0.682kg and omits payload/battery mass. Keep2.375kg total, subtract wheel and assumed carrier masses; box body COM and inertia are simplifications.",
+    "suspension": "Independent vertical prismatic spring/damper replaces unmodeled actual link geometry. Travel, rates and carrier mass/inertia are assumptions.",
+    "motor": "Speed PI -> bounded signed torque -> exact exponential response -> PhysX. Kp,Ki,0.08Nm limit,5ms response and linear motoring torque-speed envelope are simulation assumptions, not manufacturer ratings. 0.15Nm/V remains unit-unconfirmed.",
+    "no_load_and_vehicle_speed": "180rpm=18.85rad/s motor no-load characteristic at12V;0.53m/s is a distinct vehicle reference limit. Neither is a guarantee of actual speed.",
+    "feedback": "T=1001 wheel units0.1rpm; odometry integer cm truncation and voltage*100 confirmed by firmware. Firmware odometry uses front motors1/2, diameter73.9mm, counts32767, delta deadband>10; v1 emulates units and front-wheel angle integration but not all LIN timing/deadband artifacts.",
+    "current": "No Cobra actual-Iq path established. ddsm400_fb consumes speed/position only; ddsm210 current parser belongs to another motor and supplies no Cobra Iq evidence. No torque/Kt current conversion.",
+    "excluded_legacy": "No450rad/s,210rpm,Kt0.23,0.85Nm,12-bit encoder,Car4WD asset or Ackermann steering/MPC.",
+    "contact": "Smooth cylinder tire collision and simplified box chassis; no tread compliance, rolling resistance, battery sag, motor heating or hardware noise. Lateral contact motion is expected in skid steering."
+  }
+}

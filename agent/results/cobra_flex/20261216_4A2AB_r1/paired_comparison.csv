@@ -1,0 +1,8 @@
+case,baseline,command_mapping_identical,common50ms_ramp_max_difference_rad_s,last2_vx_difference_m_s,last2_diff_ratio_change,last2_yaw_difference_rad_s,final_integral_half_difference_nm,stop_hold_original,stop_hold_candidate,comparison_note
+N01,G-S00,True,0.0,0.0,,0.0,0.0,True,True,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+N02,G-S00,True,0.0,3.1697005031805503e-07,,-8.280432931455024e-06,-5.812197059640312e-06,True,True,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+N03,G-L03,True,0.0,0.002323281006887584,0.0706710205730901,0.00040798243534120193,-0.0035675829276443013,False,,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+N04,G-L12,True,0.0,0.0050369075746275055,0.0483258147461387,0.00095973295166,-0.0022881068289280007,False,False,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+N05,G-L03,True,0.0,-0.0001010183058679226,-0.003108541835695299,3.82524572008616e-05,0.00011542625725270012,False,False,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+E01,G-L03,True,0.0,0.025835162140428997,0.013112856077184001,0.00023989057241660192,0.013912079855799606,False,,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats
+E02,G-L12,True,0.0,0.09550582368019969,0.0015611926836701,0.0001330149068709,0.0067691495642066,False,False,N01 requested roll ineffective; N02 initialization corrected; no statistical repeats

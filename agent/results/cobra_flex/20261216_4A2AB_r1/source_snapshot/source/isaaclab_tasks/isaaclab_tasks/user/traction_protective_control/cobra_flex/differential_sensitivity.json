@@ -1,0 +1,16 @@
+{
+  "version": "4A2AB-v1",
+  "max_physical_starts": 7,
+  "order": ["N01", "N02", "N03", "N04", "N05", "E01", "E02"],
+  "cases": {
+    "N01": {"baseline": "G-S00", "roll_rad": 0.00001},
+    "N02": {"baseline": "G-S00", "roll_rad": -0.00001},
+    "N03": {"baseline": "G-L03", "physics_dt_s": 0.00025},
+    "N04": {"baseline": "G-L12", "physics_dt_s": 0.00025},
+    "N05": {"baseline": "G-L03", "yaw_rad": 1.5707963267948966},
+    "E01": {"baseline": "G-L03", "envelope": "low_speed_constant_torque_008"},
+    "E02": {"baseline": "G-L12", "envelope": "low_speed_constant_torque_008"}
+  },
+  "candidate_knee_rad_s": 8.0,
+  "scope": "Seven single-variable runs only. No repeats, smoke, gains/torque-limit/contact changes. Stop after analysis."
+}

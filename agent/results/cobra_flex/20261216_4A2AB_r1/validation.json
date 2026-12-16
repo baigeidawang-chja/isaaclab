@@ -1,0 +1,48 @@
+{
+  "engineering_runs_complete": true,
+  "formal_starts": 7,
+  "exit_success": 7,
+  "physics_steps": 816300,
+  "wheel_rows": 3265200,
+  "original_implementation_unchanged": {
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_run.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.json": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/turning_recording.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": true,
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": true
+  },
+  "actual_sources_match_recorded_amendment": {
+    "N01": true,
+    "N02": true,
+    "N03": true,
+    "N04": true,
+    "N05": true,
+    "E01": true,
+    "E02": true
+  },
+  "all_seven_single_variable_experiments_valid": false,
+  "invalid_initial_pose_cases": [
+    "N01"
+  ],
+  "initialization_amendment_recorded": true,
+  "tests_exit": 0,
+  "tests_command": [
+    "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "scripts/user",
+    "-p",
+    "test_cobra*.py"
+  ],
+  "hardware_validated": false,
+  "numerical_convergence_established": false,
+  "next_stage_started": false,
+  "completed_unix_s": 1797395668.6260262
+}

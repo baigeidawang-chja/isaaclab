@@ -1,0 +1,10 @@
+case,body_yaw_transform_max_error_rad_s,maximum_body_roll_rate_rad_s,maximum_body_pitch_rate_rad_s,source
+G-S00,5.808144798447046e-10,0.006388592892260924,0.00319069368328889,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-L03,1.5881319878965905e-09,0.005929778922265904,0.003000446226344617,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-R03,1.8432851798741434e-09,0.006569155959528837,0.002539656078782169,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-L06,1.6405280571507586e-09,0.005697186933026468,0.0029505526823294308,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-R06,1.4255290767262174e-09,0.005372286968270289,0.002539656078782169,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-L09,1.3003935450152382e-09,0.006184000234675559,0.0028546571476956713,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-R09,1.718033235641181e-09,0.005945975654614736,0.0030801999643732736,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-L12,1.880736799804439e-09,0.005372286968270289,0.0033040053375880123,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"
+G-R12,1.9245967640760253e-09,0.0058196629741436925,0.00285576689332789,"Independent base-body COM angular velocity transformed with recorded root quaternion,10ms samples"

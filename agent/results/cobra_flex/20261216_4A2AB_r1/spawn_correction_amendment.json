@@ -1,0 +1,21 @@
+{
+  "created_unix_s": 1797390456.5752404,
+  "affected_cases": [
+    "N02",
+    "N05"
+  ],
+  "remaining_zero_orientation_cases_unchanged": [
+    "N03",
+    "N04",
+    "E01",
+    "E02"
+  ],
+  "old_sha256": "8fcf44d541e510897a0a6dcf1f6f8b7ddb27b5454047432b191ecf61ddde328a",
+  "new_sha256": "b5db11aafd8145336ec59636834cc8bed2f90428118450464ab5220ce3178dff",
+  "path": "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py",
+  "source_usd_untouched": true,
+  "reason": "Generic spawn float32 quaternion rounds w to1; USD decomposition drops1e-5rad. Preserve double precision at runtime root before physics.",
+  "N01": "Completed trajectory must remain invalid roll perturbation, no rerun authorized",
+  "validation": "spawn_precision_audit.json: isolated USD in-memory, no physics starts",
+  "max_total_starts": 7
+}

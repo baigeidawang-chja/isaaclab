@@ -1,0 +1,34 @@
+{
+  "stage": "3B-R",
+  "physical_start_cap": 4,
+  "runs": [
+    {"id": "R01", "offset_m": 0.0, "condition": "dry"},
+    {"id": "R02", "offset_m": 0.0, "condition": "oil"},
+    {"id": "R03", "offset_m": -0.05, "condition": "dry"},
+    {"id": "R04", "offset_m": -0.05, "condition": "oil"}
+  ],
+  "physics_dt_s": 0.00025,
+  "servo_period_s": 0.001,
+  "control_dt_s": 0.05,
+  "duration_s": 30.0,
+  "settle_s": 1.0,
+  "seed": 42,
+  "recovery": {
+    "original_ratio": 0.5,
+    "sustained_s": 1.0,
+    "near_reference_band_m_s": 0.01,
+    "near_reference_sustained_s": 1.0,
+    "definition": "Descriptions only. First good interval is not sustained recovery. Re-failure means any later eligible bad interval, separately from a confirmed 20-interval failure. Sustained recovery must remain above threshold to the end and last >=1s. Deficit integrates max(expected-actual,0) over eligible intervals."
+  },
+  "divergence": {
+    "common_period_s": 0.05,
+    "sustained_s": 0.15,
+    "position_m": 0.001,
+    "speed_m_s": 0.005,
+    "wheel_rad_s": 0.05,
+    "definition": "Offline descriptive resolution, not a new failure/detection threshold. First >=0.15s continuous span on common physical timestamps. Also report first machine-level difference and settled-state difference."
+  },
+  "momentum_windows_s": [0.05, 0.2],
+  "late_windows_s": [[14.0, 15.0], [15.0, 17.0], [28.0, 30.0]],
+  "restrictions": "No brake/probe/control/3C, no physical retries beyond four starts, no changes to frozen physical parameters or historical raw data. Existing preentry thresholds and phases unchanged."
+}
