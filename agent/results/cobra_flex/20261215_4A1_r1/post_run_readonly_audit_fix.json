@@ -1,0 +1,9 @@
+{
+  "path": "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_audit.py",
+  "before_sha256": "bb414f64196c036dcf070df99189b8a782745a1efa1167a3ce0330adc16ad868",
+  "after_sha256": "2c6e57e47ebaac79c96e0d58f745c644cea1621595190bf2d7600a4b398d165e",
+  "modified_after_all_physical_exits": true,
+  "scope": "Read-only bbox query includes invisible guide collisions; no source USD or simulator state modified",
+  "raw_v1_audits_preserved": true,
+  "independent_validation": "geometry_audit_current.json and geometry_audit_corrected.json"
+}

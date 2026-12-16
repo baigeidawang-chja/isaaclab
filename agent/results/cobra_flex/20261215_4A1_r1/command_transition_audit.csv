@@ -1,0 +1,14 @@
+case,first_nonzero_planner_yaw_send_s,first_nonzero_decoded_diff_send_s,first_equal_wheel_packet_after_turn_s,first_final_zero_packet_s,note
+A-L03,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+A-R03,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+A-L12,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+A-R12,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-S00,,,,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-L03,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-R03,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-L06,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-R06,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-L09,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-R09,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-L12,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately
+G-R12,17.3,17.35,33.35,40.3,Protocol quantization and50ms interval averaging; continuous schedule boundaries retained separately

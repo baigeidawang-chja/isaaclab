@@ -1,0 +1,324 @@
+{
+  "bodies": [
+    {
+      "path": "/CobraFlex/base_link",
+      "mass_kg": 1.430999994277954,
+      "origin_m": [
+        0.0,
+        0.0,
+        0.03725
+      ],
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.02449999935925007
+      ],
+      "com_world_m": [
+        0.0,
+        0.0,
+        0.06174999935925007
+      ],
+      "diagonal_inertia_kg_m2": [
+        0.0020211683586239815,
+        0.005130731035023928,
+        0.006430436857044697
+      ],
+      "principal_axes": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/wheel_FL",
+      "mass_kg": 0.23600000143051147,
+      "origin_m": [
+        0.07699999999999999,
+        0.07649999999999998,
+        0.03725
+      ],
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "com_world_m": [
+        0.07699999999999999,
+        0.07649999999999998,
+        0.03725
+      ],
+      "diagonal_inertia_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/wheel_FR",
+      "mass_kg": 0.23600000143051147,
+      "origin_m": [
+        0.07700000000000033,
+        -0.07650000000000001,
+        0.03724999999999999
+      ],
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "com_world_m": [
+        0.07700000000000033,
+        -0.07650000000000001,
+        0.03724999999999999
+      ],
+      "diagonal_inertia_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/wheel_RL",
+      "mass_kg": 0.23600000143051147,
+      "origin_m": [
+        -0.07700000000000001,
+        0.07650000000000001,
+        0.03725
+      ],
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "com_world_m": [
+        -0.07700000000000001,
+        0.07650000000000001,
+        0.03725
+      ],
+      "diagonal_inertia_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/wheel_RR",
+      "mass_kg": 0.23600000143051147,
+      "origin_m": [
+        -0.07699999999999999,
+        -0.07650000000000001,
+        0.03725
+      ],
+      "com_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "com_world_m": [
+        -0.07699999999999999,
+        -0.07650000000000001,
+        0.03725
+      ],
+      "diagonal_inertia_kg_m2": [
+        8.973285730462521e-05,
+        0.00016373237303923815,
+        8.973285730462521e-05
+      ],
+      "principal_axes": "(1, 0, 0, 0)"
+    }
+  ],
+  "collisions": [
+    {
+      "path": "/CobraFlex/base_link/collision",
+      "type": "Cube",
+      "bbox_min_m": [
+        -0.10000000149011612,
+        -0.05900000035762787,
+        0.03425000014901161
+      ],
+      "bbox_max_m": [
+        0.10000000149011612,
+        0.05900000035762787,
+        0.08924999985098839
+      ],
+      "bbox_center_m": [
+        0.0,
+        0.0,
+        0.06175
+      ],
+      "attributes": {
+        "physics:collisionEnabled": "True",
+        "physxCollision:contactOffset": "0.0010000000474974513",
+        "physxCollision:restOffset": "0.0"
+      }
+    },
+    {
+      "path": "/CobraFlex/wheel_FL/collision",
+      "type": "Cylinder",
+      "bbox_min_m": [
+        0.039749999016523346,
+        0.0665000002235174,
+        -9.834766404037687e-10
+      ],
+      "bbox_max_m": [
+        0.11425000098347662,
+        0.08649999977648257,
+        0.07450000098347664
+      ],
+      "bbox_center_m": [
+        0.07699999999999999,
+        0.07649999999999998,
+        0.037250000000000005
+      ],
+      "attributes": {
+        "physics:collisionEnabled": "True",
+        "physxCollision:contactOffset": "0.0010000000474974513",
+        "physxCollision:restOffset": "0.0"
+      }
+    },
+    {
+      "path": "/CobraFlex/wheel_FR/collision",
+      "type": "Cylinder",
+      "bbox_min_m": [
+        0.03974999901652369,
+        -0.0864999997764826,
+        -9.834766473426626e-10
+      ],
+      "bbox_max_m": [
+        0.11425000098347697,
+        -0.06650000022351743,
+        0.07450000098347663
+      ],
+      "bbox_center_m": [
+        0.07700000000000033,
+        -0.07650000000000001,
+        0.03724999999999999
+      ],
+      "attributes": {
+        "physics:collisionEnabled": "True",
+        "physxCollision:contactOffset": "0.0010000000474974513",
+        "physxCollision:restOffset": "0.0"
+      }
+    },
+    {
+      "path": "/CobraFlex/wheel_RL/collision",
+      "type": "Cylinder",
+      "bbox_min_m": [
+        -0.11425000098347665,
+        0.06650000022351743,
+        -9.834766404037687e-10
+      ],
+      "bbox_max_m": [
+        -0.039749999016523374,
+        0.0864999997764826,
+        0.07450000098347664
+      ],
+      "bbox_center_m": [
+        -0.07700000000000001,
+        0.07650000000000001,
+        0.037250000000000005
+      ],
+      "attributes": {
+        "physics:collisionEnabled": "True",
+        "physxCollision:contactOffset": "0.0010000000474974513",
+        "physxCollision:restOffset": "0.0"
+      }
+    },
+    {
+      "path": "/CobraFlex/wheel_RR/collision",
+      "type": "Cylinder",
+      "bbox_min_m": [
+        -0.11425000098347662,
+        -0.0864999997764826,
+        -9.834766404037687e-10
+      ],
+      "bbox_max_m": [
+        -0.039749999016523346,
+        -0.06650000022351743,
+        0.07450000098347664
+      ],
+      "bbox_center_m": [
+        -0.07699999999999999,
+        -0.07650000000000001,
+        0.037250000000000005
+      ],
+      "attributes": {
+        "physics:collisionEnabled": "True",
+        "physxCollision:contactOffset": "0.0010000000474974513",
+        "physxCollision:restOffset": "0.0"
+      }
+    }
+  ],
+  "joints": [
+    {
+      "path": "/CobraFlex/Joints/wheel_FL_joint",
+      "axis": "Y",
+      "local_pos0": [
+        0.07699999958276749,
+        0.07649999856948853,
+        0.0
+      ],
+      "local_pos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_FR_joint",
+      "axis": "Y",
+      "local_pos0": [
+        0.07699999958276749,
+        -0.07649999856948853,
+        -6.938893903907228e-18
+      ],
+      "local_pos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_RL_joint",
+      "axis": "Y",
+      "local_pos0": [
+        -0.07699999958276749,
+        0.07649999856948853,
+        0.0
+      ],
+      "local_pos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/CobraFlex/Joints/wheel_RR_joint",
+      "axis": "Y",
+      "local_pos0": [
+        -0.07699999958276749,
+        -0.07649999856948853,
+        0.0
+      ],
+      "local_pos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rot0": "(1, 0, 0, 0)",
+      "local_rot1": "(1, 0, 0, 0)"
+    }
+  ],
+  "mass_kg": 2.375,
+  "system_com_source_m": [
+    3.2138034923359796e-17,
+    -1.460819769243627e-18,
+    0.052011894291745984
+  ],
+  "note": "Authored geometry and COM, not a tire-contact calibration. Bounding-box center is not mass center."
+}

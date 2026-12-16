@@ -1,0 +1,14 @@
+case,path,steps,physics_steps,wheel_physics_rows,settling_steps,duration_s,wall_time_s,termination_reason,exit_code,airborne
+A-L03,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-L03,907,90700,362800,2000,45.35,580.3514443890017,evaluation_horizon,0,True
+A-R03,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R03,907,90700,362800,2000,45.35,576.2435967630008,evaluation_horizon,0,True
+A-L12,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-L12,907,90700,362800,2000,45.35,574.3153197779902,evaluation_horizon,0,True
+A-R12,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R12,907,90700,362800,2000,45.35,451.80357851300505,evaluation_horizon,0,True
+G-S00,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-S00,907,90700,362800,2000,45.35,479.08503668301273,evaluation_horizon,0,False
+G-L03,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L03,907,90700,362800,2000,45.35,475.6733583280002,evaluation_horizon,0,False
+G-R03,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R03,907,90700,362800,2000,45.35,470.99633470000117,evaluation_horizon,0,False
+G-L06,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L06,907,90700,362800,2000,45.35,476.0644313619996,evaluation_horizon,0,False
+G-R06,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R06,907,90700,362800,2000,45.35,472.583711165993,evaluation_horizon,0,False
+G-L09,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L09,907,90700,362800,2000,45.35,472.30929033100256,evaluation_horizon,0,False
+G-R09,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R09,907,90700,362800,2000,45.35,476.7032071010035,evaluation_horizon,0,False
+G-L12,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L12,907,90700,362800,2000,45.35,476.15002706399537,evaluation_horizon,0,False
+G-R12,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R12,907,90700,362800,2000,45.35,474.07998515298823,evaluation_horizon,0,False

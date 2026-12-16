@@ -2,7 +2,27 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Active objective: pump-room patrol, causal interaction anomaly and task risk
+## Current status:4A-1 completed; await external review
+
+Actual start main@442673666d95ea56a69bb55784b3f7a30af277ca; preserve dirty submodules.
+Thesis 《基于本体状态反馈的轮式机器人局部地形适应与恢复策略研究》.
+Execute thirteen frozen-physics air/ground15s differential plateaus, audit4A PI
+history and contact mechanics, official motor assumptions and geometry. No tuning.
+Research order:4A(done, ability/contact failed),4A-1(completed diagnosis),4A-2physical-model
+reasonableness,4A-3normal-turn calibration/basic feedback,4Bterrain-demand pairs,
+4Cideal external-localization navigation contrast,4Dfeedback/demand intervention,
+5normal response,6anomaly,7risk,8adaptation/recovery,9hardware.
+All13 registered starts completed,1179100 formal physics steps,173 offline
+tests pass/zero skips,18 inspected PNG/PDF figures. Airborne tracking passes,
+ground turning does not: last2s differential ratio.533-1.995percent. Full-run
+contact gates fail all9 ground cases;6 lose strict holding after confirmation.
+Longer integration reaches torque limits without establishing useful yaw.
+Motor capacity and rigid contact remain uncalibrated/coupled hypotheses.
+See experiments/2026-12-16_cobra_flex_differential_diagnosis.md and its bundle.
+STOP for review. All later work, including the proposed bounded single-variable
+contact/numerical/envelope tests, is planning only. Do not automatically run it.
+
+## Historical4A objective: pump-room patrol, causal interaction anomaly and task risk
 
 2026-12-15 explicit user supersession, actual main@086c4a68efab:
 execute only4A dry straight/turn ability. Temporal proprioception -> abnormal

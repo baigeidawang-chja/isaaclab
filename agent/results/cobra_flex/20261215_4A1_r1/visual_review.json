@@ -1,0 +1,241 @@
+{
+  "reviewed_unix_s": 1797354743.2564871,
+  "count": 18,
+  "figures": [
+    {
+      "name": "01_force_schematic",
+      "png_sha256": "8b85405d4635286cb38083375ff910bbd9b7e2bd7203b1756ae8c676635a2bec",
+      "pdf_sha256": "674c092e23e5388d8dd922482ae8d099c36680c53c94c90258bdf5a5ca50f618",
+      "pixels": [
+        3123,
+        2134
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "02_air_ground_wheels",
+      "png_sha256": "8994c47b1f0e17ac59e903292fb1ea14d3da3312a3b987f7e9af17e405339e11",
+      "pdf_sha256": "c9d48145480cad9f348b0cc56faae79be27fccb6b472db9601fb799bddca85fe",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "03_side_wheels",
+      "png_sha256": "d620c3b9ec3df436c07e522147bd2d6fbdaf0785cec8e37d20673256bf6afa34",
+      "pdf_sha256": "9760070be496bf29f673eecdb1d5d91c0ddde40aedf859d49f9c1c62b42f5b17",
+      "pixels": [
+        3634,
+        3754
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "04_differential",
+      "png_sha256": "b9dd91b865f499ebb82a680ecc66c4d0e2775c32dab476fc7c0b7269467b66d6",
+      "pdf_sha256": "93509f61c607ce226af8af17f81edff3544122ac3f91f3446bb843d2dece9bb1",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "05_ratio",
+      "png_sha256": "7ab8b53f2e4d2a92aab53c0c3d10a027da6df1891805a0b8f65f4c94df23ba7c",
+      "pdf_sha256": "4cc97bcd356f0594b6430ea71d406b327a2274a9e6a0ae7f2341cd93e5c64409",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "06_yaw",
+      "png_sha256": "473e9d0b533dfd6d016e019e3edfe6a06b749574113877eacf19df87e14b844c",
+      "pdf_sha256": "8a85fe27475518f5cdfc99f0b83774e7a6213ea6160c11b77d4069af9e04a198",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "07_xy",
+      "png_sha256": "23b575751f168b6ca36ddceda133a6e3174ac82a80fd9834eef4db02a905f50c",
+      "pdf_sha256": "bfa9ab9b42283644df2cadcd5bf31f5b7f5a54d2e7ae22c657c03a900193fde6",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "08_pi",
+      "png_sha256": "9918363d6477db2bf4881c713f0f28e193f53cfbdd56b134512d221f8da86fe1",
+      "pdf_sha256": "c3a5f9b2df766ac8486f808b59191d54586e3f45c9595f113b65c8b2e93d573d",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "09_torque",
+      "png_sha256": "a4c9c7e35c5aba4ae94a4781f76b94d11c0e2afbb107d21396d531611cabdc4a",
+      "pdf_sha256": "d7dd0142ea36ca078e3ba1db240bfa06e36bf82300c7fbfc2a979a15167e36b3",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "10_contact_moments",
+      "png_sha256": "b69ad849b2e45b07f68c704271a0836738e79f32ddd18331a0a77858f8d8300e",
+      "pdf_sha256": "28774e619f112320dd1ab38756dad7f67a9ad203392a21cdd93fa695913f9c4d",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "11_momentum",
+      "png_sha256": "859d3a0f0b88611c9ba9fec4e8d14f5c1468bfb2570f7a253c77edff1f76dce2",
+      "pdf_sha256": "574c1da4b16754b5f0b07e91ea8e80bb39bc4964c5e0726acc3c2aa1ac1e3118",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "12_normal_points",
+      "png_sha256": "dbf681adb3bc9b31047768a2fa7c9867c1941e7028eef40015394084d4392aa1",
+      "pdf_sha256": "e667d48bdce50746a1b936d2c8f4e2fe4668f1c9574c7fa7611cbde9c4faf1b7",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "13_mismatch",
+      "png_sha256": "1621e66c47d530ad49a79a0c0c210a175abd13725055f8799322251c79dcb5ca",
+      "pdf_sha256": "0fae031ba80be23256d292c405c2ee3eb95e459b95d60fdca1934608888a0fe1",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "14_prefixes",
+      "png_sha256": "95aa5ef7da27323f079a32f554051e55b4eedb7a3a8213a23f0e8c49f28005ca",
+      "pdf_sha256": "82a88bf320a4dca69e3b53eb1f325100db047e49c37dcf061a8e5c689f609ed2",
+      "pixels": [
+        3634,
+        1894
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "15_withdrawal",
+      "png_sha256": "a5e578934ab6c04ba7a683ecdbdb3bcdff9ec4e4e0cb0973657e5afcdbd1e6a8",
+      "pdf_sha256": "698c1b5f95cd191da761991114517bdd415d14b0e3f79c894b01206e164d43e7",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "16_summary",
+      "png_sha256": "aad45b3c8987d9df18c91eb5fe46d408d3c493334e91f9c44543baa56f0d69d3",
+      "pdf_sha256": "a89ba7062b3d213188fc0903a090db6087a7cbb79af2be3c477c4f84a3f92a05",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "17_historical_prefix",
+      "png_sha256": "3b6147a0de5ab2ce8d97bede7e0d036ff650e41ea3315fe7bc372e972cef8676",
+      "pdf_sha256": "67e85128a0eb4cdf7710813b2ca29bf2dbff90cd59986be4e1ab47d26fff06ac",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    },
+    {
+      "name": "18_raw_hold_exits",
+      "png_sha256": "1bb05d3a31a0155706901483939b009f47ced1422c2d2e2e98e654a7dcbc31df",
+      "pdf_sha256": "682095ca8eac177e620fbcde735601c0d3978c9b4204195462da257e491d3aaa",
+      "pixels": [
+        3634,
+        2824
+      ],
+      "visual_inspection": true,
+      "axis_units_checked": true,
+      "case_labels_checked": true,
+      "notes": "01 wheel/body axes corrected; 05 separate plateau zoom; 07 equal-aspect XY plus millimeter/degree panels; 08-10 event labels outside curves; 13 case specified; 18 raw0.5ms hold exits. No smoothing used for acceptance."
+    }
+  ],
+  "scope": "Direct visual inspection of every PNG; PDFs share same figures and header/hash checked"
+}

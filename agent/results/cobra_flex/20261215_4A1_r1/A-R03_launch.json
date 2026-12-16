@@ -1,0 +1,17 @@
+{
+  "id": "A-R03",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "differential_diagnosis",
+    "--diagnosis-case",
+    "A-R03",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R03"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario differential_diagnosis --diagnosis-case A-R03 --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R03",
+  "start_unix_s": 1797348091.833984
+}

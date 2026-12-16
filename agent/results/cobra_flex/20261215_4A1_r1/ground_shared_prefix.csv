@@ -1,0 +1,9 @@
+case,reference,common_end_s,initial_equal,body_max_difference,wheel_state_max_difference
+G-L03,G-S00,17.3,True,0.0,0.0
+G-R03,G-S00,17.3,True,0.0,0.0
+G-L06,G-S00,17.3,True,0.0,0.0
+G-R06,G-S00,17.3,True,0.0,0.0
+G-L09,G-S00,17.3,True,0.0,0.0
+G-R09,G-S00,17.3,True,0.0,0.0
+G-L12,G-S00,17.3,True,0.0,0.0
+G-R12,G-S00,17.3,True,0.0,0.0

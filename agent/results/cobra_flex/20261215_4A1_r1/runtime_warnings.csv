@@ -1,0 +1,53 @@
+case,line
+A-L03,"2026-12-15 15:11:48 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+A-L03,2026-12-15 15:11:48 [242ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+A-L03,2026-12-15 15:11:49 [517ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+A-L03,"2026-12-15 15:11:50 [2,158ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+A-R03,"2026-12-15 15:21:31 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+A-R03,2026-12-15 15:21:32 [238ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+A-R03,2026-12-15 15:21:32 [510ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+A-R03,"2026-12-15 15:21:34 [2,136ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+A-L12,"2026-12-15 15:31:11 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+A-L12,2026-12-15 15:31:11 [246ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+A-L12,2026-12-15 15:31:11 [520ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+A-L12,"2026-12-15 15:31:13 [2,226ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+A-R12,"2026-12-15 15:40:48 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+A-R12,2026-12-15 15:40:48 [252ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+A-R12,2026-12-15 15:40:49 [509ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+A-R12,"2026-12-15 15:40:50 [2,142ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-S00,"2026-12-15 15:48:23 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-S00,2026-12-15 15:48:23 [236ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-S00,2026-12-15 15:48:23 [492ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-S00,"2026-12-15 15:48:25 [2,054ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-L03,"2026-12-15 15:56:25 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-L03,2026-12-15 15:56:25 [240ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-L03,2026-12-15 15:56:25 [499ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-L03,"2026-12-15 15:56:27 [2,083ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-R03,"2026-12-15 16:04:23 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-R03,2026-12-15 16:04:24 [245ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-R03,2026-12-15 16:04:24 [509ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-R03,"2026-12-15 16:04:26 [2,171ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-L06,"2026-12-15 16:12:17 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-L06,2026-12-15 16:12:18 [238ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-L06,2026-12-15 16:12:18 [499ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-L06,"2026-12-15 16:12:19 [2,073ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-R06,"2026-12-15 16:20:16 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-R06,2026-12-15 16:20:17 [247ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-R06,2026-12-15 16:20:17 [511ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-R06,"2026-12-15 16:20:18 [2,094ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-L09,"2026-12-15 16:28:12 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-L09,2026-12-15 16:28:12 [241ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-L09,2026-12-15 16:28:12 [502ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-L09,"2026-12-15 16:28:14 [2,075ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-R09,"2026-12-15 16:36:07 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-R09,2026-12-15 16:36:07 [250ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-R09,2026-12-15 16:36:08 [509ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-R09,"2026-12-15 16:36:09 [2,090ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-L12,"2026-12-15 16:44:07 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-L12,2026-12-15 16:44:07 [250ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-L12,2026-12-15 16:44:07 [510ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-L12,"2026-12-15 16:44:09 [2,098ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"
+G-R12,"2026-12-15 16:52:06 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available."
+G-R12,2026-12-15 16:52:06 [241ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+G-R12,2026-12-15 16:52:06 [504ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+G-R12,"2026-12-15 16:52:08 [2,084ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: Intel(R) Graphics (RPL-S)"

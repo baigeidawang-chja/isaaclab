@@ -1,0 +1,75 @@
+{
+  "index.json": [
+    {
+      "name": "cobra_flex.html",
+      "url": "https://www.waveshare.net/wiki/Cobra_Flex",
+      "access_unix_s": 1797348373.941984,
+      "status": 200,
+      "final_url": "https://www.waveshare.net/wiki/Cobra_Flex",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 66913,
+      "sha256": "321d0f1896b657d34b1f81f222a659c95806fc7baafea751f995bf2e938500ae"
+    },
+    {
+      "name": "ddsm400.html",
+      "url": "https://www.waveshare.net/wiki/DDSM400",
+      "access_unix_s": 1797348380.1239405,
+      "status": 200,
+      "final_url": "https://www.waveshare.net/wiki/DDSM400",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 88935,
+      "sha256": "9f17fd86e44ffad2c89906089a843493842a96561ad7e7e62ff1c5439e08de82"
+    },
+    {
+      "name": "mandow2007.pdf",
+      "url": "https://babel.isa.uma.es/_utils/downloads/logdownloads.php?f=downloads%2Fjafma%2Fpapers%2Fmandow2007ekw.pdf&t=pdf&u=jafma",
+      "access_unix_s": 1797348383.5521502,
+      "status": 200,
+      "final_url": "https://babel.isa.uma.es/_utils/downloads/logdownloads.php?f=downloads%2Fjafma%2Fpapers%2Fmandow2007ekw.pdf&t=pdf&u=jafma",
+      "content_type": "application/pdf",
+      "bytes": 261631,
+      "sha256": "f2e08fbcc1a9435f8d1951931beac9b2a181124ceb8289d0e5e1aa822b83595f"
+    },
+    {
+      "name": "kozlowski2004.pdf",
+      "url": "https://www.amcs.uz.zgora.pl/?action=download&pdf=AMCS_2004_14_4_5.pdf",
+      "access_unix_s": 1797348389.9678311,
+      "status": 200,
+      "final_url": "https://www.amcs.uz.zgora.pl/?action=download&pdf=AMCS_2004_14_4_5.pdf",
+      "content_type": "application/pdf",
+      "error": "ValueError('Not a PDF response')"
+    },
+    {
+      "name": "yu2009.pdf",
+      "url": "https://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_IROS_2009/papers/0407.pdf",
+      "access_unix_s": 1797348395.099295,
+      "status": 200,
+      "final_url": "https://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_IROS_2009/papers/0407.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1823025,
+      "sha256": "280ecdab611348074d22b7dfdeb50d9be8e4ef13cbb16ec687522b829402fa95"
+    },
+    {
+      "name": "physx54_dynamics.html",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.0/docs/RigidBodyDynamics.html",
+      "access_unix_s": 1797348398.550045,
+      "status": 200,
+      "final_url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.0/docs/RigidBodyDynamics.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 128155,
+      "sha256": "ded864e01d1574ff821a11a4cd32017a247f12cb79055c908094bbdf7c68f802"
+    },
+    {
+      "name": "nxp_an13038.pdf",
+      "url": "https://www.nxp.com/docs/en/application-note/AN13038.pdf",
+      "access_unix_s": 1797348401.191055,
+      "error": "<HTTPError 404: 'Not Found'>"
+    }
+  ],
+  "kozlowski_archive_fetch.json": {
+    "url": "https://matwbn.icm.edu.pl/ksiazki/amc/amc14/amc1445.pdf",
+    "access_unix_s": 1797348430.0781758,
+    "bytes": 2217919,
+    "sha256": "0d2f9df88a9515d47b32c349a81faeb38feb9c8c5f90912ddeebf1fa39932697"
+  }
+}

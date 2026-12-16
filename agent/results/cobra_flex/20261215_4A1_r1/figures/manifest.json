@@ -1,0 +1,212 @@
+[
+  {
+    "name": "01_force_schematic",
+    "cases": [],
+    "png_sha256": "8b85405d4635286cb38083375ff910bbd9b7e2bd7203b1756ae8c676635a2bec",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "02_air_ground_wheels",
+    "cases": [
+      "A-L03",
+      "A-R03",
+      "A-L12",
+      "A-R12",
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "8994c47b1f0e17ac59e903292fb1ea14d3da3312a3b987f7e9af17e405339e11",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "03_side_wheels",
+    "cases": [
+      "G-L03",
+      "G-L06",
+      "G-L09",
+      "G-L12"
+    ],
+    "png_sha256": "d620c3b9ec3df436c07e522147bd2d6fbdaf0785cec8e37d20673256bf6afa34",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "04_differential",
+    "cases": [
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "b9dd91b865f499ebb82a680ecc66c4d0e2775c32dab476fc7c0b7269467b66d6",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "05_ratio",
+    "cases": [
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "7ab8b53f2e4d2a92aab53c0c3d10a027da6df1891805a0b8f65f4c94df23ba7c",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "06_yaw",
+    "cases": [
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "473e9d0b533dfd6d016e019e3edfe6a06b749574113877eacf19df87e14b844c",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "07_xy",
+    "cases": [
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "23b575751f168b6ca36ddceda133a6e3174ac82a80fd9834eef4db02a905f50c",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "08_pi",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "9918363d6477db2bf4881c713f0f28e193f53cfbdd56b134512d221f8da86fe1",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "09_torque",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "a4c9c7e35c5aba4ae94a4781f76b94d11c0e2afbb107d21396d531611cabdc4a",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "10_contact_moments",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "b69ad849b2e45b07f68c704271a0836738e79f32ddd18331a0a77858f8d8300e",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "11_momentum",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "859d3a0f0b88611c9ba9fec4e8d14f5c1468bfb2570f7a253c77edff1f76dce2",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "12_normal_points",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "dbf681adb3bc9b31047768a2fa7c9867c1941e7028eef40015394084d4392aa1",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "13_mismatch",
+    "cases": [
+      "G-L12"
+    ],
+    "png_sha256": "1621e66c47d530ad49a79a0c0c210a175abd13725055f8799322251c79dcb5ca",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "14_prefixes",
+    "cases": [
+      "G-L03",
+      "G-L06",
+      "G-L09",
+      "G-L12"
+    ],
+    "png_sha256": "95aa5ef7da27323f079a32f554051e55b4eedb7a3a8213a23f0e8c49f28005ca",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "15_withdrawal",
+    "cases": [
+      "G-L03",
+      "G-L12"
+    ],
+    "png_sha256": "a5e578934ab6c04ba7a683ecdbdb3bcdff9ec4e4e0cb0973657e5afcdbd1e6a8",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "16_summary",
+    "cases": [
+      "G-S00",
+      "G-L03",
+      "G-R03",
+      "G-L06",
+      "G-R06",
+      "G-L09",
+      "G-R09",
+      "G-L12",
+      "G-R12"
+    ],
+    "png_sha256": "aad45b3c8987d9df18c91eb5fe46d408d3c493334e91f9c44543baa56f0d69d3",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "17_historical_prefix",
+    "cases": [
+      "D15-L",
+      "D15-R",
+      "G-L03",
+      "G-R03"
+    ],
+    "png_sha256": "3b6147a0de5ab2ce8d97bede7e0d036ff650e41ea3315fe7bc372e972cef8676",
+    "source": "Measured10ms diagnostic series unless labeled schematic or window statistics; acceptance uses raw0.5ms"
+  },
+  {
+    "name": "18_raw_hold_exits",
+    "cases": [
+      "G-L03",
+      "G-R09"
+    ],
+    "png_sha256": "1bb05d3a31a0155706901483939b009f47ced1422c2d2e2e98e654a7dcbc31df",
+    "source": "Raw0.5ms physics samples"
+  }
+]

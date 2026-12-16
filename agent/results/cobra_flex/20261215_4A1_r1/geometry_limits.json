@@ -1,0 +1,8 @@
+{
+  "collision_audit": "geometry_audit_corrected.json replaces invalid invisible-guide bbox fields ONLY",
+  "raw_audit_kept": true,
+  "no_physics_changes": true,
+  "rotor_mass_status": "Each wheel .236kg is full motor mass, not independently identified rotating mass",
+  "source_geometry": "Centered Y-cylinder radius.03725m,width.020m,mirror symmetric; mapping retains original.03724474087357522m",
+  "moment_limit": "Detailed10ms samples and approximate wheel-axis force estimate cannot certify exact angular momentum closure."
+}

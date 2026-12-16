@@ -4,8 +4,10 @@
 
 This repository is an Ubuntu-based wheeled-robot control research project built on NVIDIA Isaac Lab.
 
-The active research line is **Cobra Flex four-wheel differential-drive local
-low-traction protective control**. Car4WD, Ackermann MPC, and PPO experiments
+The active research line is **Cobra Flex proprioceptive local terrain
+adaptation and motion/task recovery for industrial pump-room patrol**.
+Local low traction remains a research condition, not the entire objective.
+Car4WD, Ackermann MPC, and PPO experiments
 remain historical baselines, not the current vehicle or default algorithm.
 
 The project studies command following, low-traction locomotion, proprioceptive state estimation, failure prediction, and protective control for a wheeled robot.
@@ -23,7 +25,37 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current development phase (2026-12-15 user supersession)
+## Current development phase:4A-1 completed, await external review
+
+Thesis: 《基于本体状态反馈的轮式机器人局部地形适应与恢复策略研究》.
+Industrial circulating-water pump-room skid-steer patrol. Historical commands
+and proprioceptive time-series -> interaction anomaly -> known-demand risk ->
+local terrain adaptation and motion/task recovery. Navigation may use external
+localization; core anomaly/risk/protection remains proprioceptive and causal.
+User authorized13 differential_diagnosis runs: four fixed-base air runs, then
+nine ground runs; .15m/s, yaw0/+/-.3/.6/.9/1.2,15s plateau. Freeze4A complete
+USD/kp_x2/contact/solver, .5ms physics/1ms servo/50ms control. Read-onlyPI,
+system-COM/contact diagnostics, no physics retuning or new controller.
+Preserve old dry_turning and all historical failures. Finish4A-1 then STOP;
+4A-2/4A-3/4B onward are plans only, including an ideal-localization navigation
+feedback contrast. No commit/push. See roadmap v3 and latest experiment record.
+
+Completed2026-12-16: exactly13 physical starts, all exit0;1179100 formal
+physics steps and4716400 wheel rows.173 offline tests pass, zero skipped.
+Eighteen PNG/vector-PDF figures inspected. Airborne differential tracking
+passes; grounded last2s differential ratios are only.533-1.995percent, all
+eight turns fail sustained response/stability. All nine full-run contact
+gates fail5.5ms gaps, although turn-phase gates pass. Six ground cases lose
+strict hold after first confirmation. Do not treat these as qualified normal
+turn training data, validated hardware torque limits or reliable holding.
+Old/new common prefixes match exactly. A post-run read-only bbox audit fix
+includes invisible guide collisions; raw audits/source hashes are preserved,
+and no physics was rerun or changed. Report:
+agent/experiments/2026-12-16_cobra_flex_differential_diagnosis.md.
+STOP here. Candidate model/contact tests are plans only; no4A-2/4A-3/4B
+implementation, gain tuning, controller, commit or push without authorization.
+
+## Historical4A completion (2026-12-15)
 
 **Node4A engineering completed; dry moving-turn and contact gates failed. Await review.**
 The latest user authorization supersedes conflicting historical goals below.

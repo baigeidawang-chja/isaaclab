@@ -7,7 +7,8 @@ from isaaclab.app import AppLauncher
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output-dir", type=Path, required=True)
 parser.add_argument("--official-sources", type=Path)
-parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window", "brake_hold_review", "motion_demand", "traction_margin", "strip_length", "dry_turning"), required=True)
+parser.add_argument("--scenario", choices=("air", "acc", "turn", "air_load", "ground_stop", "axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window", "brake_hold_review", "motion_demand", "traction_margin", "strip_length", "dry_turning", "differential_diagnosis"), required=True)
+parser.add_argument('--diagnosis-case', choices=('A-L03','A-R03','A-L12','A-R12','G-S00','G-L03','G-R03','G-L06','G-R06','G-L09','G-R09','G-L12','G-R12'))
 parser.add_argument('--turning-case', choices=tuple(f'D{v}-{d}' for v in ('15','30','40') for d in ('S','L','R'))+('D30-L-repeat',))
 parser.add_argument('--length-case', choices=tuple(k+'-'+c for k in ('L05','L09','L10','L11','L20') for c in ('D','O')))
 parser.add_argument("--traction-case", choices=("G08-D", "G08-O07", "G08-O08", "G08-O09", "G07-D", "G07-O08"))
@@ -36,6 +37,16 @@ parser.add_argument("--air-load-smoke", action="store_true")
 parser.add_argument("--ground-smoke", action="store_true")
 AppLauncher.add_app_launcher_args(parser)
 args = parser.parse_args()
+if args.scenario == 'differential_diagnosis':
+    if (args.diagnosis_case is None or args.variant not in (None,'kp_x2') or args.physics_dt not in (None,.0005)
+            or args.review_servo_period_s not in (None,.001) or args.grade_percent != 0
+            or args.slope_condition != 'dry' or args.initial_s_offset != 0 or args.initial_x_offset != 0
+            or args.brake_send_s is not None or args.brake_smoke or args.ground_smoke or args.air_load_smoke
+            or args.brake_delay_mode != 'ideal' or args.review_hold_s != 6. or args.turning_case is not None):
+        parser.error('4A1 only registered differential plateaus, frozen kp_x2/.5ms/1ms/dry plane')
+    args.variant,args.physics_dt='kp_x2',.0005
+elif args.diagnosis_case is not None:
+    parser.error('Diagnosis case is isolated from historical scenarios')
 if args.scenario == 'dry_turning':
     if (args.turning_case is None or args.variant not in (None,'kp_x2') or args.physics_dt not in (None,.0005)
             or args.review_servo_period_s not in (None,.001) or args.grade_percent != 0
@@ -87,7 +98,7 @@ if args.scenario in ("brake_hold_review", "motion_demand"):
         parser.error("Hold review freezes8percent/kp_x2; only registered numerical dt may change")
     if args.brake_delay_mode != "ideal" or args.ground_smoke:
         parser.error("Hold review uses original simultaneous commands and --brake-smoke")
-elif args.scenario not in ('traction_margin','strip_length','dry_turning') and (args.review_servo_period_s is not None or args.review_hold_s != 6.):
+elif args.scenario not in ('traction_margin','strip_length','dry_turning','differential_diagnosis') and (args.review_servo_period_s is not None or args.review_hold_s != 6.):
     parser.error("Review options cannot change a historical scenario")
 if args.scenario in ("axle_traction", "axle_probe", "long_strip", "slope_strip", "brake_window") and (args.variant != "kp_x2" or args.physics_dt != .001):
     parser.error("Node2 freezes kp_x2 and 1ms physics; historical scenarios remain available")
@@ -106,7 +117,7 @@ if args.scenario in ("air_load", "ground_stop", "axle_traction", "axle_probe", "
     allowed_dt = (.001, .0005, .00025) if args.scenario == "brake_hold_review" else (.001, .0005)
     if args.physics_dt not in allowed_dt or args.variant not in variants:
         parser.error(f"{args.scenario} requires1ms/0.5ms and variant in {variants}")
-elif args.scenario == 'dry_turning':
+elif args.scenario in ('dry_turning','differential_diagnosis'):
     if not args.five_body_usd.is_file(): parser.error(f'Missing five-body USD: {args.five_body_usd}')
 elif args.official_sources is None or args.physics_dt not in (.01, .005):
     parser.error("Existing scenarios require --official-sources and10ms/5ms physics")
@@ -251,7 +262,10 @@ def main():
 
 if __name__ == "__main__":
     try:
-        if args.scenario == 'dry_turning':
+        if args.scenario == 'differential_diagnosis':
+            from isaaclab_tasks.user.traction_protective_control.cobra_flex.differential_run import run
+            run(args)
+        elif args.scenario == 'dry_turning':
             from isaaclab_tasks.user.traction_protective_control.cobra_flex.dry_turning_run import run
             run(args)
         elif args.scenario == "air_load":

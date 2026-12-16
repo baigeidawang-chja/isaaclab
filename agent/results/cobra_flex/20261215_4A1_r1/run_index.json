@@ -1,0 +1,782 @@
+[
+  {
+    "id": "A-L03",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-L03",
+    "schedule": {
+      "case": "A-L03",
+      "airborne": true,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "A-R03",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R03",
+    "schedule": {
+      "case": "A-R03",
+      "airborne": true,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "A-L12",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-L12",
+    "schedule": {
+      "case": "A-L12",
+      "airborne": true,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 1.2,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "A-R12",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/A-R12",
+    "schedule": {
+      "case": "A-R12",
+      "airborne": true,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -1.2,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-S00",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-S00",
+    "schedule": {
+      "case": "G-S00",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": 0,
+      "yaw_rad_s": 0.0,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-L03",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L03",
+    "schedule": {
+      "case": "G-L03",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-R03",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R03",
+    "schedule": {
+      "case": "G-R03",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -0.3,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-L06",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L06",
+    "schedule": {
+      "case": "G-L06",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 0.6,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-R06",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R06",
+    "schedule": {
+      "case": "G-R06",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -0.6,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-L09",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L09",
+    "schedule": {
+      "case": "G-L09",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 0.9,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-R09",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R09",
+    "schedule": {
+      "case": "G-R09",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -0.9,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-L12",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L12",
+    "schedule": {
+      "case": "G-L12",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": 1,
+      "yaw_rad_s": 1.2,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  },
+  {
+    "id": "G-R12",
+    "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-R12",
+    "schedule": {
+      "case": "G-R12",
+      "airborne": false,
+      "speed_m_s": 0.15,
+      "direction": -1,
+      "yaw_rad_s": -1.2,
+      "phases": [
+        {
+          "name": "stationary",
+          "start_s": 0.0,
+          "end_s": 3.0
+        },
+        {
+          "name": "acceleration",
+          "start_s": 3.0,
+          "end_s": 5.0
+        },
+        {
+          "name": "approach",
+          "start_s": 5.0,
+          "end_s": 17.333333333333336
+        },
+        {
+          "name": "turn_in",
+          "start_s": 17.333333333333336,
+          "end_s": 17.833333333333336
+        },
+        {
+          "name": "steady_turn",
+          "start_s": 17.833333333333336,
+          "end_s": 32.833333333333336
+        },
+        {
+          "name": "turn_out",
+          "start_s": 32.833333333333336,
+          "end_s": 33.333333333333336
+        },
+        {
+          "name": "exit_straight",
+          "start_s": 33.333333333333336,
+          "end_s": 38.333333333333336
+        },
+        {
+          "name": "deceleration",
+          "start_s": 38.333333333333336,
+          "end_s": 40.333333333333336
+        },
+        {
+          "name": "final_hold",
+          "start_s": 40.333333333333336,
+          "end_s": 45.333333333333336
+        }
+      ],
+      "nominal_end_s": 45.333333333333336,
+      "steps": 907
+    }
+  }
+]

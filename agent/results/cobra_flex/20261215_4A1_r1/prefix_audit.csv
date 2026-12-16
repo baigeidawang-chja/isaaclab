@@ -1,0 +1,4 @@
+case,historical,common_command_end_s,initial_equal,body_max_difference,wheel_state_max_difference
+G-S00,D15-S,28.700000000000003,True,0.0,0.0
+G-L03,D15-L,22.55,True,0.0,0.0
+G-R03,D15-R,22.55,True,0.0,0.0

@@ -1,0 +1,17 @@
+{
+  "id": "G-L12",
+  "argv": [
+    "/home/chja/IsaacLab/isaaclab.sh",
+    "-p",
+    "scripts/user/eval_cobra_flex.py",
+    "--headless",
+    "--scenario",
+    "differential_diagnosis",
+    "--diagnosis-case",
+    "G-L12",
+    "--output-dir",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L12"
+  ],
+  "command": "/home/chja/IsaacLab/isaaclab.sh -p scripts/user/eval_cobra_flex.py --headless --scenario differential_diagnosis --diagnosis-case G-L12 --output-dir /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_differential_diagnosis/20261215_4A1_r1/G-L12",
+  "start_unix_s": 1797353047.2709377
+}
