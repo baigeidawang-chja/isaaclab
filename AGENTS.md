@@ -25,7 +25,29 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current development phase:4A-2B second group completed, STOP for review
+## Current phase: Cobra 4B-4D straight development completed, STOP for review
+
+2026-12-16 authorization at main@405bf7f supersedes previous waiting clauses
+only for the completed straight action study, parallel Gym environment and
+one bounded MLP-PPO training and independent replay. Preserve 3C-1 kp_x2
+with the original linear torque envelope, 0.5 ms physics, 1 ms servo and
+50 ms control. No E-series envelope or turning-model change.
+
+The final terrain adaptation, protective intervention and recovery decisions
+must be learned through reinforcement learning. Never give artificial rule
+labels, fixed triggers, holds or recovery schedules to the policy. B2/A1-A3
+are independent development comparators only. Keep actor and critic causal,
+use original task demand for evaluation and preserve contact audit failures.
+
+18/18 conditions completed, 8/18 pass contact, only the V2-A3 pair passes
+the dry and low-traction gates together. 32 environments selected locally.
+12,288 transitions and three PPO updates, separate checkpoint reload verified.
+Replay loses more progress than B1 on all four tasks. No policy qualification
+or blind test. See agent/experiments/2026-12-16_cobra_flex_patrol_rl.md.
+No further physics, training, tuning, formal evaluation, next node, commit
+or push without new authorization.
+
+## Historical 4A-2B second group
 
 2026-12-16 completion: exactly3 new starts, all exit0, E02 read-only. E03/E04/E05
 last2s differential ratios87.847/100.003/100.003percent but yaw only8.074/9.616/

@@ -1,0 +1,218 @@
+{
+  "V2-B0-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 300,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": null,
+        "bad_intervals": 1,
+        "duration_s": 0.05000000000000071,
+        "recovery_start_s": 15.05,
+        "recovery_observed_s": 15.100000000000001,
+        "end_reason": "recovered",
+        "shortfall_m": 0.006776389494403949,
+        "shortfall_at_confirmation_m": null
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-B1-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 300,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": null,
+        "bad_intervals": 1,
+        "duration_s": 0.05000000000000071,
+        "recovery_start_s": 15.05,
+        "recovery_observed_s": 15.100000000000001,
+        "end_reason": "recovered",
+        "shortfall_m": 0.006773757417852015,
+        "shortfall_at_confirmation_m": null
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-B2-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 300,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": null,
+        "bad_intervals": 1,
+        "duration_s": 0.05000000000000071,
+        "recovery_start_s": 15.05,
+        "recovery_observed_s": 15.100000000000001,
+        "end_reason": "recovered",
+        "shortfall_m": 0.006773757417852015,
+        "shortfall_at_confirmation_m": null
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A1-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 303,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": null,
+        "bad_intervals": 4,
+        "duration_s": 0.20000000000000107,
+        "recovery_start_s": 15.200000000000001,
+        "recovery_observed_s": 15.25,
+        "end_reason": "recovered",
+        "shortfall_m": 0.02360395146798952,
+        "shortfall_at_confirmation_m": null
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A2-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 330,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 31,
+        "duration_s": 1.5500000000000007,
+        "recovery_start_s": 16.55,
+        "recovery_observed_s": 16.6,
+        "end_reason": "recovered",
+        "shortfall_m": 0.21235201330206105,
+        "shortfall_at_confirmation_m": 0.14232753091275718
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A3-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 303,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": null,
+        "bad_intervals": 4,
+        "duration_s": 0.20000000000000107,
+        "recovery_start_s": 15.200000000000001,
+        "recovery_observed_s": 15.25,
+        "end_reason": "recovered",
+        "shortfall_m": 0.02360395146798952,
+        "shortfall_at_confirmation_m": null
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B0-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B1-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B2-dry": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  }
+}

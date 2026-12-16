@@ -1,0 +1,289 @@
+[
+  {
+    "name": "bench1",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench1",
+      "--num-envs",
+      "1",
+      "--headless"
+    ],
+    "start": 1797409941.7605882,
+    "end": 1797409963.8949332,
+    "exit_status": 0
+  },
+  {
+    "name": "bench4",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench4",
+      "--num-envs",
+      "4",
+      "--headless"
+    ],
+    "start": 1797409971.2022738,
+    "end": 1797409993.9563951,
+    "exit_status": 0
+  },
+  {
+    "name": "bench8",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench8",
+      "--num-envs",
+      "8",
+      "--headless"
+    ],
+    "start": 1797410001.5481393,
+    "end": 1797410024.6898146,
+    "exit_status": 0
+  },
+  {
+    "name": "bench16",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench16",
+      "--num-envs",
+      "16",
+      "--headless"
+    ],
+    "start": 1797410024.7558918,
+    "end": 1797410048.3131666,
+    "exit_status": 0
+  },
+  {
+    "name": "bench32",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench32",
+      "--num-envs",
+      "32",
+      "--headless"
+    ],
+    "start": 1797410048.3691125,
+    "end": 1797410073.1154394,
+    "exit_status": 0
+  },
+  {
+    "name": "dry",
+    "included": false,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "dry",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/dry",
+      "--num-envs",
+      "1",
+      "--headless"
+    ],
+    "start": 1797410073.1809766,
+    "end": 1797410278.2384338,
+    "exit_status": 0
+  },
+  {
+    "name": "dry_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "dry",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/dry_v2",
+      "--num-envs",
+      "1",
+      "--headless"
+    ],
+    "start": 1797410338.2353983,
+    "end": 1797410548.4824014,
+    "exit_status": 0
+  },
+  {
+    "name": "oil_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "oil",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/oil_v2",
+      "--num-envs",
+      "1",
+      "--headless"
+    ],
+    "start": 1797410566.3770542,
+    "end": 1797410825.4435234,
+    "exit_status": 0
+  },
+  {
+    "name": "bench1_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench1_v2",
+      "--num-envs",
+      "1",
+      "--headless"
+    ],
+    "start": 1797410825.5107822,
+    "end": 1797410846.1990347,
+    "exit_status": 0
+  },
+  {
+    "name": "bench4_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench4_v2",
+      "--num-envs",
+      "4",
+      "--headless"
+    ],
+    "start": 1797410846.2604885,
+    "end": 1797410868.1864939,
+    "exit_status": 0
+  },
+  {
+    "name": "bench8_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench8_v2",
+      "--num-envs",
+      "8",
+      "--headless"
+    ],
+    "start": 1797410868.4086304,
+    "end": 1797410890.1647923,
+    "exit_status": 0
+  },
+  {
+    "name": "bench16_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench16_v2",
+      "--num-envs",
+      "16",
+      "--headless"
+    ],
+    "start": 1797410890.5172088,
+    "end": 1797410912.0058296,
+    "exit_status": 0
+  },
+  {
+    "name": "bench32_v2",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "bench",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/bench32_v2",
+      "--num-envs",
+      "32",
+      "--headless"
+    ],
+    "start": 1797410912.0605059,
+    "end": 1797410978.4105222,
+    "exit_status": 0
+  },
+  {
+    "name": "train",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "train",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/train",
+      "--num-envs",
+      "32",
+      "--headless"
+    ],
+    "start": 1797411084.2346942,
+    "end": 1797411151.3491077,
+    "exit_status": 0
+  },
+  {
+    "name": "play",
+    "included": true,
+    "command": [
+      "./isaaclab.sh",
+      "-p",
+      "scripts/user/cobra_patrol.py",
+      "--stage",
+      "play",
+      "--output",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/play",
+      "--num-envs",
+      "32",
+      "--headless",
+      "--checkpoint",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1/train/agent.pt"
+    ],
+    "start": 1797411165.8473976,
+    "end": 1797411263.6562538,
+    "exit_status": 0
+  }
+]

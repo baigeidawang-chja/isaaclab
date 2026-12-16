@@ -1,0 +1,16 @@
+{
+  "id": "Isaac-CobraFlex-Patrol-Direct-v0",
+  "source": "3C-1, original origin, 8 percent, 2 m, seed 42, original kp_x2 linear envelope",
+  "timing_s": {"physics": 0.0005, "servo": 0.001, "policy": 0.05, "settle": 1.0},
+  "evaluation": "Dry then oil. Same slot order V2 B0 B1 B2 A1 A2 A3 then V1 B0 B1 B2. Repeat B0 in same batch for solver comparability. Common [0,30] and 3C-1 effective end min(75,max(30,all_forward_exit+2)); motion_demand.dry_gates, slope_strip.failure. Rollback from running peak. False stop on dry: positive demand and sent zero. Also measure achieved <=.01 m/s over 0.5 s after startup. Intervention cost integral of withheld navigation speed. Deficit sum positive parts eligible only. Sustained recovery 20 good intervals after first confirmed event.",
+  "navigation": {"kp_per_s": 0.5, "max_m_s": 0.30, "rule": "clip(reference + kp*(integral(reference) - COM displacement since t0),0,max) when moving. Zero during rest."},
+  "B2": {"on_rad_s": 0.65, "off_rad_s": 0.25, "fraction": 0.5, "signal": "absolute front vs rear mean encoder speed, all valid, Schmitt release, evaluate only with fresh data. No stale updates."},
+  "actions": {"A1": [0.5,1.5,0], "A2": [0.25,1.5,0], "A3": [0.5,1.5,1.5]},
+  "reward": {"progress": 1.0, "deficit": -1.0, "rollback": -2.0, "intervention": -0.08, "slew": -0.025, "finish": 10.0},
+  "reward_scale": "per 0.01 m for progress capped by demand, shortfall, reverse and withheld navigation. Slew per squared change. Task completion once at all-wheel exit. No success from timeout.",
+  "ppo": {"rollouts": 128, "updates": 3, "learning_epochs": 4, "mini_batches": 4, "learning_rate": 0.0003, "discount_factor": 0.99, "lambda": 0.95, "entropy_loss_scale": 0.001, "hidden": 64, "seed": 42},
+  "benchmark_sizes": [1,4,8,16,32],
+  "selection": "highest measured aggregate rate among finite independent runs with at least 1 GiB free",
+  "reserved_unused": {"origin_s_m": [-0.083,0.037], "strip_start_m": [0.42,0.63], "speed_step_s": [16.35,18.25]},
+  "blind_runs": 0
+}

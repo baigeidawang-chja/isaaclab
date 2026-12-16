@@ -1,0 +1,4 @@
+{
+  "n": 32,
+  "rule": "highest measured aggregate rate among finite independent runs with at least 1 GiB free"
+}

@@ -1,0 +1,10 @@
+demand,mode,pre_end_s,initial,pre_speed,pre_s,pre_heading,prefix_pass,dry_gate,oil_contact,qualified
+V2,B0,7.5760000000000005,0.0,0.0,0.0,0.0,True,True,False,False
+V2,B1,7.0555,0.0,0.0,0.0,0.0,True,False,True,False
+V2,B2,7.0555,0.0,0.0,0.0,0.0,True,True,False,False
+V2,A1,7.0555,0.0,0.0,0.0,0.0,True,True,False,False
+V2,A2,7.0555,0.0,0.0,0.0,0.0,True,False,True,False
+V2,A3,7.0555,0.0,0.0,0.0,0.0,True,True,True,True
+V1,B0,7.5760000000000005,0.0,0.0,0.0,0.0,True,False,False,False
+V1,B1,7.0555,0.0,0.0,0.0,0.0,True,False,False,False
+V1,B2,7.0555,0.0,0.0,0.0,0.0,True,False,False,False

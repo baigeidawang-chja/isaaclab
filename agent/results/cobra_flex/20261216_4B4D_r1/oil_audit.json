@@ -1,0 +1,218 @@
+{
+  "V2-B0-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 574,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 275,
+        "duration_s": 13.75,
+        "recovery_start_s": 28.75,
+        "recovery_observed_s": 28.8,
+        "end_reason": "recovered",
+        "shortfall_m": 2.1548696707423614,
+        "shortfall_at_confirmation_m": 0.16312159636528428
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-B1-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 539,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 240,
+        "duration_s": 12.0,
+        "recovery_start_s": 27.0,
+        "recovery_observed_s": 27.05,
+        "end_reason": "recovered",
+        "shortfall_m": 1.8362163056326253,
+        "shortfall_at_confirmation_m": 0.15806535591981896
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-B2-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 540,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 241,
+        "duration_s": 12.05,
+        "recovery_start_s": 27.05,
+        "recovery_observed_s": 27.1,
+        "end_reason": "recovered",
+        "shortfall_m": 1.8442416326811863,
+        "shortfall_at_confirmation_m": 0.1580559059926051
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A1-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 538,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 239,
+        "duration_s": 11.950000000000003,
+        "recovery_start_s": 26.950000000000003,
+        "recovery_observed_s": 27.0,
+        "end_reason": "recovered",
+        "shortfall_m": 1.8234925199285974,
+        "shortfall_at_confirmation_m": 0.15820844463223094
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A2-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 543,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 244,
+        "duration_s": 12.200000000000003,
+        "recovery_start_s": 27.200000000000003,
+        "recovery_observed_s": 27.25,
+        "end_reason": "recovered",
+        "shortfall_m": 1.8737997492126506,
+        "shortfall_at_confirmation_m": 0.1592234066229291
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V2-A3-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": false,
+      "common_inside_long_enough": true,
+      "contact_ok": true,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": true
+    },
+    "events": [
+      {
+        "first_interval": 300,
+        "last_interval": 538,
+        "onset_s": 15.0,
+        "first_observed_s": 15.05,
+        "confirmation_s": 16.0,
+        "bad_intervals": 239,
+        "duration_s": 11.950000000000003,
+        "recovery_start_s": 26.950000000000003,
+        "recovery_observed_s": 27.0,
+        "end_reason": "recovered",
+        "shortfall_m": 1.8269160280331582,
+        "shortfall_at_confirmation_m": 0.15820844463223094
+      }
+    ],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B0-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B1-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  },
+  "V1-B2-oil": {
+    "gates": {
+      "logs_complete": true,
+      "all_four_pass": true,
+      "no_confirmed_failure": true,
+      "common_inside_long_enough": true,
+      "contact_ok": false,
+      "heading_ok": true,
+      "moving_acceleration_after_rear_entry": null
+    },
+    "events": [],
+    "causal_replay": true,
+    "held_state_exact": true
+  }
+}

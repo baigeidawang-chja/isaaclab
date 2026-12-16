@@ -1,0 +1,3 @@
+id,source,common_s,identical_duration,max_abs_position_m,max_abs_speed_m_s,max_abs_wheel_rad_s,max_abs_torque_nm,max_abs_load_n,max_abs_encoder_rad_s,max_abs_imu_ax
+V2-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_brake_hold_review/20261215_hold_review_r1/REF_0500_N_D_servo1ms,30.0,True,8.881784197001252e-16,9.974659986866641e-17,8.881784197001252e-16,9.71445146547012e-17,1.7763568394002505e-15,0.0,5.56793213757345e-08
+V1-D,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_motion_demand/20261215_3C1_r1/V1-D,54.050000000000004,True,8.881784197001252e-16,9.974659986866641e-17,2.220446049250313e-16,9.71445146547012e-17,1.7763568394002505e-15,0.0,5.411529535592763e-08

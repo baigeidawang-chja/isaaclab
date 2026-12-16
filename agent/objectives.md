@@ -2,7 +2,20 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task:4A-2B second group completed, awaiting review
+## Current task: 4B-4D straight development completed, awaiting review
+
+Final protective action and recovery must be learned via reinforcement
+learning, including onset, magnitude, duration and return to navigation.
+No policy imitation of rules. Keep position-based navigation separate from
+proprioceptive policy inputs. Score against unchanged task demand.
+The 18-condition study and one bounded skrl run are complete. Only one
+paired condition passes all gates. The reloaded policy underperforms B1.
+Independent holdouts remain unused. Before any formal training consider
+contact validity, delayed reward ranking, communication-phase effects,
+episode resets and timeout handling. These are recommendations only.
+See experiments/2026-12-16_cobra_flex_patrol_rl.md. Stop for user review.
+
+## Historical 4A-2B second group
 
 Three starts/three exit0, no extra physics. Increased capacity establishes wheel
 differential, not normal yaw tracking: E03/E04/E05 yaw8.074/9.616/9.616percent.

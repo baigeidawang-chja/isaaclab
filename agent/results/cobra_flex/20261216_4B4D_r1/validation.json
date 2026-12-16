@@ -1,0 +1,41 @@
+{
+  "head": "405bf7fd2d095644b76d1bdd76fe8bb676e787b6",
+  "versions": {
+    "numpy": "1.26.0",
+    "torch": "2.5.1+cu124",
+    "skrl": "1.4.3",
+    "isaaclab": "0.34.1",
+    "pandas": "2.2.3",
+    "gymnasium": "0.29.1",
+    "python": "3.10.16 (main, Dec 11 2024, 16:24:50) [GCC 11.2.0]",
+    "sim": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "repo": "2.0.1"
+  },
+  "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_patrol_rl/20261216_4B4D_r1",
+  "frozen": {
+    "actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "baseline.json": "e7b9749cd56f432261f21b3b5415081c5e9124703e1fd2a04b1a8eb30add5a7f",
+    "review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "ground_stop_criteria.json": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c",
+    "protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3",
+    "five_body_asset.py": "2ba2116f665db67e035b2e3be085df6ee92eb597fee1d483e8e64cb671830334",
+    "motion_demand.json": "976e85ec1c29cfa725dbe7aaa88c8a9f2d217b19cdb296ff96e49d1cf400bf55",
+    "slope_strip.json": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4"
+  },
+  "conditions": 18,
+  "independent_blind_tests": 0,
+  "checkpoint_sha256": "9d586c80528bcac8624773078857af8b12c226761f2b9edd1b43558fe4b9c044",
+  "complete": 18,
+  "launches": 15,
+  "excluded_launches": [
+    "bench1",
+    "bench4",
+    "bench8",
+    "bench16",
+    "bench32",
+    "dry"
+  ],
+  "historical_defaults_changed": false,
+  "git_remote_updated": false
+}
