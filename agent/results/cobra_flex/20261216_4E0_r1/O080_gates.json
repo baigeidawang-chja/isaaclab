@@ -1,0 +1,38 @@
+{
+  "O080-H": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": null
+  },
+  "O080-B1": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "O080-R": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "O080-W": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  }
+}

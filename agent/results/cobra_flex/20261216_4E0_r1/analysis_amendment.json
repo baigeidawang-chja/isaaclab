@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-16T17:39:35.573634+08:00",
+  "hashes": {
+    "scripts/user/analyze_cobra_critical.py": "d6da25da78f16009667fa4aae9445a99cbeec1232039ba8dcb2802fae3669d4e",
+    "scripts/user/run_cobra_critical.py": "e62c0f8712ce5236c708fa86a3e4b2c8f9bde0b81a90730a8d9c1c0a60fd480b"
+  },
+  "reason": "Subtract switch tick from offline cap elapsed time. No simulator/criteria/clock change."
+}

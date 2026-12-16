@@ -1,0 +1,38 @@
+{
+  "O075-H": {
+    "logs_complete": true,
+    "all_four_pass": false,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": true,
+    "heading_ok": false,
+    "moving_acceleration_after_rear_entry": null
+  },
+  "O075-B1": {
+    "logs_complete": true,
+    "all_four_pass": false,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": false,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "O075-R": {
+    "logs_complete": true,
+    "all_four_pass": false,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": false,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "O075-W": {
+    "logs_complete": true,
+    "all_four_pass": false,
+    "no_confirmed_failure": false,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": false,
+    "moving_acceleration_after_rear_entry": true
+  }
+}

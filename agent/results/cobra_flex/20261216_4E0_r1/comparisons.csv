@@ -1,0 +1,9 @@
+medium,intervention,outcome,qualified,pre_switch_failure,cross_switch_streak,priority,delta_deficit30_m,delta_exit_s,delta_recovery_s,delta_rollback_mm,delta_bad30_s
+D,R,both_exit,False,False,False,False,0.0476965463449909,0.004000000000001336,3.0999999999999996,0.0,0.0
+D,W,both_exit,False,False,False,False,0.09648268288355609,0.009499999999999176,4.950000000000001,0.0,0.0
+O080,R,both_exit,False,False,False,False,0.0022844047877348395,0.011499999999998067,0.04999999999999716,0.0,0.25
+O080,W,both_exit,False,False,False,False,0.05602805777004882,0.2829999999999977,0.8499999999999979,0.0,0.4500000000000002
+O075,R,edge_limited,False,False,False,False,NA,NA,NA,15.642120208213555,NA
+O075,W,edge_limited,False,False,False,False,NA,NA,NA,8.66642753970821,NA
+O070,R,prior_limitation,False,False,False,False,-0.00014455507018418245,NA,NA,3.9467114497331934,0.0
+O070,W,prior_limitation,False,False,False,False,-0.0001938866015676055,NA,NA,-1.005605344752567,0.0

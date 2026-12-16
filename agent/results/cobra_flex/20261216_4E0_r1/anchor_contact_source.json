@@ -1,0 +1,37 @@
+{
+  "sensors": [
+    "/World/envs/env_0/Cobra/wheel_FL",
+    "/World/envs/env_0/Cobra/wheel_FR",
+    "/World/envs/env_0/Cobra/wheel_RL",
+    "/World/envs/env_0/Cobra/wheel_RR"
+  ],
+  "filters": [
+    [
+      "/World/envs/env_0/ground/approach",
+      "/World/envs/env_0/ground/strip",
+      "/World/envs/env_0/ground/exit"
+    ],
+    [
+      "/World/envs/env_0/ground/approach",
+      "/World/envs/env_0/ground/strip",
+      "/World/envs/env_0/ground/exit"
+    ],
+    [
+      "/World/envs/env_0/ground/approach",
+      "/World/envs/env_0/ground/strip",
+      "/World/envs/env_0/ground/exit"
+    ],
+    [
+      "/World/envs/env_0/ground/approach",
+      "/World/envs/env_0/ground/strip",
+      "/World/envs/env_0/ground/exit"
+    ]
+  ],
+  "status": "read",
+  "order": [
+    "/World/envs/env_0/Cobra/wheel_FL",
+    "/World/envs/env_0/Cobra/wheel_FR",
+    "/World/envs/env_0/Cobra/wheel_RL",
+    "/World/envs/env_0/Cobra/wheel_RR"
+  ]
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_critical.py", line 326, in <module>
+    analyze(args.root,args.batch)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_critical.py", line 297, in analyze
+    assert np.isfinite(data).all() and (data[:,3:7]>-3).all() and (data[:,3:7]<8).all()
+AssertionError
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_critical.py", line 132, in <module>
+    launch(root,b)
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_critical.py", line 93, in launch
+    analyze(root,batch)
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_critical.py", line 100, in analyze
+    subprocess.run(cmd,cwd=REPO,check=True)
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/chja/miniconda3/envs/env_isaaclab/bin/python', '/home/chja/IsaacLab/scripts/user/analyze_cobra_critical.py', '/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1', 'O075']' returned non-zero exit status 1.

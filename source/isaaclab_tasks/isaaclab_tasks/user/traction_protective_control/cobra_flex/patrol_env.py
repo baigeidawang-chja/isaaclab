@@ -56,8 +56,8 @@ def spawn_robots(path, cfg, translation, orientation):
         spawn_ground_five_body(root+"/Cobra", cfg, translation, orientation)
 
 
-def tiles(stage, root, condition):
-    cfg = slope_strip.settings()
+def tiles(stage, root, condition, terrain=None):
+    cfg = terrain if terrain is not None else slope_strip.settings()
     g = cfg["geometry"]
     ground = UsdGeom.Xform.Define(stage, root+"/ground")
     q = slope_strip.quaternion(8)
@@ -75,6 +75,14 @@ def tiles(stage, root, condition):
 
 class PatrolEnv(gym.Env):
     """Vector API with single-environment spaces, matching skrl torch agent conventions."""
+    def terrain_config(self):
+        return slope_strip.settings()
+
+    def task_reference(self):
+        return np.where(self.tick<60, 0., np.where(self.fast & (self.tick>=300), .20, .05))
+
+    point_recorder = None
+
     def __init__(self, cases, data_root, output, detailed=False, history=1, evaluation=False):
         self.cases, self.output, self.detailed = cases, Path(output), detailed
         self.evaluation = evaluation
@@ -108,8 +116,9 @@ class PatrolEnv(gym.Env):
             **{k:getattr(old,k) for k in ("joint_names_expr","parameters","effort_limit","velocity_limit",
                                           "effort_limit_sim","velocity_limit_sim","armature","friction")})
         self.scene = scene = InteractiveScene(cfg)
+        terrain = self.terrain_config()
         for root, (_, medium) in zip(scene.env_prim_paths, cases):
-            tiles(scene.stage, root, medium)
+            tiles(scene.stage, root, medium, terrain)
         # Co-location avoids changing contact precision by translating the test track.
         if n > 1:
             scene.filter_collisions([])
@@ -141,7 +150,7 @@ class PatrolEnv(gym.Env):
                 path = root + ("/Cobra/" if wheel else "/ground/") + name
                 shape = robot._physics_sim_view.create_rigid_body_view(path)
                 val = shape.get_material_properties()[0].cpu().numpy()
-                mu = slope_strip.settings()["conditions"][cases[i][1] if name=="strip" else "dry"]
+                mu = terrain["conditions"][cases[i][1] if name=="strip" else "dry"]
                 prim = scene.stage.GetPrimAtPath(path if wheel else path+"/geometry/mesh")
                 if wheel:
                     from pxr import Usd, UsdPhysics
@@ -172,7 +181,7 @@ class PatrolEnv(gym.Env):
         return self.robot.data.root_com_state_w[:,:3].cpu().numpy().astype(float) @ self.tangent
 
     def _observe(self):
-        self.ref = np.where(self.tick<60, 0., np.where(self.fast & (self.tick>=300), .20, .05))
+        self.ref = self.task_reference()
         self.pos = self._position()
         self.error = self.goal - (self.pos - self.origin)
         self.raw_nav, self.nav = navigation(self.ref, self.error)
@@ -231,6 +240,8 @@ class PatrolEnv(gym.Env):
             effort = d.applied_torque[:, self.jids]
             if self.detailed:
                 contact = self.contacts.get_net_contact_forces(DT)[self.cids,2].view(n,4)
+                if self.point_recorder is not None:
+                    self.point_recorder.capture()
                 state = (d.root_com_state_w[:,:3], d.body_pos_w[:,self.bids] @ self.axis,
                          d.root_lin_vel_w, d.heading_w[:,None], omega, d.joint_pos[:,self.jids], contact,
                          d.joint_vel_target[:,self.jids], d.computed_torque[:,self.jids],

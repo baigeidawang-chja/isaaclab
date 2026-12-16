@@ -1,0 +1,947 @@
+[
+  {
+    "batch": "anchor",
+    "cmd": {
+      "start": "2026-12-16T17:34:48.306349+08:00",
+      "cmd": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_critical.py",
+        "--headless",
+        "--batch",
+        "anchor",
+        "--output",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/anchor"
+      ],
+      "source_audit": "7575f33648850a0588ec3a3f82e777f2ba513008d25509ab40010d7996643746",
+      "schedule": null
+    },
+    "exit": {
+      "end": "2026-12-16T17:36:52.888687+08:00",
+      "code": 0
+    },
+    "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/anchor",
+    "slots": [
+      "D-H"
+    ],
+    "seal": "48635cb3f0e9dc36191b5c45c32828333fd92b40e0b47a0ed07a440f4257bfc9",
+    "point_source": "read",
+    "materials": {
+      "/World/envs/env_0/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/strip": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  },
+  {
+    "batch": "dry",
+    "cmd": {
+      "start": "2026-12-16T17:36:59.054590+08:00",
+      "cmd": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_critical.py",
+        "--headless",
+        "--batch",
+        "dry",
+        "--output",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/dry"
+      ],
+      "source_audit": "7575f33648850a0588ec3a3f82e777f2ba513008d25509ab40010d7996643746",
+      "schedule": "cab8e7a812acb45679e65d9e3fdef885e64d92e8c66ac9c7d8fdaeb4ca0ba703"
+    },
+    "exit": {
+      "end": "2026-12-16T17:39:04.550114+08:00",
+      "code": 0
+    },
+    "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/dry",
+    "slots": [
+      "D-B1",
+      "D-R",
+      "D-W"
+    ],
+    "seal": "33349fdcd5ac1b8e54efd04503e938c6ec3a3f9d3a9c9bee495b10ea09c23b83",
+    "point_source": "read",
+    "materials": {
+      "/World/envs/env_0/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/strip": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/strip": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/strip": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  },
+  {
+    "batch": "O080",
+    "cmd": {
+      "start": "2026-12-16T17:39:44.598060+08:00",
+      "cmd": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_critical.py",
+        "--headless",
+        "--batch",
+        "O080",
+        "--output",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O080"
+      ],
+      "source_audit": "7575f33648850a0588ec3a3f82e777f2ba513008d25509ab40010d7996643746",
+      "schedule": "cab8e7a812acb45679e65d9e3fdef885e64d92e8c66ac9c7d8fdaeb4ca0ba703"
+    },
+    "exit": {
+      "end": "2026-12-16T17:41:52.685192+08:00",
+      "code": 0
+    },
+    "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O080",
+    "slots": [
+      "O080-H",
+      "O080-B1",
+      "O080-R",
+      "O080-W"
+    ],
+    "seal": "f922c02cb9b33cea098edc34c95901cf928e39adb57781f6b45b36f912538976",
+    "point_source": "read",
+    "materials": {
+      "/World/envs/env_0/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  },
+  {
+    "batch": "O075",
+    "cmd": {
+      "start": "2026-12-16T17:41:54.867467+08:00",
+      "cmd": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_critical.py",
+        "--headless",
+        "--batch",
+        "O075",
+        "--output",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O075"
+      ],
+      "source_audit": "7575f33648850a0588ec3a3f82e777f2ba513008d25509ab40010d7996643746",
+      "schedule": "cab8e7a812acb45679e65d9e3fdef885e64d92e8c66ac9c7d8fdaeb4ca0ba703"
+    },
+    "exit": {
+      "end": "2026-12-16T17:47:00.972866+08:00",
+      "code": 0
+    },
+    "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O075",
+    "slots": [
+      "O075-H",
+      "O075-B1",
+      "O075-R",
+      "O075-W"
+    ],
+    "seal": "a5a10579ee27e0cf09f9613749153be4684794440d866e87489b0771ba6fdacd",
+    "point_source": "read",
+    "materials": {
+      "/World/envs/env_0/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07500000298023224,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07500000298023224,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07500000298023224,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07500000298023224,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  },
+  {
+    "batch": "O070",
+    "cmd": {
+      "start": "2026-12-16T17:50:26.194436+08:00",
+      "cmd": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_critical.py",
+        "--headless",
+        "--batch",
+        "O070",
+        "--output",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O070"
+      ],
+      "source_audit": "7575f33648850a0588ec3a3f82e777f2ba513008d25509ab40010d7996643746",
+      "schedule": "cab8e7a812acb45679e65d9e3fdef885e64d92e8c66ac9c7d8fdaeb4ca0ba703"
+    },
+    "exit": {
+      "end": "2026-12-16T17:55:28.093726+08:00",
+      "code": 0
+    },
+    "raw": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_critical_passage/20261216_4E0_r1/O070",
+    "slots": [
+      "O070-H",
+      "O070-B1",
+      "O070-R",
+      "O070-W"
+    ],
+    "seal": "b92cc1a96908877754929ff742fa01ea63a96a0238a8748ba58108bddc24a511",
+    "point_source": "read",
+    "materials": {
+      "/World/envs/env_0/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07000000029802322,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_0/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07000000029802322,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_1/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07000000029802322,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_2/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/approach": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/strip": [
+        [
+          0.10000000149011612,
+          0.07000000029802322,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/ground/exit": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_FR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RL": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ],
+      "/World/envs/env_3/Cobra/wheel_RR": [
+        [
+          0.800000011920929,
+          0.6000000238418579,
+          0.0
+        ]
+      ]
+    }
+  }
+]

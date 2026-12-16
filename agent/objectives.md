@@ -2,7 +2,18 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: 4B-4D straight development completed, awaiting review
+## Current task: 4E-0 critical passage completed, awaiting review
+
+All 16 straight development cases ran. D and O080 passed through under
+ordinary navigation; neither O075 nor O070 passed under low demand.
+O075 accelerated runs are geometry-limited, not full 75 s observations.
+No demonstrated rescue by rate limiting or delayed acceleration.
+Retain the dry costs, strict contact gates, original actuator, unused
+holdouts and RL-only final decision objective. Do not train on hand-coded
+labels. Review contact and lateral trajectory validity before further work.
+See experiments/2026-12-16_cobra_flex_critical_passage.md. Stop here.
+
+## Historical 4B-4D straight development
 
 Final protective action and recovery must be learned via reinforcement
 learning, including onset, magnitude, duration and return to navigation.

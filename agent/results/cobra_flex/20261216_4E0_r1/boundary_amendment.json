@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-16T17:47:15.219928+08:00",
+  "hashes": {
+    "scripts/user/analyze_cobra_critical.py": "b21835d513da35a52d6c6d39b3311c25eb82d14c6db7fd7b7f2b8592ce631073",
+    "scripts/user/run_cobra_critical.py": "edd9295d6b7f84879b569e6d915b879aa971b83c23fc79ce74f931346de01732",
+    "scripts/user/cobra_critical.py": "8108b667a8e437de9ab146a42e50ae88de27fb0bce2a53963bf3e16d0c534d52"
+  },
+  "reason": "O075 lateral departure. Keep raw, mark edge_limited at 0.20 m deck reserve. No 30s extrapolation, no 75s label, no change to physics, actions, contact or recovery. Guard active log length for remaining O070 after current command completes."
+}

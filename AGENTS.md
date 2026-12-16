@@ -25,7 +25,20 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: Cobra 4B-4D straight development completed, STOP for review
+## Current phase: Cobra 4E-0 completed, STOP for review
+
+2026-12-16 at main@53b645e. The user authorized only the 16 critical-passage
+development cases. Keep the 3C-1 linear envelope, kp_x2, clock and all gates.
+Dry H fixed the switch at 7.450 s. All 16 ran; one interrupted O070 batch
+was archived and restarted from reset. Eight exited, five were censored at
+75 s, three O075 step cases left the deck laterally (partial evaluation).
+Only D-R and D-W pass condition-level gates. No qualified B1 failure rescued
+by R/W with speed recovery. Keep the contact failures and geometry exclusions.
+R/W are action contrasts only, never labels or policy rules. No new physics,
+training, blind tests, tuning, next stage, commit or push without approval.
+See agent/experiments/2026-12-16_cobra_flex_critical_passage.md.
+
+## Historical 4B-4D straight development
 
 2026-12-16 authorization at main@405bf7f supersedes previous waiting clauses
 only for the completed straight action study, parallel Gym environment and

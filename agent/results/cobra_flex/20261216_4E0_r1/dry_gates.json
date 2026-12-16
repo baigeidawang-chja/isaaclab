@@ -1,0 +1,29 @@
+{
+  "D-B1": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": false,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "D-R": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": true,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  },
+  "D-W": {
+    "logs_complete": true,
+    "all_four_pass": true,
+    "no_confirmed_failure": true,
+    "common_inside_long_enough": true,
+    "contact_ok": true,
+    "heading_ok": true,
+    "moving_acceleration_after_rear_entry": true
+  }
+}
