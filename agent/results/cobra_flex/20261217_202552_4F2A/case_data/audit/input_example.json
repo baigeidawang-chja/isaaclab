@@ -1,0 +1,56 @@
+{
+  "k": 737,
+  "warmup": [
+    698,
+    737
+  ],
+  "previous": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "fields": {
+    "imu_ax/9.81": 0.07929819077253342,
+    "imu_yaw": 0.0010552911553531885,
+    "front_left_encoder/8": 0.003926991019397974,
+    "front_left_sample_age/.2": 0.3174999952316284,
+    "front_left_rx_age/.2": 0.20250000059604645,
+    "front_left_valid": 1.0,
+    "front_left_fresh": 1.0,
+    "front_right_encoder/8": 0.0026179938577115536,
+    "front_right_sample_age/.2": 0.20250000059604645,
+    "front_right_rx_age/.2": 0.08874999731779099,
+    "front_right_valid": 1.0,
+    "front_right_fresh": 1.0,
+    "rear_left_encoder/8": -0.0013089969288557768,
+    "rear_left_sample_age/.2": 0.4300000071525574,
+    "rear_left_rx_age/.2": 0.3162499964237213,
+    "rear_left_valid": 1.0,
+    "rear_left_fresh": 0.0,
+    "rear_right_encoder/8": 0.0026179938577115536,
+    "rear_right_sample_age/.2": 0.5450000166893005,
+    "rear_right_rx_age/.2": 0.4300000071525574,
+    "rear_right_valid": 1.0,
+    "rear_right_fresh": 0.0,
+    "frame_valid": 1.0,
+    "front_left_prev_sent/8": 0.0,
+    "front_right_prev_sent/8": 0.0,
+    "rear_left_prev_sent/8": 0.0,
+    "rear_right_prev_sent/8": 0.0,
+    "front_left_prev_valid": 1.0,
+    "front_right_prev_valid": 1.0,
+    "rear_left_prev_valid": 1.0,
+    "rear_right_prev_valid": 1.0
+  },
+  "front_left": {
+    "imu_ax": 0.7779152393341064,
+    "imu_yaw": 0.0010552911553531885,
+    "front_left_encoder_rad_s": 0.03141592653589793,
+    "front_left_sample_time_s": 36.786500000000004,
+    "front_left_receive_time_s": 36.8095,
+    "front_left_age_s": 0.06349999999999767,
+    "front_left_feedback_valid": 1,
+    "front_left_fresh": 1
+  }
+}

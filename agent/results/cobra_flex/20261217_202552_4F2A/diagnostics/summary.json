@@ -1,0 +1,35 @@
+{
+  "source_sha": "d40275d7e3bc5792bb8328a0d858e7949749b64630cc6e5ad7ce137f4482b82d",
+  "input_sha": "471ac9db7e8d9bade9956e09dc16733772dd39f4ab861cf68e0fa6bdf8ee789e",
+  "events": 1219,
+  "load_events": 1216,
+  "net_mask_equal": 1216,
+  "short_le_1ms": 1215,
+  "longest_ms": 1.5,
+  "wheel_combinations": {
+    "RL": 59,
+    "FR": 33,
+    "FL": 1051,
+    "RR": 48,
+    "FR+RL": 2,
+    "FL+RR": 23
+  },
+  "duration_ms": {
+    "0.5": 1184,
+    "1.0": 31,
+    "1.5": 1
+  },
+  "reentry": 0,
+  "other": 0,
+  "moving": 0,
+  "peak_mm_s": 1.8820481403706575,
+  "max_abs_progress_um": 1.4954710340908672,
+  "all_zero": true,
+  "output_sha": "7f459216c7d47f77acebdfb37dd8f152c9d36aebf354aa29c5f61b883c0e8f62",
+  "timestamp": "2026-12-17T20:53:45.130312+08:00",
+  "command": [
+    "scripts/user/explain_cobra_retreat.py",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_202552_4F2A",
+    "agent/results/cobra_flex/20261217_202552_4F2A/diagnostics"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_202552_4F2A/zero_02/O070-P01_Z",
+    "revoked": "20261217_202552_4F2A/zero_02/O070-P01_Z/original",
+    "task": "20261217_202552_4F2A/zero_02/O070-P01_Z/reverse",
+    "ack": "20261217_202552_4F2A/zero_02/O070-P01_Z/20261217_202552_4F2A/zero_02/O070-P01_Z/original/1/ack",
+    "nonce": "20261217_202552_4F2A/zero_02/O070-P01_Z/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_202552_4F2A/zero_02/O070-P01_Z2",
+    "revoked": "20261217_202552_4F2A/zero_02/O070-P01_Z2/original",
+    "task": "20261217_202552_4F2A/zero_02/O070-P01_Z2/reverse",
+    "ack": "20261217_202552_4F2A/zero_02/O070-P01_Z2/20261217_202552_4F2A/zero_02/O070-P01_Z2/original/1/ack",
+    "nonce": "20261217_202552_4F2A/zero_02/O070-P01_Z2/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  }
+]

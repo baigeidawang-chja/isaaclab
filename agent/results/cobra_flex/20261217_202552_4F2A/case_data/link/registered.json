@@ -1,0 +1,18 @@
+[
+  {
+    "role": "short",
+    "entry": "P01",
+    "n": 8,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "revoke",
+    "entry": "P01",
+    "n": 8,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  }
+]

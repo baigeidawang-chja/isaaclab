@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "usable": 0,
+  "action_branches": 51,
+  "reason": {
+    "no exclusive clearance": 9,
+    "no confirmation": 19,
+    "interrupted:load": 21,
+    "interrupted:omega": 2
+  },
+  "eligible": false,
+  "fit_status": "not run: no usable demonstration",
+  "skipped": {
+    "fit": "no usable physical demonstration",
+    "dev": "no usable physical demonstration",
+    "decision": "no usable physical demonstration",
+    "repair": "no usable physical demonstration",
+    "revise": "no usable physical demonstration",
+    "tune": "no usable physical demonstration",
+    "dev2": "no usable physical demonstration",
+    "review": "no usable physical demonstration",
+    "freeze": "no usable physical demonstration",
+    "main": "no usable physical demonstration",
+    "results": "no usable physical demonstration",
+    "repeat": "no usable physical demonstration"
+  },
+  "external_blind": 0,
+  "physical_entries": 1,
+  "vehicles": 55,
+  "unique_physics": 53,
+  "sensor_frames": 57035,
+  "pairs": 1485,
+  "replayed": 0,
+  "endpoints": 5703500,
+  "max_error": null,
+  "disagreements": null
+}

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "names": [
+    "01_flow",
+    "02_wheels",
+    "03_pair",
+    "04_candidates",
+    "05_gaps",
+    "06_segments"
+  ],
+  "n": 6,
+  "selection": "失败定时对照 T（96 包，无学习模型）"
+}

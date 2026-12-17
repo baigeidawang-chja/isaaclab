@@ -2,7 +2,15 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: Cobra 4F-1R7 completed, await external review
+## Current task: Cobra 4F-2A stopped at the demonstration gate
+
+Archived 20261217_202552_4F2A. Signed packets changed actual motion, but
+zero of 51 nonzero P01 branches met clearance and strict renewed holding.
+Do not train on failures. No learned recovery or transfer result. Next
+proposal only: investigate sub-millisecond support gaps on the N076 prefix.
+Await external review. No standing reverse, simulation or training authority.
+
+## Historical task: Cobra 4F-1R7
 
 Keep HU-Robust as a development candidate only. Known single communication
 perturbations improved, but C1 included real re-drive. Wheel-end strict hold

@@ -1,0 +1,16 @@
+case,rejected,source
+no authority,True,offline real message replay
+missing receipt,True,offline real message replay
+imitation receipt,True,offline real message replay
+repeat event,True,offline real message replay
+wrong_vehicle,True,offline real message replay
+wrong_ack,True,offline real message replay
+old_route,True,offline real message replay
+other_route,True,offline real message replay
+foreign,True,offline real message replay
+direction,True,offline real message replay
+future,True,offline real message replay
+expired,True,offline real message replay
+nonce,True,offline real message replay
+cancel in flight,True,offline real message replay
+clock rewind,True,offline real message replay

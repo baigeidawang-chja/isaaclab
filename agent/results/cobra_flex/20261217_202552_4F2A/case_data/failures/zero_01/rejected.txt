@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_retreat.py", line 161, in go
+    validate(s,out)
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_retreat.py", line 84, in validate
+    assert not (out/"failure.txt").exists()
+AssertionError

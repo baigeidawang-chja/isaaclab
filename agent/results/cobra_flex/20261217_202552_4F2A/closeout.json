@@ -1,0 +1,21 @@
+{
+  "campaign": "20261217_202552_4F2A",
+  "started": "2026-12-17T20:25:52+08:00",
+  "closed": "2026-12-17T20:57:49+08:00",
+  "elapsed_s": 1917,
+  "cutoff": "2026-12-18T06:25:52+08:00",
+  "deadline": "2026-12-18T08:25:52+08:00",
+  "attempts": 6,
+  "valid_batches": 5,
+  "vehicles": 55,
+  "physical_entries": 1,
+  "usable": 0,
+  "training_updates": 0,
+  "checkpoint": null,
+  "unlocked": false,
+  "tests": 304,
+  "verified_files": 748,
+  "review_manifest": 131,
+  "status": "stopped by section 7.1; await external review",
+  "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_202552_4F2A"
+}

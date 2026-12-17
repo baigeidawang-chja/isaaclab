@@ -25,7 +25,17 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R7 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-2A physical gate failed; STOP for review (2026-12-17)
+
+Single-session isolated reverse authorization has ended. P01 continuous
+handoff and negative T=11 verified. 51 nonzero branches, 42 exclusive
+clearances, 23 confirmations, no uninterrupted holds. No usable demonstration:
+no recovery fit, checkpoint, correction, R2/P06 recovery or blind testing.
+Keep HU-Robust frozen and old scoring intact. Do not start additional
+physics, training, 4F-2B, hardware, commit or push without fresh approval.
+See agent/experiments/2026-12-17_cobra_flex_4F2A.md.
+
+## Historical phase: 4F-1R7 completed (2026-12-17)
 
 One supervised HU-Robust fit, nine communication views of the original
 demonstration, 300 full-batch updates. Exactly two Isaac Sim starts (37
