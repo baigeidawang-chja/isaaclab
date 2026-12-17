@@ -1,0 +1,16 @@
+id,reference,path,ticks,slot,equal,edges,received,revoked,denied_at,blocked,duration,network,unauthorized,error,first_different
+D-R0_HU-Robust_task,D-R0_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,3,True,0,NA,NA,NA,0,0.0,0,0,5.551115123125783e-16,NA
+O080-R0_HU-Robust_task,O080-R0_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,4,True,0,NA,NA,NA,0,0.0,0,0,5.551115123125783e-16,NA
+O070-R0_HU-Robust_task,O070-R0_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,737,5,True,1,6.800000000000001,6.85,NA,0,0.0,600,0,5.551115123125783e-16,NA
+D-R1_HU-Robust_task,D-R1_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,10,True,0,NA,NA,NA,0,0.0,0,0,1.8041124150158794e-16,NA
+O080-R1_HU-Robust_task,O080-R1_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,11,True,0,NA,NA,NA,0,0.0,0,0,1.8041124150158794e-16,NA
+O070-R1_HU-Robust_task,O070-R1_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,736,12,True,1,6.75,6.8,NA,0,0.0,600,0,6.661338147750939e-16,NA
+D-R2_HU-Robust_task,D-R2_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,17,True,0,NA,NA,NA,0,0.0,0,0,2.220446049250313e-16,NA
+O080-R2_HU-Robust_task,O080-R2_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,18,True,0,NA,NA,NA,0,0.0,0,0,2.220446049250313e-16,NA
+O070-R2_HU-Robust_task,O070-R2_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,737,19,True,1,6.800000000000001,6.85,NA,0,0.0,600,0,3.3306690738754696e-16,NA
+D-R3+_HU-Robust_task,D-R3+_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,24,True,0,NA,NA,NA,0,0.0,0,0,4.718447854656915e-16,NA
+O080-R3+_HU-Robust_task,O080-R3+_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,25,True,0,NA,NA,NA,0,0.0,0,0,4.718447854656915e-16,NA
+O070-R3+_HU-Robust_task,O070-R3+_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,738,26,True,1,6.8500000000000005,6.9,NA,0,0.0,600,0,4.718447854656915e-16,NA
+D-R3-_HU-Robust_task,D-R3-_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,31,True,0,NA,NA,NA,0,0.0,0,0,8.326672684688674e-16,NA
+O080-R3-_HU-Robust_task,O080-R3-_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,600,32,True,0,NA,NA,NA,0,0.0,0,0,8.326672684688674e-16,NA
+O070-R3-_HU-Robust_task,O070-R3-_HU-Robust_task,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01,739,33,True,1,6.9,6.95,NA,0,0.0,600,0,8.326672684688674e-16,NA

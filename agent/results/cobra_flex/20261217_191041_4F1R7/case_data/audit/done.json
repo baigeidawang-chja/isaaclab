@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "traces": 14,
+  "ticks": 8877,
+  "id": "O070-C1_HU-Robust_pure",
+  "tick": 137,
+  "peak_error": 4.440892098500626e-16,
+  "qualified_pairs": 0,
+  "locked": true,
+  "checks": {
+    "C1_safe_chain": false,
+    "normals": true
+  },
+  "priority": "HU-Robust",
+  "passed_checks": false,
+  "independent": 0,
+  "slots": 17,
+  "unique_physics": 6,
+  "role": "c1",
+  "candidate": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4"
+}

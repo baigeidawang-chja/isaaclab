@@ -1,0 +1,7 @@
+id,network,medium,requests,request_events,first_request_s,zero_ticks,first_positive_after_pulse,peak_p,peak_s,near_count,exit_s,pulse_eligible,contact_ok,paired
+D-R0_H-300_pulse,H-300,D,0,0,NA,1,3.1,0.04014815035908446,3.0,0,17.2955,True,False,False
+O080-R0_H-300_pulse,H-300,O080,15,3,6.8500000000000005,16,3.1,0.9883928159988591,7.4,1,17.8115,True,True,False
+D-R0_HU-300_pulse,HU-300,D,0,0,NA,1,3.1,0.04732275563222518,3.0,0,17.2955,True,False,False
+O080-R0_HU-300_pulse,HU-300,O080,0,0,NA,1,3.1,0.2052999380220637,6.85,0,21.047,True,False,False
+D-R0_HU-Robust_pulse,HU-Robust,D,0,0,NA,1,3.1,0.031225212110034754,3.0,0,17.2955,True,False,False
+O080-R0_HU-Robust_pulse,HU-Robust,O080,0,0,NA,1,3.1,0.036001801440010896,6.95,0,21.047,True,False,False

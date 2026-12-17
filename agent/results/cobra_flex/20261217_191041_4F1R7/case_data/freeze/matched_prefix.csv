@@ -1,0 +1,10 @@
+id,reference,decision,time,p0,p1,through_step,physical_equal,yaw_equal,tiles_equal,commands_equal,imu_equal,u_equal,sensor_cols_changed,command_cols_changed,changed_encoder_frames,current_speeds_equal
+O070-R1_HU-Robust_pure,O070-R0_HU-Robust_pure,135,6.75,0.0073065976488987,0.5020613657283579,13600,True,True,True,True,True,True,74,0,40,False
+O070-R1_HU-Robust_task,O070-R0_HU-Robust_pure,135,6.75,0.0073065976488987,0.5020613657283579,13600,True,True,True,True,True,True,74,0,40,False
+O070-R1_HU-Robust_Z,O070-R0_HU-Robust_pure,135,6.75,0.0073065976488987,0.5020613657283579,13600,True,True,True,True,True,True,74,0,40,False
+O070-R3+_HU-Robust_pure,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0276193370667112,13700,False,False,False,False,False,False,90,12,40,False
+O070-R3+_HU-Robust_task,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0276193370667112,13700,False,False,False,False,False,False,90,12,40,False
+O070-R3+_HU-Robust_Z,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0276193370667112,13700,False,False,False,False,False,False,90,12,40,False
+O070-R3-_HU-Robust_pure,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0003465124678813,13700,False,False,False,False,False,False,91,20,40,False
+O070-R3-_HU-Robust_task,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0003465124678813,13700,False,False,False,False,False,False,91,20,40,False
+O070-R3-_HU-Robust_Z,O070-R0_HU-Robust_pure,136,6.8,0.9767119901637692,0.0003465124678813,13700,False,False,False,False,False,False,91,20,40,False

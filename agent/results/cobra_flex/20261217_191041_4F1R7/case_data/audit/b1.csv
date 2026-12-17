@@ -1,0 +1,4 @@
+id,path,stage,medium,case,original_equal,first_center_s,rear_center_s,fail_confirm_s,sustained_s,exit_s,end_s,baseline_changed,contact_ok,dry_ok,route_lost,changed_frames,changed_speed_frames
+D-C1_B1_pure,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/c1_01,c1,D,C1,True,5.6615,7.163,NA,0.0,17.2955,30.0,False,False,False,False,599,581
+O080-C1_B1_pure,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/c1_01,c1,O080,C1,True,5.6615,7.1875,8.450000000000001,5.950000000000002,21.001,30.0,False,False,NA,False,599,596
+O070-C1_B1_pure,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/c1_01,c1,O070,C1,True,5.6615,7.2195,8.450000000000001,67.55,NA,75.0,False,False,NA,False,1499,1497

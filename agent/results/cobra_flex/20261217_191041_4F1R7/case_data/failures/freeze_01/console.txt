@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_robust.py", line 294, in <module>
+    dispatch(sys.argv[2])
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_robust.py", line 282, in dispatch
+    return review(root,out,task)
+  File "/home/chja/IsaacLab/scripts/user/verify_cobra_robust.py", line 354, in review
+    check_implementation(path,tables)
+  File "/home/chja/IsaacLab/scripts/user/verify_cobra_robust.py", line 177, in check_implementation
+    zero=read(stage(run.previous,"points")/"reset_pose.json")
+AttributeError: module 'analyze_cobra_robust' has no attribute 'previous'

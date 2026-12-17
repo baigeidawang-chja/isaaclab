@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "traces": 37,
+  "ticks": 24261,
+  "id": "D-R3-_HU-Robust_pure",
+  "tick": 59,
+  "peak_error": 3.885780586188048e-16,
+  "qualified_pairs": 2,
+  "locked": true,
+  "checks": {
+    "R0_safe_chain": true,
+    "R1_safe_chain": true,
+    "R2_safe_chain": true,
+    "R3+_safe_chain": true,
+    "R3-_safe_chain": true,
+    "normals": true,
+    "R0_dual": true,
+    "pulse": true,
+    "R3plus_margin": true
+  },
+  "priority": "HU-Robust",
+  "passed_checks": true,
+  "independent": 0,
+  "slots": 37,
+  "unique_physics": 12,
+  "role": "dev",
+  "candidate": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4"
+}

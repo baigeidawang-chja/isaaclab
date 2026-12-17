@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "combination_tests": {
+    "C1_safe_chain": false,
+    "normals": true
+  },
+  "priority": "HU-Robust",
+  "physical_entries": 10,
+  "suggested_trajectories": 2,
+  "full_qualified": 0,
+  "models": {
+    "HU-300": "bd8673bdf74ef8f63050b54c2b6091a65f8d1d02d295862d93ff39740cad7b31",
+    "HU-Robust": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "HU-200": "b300e31b041343be7d0607ccf3b8a8f8623760d26d37c1ff51b254b7990ce00b"
+  },
+  "holdout_locked": true,
+  "freeze_end": "2026-12-17T19:20:13.650921+08:00",
+  "first_holdout": "2026-12-17T19:20:22.462982+08:00",
+  "views": 9,
+  "external_blind": 0,
+  "physical_slots": 54
+}

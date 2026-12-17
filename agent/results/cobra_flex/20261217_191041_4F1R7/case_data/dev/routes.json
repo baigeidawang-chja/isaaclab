@@ -1,0 +1,224 @@
+[
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "Z"
+  },
+  {
+    "case": "R1",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R1",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R1",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R1",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R1",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R1",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R1",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "Z"
+  },
+  {
+    "case": "R2",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R2",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R2",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R2",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R2",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R2",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R2",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "Z"
+  },
+  {
+    "case": "R3+",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3+",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3+",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3+",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3+",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3+",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3+",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "Z"
+  },
+  {
+    "case": "R3-",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3-",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3-",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "pure"
+  },
+  {
+    "case": "R3-",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3-",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3-",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "task"
+  },
+  {
+    "case": "R3-",
+    "material": "O070",
+    "network": "HU-Robust",
+    "mode": "Z"
+  },
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "HU-Robust",
+    "mode": "pulse"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "HU-Robust",
+    "mode": "pulse"
+  }
+]

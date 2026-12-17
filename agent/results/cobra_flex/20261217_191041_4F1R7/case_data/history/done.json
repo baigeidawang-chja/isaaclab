@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "checked": 3334,
+  "base": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_153030_4F1R2/learn_01",
+  "source": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/fit_01",
+  "old": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6",
+  "reference": "969059d3adebe4b4384c0f4ba4e50bc3184b5f652a8a271ca2139893d6e1204b",
+  "cases": 15
+}

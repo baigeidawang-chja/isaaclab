@@ -1,0 +1,41 @@
+{
+  "names": [
+    "D-C1_B1_pure",
+    "O080-C1_B1_pure",
+    "O070-C1_B1_pure",
+    "D-C1_HU-300_pure",
+    "O080-C1_HU-300_pure",
+    "O070-C1_HU-300_pure",
+    "D-C1_HU-300_task",
+    "O080-C1_HU-300_task",
+    "O070-C1_HU-300_task",
+    "O070-C1_HU-300_Z",
+    "D-C1_HU-Robust_pure",
+    "O080-C1_HU-Robust_pure",
+    "O070-C1_HU-Robust_pure",
+    "D-C1_HU-Robust_task",
+    "O080-C1_HU-Robust_task",
+    "O070-C1_HU-Robust_task",
+    "O070-C1_HU-Robust_Z"
+  ],
+  "ticks": [
+    600,
+    600,
+    1500,
+    600,
+    600,
+    387,
+    600,
+    600,
+    738,
+    738,
+    600,
+    600,
+    738,
+    600,
+    600,
+    738,
+    738
+  ],
+  "seconds": 329.0797388260253
+}

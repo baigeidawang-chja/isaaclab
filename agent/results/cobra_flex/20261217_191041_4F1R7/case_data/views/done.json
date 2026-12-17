@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "views": 9,
+  "unique": 14832,
+  "repeated_fraction": 0.06150341685649208,
+  "conflicts": 0,
+  "polls": 67950,
+  "X": "8e29e490572fc662b38427e389165696a6aba478336889fc79c3d57443e25669",
+  "source": "909d60258129775976a33a70973cb28ae56a785b515680ab78362e5cff9ea656",
+  "input_sha": "aeb3d11e0f0bc38cc3f1e1cace194ddbef41e64b1f5a6e7f16bb015a3c3d55ea",
+  "labels": "10ab8dbdea05eab5af626bbffc641b946b6554474b46a3a7b5cc02432457de5b"
+}

@@ -1,0 +1,14 @@
+/home/chja/IsaacLab/scripts/user/summarize_cobra_robust.py:37: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  all_runs=pd.concat([all_runs,pd.DataFrame(copies)],ignore_index=True)
+/home/chja/IsaacLab/scripts/user/summarize_cobra_robust.py:20: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat([table(p,name) for p in batches if (p/(name+".csv")).exists()],ignore_index=True)
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_robust.py", line 296, in <module>
+    main.dispatch(sys.argv[2])
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_robust.py", line 285, in dispatch
+    return diagnose(root,out,task)
+  File "/home/chja/IsaacLab/scripts/user/diagnose_cobra_robust.py", line 135, in diagnose
+    summarize(root,out)
+  File "/home/chja/IsaacLab/scripts/user/summarize_cobra_robust.py", line 174, in summarize
+    if set(g.medium)==set(MEDIA):
+NameError: name 'MEDIA' is not defined

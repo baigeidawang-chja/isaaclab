@@ -25,7 +25,21 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R6 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R7 completed; STOP for external review (2026-12-17)
+
+One supervised HU-Robust fit, nine communication views of the original
+demonstration, 300 full-batch updates. Exactly two Isaac Sim starts (37
+development and 17 held-combination slots). Keep HU-Robust as the straight
+development candidate and HU-300 as frozen reference. R1/R2 each produced
+600 autonomous brake packets; R1 still had eight hold interruptions. R3+
+clearance remained 3.836 mm. C1 re-drove at 7.05 s, then re-braked without
+rear entry. Task denied one proposal but did not fix wheel-end holding.
+No full physical qualification or general robustness. P01 is an offline
+replay index, not a restart state or movement permission. No further runs,
+training, reverse, release, 4F-2, hardware, commit or push without explicit
+authorization. See agent/experiments/2026-12-17_cobra_flex_4F1R7.md.
+
+## Historical phase: 4F-1R6 completed (2026-12-17)
 
 Retain HU-300 as a straight-line development candidate only. Three simulator
 launches (12 nominal, 60 perturbation, 3 contact slots), 289 tests passed.

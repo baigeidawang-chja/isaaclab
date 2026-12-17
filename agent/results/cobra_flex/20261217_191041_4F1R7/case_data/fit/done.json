@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "checkpoint": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+  "weights": "5a7b2b54d2fa61e8654bd3dfdfbc9038b596c99a0e3e340bad0adf66c34753fa",
+  "steps": [
+    300,
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  "initial": "06649e565bcf047431cb8de2ae842af286a16130f1c07486b261edcce4e89a83",
+  "parent": "fcccde044257d33a154c1ca520a7fd2148e2591b4cad3ba576346690737dd024",
+  "data": "aeb3d11e0f0bc38cc3f1e1cace194ddbef41e64b1f5a6e7f16bb015a3c3d55ea",
+  "n": 15804,
+  "exposures": 4741200,
+  "initial_error": 0.0,
+  "seconds": 10.526418062043376,
+  "peak_kib": 726276,
+  "final": {
+    "epoch": 300,
+    "loss": 0.009882133452175437,
+    "nominal": 0.0072316428257666095,
+    "aug": 0.012532624078584263,
+    "worst": 0.020785296951353314,
+    "worst_view": 5,
+    "errors": 0,
+    "grad": 0.03795597288410663,
+    "change": 7.007025548389209,
+    "margin": 0.027331090137021397
+  }
+}

@@ -2,7 +2,15 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: Cobra 4F-0, stop after the registered evaluation
+## Current task: Cobra 4F-1R7 completed, await external review
+
+Keep HU-Robust as a development candidate only. Known single communication
+perturbations improved, but C1 included real re-drive. Wheel-end strict hold
+and full three-road qualification remain unresolved. The P01 replay proposal
+is offline only. Do not run 4F-2, recovery, more training or physics without
+new authorization. See cobra_progress.md and the 2026-12-17 4F-1R7 report.
+
+## Historical task: Cobra 4F-0, stop after the registered evaluation
 
 Test whether causal sensor history supports a timely stop on O070 without
 stopping on D/O080. O075 is a post-freeze stress check. Four wheel speed
