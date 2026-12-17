@@ -1,0 +1,465 @@
+{
+  "ok": true,
+  "fallback": [],
+  "verified": 1937,
+  "summary": [
+    {
+      "id": "D-R0_HU-300_task",
+      "reference": "D-R0_HU-300_pure",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01",
+      "ticks": 600,
+      "slot": 6,
+      "equal": true,
+      "edges": 0,
+      "received": null,
+      "revoked": null,
+      "denied_at": null,
+      "blocked": 0,
+      "duration": 0.0,
+      "network": 0,
+      "unauthorized": 0,
+      "error": 2.220446049250313e-16,
+      "first_different": null
+    },
+    {
+      "id": "O080-R0_HU-300_task",
+      "reference": "O080-R0_HU-300_pure",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01",
+      "ticks": 600,
+      "slot": 7,
+      "equal": true,
+      "edges": 0,
+      "received": null,
+      "revoked": null,
+      "denied_at": null,
+      "blocked": 0,
+      "duration": 0.0,
+      "network": 0,
+      "unauthorized": 0,
+      "error": 2.220446049250313e-16,
+      "first_different": null
+    },
+    {
+      "id": "O070-R0_HU-300_task",
+      "reference": "O070-R0_HU-300_Z",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01",
+      "ticks": 737,
+      "slot": 9,
+      "equal": true,
+      "edges": 1,
+      "received": 6.800000000000001,
+      "revoked": 6.85,
+      "denied_at": null,
+      "blocked": 0,
+      "duration": 0.0,
+      "network": 600,
+      "unauthorized": 0,
+      "error": 3.3306690738754696e-16,
+      "first_different": null
+    }
+  ],
+  "nominal": {
+    "H-300": false,
+    "HU-300": true
+  },
+  "priority": "HU-300",
+  "rationale": "Before perturbations retain HU-300 as pure priority only if both normal, pulse clean and timely continuous dual-window O070 without loss of lead or clearance vs HU-200. Report H separately. Freeze both regardless.",
+  "system": "HU-200",
+  "ablation_also_passes": false,
+  "stress": [
+    {
+      "case": "R1",
+      "material": "D",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O080",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O070",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R1",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R1",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R1",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R1",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R1",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R1",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "D",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O080",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O070",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R2",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R2",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "D",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O080",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O070",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3+",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3+",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "D",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O080",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O070",
+      "network": "B1",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "D",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O080",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O070",
+      "network": "HU-200",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "D",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O080",
+      "network": "HU-300",
+      "mode": "task"
+    },
+    {
+      "case": "R3-",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "pure"
+    },
+    {
+      "case": "R3-",
+      "material": "O070",
+      "network": "HU-300",
+      "mode": "task"
+    }
+  ],
+  "model_hashes": {
+    "H-300": {
+      "checkpoint": "fc24625d0d0ea12fa154c8ca5276de706488113b8dd67872247e9db691898da6",
+      "parent": "fd6cfccbf83787ffe6b1f2b43a6560005790e48f8687d49336437b3b79706aae",
+      "updates": 100,
+      "weights": "77cefa28ed6ccb311e16c8155b8d6d21d2c415a27bbfcb312db83dd7e0bfa87c",
+      "moments": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "use_u": false,
+      "first": 136
+    },
+    "HU-300": {
+      "checkpoint": "bd8673bdf74ef8f63050b54c2b6091a65f8d1d02d295862d93ff39740cad7b31",
+      "parent": "b300e31b041343be7d0607ccf3b8a8f8623760d26d37c1ff51b254b7990ce00b",
+      "updates": 100,
+      "weights": "969059d3adebe4b4384c0f4ba4e50bc3184b5f652a8a271ca2139893d6e1204b",
+      "moments": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "use_u": true,
+      "first": 136
+    }
+  }
+}

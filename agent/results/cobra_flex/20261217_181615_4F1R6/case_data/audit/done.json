@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "traces": 72,
+  "ticks": 49694,
+  "id": "O070-R5-HU",
+  "tick": 674,
+  "peak_error": 8.881784197001252e-16,
+  "qualified_pairs": 5,
+  "old": 15,
+  "evidence": [
+    "diagnostic",
+    "packet-equal replay",
+    "physical",
+    "previous"
+  ],
+  "independent": 0
+}

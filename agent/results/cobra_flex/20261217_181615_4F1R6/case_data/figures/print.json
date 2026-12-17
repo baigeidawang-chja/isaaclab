@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-17T18:38:25.422800+08:00",
+  "end": "2026-12-17T18:38:29.559901+08:00",
+  "argv": [
+    "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "scripts/user/analyze_cobra_settled.py",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6",
+    "figures",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/print_01"
+  ],
+  "exit": 0,
+  "reason": "separate first intervention label from actual speed and mark denied proposals"
+}

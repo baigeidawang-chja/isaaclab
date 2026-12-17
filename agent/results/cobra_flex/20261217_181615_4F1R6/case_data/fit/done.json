@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "models": {
+    "H-300": {
+      "checkpoint": "fc24625d0d0ea12fa154c8ca5276de706488113b8dd67872247e9db691898da6",
+      "parent": "fd6cfccbf83787ffe6b1f2b43a6560005790e48f8687d49336437b3b79706aae",
+      "updates": 100,
+      "weights": "77cefa28ed6ccb311e16c8155b8d6d21d2c415a27bbfcb312db83dd7e0bfa87c",
+      "moments": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "use_u": false,
+      "first": 136
+    },
+    "HU-300": {
+      "checkpoint": "bd8673bdf74ef8f63050b54c2b6091a65f8d1d02d295862d93ff39740cad7b31",
+      "parent": "b300e31b041343be7d0607ccf3b8a8f8623760d26d37c1ff51b254b7990ce00b",
+      "updates": 100,
+      "weights": "969059d3adebe4b4384c0f4ba4e50bc3184b5f652a8a271ca2139893d6e1204b",
+      "moments": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "use_u": true,
+      "first": 136
+    }
+  },
+  "timely": [
+    "H-300",
+    "HU-300"
+  ],
+  "training": "909d60258129775976a33a70973cb28ae56a785b515680ab78362e5cff9ea656"
+}

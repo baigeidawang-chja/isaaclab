@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "steps": 8004,
+  "contacts": 8004,
+  "peak_used": 37,
+  "capacity": 384,
+  "error": null,
+  "losses": 4295,
+  "point_count": 65787,
+  "point_max_error": 1.7185386695928173e-06,
+  "historical": 116,
+  "wheel_samples": 7841200,
+  "checks": 15
+}

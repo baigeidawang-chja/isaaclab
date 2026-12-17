@@ -1,0 +1,4 @@
+id,reference,path,ticks,slot,equal,edges,received,revoked,denied_at,blocked,duration,network,unauthorized,error,first_different
+D-R0_HU-300_task,D-R0_HU-300_pure,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01,600,6,True,0,NA,NA,NA,0,0.0,0,0,2.220446049250313e-16,NA
+O080-R0_HU-300_task,O080-R0_HU-300_pure,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01,600,7,True,0,NA,NA,NA,0,0.0,0,0,2.220446049250313e-16,NA
+O070-R0_HU-300_task,O070-R0_HU-300_Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/nominal_01,737,9,True,1,6.800000000000001,6.85,NA,0,0.0,600,0,3.3306690738754696e-16,NA

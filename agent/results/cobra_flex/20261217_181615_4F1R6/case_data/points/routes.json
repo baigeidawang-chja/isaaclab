@@ -1,0 +1,20 @@
+[
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "B1",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "B1",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "B1",
+    "mode": "pure"
+  }
+]

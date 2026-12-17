@@ -1,0 +1,74 @@
+[
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "H-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "H-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "H-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "H-300",
+    "mode": "Z"
+  },
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "H-300",
+    "mode": "pulse"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "H-300",
+    "mode": "pulse"
+  },
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "HU-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "HU-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "HU-300",
+    "mode": "pure"
+  },
+  {
+    "case": "R0",
+    "material": "O070",
+    "network": "HU-300",
+    "mode": "Z"
+  },
+  {
+    "case": "R0",
+    "material": "D",
+    "network": "HU-300",
+    "mode": "pulse"
+  },
+  {
+    "case": "R0",
+    "material": "O080",
+    "network": "HU-300",
+    "mode": "pulse"
+  }
+]

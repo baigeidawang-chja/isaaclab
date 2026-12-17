@@ -1,0 +1,9 @@
+case,network,id,kind,path,slot,through,send,command_equal,physical_consequence,basis
+R1,HU-200,O070-R1_HU-200_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,8,735,6.75,True,failed,"independent accumulated request, all ticks"
+R1,HU-300,O070-R1_HU-300_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,14,736,6.8,True,failed,"independent accumulated request, all ticks"
+R2,HU-200,O070-R2_HU-200_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,23,737,6.85,True,pass,"independent accumulated request, all ticks"
+R2,HU-300,O070-R2_HU-300_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,29,737,6.85,True,pass,"independent accumulated request, all ticks"
+R3+,HU-200,O070-R3+_HU-200_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,38,737,6.85,True,pass,"independent accumulated request, all ticks"
+R3+,HU-300,O070-R3+_HU-300_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,44,738,6.9,True,failed,"independent accumulated request, all ticks"
+R3-,HU-200,O070-R3-_HU-200_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,53,739,6.95,True,failed,"independent accumulated request, all ticks"
+R3-,HU-300,O070-R3-_HU-300_task,same-send Z,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01,59,739,6.95,True,failed,"independent accumulated request, all ticks"

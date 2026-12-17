@@ -25,7 +25,22 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R5 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R6 completed; STOP for external review (2026-12-17)
+
+Retain HU-300 as a straight-line development candidate only. Three simulator
+launches (12 nominal, 60 perturbation, 3 contact slots), 289 tests passed.
+Both H-300 and HU-300 continued exactly 100 AdamW updates and autonomously
+sustained the nominal 600 packets, not blind validation or position hold.
+H-300 had 15 false requests on O080-Pulse. HU-200 mission replay blocked
+two nominal re-drives. HU-300 re-drove on R1/R2; R3+ and R3- continuous
+zeros still had six interruptions each. No full three-road physical pairing.
+No safety certification or learned release. Only proposed priority: wheel-end
+holding under uninterrupted zero commands. No extra runs, changes, training,
+4F-2, reverse, hardware, commit or push without new approval.
+See agent/experiments/2026-12-17_cobra_flex_4F1R6.md.
+Earlier stage authorizations and pauses below are historical only.
+
+## Historical 4F-1R5 completed (2026-12-17)
 
 Two launches, 12 new development traces, 281 tests passed. One offline fit
 per input variant. Neither pure policy sustained 30 s. R5-HU had no positive

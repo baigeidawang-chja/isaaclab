@@ -1,0 +1,7 @@
+2026-12-17T18:28:59+08:00  unit precheck before stress finished
+COBRA_SETTLED_RUN=/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6 OMP_NUM_THREADS=1 /home/chja/miniconda3/envs/env_isaaclab/bin/python -m unittest discover -s scripts/user -p test_cobra_settled.py -v
+7 passed; 1 error test_continuation; exit 1.
+pose=read(stage(folder,"stress")/"reset_pose.json")
+KeyError: 'stress' (the live stage had no immutable index entry yet)
+Rerun unchanged after stage seal. This is not a simulator failure.
+Dependency inspection: env_isaaclab and standalone python.sh without Kit paths could not import pxr. Read USD successfully using Isaac Sim bundled omni.usd.libs on the inspection process only; no installation or environment changes.

@@ -1,0 +1,16 @@
+case,source,recovered,displacement_m,min_speed_m_s,peak_heading_rad,rear_crossed,active,stopped,confirmation_s,drift_mm,reason
+pass,"constructed, offline only",True,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+no_grant,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+passive,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,False,False,NA,NA,NA
+empty,"constructed, offline only",False,NA,NA,NA,NA,NA,NA,NA,NA,missing transmission
+nonresponse,"constructed, offline only",False,-0.04999999999999999,0.0,0.0,False,False,False,NA,NA,NA
+late_cross,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,True,True,True,1.7505,0.0,NA
+lost,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,False,1.7505,0.0,NA
+over_speed,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+last_nonzero,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,False,1.7505,0.0,NA
+no_support,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,False,1.7505,0.0,NA
+insufficient_followup,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,False,13.5005,0.0,NA
+no_prefix,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+lateral,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+external,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA
+wrong_n,"constructed, offline only",False,-0.04999999999999999,-0.04,0.0,False,True,True,1.7505,0.0,NA

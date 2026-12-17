@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "fallback": [],
+  "verified": 1937,
+  "summary": [
+    {
+      "id": "D-R0_HU-200_task",
+      "reference": "D-R5-HU",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/play_01",
+      "ticks": 600,
+      "slot": 4,
+      "equal": true,
+      "edges": 0,
+      "received": null,
+      "revoked": null,
+      "denied_at": null,
+      "blocked": 0,
+      "duration": 0.0,
+      "network": 0,
+      "unauthorized": 0,
+      "error": 2.7755575615628914e-16,
+      "first_different": null
+    },
+    {
+      "id": "O080-R0_HU-200_task",
+      "reference": "O080-R5-HU",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/play_01",
+      "ticks": 600,
+      "slot": 5,
+      "equal": true,
+      "edges": 0,
+      "received": null,
+      "revoked": null,
+      "denied_at": null,
+      "blocked": 0,
+      "duration": 0.0,
+      "network": 0,
+      "unauthorized": 0,
+      "error": 2.7755575615628914e-16,
+      "first_different": null
+    },
+    {
+      "id": "O070-R0_HU-200_task",
+      "reference": "O070-R5-HU-Z",
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/play_01",
+      "ticks": 737,
+      "slot": 7,
+      "equal": true,
+      "edges": 3,
+      "received": 6.800000000000001,
+      "revoked": 6.85,
+      "denied_at": 27.35,
+      "blocked": 2,
+      "duration": 0.1,
+      "network": 598,
+      "unauthorized": 0,
+      "error": 4.440892098500626e-16,
+      "first_different": 547
+    }
+  ]
+}

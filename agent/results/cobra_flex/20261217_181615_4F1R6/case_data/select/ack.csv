@@ -1,0 +1,2 @@
+vehicle,task,event_id,ack_id,accepted_s,revoked_s,transition,sequence,monotonic_s,action,stop_requested,replan_requested,message,valid,fresh,age_s
+O070-R0_HU-300_task,O070-R0_HU-300_task/original,O070-R0_HU-300_task/O070-R0_HU-300_task/original/1,O070-R0_HU-300_task/O070-R0_HU-300_task/original/1/ack,6.800000000000001,6.8500000000000005,True,1,6.800000000000001,stop,True,True,当前方向通行风险，申请中断前进并重新规划,"[1.0, 1.0, 1.0, 1.0]","[1.0, 0.0, 1.0, 0.0]","[0.04350000247359276, 0.11150000244379044, 0.06600000709295273, 0.08900000154972076]"
