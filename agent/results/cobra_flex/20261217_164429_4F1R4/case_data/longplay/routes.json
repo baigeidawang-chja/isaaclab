@@ -1,0 +1,32 @@
+[
+  {
+    "method": "R4-Long",
+    "material": "D",
+    "network": "R4-Long",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Long",
+    "material": "O080",
+    "network": "R4-Long",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Long",
+    "material": "O070",
+    "network": "R4-Long",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

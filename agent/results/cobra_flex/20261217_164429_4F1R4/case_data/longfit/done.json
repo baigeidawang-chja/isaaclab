@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "name": "R4-Long",
+  "initial": "1b22237fc351b018a1a73517daaa9227f72e4a391bcbf0095ec4df31d6f8697f",
+  "final": "c38931af71ac47fef7934c0cc808dc1eebe38255ce6be4b2465708f43b8cc26f",
+  "change": 6.321975354603671,
+  "weights": "c84d928737841cb61c4814090aec11ef7a6d2dded261c3bc7b2cd68a0a35fb01",
+  "timely": false,
+  "first": 60,
+  "p146": 0.00712151186884024
+}

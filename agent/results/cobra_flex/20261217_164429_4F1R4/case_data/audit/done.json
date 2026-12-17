@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "models": [
+    "R3-Dense",
+    "R4-Seq",
+    "R4-Weight",
+    "R4-Long"
+  ],
+  "autonomous": 12,
+  "readouts": 9363,
+  "err": 1.1102230246251565e-15,
+  "decisions": 11206,
+  "independent_blind": 0,
+  "starts": [
+    "fork",
+    "main",
+    "correction",
+    "ablation",
+    "longplay"
+  ]
+}

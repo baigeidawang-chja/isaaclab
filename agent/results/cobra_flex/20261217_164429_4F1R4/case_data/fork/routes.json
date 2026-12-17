@@ -1,0 +1,22 @@
+[
+  {
+    "method": "B",
+    "material": "O070",
+    "network": "R3-Dense",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "C",
+    "material": "O070",
+    "network": "R3-Dense",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

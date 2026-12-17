@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "name": "R4-Weight",
+  "initial": "1b22237fc351b018a1a73517daaa9227f72e4a391bcbf0095ec4df31d6f8697f",
+  "final": "075c693bbe8eb3e78e2d3073e03848e24d880cb5c960dfc740f62d65cc0c9cc9",
+  "change": 6.119061767364474,
+  "weights": "a328c915ab04f9fc63015faf7fea1360da26c265f5fcbd02f95f9d7b252ed737",
+  "timely": true,
+  "first": 128,
+  "p146": 0.0006203729256384907
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "method": "R4-Weight",
+    "material": "D",
+    "network": "R4-Weight",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Weight",
+    "material": "O080",
+    "network": "R4-Weight",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Weight",
+    "material": "O070",
+    "network": "R4-Weight",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Weight-Z",
+    "material": "O070",
+    "network": "R4-Weight",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

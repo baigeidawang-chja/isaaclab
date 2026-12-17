@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "name": "R4-Seq",
+  "initial": "1b22237fc351b018a1a73517daaa9227f72e4a391bcbf0095ec4df31d6f8697f",
+  "final": "e0e436d24b0982d7f3a86dbb7269ba603fa26aaa93296fb1e0ed1f2594ef96b5",
+  "change": 5.82283031507779,
+  "weights": "2b8aa76a29eac31bbacc5d2e48254764ca9c2d7e9d380872f5e8a5d49a02d035",
+  "timely": true,
+  "first": 128,
+  "p146": 0.00035584834577286983
+}

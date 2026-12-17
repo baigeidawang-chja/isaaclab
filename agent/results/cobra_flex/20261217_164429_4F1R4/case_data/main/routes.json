@@ -1,0 +1,42 @@
+[
+  {
+    "method": "R4-Seq",
+    "material": "D",
+    "network": "R4-Seq",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Seq",
+    "material": "O080",
+    "network": "R4-Seq",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Seq",
+    "material": "O070",
+    "network": "R4-Seq",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R4-Seq-Z",
+    "material": "O070",
+    "network": "R4-Seq",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

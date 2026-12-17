@@ -25,7 +25,21 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R3 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R4 completed; STOP for external review (2026-12-17)
+
+Five simulator launches, 14 new development traces, 266 passing tests.
+R4-Seq achieved autonomous short-window behavior on the original three
+routes, not full protection. At the 6.45 s send the first stop confirmed
+at 9.024 s; both actor and Z broke wheel tolerance at 12.5895 s before
+the actor resumed at 13.30 s. The rear crossed at 13.805 s. No qualified
+rescue demonstration, so Corr was not trained. Weight and Long failed;
+full contact and pairing 0/3 for Seq; zero blind tests. Preserve the seals
+and all failures. See agent/experiments/2026-12-17_cobra_flex_4F1R4.md.
+Only proposed priority: timing versus physical wheel holding at continuous
+zero command. No further training, physics, 4F-2, commit or push without
+new authorization.
+
+## Historical 4F-1R3 completed (2026-12-17)
 
 Three physics launches, 18 new development trajectories, 256 tests. R3-Dense
 passed D/O080 behavior but sent only one initial zero packet at 6.45 s on

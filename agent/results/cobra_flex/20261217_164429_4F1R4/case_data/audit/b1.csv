@@ -1,0 +1,4 @@
+id,n,slot,contact,first_contact_failure_s,fail_wheel,fail_cause,contact_min_fraction,max_no_contact_s,both_axles_supported_fraction,front_left_load_fraction,front_left_gap_ms,front_right_load_fraction,front_right_gap_ms,rear_left_load_fraction,rear_left_gap_ms,rear_right_load_fraction,rear_right_gap_ms
+D-B1,60000,0,False,29.961000000000002,rear_right,fraction,0.9493333333333334,0.0015,1.0,0.9528166666666666,1.5,0.9550666666666666,1.0,0.9533666666666667,1.0,0.9493333333333334,1.5
+O080-B1,60000,2,False,20.478,front_right,gap,0.9376833333333333,0.006,1.0,0.9376833333333333,6.0,0.9445,3.5,0.9502333333333334,2.0,0.9547,2.0
+O070-B1,150000,4,False,8.9505,axle,unsupported,0.9970533333333333,0.002,0.9999933333333333,0.99772,1.5,0.9970533333333333,1.5,0.9990866666666667,2.0,0.9985266666666667,1.5

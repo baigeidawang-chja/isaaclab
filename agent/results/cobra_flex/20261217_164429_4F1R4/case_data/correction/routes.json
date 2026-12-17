@@ -1,0 +1,12 @@
+[
+  {
+    "method": "DSeq",
+    "material": "O070",
+    "network": "R4-Seq",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]
