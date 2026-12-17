@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "branches": 30,
+  "models": [
+    "Risk-S",
+    "Risk-raw",
+    "Risk-H",
+    "Risk-quality",
+    "CF-H",
+    "CF-S",
+    "CF-Flat"
+  ]
+}

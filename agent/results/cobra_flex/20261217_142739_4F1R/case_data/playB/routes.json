@@ -1,0 +1,122 @@
+[
+  {
+    "method": "CF-H",
+    "material": "D",
+    "network": "CF-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-H",
+    "material": "O080",
+    "network": "CF-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-H",
+    "material": "O070",
+    "network": "CF-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-H-Z",
+    "material": "O070",
+    "network": "CF-H",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "Force122",
+    "material": "O070",
+    "network": "CF-H",
+    "latch": false,
+    "force": 122,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "Force137",
+    "material": "O070",
+    "network": "CF-H",
+    "latch": false,
+    "force": 137,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-S",
+    "material": "D",
+    "network": "CF-S",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-S",
+    "material": "O080",
+    "network": "CF-S",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-S",
+    "material": "O070",
+    "network": "CF-S",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-Flat",
+    "material": "D",
+    "network": "CF-Flat",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-Flat",
+    "material": "O080",
+    "network": "CF-Flat",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-Flat",
+    "material": "O070",
+    "network": "CF-Flat",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

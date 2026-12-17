@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_first.py", line 152, in go
+    assert child.returncode==0,child.returncode
+AssertionError: 1

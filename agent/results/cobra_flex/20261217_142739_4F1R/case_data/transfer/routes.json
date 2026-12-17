@@ -1,0 +1,42 @@
+[
+  {
+    "method": "CF-HC-B0",
+    "material": "D",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": true
+  },
+  {
+    "method": "CF-HC-B0",
+    "material": "O080",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": true
+  },
+  {
+    "method": "CF-HC-B0",
+    "material": "O070",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": true
+  },
+  {
+    "method": "CF-HC",
+    "material": "O075",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

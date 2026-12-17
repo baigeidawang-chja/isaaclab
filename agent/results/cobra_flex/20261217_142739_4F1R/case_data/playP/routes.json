@@ -1,0 +1,32 @@
+[
+  {
+    "method": "CF-P",
+    "material": "D",
+    "network": "CF-P",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-P",
+    "material": "O080",
+    "network": "CF-P",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-P",
+    "material": "O070",
+    "network": "CF-P",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

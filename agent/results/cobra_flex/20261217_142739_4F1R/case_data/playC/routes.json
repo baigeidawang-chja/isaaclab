@@ -1,0 +1,72 @@
+[
+  {
+    "method": "CF-HC",
+    "material": "D",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-HC",
+    "material": "O080",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-HC",
+    "material": "O070",
+    "network": "CF-HC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-HC-Z",
+    "material": "O070",
+    "network": "CF-HC",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-SC",
+    "material": "D",
+    "network": "CF-SC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-SC",
+    "material": "O080",
+    "network": "CF-SC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "CF-SC",
+    "material": "O070",
+    "network": "CF-SC",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "CF-P",
+  "updates": 24,
+  "valid": 79180,
+  "nominal": 98304,
+  "sha256": "1b4031b26560a9572329c3a019e758ea6f7621b88663923605a73d0c5d7fb90e",
+  "seconds": 715.2513945670216,
+  "seed": 42,
+  "variant": "clean"
+}

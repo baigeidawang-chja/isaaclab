@@ -25,7 +25,17 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1 reviewed locally; STOP for external review (2026-12-17)
+## Current phase: 4F-1R completed; STOP for external review (2026-12-17)
+
+CF-HC requested at 5.95 s and sent zero at 6.00 s on O070, but released
+and crossed the entry. The externally held reference also broke tolerance.
+No D/O080 requests; primary physical/contact pair qualification 0/3; no
+blind tests. Native PPO did not establish protection. See
+agent/experiments/2026-12-17_cobra_flex_4F1R.md and the 20261217_142739_4F1R
+review bundle. Preserve the sealed records including audit_01. No further
+physics, training, C4, 4F-2, hardware, commit or push without authorization.
+
+## Historical 4F-1 reviewed locally (2026-12-17)
 
 Frozen corrected H+42, H and S: zero stop requests, including O070. Primary
 contact gate 3/21, paired qualification 0/21, blind tests 0. Rule M10 triggered
