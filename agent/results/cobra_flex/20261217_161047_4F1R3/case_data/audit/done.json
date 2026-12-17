@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "blind": 0,
+  "models": [
+    "R3-Dense",
+    "R3-Dense-Z",
+    "R3-Base",
+    "R3-Base-Z",
+    "R3-Mask",
+    "R3-Mask-Z"
+  ],
+  "primary": "R3-Dense",
+  "contact": 0,
+  "paired": 0,
+  "cpu_error": 4.996003610813204e-16,
+  "choice": "conflict",
+  "probabilities": 7624,
+  "physical_starts": 3
+}

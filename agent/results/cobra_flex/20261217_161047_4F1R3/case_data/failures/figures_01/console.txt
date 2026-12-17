@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_dense.py", line 789, in <module>
+    globals()[sys.argv[2]]()
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_dense.py", line 747, in figures
+    render(root,out)
+  File "/home/chja/IsaacLab/scripts/user/plot_cobra_dense.py", line 32, in render
+    ax[1].plot(y.end,y.omega,**style)
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/site-packages/pandas/core/generic.py", line 6299, in __getattr__
+    return object.__getattribute__(self, name)
+AttributeError: 'DataFrame' object has no attribute 'end'

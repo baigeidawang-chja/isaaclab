@@ -1,0 +1,42 @@
+[
+  {
+    "method": "R3-Dense",
+    "material": "D",
+    "network": "R3-Dense",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Dense",
+    "material": "O080",
+    "network": "R3-Dense",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Dense",
+    "material": "O070",
+    "network": "R3-Dense",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Dense-Z",
+    "material": "O070",
+    "network": "R3-Dense",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

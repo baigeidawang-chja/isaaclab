@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "models": [
+    "R3-Dense"
+  ],
+  "timely": [
+    "R3-Base",
+    "R3-Dense",
+    "FirstR2"
+  ],
+  "n_pairs": 25,
+  "early_ok": 11,
+  "baseline_error": 0.0,
+  "reuse": true
+}

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "conflicts": [
+    122,
+    129,
+    133
+  ],
+  "input_files": 1071,
+  "weights": {
+    "FirstR2.pt": "fcccde044257d33a154c1ca520a7fd2148e2591b4cad3ba576346690737dd024",
+    "FirstS.pt": "f7e2dcc37a94af38f3af9da976b0d3d53e4f90edc5668a81de464662dec2693b",
+    "M00.pt": "b57c608acd9fce832ba3ec23680eb1d1b2d200a1ef261e83a24eb2fd48ed4631",
+    "M01.pt": "c95de501d0fd5cc6d3f855c5a7e94b9c5989a0b115fb68d2544d8b14c3a7ab80",
+    "M10-R2.pt": "49468ac386df2bbc0635efb2f810f06fa8b0d597f9354a33d1f21f884e58f279",
+    "M11.pt": "89478b28db048fc5744f9a6bf618ab24cb35f6f04d04c1a8827ba03499a1ada9",
+    "S11.pt": "f162904fc9bf727aec4748a4155d7ac787bd29aaf4d30ea19ff062afe66bb766"
+  },
+  "feature_code": "9accf898fc15866167ae19126317b24152b7061e0e5428dab157a3212fcb4616",
+  "fit_X": "077013e451300ddab8860926f43c6ed96e6627cd18f1d6a534185e94e4561d9b",
+  "input_shape": [
+    40,
+    23
+  ]
+}

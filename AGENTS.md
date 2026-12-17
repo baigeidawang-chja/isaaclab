@@ -25,7 +25,18 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R2 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R3 completed; STOP for external review (2026-12-17)
+
+Three physics launches, 18 new development trajectories, 256 tests. R3-Dense
+passed D/O080 behavior but sent only one initial zero packet at 6.45 s on
+O070, resumed at 6.50 s and crossed at 7.795 s without confirming a stop.
+The only additional ablation (R3-Mask) produced identical physical records.
+External Z and TwoPacket are diagnostics only. Contact and strict pairing
+0/3; blind runs 0. Preserve the seals, failures and original R2 records.
+See agent/experiments/2026-12-17_cobra_flex_4F1R3.md. No more simulations,
+training, recovery, 4F-2, deployment, commit or push without new authorization.
+
+## Historical 4F-1R2 completed (2026-12-17)
 
 Five simulator launches, 26 new development traces. M11: D and O080 clean;
 O070 requested 6.40 s, sent zero 6.45 s, resumed 6.75 s and crossed at

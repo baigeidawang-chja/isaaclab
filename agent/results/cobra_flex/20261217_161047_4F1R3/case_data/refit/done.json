@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "models": [
+    "R3-Mask"
+  ],
+  "timely": [
+    "R3-Mask"
+  ],
+  "mask": [
+    122,
+    129,
+    133
+  ],
+  "n_pairs": 25
+}

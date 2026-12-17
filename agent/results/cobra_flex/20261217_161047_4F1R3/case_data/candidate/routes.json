@@ -1,0 +1,42 @@
+[
+  {
+    "method": "R3-Mask",
+    "material": "D",
+    "network": "R3-Mask",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Mask",
+    "material": "O080",
+    "network": "R3-Mask",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Mask",
+    "material": "O070",
+    "network": "R3-Mask",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R3-Mask-Z",
+    "material": "O070",
+    "network": "R3-Mask",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

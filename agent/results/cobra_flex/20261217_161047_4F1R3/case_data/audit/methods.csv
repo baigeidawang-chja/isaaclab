@@ -1,0 +1,7 @@
+method,first_request_s,send_s,slower_s,first_train,zero_ticks,release_decision_s,positive_s,rear_center_s,full_dmin_mm,valid_confirm_s,first_half,before_continuous,cancel_before,cancel_after,after_held,short_physical_pass,long_physical_pass,short_autonomous_pass,long_autonomous_pass,short_hold_breaks,long_hold_breaks,end_s,route_lost,events,contact_ok,paired
+R3-Dense,6.4,6.45,6.4505,1.0,99,6.45,6.5,7.795,-312.7091646194458,NA,False,False,True,NA,NA,False,False,False,False,NA,NA,36.45,False,6,False,False
+R3-Dense-Z,6.4,6.45,6.4505,600.0,600,6.45,NA,NA,68.6312049627304,9.024000000000001,True,True,False,False,False,True,False,False,False,0.0,31.0,36.45,False,73,True,False
+R3-Base,6.4,6.45,6.4505,6.0,9,6.7,6.75,7.6035,-215.5017375946045,NA,False,False,True,NA,NA,False,False,False,False,NA,NA,18.907,True,3,False,False
+R3-Base-Z,6.4,6.45,6.4505,600.0,600,6.7,NA,NA,68.6312049627304,9.024000000000001,True,True,False,False,False,True,False,False,False,0.0,31.0,36.45,False,85,True,False
+R3-Mask,6.4,6.45,6.4505,1.0,99,6.45,6.5,7.795,-312.7091646194458,NA,False,False,True,NA,NA,False,False,False,False,NA,NA,36.45,False,6,False,False
+R3-Mask-Z,6.4,6.45,6.4505,600.0,600,6.45,NA,NA,68.6312049627304,9.024000000000001,True,True,False,False,False,True,False,False,False,0.0,31.0,36.45,False,73,True,False
