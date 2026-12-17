@@ -1,0 +1,26 @@
+[
+  {
+    "id": "O070-L138",
+    "slot": 24,
+    "episode": 2,
+    "tick": 138,
+    "through_s": 12.0,
+    "rows": 24000,
+    "channels": 43,
+    "max_abs": 0.0,
+    "exact": true,
+    "training_exits": 1
+  },
+  {
+    "id": "O070-L137",
+    "slot": 25,
+    "episode": 1,
+    "tick": 137,
+    "through_s": 12.850000000000001,
+    "rows": 25700,
+    "channels": 43,
+    "max_abs": 0.0,
+    "exact": true,
+    "training_exits": 0
+  }
+]

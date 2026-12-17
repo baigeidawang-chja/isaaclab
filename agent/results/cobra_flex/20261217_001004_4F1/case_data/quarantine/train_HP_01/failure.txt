@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/cobra_night.py", line 133, in <module>
+    train(env,out,args.stage[6:],path("risk"),args.output.parent/"state.json")
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night_ppo.py", line 297, in train
+    row,adv=learn(transition,policy,critic,opt,u)
+  File "/home/chja/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night_ppo.py", line 168, in learn
+    assert err<2.e-5,err
+AssertionError: 3.2842159271240234e-05

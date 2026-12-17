@@ -25,7 +25,28 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: Cobra 4F-0 completed, STOP for review
+## Current phase: 4F-1 reviewed locally; STOP for external review (2026-12-17)
+
+Frozen corrected H+42, H and S: zero stop requests, including O070. Primary
+contact gate 3/21, paired qualification 0/21, blind tests 0. Rule M10 triggered
+early but broke hold 11 times. No learned protection and no 4F-2 physics:
+recovery gate failed. See NIGHT_STATUS.md and agent/experiments/2026-12-17_cobra_flex_4F1_overnight.md.
+Use only the 050151_4F1_reset revision for learned results. Prior seven training
+series quarantined: the asset parent pose is not the physical root link reset
+pose. Do not use earlier training checkpoints as matched evidence. No more
+training, recovery, physical runs, hardware, commit or push without authorization.
+
+### Historical overnight scope
+
+User authorized a single supervised overnight run at main@11fa9a6, replacing
+only the historical 4F-0 stop and count. See NIGHT_STATUS.md and the sealed
+protocol at cobra_flex_risk_night/20261217_001004_4F1. Resume verified stages
+only through run_cobra_night.py. Use 4F-0 physics unchanged, 23 sensor features
+only, no time or command input. H+ seed 42 exclusively gates any physical
+recovery. O075 stress only, no blind trials. No hardware, commit or push.
+Stop at the end of this protocol. Historical gates follow.
+
+## Historical Cobra 4F-0
 
 59 conditions completed, H/S each 24 updates, 225 tests passed. No autonomous
 stop request on O070, no H false stop on either passable development case.

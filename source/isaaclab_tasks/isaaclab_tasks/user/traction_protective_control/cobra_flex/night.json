@@ -1,0 +1,76 @@
+{
+  "study": "4F-1/conditional 4F-2; based on seen 4F-0 development data; 0 blind tests",
+  "start": "2026-12-17T00:10:04+08:00",
+  "budget_h": 8,
+  "reserve_s": 2700,
+  "seed_physics": 42,
+  "old": "20261216_4F0_r2",
+  "roles": "D / O080 pass, O070 risk, O075 post-freeze stress only; physically identical B1/B0 task tick 149",
+  "physical": "same 4F-0 original USD and G01 kp_x2, source and protocol; no change in actuator/material/solver/command, .0005/.001/.05s, 1s settling; initial offset 0",
+  "timing": "decision k at observation cutoff applied k+1. No queue from wait. True criterion from applied command to max(send+6,9.45); early learner/Z also send+30; A2 send+30. Normal and untriggered to 75s or max(30,exit+2), truncated by original limits.",
+  "bands": "unchanged first 1001 endpoints and >=2s uninterrupted after; geometry both rear clearance>0 all times. Front reached, rear not reached on first decision/packet/physical effect, positive approach, uninterrupted autonomous decision + command + local report. No added near_stop, no false requests and passage with no route loss on D/O080. Contact and matched gates separate.",
+  "thresholds": "0.01 m/s, yaw .05 rad/s, wheels .2 rad/s; margin sensitivity 1/2/5/10/20mm; load z>.01 >=95%, <=2ms gap and100% double support; original dry audit/geometry; original near >=.5s after4s; 4F0 tolerances",
+  "drive_rules": "R1/RH unchanged. M10: absolute held axle gap median 10 complete valid frames >=2 unique per wheel with any fresh at decision, .075/.115 gap rules, strictly > old D/O080 positive full max+one .1rpm quantum. M5/20/40 same threshold sensitivity only. No rules for learning.",
+  "classifier": {
+    "fit": "ONLY new matched B1 D O080 O070; dedup equal 40 frame input same label. Full positive-demand negative D/O080 + O070 before front, positive O070 [first front, first rear); balanced class mass, equal negative route weights; no posterior O070 data",
+    "models": [
+      "H",
+      "S",
+      "H-wheel",
+      "S-wheel",
+      "H-imu",
+      "S-imu",
+      "H-quality",
+      "S-quality"
+    ],
+    "seed": 42,
+    "epochs": 100,
+    "width": 64,
+    "lr": 0.003,
+    "loss": "weighted BCE; full batch Adam; fixed 23-D sensor scaling; GRU64 + tanh64 + logit; zero unavailable channels, preserve validity. >.5, last epoch only. No 4F0 labels of stops or alarm times."
+  },
+  "ppo": {
+    "base": "risk_stop.json train and risk_reward.py; same formula incl first attempt eligibility only. Record later attempts independently; locally adapt skrl PPO sampling/memory. 23x40 GRU64 or S latest; single appended current H-risk probability for plus, zero else before 64 tanh head. Separate critic same data.",
+    "models": [
+      "HP",
+      "H",
+      "S"
+    ],
+    "seed": 42,
+    "updates": 72,
+    "slots": [
+      10,
+      10,
+      12
+    ],
+    "save_every": 12,
+    "coverage": [
+      12,
+      24,
+      48,
+      72
+    ],
+    "markov": "first half of slots per material; independent per slot generator, disabled at reset, transition every active frame incl wait, no settling transition; decision 1-24 full, 25-48 (48-u)/24, 49-72 off. Use actual behavior logp, same additive logit for recomputation, one-tick prior version retained.",
+    "variants": {
+      "primary": [
+        0.005,
+        0.006,
+        10.5
+      ],
+      "rescue": [
+        0.005,
+        0.003,
+        12
+      ],
+      "clean": [
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "HP first pilot. By update24 >=1 first actual O070 zero with both decision and send during front-only window, clearance >0 from start through first40 consecutive actual zeros. If none stop and do one common rescue from scratch; if again none end exploration, only partial diagnostic play. Not a success choice.",
+    "extra": "If coverage but HP42 no timely strict protection and time: HPP once +3 max running-new-record strict tolerance span/.5 while eligible. After main: HP43 and HP44 if time. Clean comparator if recovery barred and time. No tuning. All replay only final budget, score >.5, zero perturbation."
+  },
+  "recovery": "Gate on HP42 only, both 6 & 30 strict, no rear strip support, positive upstream support, actual report, normal D and O080 pass, no control/sensor/physics errors. No automatic deployment; require rear deck clearance before a separate simulation. Upstream all wheels, actual driven reverse <=.05 target, real wheel and COM effect vs passive control, stop confirmed +2s, 15s after external authorization.",
+  "outputs": "New timestamp only, closed-loop no splicing; archive failures and Kit exit independently. CPU streams may run during GPU. 1 Sim process at once. Time guard stops new work with reserve. Manual PAUSE or expired supervision; no upload, commit/push, hardware or terrain change."
+}

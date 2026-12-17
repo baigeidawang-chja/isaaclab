@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-17T00:38:48.378060+08:00",
+  "rejected": "train_HP_01",
+  "reason": "At update29, logp ratio error 3.2842159271240234e-05 >2e-5. Kit returned 0; failure.txt caught.",
+  "replay": "24 checkpoint and 29 frames, 32x128 vs 4096. max logit error TF32 2.956390380859375e-05, FP32 9.5367431640625e-07. Fixed 32 repeated identical.",
+  "repair": "Local cuDNN TF32 off; repeat same-32 and flattened assertions <2e-5 all formal models. Restart whole branch primary seed42. No label, gain, reward or coverage change.",
+  "sha": "8b61e3e5fac9e5070610a4e2531d0cfc648173fd8805061288993078c09f1c7b"
+}

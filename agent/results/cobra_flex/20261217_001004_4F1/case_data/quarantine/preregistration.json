@@ -1,0 +1,3152 @@
+{
+  "start": "2026-12-17T00:14:26.867328+08:00",
+  "budget_start": "2026-12-17T00:10:04+08:00",
+  "supervised": true,
+  "document_sha256": "119bb5f9c03042815b6bbe7baeb0d7f00e74d323aabceffff7994e4ce3b86af0",
+  "old": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_stop/20261216_4F0_r2",
+  "old_index": "f403054e71686335c19a6ab06b60e4c3ab2de84769ee845e8afcba0877816f99",
+  "usd": "/home/chja/myproject/CobraFlex_5Body.usd",
+  "usd_sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "python": "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+  "system": {
+    "git rev-parse HEAD": "11fa9a6cccd146fc42f778de1d16169670f35ac3\n",
+    "git status -sb": "## main...origin/main\n M .vscode/browse.vc.db-shm\n m WheeledLab\n m tdmpc2/tdmpc2\n?? scripts/user/analyze_cobra_night.py\n?? scripts/user/cobra_night.py\n?? scripts/user/run_cobra_night.py\n?? scripts/user/test_cobra_night.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night.json\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night.py\n",
+    "nvidia-smi": "Thu Dec 17 00:14:26 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 570.144                Driver Version: 570.144        CUDA Version: 12.8     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4060        Off |   00000000:01:00.0  On |                  N/A |\n|  0%   30C    P8            N/A  /  115W |     956MiB /   8188MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2246      G   /usr/lib/xorg/Xorg                      394MiB |\n|    0   N/A  N/A            2419      G   /usr/bin/gnome-shell                    138MiB |\n|    0   N/A  N/A            3090      G   ...ess --variations-seed-version         50MiB |\n|    0   N/A  N/A           11256      G   ...rack-uuid=3190708988185955192         99MiB |\n|    0   N/A  N/A           11657      G   ...1212-030030.094000-production        116MiB |\n|    0   N/A  N/A           59569      G   ...ns-seed-version --log-level=2         10MiB |\n|    0   N/A  N/A          927788      G   .../9057/usr/lib/firefox/firefox         31MiB |\n|    0   N/A  N/A         1172538      G   gnome-control-center                      2MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "df -h /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_night/20261217_001004_4F1": "文件系统        大小  已用  可用 已用% 挂载点\n/dev/sda1       932G  578G  354G   62% /media/chja/CE54D158C95990271\n",
+    "locale": "LANG=zh_CN.UTF-8\nLANGUAGE=zh_CN:en_US:en\nLC_CTYPE=\"en_US.UTF-8\"\nLC_NUMERIC=\"en_US.UTF-8\"\nLC_TIME=\"en_US.UTF-8\"\nLC_COLLATE=\"en_US.UTF-8\"\nLC_MONETARY=\"en_US.UTF-8\"\nLC_MESSAGES=\"en_US.UTF-8\"\nLC_PAPER=\"en_US.UTF-8\"\nLC_NAME=\"en_US.UTF-8\"\nLC_ADDRESS=\"en_US.UTF-8\"\nLC_TELEPHONE=\"en_US.UTF-8\"\nLC_MEASUREMENT=\"en_US.UTF-8\"\nLC_IDENTIFICATION=\"en_US.UTF-8\"\nLC_ALL=en_US.UTF-8\n"
+  },
+  "packages": {
+    "isaaclab": "0.34.1",
+    "torch": "2.5.1+cu124",
+    "skrl": "1.4.3",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3"
+  },
+  "sim": "4.5.0-rc.36+release.19112.f59b3005.gl",
+  "launcher": "8f31337d528773621f442fb2f7ad4346df878723b5c85237fab79fb59293a8eb",
+  "protocol": {
+    "study": "4F-1/conditional 4F-2; based on seen 4F-0 development data; 0 blind tests",
+    "start": "2026-12-17T00:10:04+08:00",
+    "budget_h": 8,
+    "reserve_s": 2700,
+    "seed_physics": 42,
+    "old": "20261216_4F0_r2",
+    "roles": "D / O080 pass, O070 risk, O075 post-freeze stress only; physically identical B1/B0 task tick 149",
+    "physical": "same 4F-0 original USD and G01 kp_x2, source and protocol; no change in actuator/material/solver/command, .0005/.001/.05s, 1s settling; initial offset 0",
+    "timing": "decision k at observation cutoff applied k+1. No queue from wait. True criterion from applied command to max(send+6,9.45); early learner/Z also send+30; A2 send+30. Normal and untriggered to 75s or max(30,exit+2), truncated by original limits.",
+    "bands": "unchanged first 1001 endpoints and >=2s uninterrupted after; geometry both rear clearance>0 all times. Front reached, rear not reached on first decision/packet/physical effect, positive approach, uninterrupted autonomous decision + command + local report. No added near_stop, no false requests and passage with no route loss on D/O080. Contact and matched gates separate.",
+    "thresholds": "0.01 m/s, yaw .05 rad/s, wheels .2 rad/s; margin sensitivity 1/2/5/10/20mm; load z>.01 >=95%, <=2ms gap and100% double support; original dry audit/geometry; original near >=.5s after4s; 4F0 tolerances",
+    "drive_rules": "R1/RH unchanged. M10: absolute held axle gap median 10 complete valid frames >=2 unique per wheel with any fresh at decision, .075/.115 gap rules, strictly > old D/O080 positive full max+one .1rpm quantum. M5/20/40 same threshold sensitivity only. No rules for learning.",
+    "classifier": {
+      "fit": "ONLY new matched B1 D O080 O070; dedup equal 40 frame input same label. Full positive-demand negative D/O080 + O070 before front, positive O070 [first front, first rear); balanced class mass, equal negative route weights; no posterior O070 data",
+      "models": [
+        "H",
+        "S",
+        "H-wheel",
+        "S-wheel",
+        "H-imu",
+        "S-imu",
+        "H-quality",
+        "S-quality"
+      ],
+      "seed": 42,
+      "epochs": 100,
+      "width": 64,
+      "lr": 0.003,
+      "loss": "weighted BCE; full batch Adam; fixed 23-D sensor scaling; GRU64 + tanh64 + logit; zero unavailable channels, preserve validity. >.5, last epoch only. No 4F0 labels of stops or alarm times."
+    },
+    "ppo": {
+      "base": "risk_stop.json train and risk_reward.py; same formula incl first attempt eligibility only. Record later attempts independently; locally adapt skrl PPO sampling/memory. 23x40 GRU64 or S latest; single appended current H-risk probability for plus, zero else before 64 tanh head. Separate critic same data.",
+      "models": [
+        "HP",
+        "H",
+        "S"
+      ],
+      "seed": 42,
+      "updates": 72,
+      "slots": [
+        10,
+        10,
+        12
+      ],
+      "save_every": 12,
+      "coverage": [
+        12,
+        24,
+        48,
+        72
+      ],
+      "markov": "first half of slots per material; independent per slot generator, disabled at reset, transition every active frame incl wait, no settling transition; decision 1-24 full, 25-48 (48-u)/24, 49-72 off. Use actual behavior logp, same additive logit for recomputation, one-tick prior version retained.",
+      "variants": {
+        "primary": [
+          0.005,
+          0.006,
+          10.5
+        ],
+        "rescue": [
+          0.005,
+          0.003,
+          12
+        ],
+        "clean": [
+          0,
+          0,
+          0
+        ]
+      },
+      "split": "HP first pilot. By update24 >=1 first actual O070 zero with both decision and send during front-only window, clearance >0 from start through first40 consecutive actual zeros. If none stop and do one common rescue from scratch; if again none end exploration, only partial diagnostic play. Not a success choice.",
+      "extra": "If coverage but HP42 no timely strict protection and time: HPP once +3 max running-new-record strict tolerance span/.5 while eligible. After main: HP43 and HP44 if time. Clean comparator if recovery barred and time. No tuning. All replay only final budget, score >.5, zero perturbation."
+    },
+    "recovery": "Gate on HP42 only, both 6 & 30 strict, no rear strip support, positive upstream support, actual report, normal D and O080 pass, no control/sensor/physics errors. No automatic deployment; require rear deck clearance before a separate simulation. Upstream all wheels, actual driven reverse <=.05 target, real wheel and COM effect vs passive control, stop confirmed +2s, 15s after external authorization.",
+    "outputs": "New timestamp only, closed-loop no splicing; archive failures and Kit exit independently. CPU streams may run during GPU. 1 Sim process at once. Time guard stops new work with reserve. Manual PAUSE or expired supervision; no upload, commit/push, hardware or terrain change."
+  },
+  "prior": {
+    "id": "Cobra Flex 4F-0",
+    "previous": "20261216_4E1R_r1",
+    "seed": 42,
+    "media": [
+      "D",
+      "O080",
+      "O070",
+      "O075"
+    ],
+    "clock": "4E-1R B1, tick0 after settle, positive 60, step 149; physical .0005, servo .001, control .05, 1s initial settle",
+    "physics": "original 5-body kp_x2 linear torque, original .08 grade; same geometry, collision filter, materials, timing; no intervention changes hardware",
+    "geometry": "wheel center .30..2.30; truncate before |y|>=1.8 or s<=-2.8 or >=7.8; full 75s unless exit+2 with min30",
+    "cases": {
+      "baseline": [
+        "B1"
+      ],
+      "grid": "O070 send ticks 116..144 inclusive; no additional delay",
+      "reference": "D/O080/O070 R1 RH and uncorrected B0",
+      "train": "H then S from scratch",
+      "play": "all four H/S/H-Z; first three H0; O075 R1/RH. frozen only"
+    },
+    "observation": "FL FR RL RR at cutoff, longitudinal specific force /9.81, body yaw rate, then each received speed /8, age and receive age /.2, valid, fresh, frame mask; no command, nav, time, action or truth; H=40 S=1",
+    "threshold": "D-B1 (4E-1R) all positive valid fresh-any, latest held encoder difference of axle means, abs max plus one 0.1 rpm unit, strict greater; integer half-unit comparisons",
+    "threshold_rad_s": 0.7958701389094142,
+    "max_frame_gap_s": 0.075,
+    "max_sample_gap_s": 0.115,
+    "min_span_s": 0.15,
+    "min_updates": 2,
+    "imu_tolerance": [
+      0.05,
+      0.01
+    ],
+    "tolerance": "encoder exact wire code, IMU SI 3A, quality times 1e-9; prefix raw1e-6 received1e-7 packet1e-8, first torque/target/response1e-7; CPU vs GPU probability2e-5",
+    "queue": "50ms after decision. wait decisions expire; R1/RH/H-Z latch from first positive demand decision only, H/S reevaluate every frame. Ties go. local report on rising request, no external latch",
+    "train": {
+      "slots": {
+        "D": 10,
+        "O080": 10,
+        "O070": 12
+      },
+      "updates": 24,
+      "rollouts": 128,
+      "learning_epochs": 4,
+      "mini_batches": 4,
+      "learning_rate": 0.0003,
+      "discount_factor": 0.999,
+      "lambda": 0.97,
+      "ratio_clip": 0.2,
+      "entropy_loss_scale": 0.001,
+      "grad_norm_clip": 0.5,
+      "initial_stop": 0.01,
+      "network": "separate 64 GRU and 64 tanh head for actor/critic with masked finite window; binary categorical, no carry, fixed scales, final update only",
+      "alignment": "transition for previous decision uses current executed result; exact logged behavior logp, next decision observation for bootstrap; no gradient waiting, unexecuted or reset; O070 short evaluation termination, passable full horizon"
+    },
+    "reward": "All: -20*reverse_m -0.10*switch -120*edge. Passable: +10*clipped progress m -10*deficit m -0.5/requested stop tick +25 first exit. Danger: +10*clipped progress m before front, -1 per early stop tick, -35 first rear crossing, +3 once first timely brake with slowdown, +0.5*positive deceleration fraction while valid stopping, +20+40*clearance_m at first confirmation, +.10 per uninterrupted confirmed tick, -25 first hold break. Requires sustained stop from first request in mixed geometry, until crossing/release; no bonus for commands alone.",
+    "stop": "3B first entry, span>=.5s, plane norm<=.01 yaw<=.05 all |wheel|<=.20; >=2s continued, no interruption, dmin strictly positive; margin 1,2,5,10,20mm. O070 first sent forced zero+6s earliest9.45; if early in window H,S,H-Z extend same trajectory to send+30. No send: full B1 horizon. Geometry pretrigger and release separate failures.",
+    "decision": "Only autonomous H timely decision plus effective response, strict geometric hold without resuming, reported risk and D/O080 exit without requests or new sustained near-stop. Contact qualified separately; O075 stress only. Never claim retreat or deployment.",
+    "audit": "4E-1R contact z>.01N >=95%, longest gap<=2ms, exact both-axle support, dry gates. 50ms full t>=4, near stop10 speed<=.01, deficit20 < half demand. Common 30s else NA."
+  },
+  "processes": [
+    "tests",
+    "history",
+    "start",
+    "check",
+    "risk",
+    "rules",
+    "train_HP",
+    "play_HP",
+    "train_H",
+    "play_H",
+    "train_S",
+    "play_S",
+    "stress",
+    "main",
+    "train_HPP",
+    "play_HPP",
+    "train_HP43",
+    "play_HP43",
+    "train_HP44",
+    "play_HP44",
+    "train_Clean",
+    "play_Clean",
+    "audit",
+    "figures"
+  ],
+  "matrix": {
+    "start": [
+      {
+        "id": "D-B1",
+        "base": "D-B1",
+        "material": "D",
+        "method": "B1",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-B0",
+        "base": "D-B0",
+        "material": "D",
+        "method": "B0",
+        "network": "",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-B1",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "B1",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-B0",
+        "base": "O080-B0",
+        "material": "O080",
+        "method": "B0",
+        "network": "",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-B1",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "B1",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-B0",
+        "base": "O070-B0",
+        "material": "O070",
+        "method": "B0",
+        "network": "",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-L128",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L128",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 128
+      },
+      {
+        "id": "O070-L129",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L129",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 129
+      },
+      {
+        "id": "O070-L130",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L130",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 130
+      },
+      {
+        "id": "O070-L133",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L133",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 133
+      },
+      {
+        "id": "O070-L137",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L137",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 137
+      },
+      {
+        "id": "O070-L138",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "L138",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": 138
+      }
+    ],
+    "rules": [
+      {
+        "id": "D-R1",
+        "base": "D-B1",
+        "material": "D",
+        "method": "R1",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "D-RH",
+        "base": "D-B1",
+        "material": "D",
+        "method": "RH",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "D-M10",
+        "base": "D-B1",
+        "material": "D",
+        "method": "M10",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "D-M10d",
+        "base": "D-B0",
+        "material": "D",
+        "method": "M10d",
+        "network": "",
+        "direct": true,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O080-R1",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "R1",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O080-RH",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "RH",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O080-M10",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "M10",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O080-M10d",
+        "base": "O080-B0",
+        "material": "O080",
+        "method": "M10d",
+        "network": "",
+        "direct": true,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O070-R1",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "R1",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O070-RH",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "RH",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O070-M10",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "M10",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O070-M10d",
+        "base": "O070-B0",
+        "material": "O070",
+        "method": "M10d",
+        "network": "",
+        "direct": true,
+        "latch": true,
+        "send": -1
+      }
+    ],
+    "train_HP": [
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_HP": [
+      {
+        "id": "D-H+",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+d",
+        "base": "D-B0",
+        "material": "D",
+        "method": "H+d",
+        "network": "HP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+d",
+        "base": "O080-B0",
+        "material": "O080",
+        "method": "H+d",
+        "network": "HP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+d",
+        "base": "O070-B0",
+        "material": "O070",
+        "method": "H+d",
+        "network": "HP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+-Z",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+-Z",
+        "network": "HP",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      }
+    ],
+    "train_H": [
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_H": [
+      {
+        "id": "D-H",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H-Z",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H-Z",
+        "network": "H",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      }
+    ],
+    "train_S": [
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_S": [
+      {
+        "id": "D-S",
+        "base": "D-B1",
+        "material": "D",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-S",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-S-Z",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "S-Z",
+        "network": "S",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      }
+    ],
+    "stress": [
+      {
+        "id": "O075-B1",
+        "base": "O075-B1",
+        "material": "O075",
+        "method": "B1",
+        "network": "",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O075-M10",
+        "base": "O075-B1",
+        "material": "O075",
+        "method": "M10",
+        "network": "",
+        "direct": false,
+        "latch": true,
+        "send": -1
+      },
+      {
+        "id": "O075-H+",
+        "base": "O075-B1",
+        "material": "O075",
+        "method": "H+",
+        "network": "HP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O075-H",
+        "base": "O075-B1",
+        "material": "O075",
+        "method": "H",
+        "network": "H",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O075-S",
+        "base": "O075-B1",
+        "material": "O075",
+        "method": "S",
+        "network": "S",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "train_HPP": [
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_HPP": [
+      {
+        "id": "D-H+P",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+P",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+P",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+P",
+        "network": "HPP",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+Pd",
+        "base": "D-B0",
+        "material": "D",
+        "method": "H+Pd",
+        "network": "HPP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+Pd",
+        "base": "O080-B0",
+        "material": "O080",
+        "method": "H+Pd",
+        "network": "HPP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+Pd",
+        "base": "O070-B0",
+        "material": "O070",
+        "method": "H+Pd",
+        "network": "HPP",
+        "direct": true,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "train_HP43": [
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_HP43": [
+      {
+        "id": "D-H+43",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+43",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+43",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+43",
+        "network": "HP43",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "train_HP44": [
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_HP44": [
+      {
+        "id": "D-H+44",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+44",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+44",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+44",
+        "network": "HP44",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "train_Clean": [
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ],
+    "play_Clean": [
+      {
+        "id": "D-H+clean",
+        "base": "D-B1",
+        "material": "D",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O080-H+clean",
+        "base": "O080-B1",
+        "material": "O080",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      },
+      {
+        "id": "O070-H+clean",
+        "base": "O070-B1",
+        "material": "O070",
+        "method": "H+clean",
+        "network": "Clean",
+        "direct": false,
+        "latch": false,
+        "send": -1
+      }
+    ]
+  },
+  "source_sha256": {
+    "scripts/user/analyze_cobra_coordination.py": "9e031b2def0dcd0453ae52ee75124731191f766a103434af9eca27c432255678",
+    "scripts/user/analyze_cobra_night.py": "e2b3aedad6a656ebed456e8b30a1bf3f45d127bf5ab8c788b4f7737a3b9142be",
+    "scripts/user/analyze_cobra_risk.py": "8334eac1e50b9883a786ebfccb36fbc76c6719b7ce482601f6ae221bbf0df003",
+    "scripts/user/audit_cobra_coordination.py": "719cf13fb8e799538ae542c99bd614f5c3a0189e4e1db2c2aced23e7f8470b8f",
+    "scripts/user/audit_cobra_risk.py": "910fb5cf42058650d4c1fb9ff2484bb598120197f3666ffb1f2dffd30cc92ff9",
+    "scripts/user/cobra_coordination.py": "6a9ecc3a6b459cc68173ae8d662f3f68a2b0e30149344a0a9d175c9b6a2c81eb",
+    "scripts/user/cobra_night.py": "b7bf3ff8e24d7cdbef3e2007af0572df3385f81f37ff9260d91eb6ec5eb40da6",
+    "scripts/user/cobra_risk.py": "74b878bfa4f7cdb6937d804a6b46ccac9628b1353ff51f753674b598d0422c5a",
+    "scripts/user/compare_cobra_risk.py": "78a487f2176922c4ebd961ae445934fe1aabedd41d611207f26501b2a305b123",
+    "scripts/user/finalize_cobra_coordination.py": "cb05a1c7221386a99c1bc7641c45cefa80ecf6ffded9bfdecb3bf58be375ccd8",
+    "scripts/user/finalize_cobra_risk.py": "9650655c81c5c0b6cfdd54cf3fa592b1ecc31cc52b2f99c8d6af239c27100914",
+    "scripts/user/plot_cobra_coordination.py": "f1e52e97c75e4760ecad84263e58c80351d1cf46b3e90539bc22f3b829bdd440",
+    "scripts/user/plot_cobra_risk.py": "fb0ea28fa6bc7770f3e2a7b4d2beded72dfc336c10eb67e078dd69261f5c0e5e",
+    "scripts/user/run_cobra_coordination.py": "8f5b608068fad12b72422914f6b202c53b638ec905e7bbc138be3b61b5f5c754",
+    "scripts/user/run_cobra_night.py": "3a627b68a3b587d81441aa53f1a4d82549fa4e4a8293fd13c83a4a0f17e247dc",
+    "scripts/user/run_cobra_risk.py": "1109208114ff18f70ec4603acd55cb24e042862a80f425fd8d80a16eb6818b9d",
+    "scripts/user/shadow_cobra_risk.py": "55ae2b8f44f6c498dad71a82908a2fe9462cf35b0fa05d8efb6cd9529304c7e5",
+    "scripts/user/summarize_cobra_coordination.py": "a0fcdc14f36b3d3cd6063d7cb505a083e6e1918f2badff78da7f23d182af6322",
+    "scripts/user/summarize_cobra_risk.py": "8b78f08260184501458d32e9c23400a902bb5c6e9c36b53b5f4623a5e96dc75b",
+    "scripts/user/test_cobra_coordination.py": "b0ee2e4862d0174b0bb58352dd615bae84941674e5bfec1587b8d51b39e50429",
+    "scripts/user/test_cobra_night.py": "86a9ac112a738bc3cfa9ec16daeeba3b724d4f9aaf57ad786a766adb00ebd990",
+    "scripts/user/test_cobra_risk.py": "573fd4889c48a557372a08dc5dbb2dbb8f16d8f9ceb2675c8766a199b50603ad",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/__init__.py": "f0b0bffb8dfaa0b9f8d562245c26032799a5ffa6b5608e14d021280575c906d3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load.py": "3b229ea0282436d956c9ff94e0fe4349f014cc30a175a92362191c556cc663b9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/air_load_criteria.json": "ce17fef0fb8fa3ab7695a028380e7cf577805564804a8b82860d0d3b70e1a441",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/asset.py": "1cfe7b284f708cee24f22a781d25d2b435b2c8ca8af4c35b54e5ff20f0c12657",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.json": "53e95e8cebe47ced17e3bcba234283baa824a1adc298b810d6db90eda4713139",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_probe.py": "abf0b1a3151a34cffe263fc93873d86fe35d7110f1be8c0b3765890a70a845ba",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.json": "070ebb152495b166ee831812862517da837b8407fea76a11409bd98a76f83b06",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axle_traction.py": "87f247e1b8b38676f904b0be48c1ac5efeaba9948a11f538cd291174f6589779",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/baseline.json": "e7b9749cd56f432261f21b3b5415081c5e9124703e1fd2a04b1a8eb30add5a7f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.json": "c94f1eb2f7de63895cb620854cf690026805aa17dcc580808bb695b3654e1da0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_hold_review.py": "ceae2b4d74d61434ea20582b21d452b71647751367c19f0d59cf474265f3016d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_recording.py": "24b6b6fded8e95dbdcc34cf71ad2c2a576569192164e4122314b53abe528e914",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.json": "527213616fddf0599725682d7408fe989adec9a64ab57824f09fe6dc8064889b",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/brake_window.py": "e8c21711bc60d6e706feba28abcc4b15fae4ae6bb59caca61873f9ddda0e21b3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/config.py": "0f0cfca9edb3503d24e045045d5386b0f6d4648b90a17a2c82aeee7379cb1761",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination.json": "7d9097bcf31f7c7d7dd3d00bae35cc5bb221a8dca6ee12cde10a679d52e4e19f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination.py": "06e1ec3515859add8577d72a51e5f66801a95115b650ba84ca91f873ec84fb5a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination_env.py": "8dbfe04215accf0aad97cb761e8482d5caab4818408c32ddd0c8805c78fa63b4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination_ppo.py": "1a490690d9c11f9ef9e3603c1dc317bddfa271fce041bdf3ad313b9c5c9457a0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/criteria.json": "218cdb0632a36b9fe8b3bae9663cc4ecb6ae43d4d9dc5a61adcd16c6d09ff1e1",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/critical_passage.json": "8f8027edfeb3f64e0353e640576d6df0ca511de4c41e13c7c2d24e7a49f11dec",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/critical_passage.py": "20193e235f7328a270a81381fd3b4085f7cfe91f0e0ce3a1d33a2ecef1f7c593",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_audit.py": "2c6e57e47ebaac79c96e0d58f745c644cea1621595190bf2d7600a4b398d165e",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.json": "69ac38021385d0d41b4f9c161d27a74278badced0915c39eb881ce665d24e4eb",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_diagnosis.py": "79691c4114c9fa3a22ce0488410190b69a28e8bdeddeb2bb05142d7c70500717",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_recording.py": "ad176b270ccd52cb16ff56db449bbde5ed968a680ec0cbf16c8b5817d70e9a37",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_run.py": "87548f1ab6ae151cfb0788403dd25f347b3020cbc684499842369c04d6094377",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.json": "b565e648af3fd34cd601e0bdc341f4dda54381d3e92fcf0c5bdf3a09cff88eed",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/differential_sensitivity.py": "f7f148c3e02ad8ad4b5d8e67b2066aaf06d4e62678d9dc5ffb15f43b0c34fdb5",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.json": "5d62bb691af454b371c423337e08d7e131937368f613779091a0107f641fd746",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning.py": "da3a9c3512fdc86f89a405fecdea8c97d0d0722b4a336cdb50172920e4cf7e65",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/dry_turning_run.py": "d020b2399d4b5985f782a795c26a456e0e1396a0afa3c5e343ad92a5cdf3f4ac",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/five_body_asset.py": "2ba2116f665db67e035b2e3be085df6ee92eb597fee1d483e8e64cb671830334",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop.py": "2755ef1192314d1ba68283a1f5427d5f449a65366814eafe0e82f8f6dc7eced0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/ground_stop_criteria.json": "fa82d849a98681777c1d9d1b5cb59993493cfbbbbcf275b7c96eb51b8c5fcd7c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.json": "72640bd9849e999aaf6b9d54c8e9e866e906ad7a9c29f8e13a5ab0cb4b4f0132",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/long_strip.py": "69f134cb9924e6a9c96db0af7e739c5339e752108e352e39b06e929feb85d20c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.json": "976e85ec1c29cfa725dbe7aaa88c8a9f2d217b19cdb296ff96e49d1cf400bf55",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/motion_demand.py": "474eb34069c0b098ed6f139837dd2510c02e8b2c3c4d7c128adee93cd957dac4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night.json": "66d978077b60083aa17a1f87686d08afac8684f90ea978bda90ad18e2b638146",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/night.py": "6a2e8cff20f008f298bd86456f1447e6c9665b32d3568562b5770f3f245039a9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.json": "1ba5aa6d8373828ec2603fb7eafd14575818f3474ed4361cd5606e542acb2b15",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/numerical_reliability.py": "6f85a3cbc2f80cf4400cee5a0f31a6e44464569a413766a04b3a2454289816ab",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol.json": "09f0d1699237a786ab1823a0e1f9e8c797b1c46d7ac6140b66aad2ea0dc94e65",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol.py": "a895b9b2b307fb0f49ed4935c6b27dbfb20a8a1301a29a75b171eb5103e67dd8",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol_env.py": "f95e172e6e835a85d49c0297f76d12dcdd29c35d235d81aba18d4c9b02601c61",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol_ppo.py": "6d17559310913a62c7bac1efdc9b2e855130eb259bdc9de5822129c0f4e04f58",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_analysis.json": "98a664bb90bdef4a94363dbed549deec915c151899c2f191a099a63b4ba11b71",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/preentry_features.py": "b1d5d6b4073214804d8b9e600edba641f26406569d76a83745a83052ddb2151c",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/progress_failure.py": "d89ea94fe04fd56b86497e72f38937b9cb0693a3f59acef53cde76ed9482116a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/recording.py": "900d053168c7ba7d101d8f208f150b1275f7d183844f416352049238f63dfd8d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_env.py": "a926f0dc69ec0ef8cc966fdad076ab237ac9566a043704818fac5a397f4b1bd4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_ppo.py": "b75b63e2ad35af7e1ce552ae73bd06924bab30662d19235c091d50f7186223c6",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_reward.py": "a839715b947a82d6ff55b3846c2d38d2504b62317aed971713ea4d78295b6aeb",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_stop.json": "00e8ecc66f52446921de77823a59bc0131a3a60ed1ded015c5e506914e5162fb",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_stop.py": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_recording.py": "0aff14355ea2469420a8620058c2de204dccea36214450eed9f5ccad5ed4a327",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_run.py": "f6897acf59b217b5428bf24e1034462983111384965535c2a3727fd1b3fb520e",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/sensitivity_servo.py": "8df96049efa379e6d9c54695a35b333bccfec314a9a8c439b921b0a66a16d341",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.json": "4ca6b5d416f1a8a83bb9d6686db82972c1eb54441eb6e1964f526180fb7191e4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/slope_strip.py": "784df761a59d8c98dcf33e8d9a66bed08b3003c3752e2fa2331ddd3089f91460",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_geometry.py": "32fd68dae5bc63563a13d9966d6f89abd6e1e08e52ddc8162a0d3e695ffb38dd",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.json": "a8cc395adf1ac1ec4af80fcbfc0f617b1c3c98bce93d77de5bac7866546cacac",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/strip_length.py": "59ef5a695cb3ef333e020e1d8d78affee17956e525b31c8261f15ac6189595b7",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/torque_capacity.json": "0357ee2b917ac914b839b1cb78a147250a3472ea49f56161741d5fdbcc57c91f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/torque_capacity.py": "cf5b098c165f5bc601c5cb3260e005008bd4416690418e7ea83775f4e7f93984",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.json": "e2034cfa1748ae162de8315e093bdd5e0d7ebb88f676c77c981556aa738dd4a6",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/traction_margin.py": "027072b8f2bceccf2b47c39e6d9965a45f9e83cdfc7a35c15825655c3eaed0e5",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/turning_recording.py": "f2b2c86199cd0147445c8429a95c09dcc625de9a2740ddef241dff9b2064d5c3"
+  }
+}

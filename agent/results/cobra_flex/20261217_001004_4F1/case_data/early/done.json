@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "prefixes": [
+    {
+      "id": "D-B1",
+      "old": "D-B1",
+      "prefix_steps": 60000,
+      "match": true
+    },
+    {
+      "id": "D-B0",
+      "old": "D-B0",
+      "prefix_steps": 60000,
+      "match": true
+    },
+    {
+      "id": "O080-B1",
+      "old": "O080-B1",
+      "prefix_steps": 60000,
+      "match": true
+    },
+    {
+      "id": "O080-B0",
+      "old": "O080-B0",
+      "prefix_steps": 60000,
+      "match": true
+    },
+    {
+      "id": "O070-B1",
+      "old": "O070-B1",
+      "prefix_steps": 150000,
+      "match": true
+    },
+    {
+      "id": "O070-B0",
+      "old": "O070-B0",
+      "prefix_steps": 150000,
+      "match": true
+    },
+    {
+      "id": "O070-L128",
+      "old": "O070-G128",
+      "prefix_steps": 24800,
+      "match": true
+    },
+    {
+      "id": "O070-L129",
+      "old": "O070-G129",
+      "prefix_steps": 24900,
+      "match": true
+    },
+    {
+      "id": "O070-L130",
+      "old": "O070-G130",
+      "prefix_steps": 25000,
+      "match": true
+    },
+    {
+      "id": "O070-L133",
+      "old": "O070-G133",
+      "prefix_steps": 25300,
+      "match": true
+    },
+    {
+      "id": "O070-L137",
+      "old": "O070-G137",
+      "prefix_steps": 25700,
+      "match": true
+    },
+    {
+      "id": "O070-L138",
+      "old": "O070-G138",
+      "prefix_steps": 25800,
+      "match": true
+    }
+  ]
+}

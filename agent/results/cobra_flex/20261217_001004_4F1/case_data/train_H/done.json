@@ -1,0 +1,43 @@
+{
+  "name": "H",
+  "updates": 72,
+  "valid": 252784,
+  "nominal": 294912,
+  "sha256": "1165c91beef70d7e78006fec4a33507d6467f28c52491cd97088e88941a54f06",
+  "risk_hash": null,
+  "normalization": {
+    "sensors": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "width": 23,
+    "history": 40,
+    "scales": [
+      9.81,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      1
+    ]
+  },
+  "seconds": 1854.4349348109681,
+  "seed": 42,
+  "variant": "primary",
+  "coverage": 3,
+  "partial": false
+}

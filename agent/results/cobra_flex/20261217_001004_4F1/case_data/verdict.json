@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "count": 44,
+  "gate": false,
+  "audited": true,
+  "blind_tests": 0,
+  "physical_rows": 44,
+  "training_cases": 3
+}

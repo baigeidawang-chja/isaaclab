@@ -1,0 +1,43 @@
+{
+  "name": "HP",
+  "updates": 72,
+  "valid": 253432,
+  "nominal": 294912,
+  "sha256": "231383061e6fd4c96cea946b76ea30c8aa27b4669194a043b6f5591047c84c54",
+  "risk_hash": "bbc950a974292b79a399df8be0722c98ac38bed5ed3889db3d35cf098d9bbbe5",
+  "normalization": {
+    "sensors": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "width": 23,
+    "history": 40,
+    "scales": [
+      9.81,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      8,
+      0.2,
+      0.2,
+      1,
+      1,
+      1
+    ]
+  },
+  "seconds": 1820.178066433,
+  "seed": 42,
+  "variant": "primary",
+  "coverage": 6,
+  "partial": false
+}

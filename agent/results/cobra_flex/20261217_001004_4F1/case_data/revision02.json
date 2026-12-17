@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17T05:01:42.432315+08:00",
+  "prior": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_risk_night/20261217_001004_4F1",
+  "reused": [
+    "history",
+    "start",
+    "check",
+    "risk",
+    "rules"
+  ],
+  "defect": "USD parent placement used as base_link during partial resets. Offset along normal 37.25 mm.",
+  "example": "train_HP_02/physics_02.npy[7800,25]: z=0.027921 vs initial 0.063532 m.",
+  "affected": "All seven PPO optimizations after first local reset. Retain as quarantined diagnostics only.",
+  "fix": "Use initial physical base_link pose and velocity before settling in every slot for reset. Audit post-reset traces.",
+  "order": "Fresh HP42, H, S and playback per original gates, stress once affected models frozen. Original wall budget; optional branches only with time.",
+  "preserved": "No changes to material, USD, feedback, clocks, seeds, gates, rewards or optimizer."
+}

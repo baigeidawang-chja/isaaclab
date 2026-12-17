@@ -1,0 +1,47 @@
+[
+  {
+    "model": "train_HP",
+    "cold": 32,
+    "resets": 488,
+    "max_delta_h_mm": 0.0,
+    "max_delta_s_mm": 0.0,
+    "max_delta_heading_rad": 0.0,
+    "max_delta_w_rad_s": 0.0,
+    "max_delta_tau_Nm": 0.0,
+    "max_delta_pi": 0.0,
+    "max_delta_ax": 0.0,
+    "no_zero_before6_O070_front_s": [
+      5.6615
+    ]
+  },
+  {
+    "model": "train_H",
+    "cold": 32,
+    "resets": 496,
+    "max_delta_h_mm": 0.0,
+    "max_delta_s_mm": 0.0,
+    "max_delta_heading_rad": 0.0,
+    "max_delta_w_rad_s": 0.0,
+    "max_delta_tau_Nm": 0.0,
+    "max_delta_pi": 0.0,
+    "max_delta_ax": 0.0,
+    "no_zero_before6_O070_front_s": [
+      5.6615
+    ]
+  },
+  {
+    "model": "train_S",
+    "cold": 32,
+    "resets": 473,
+    "max_delta_h_mm": 0.0,
+    "max_delta_s_mm": 0.0,
+    "max_delta_heading_rad": 0.0,
+    "max_delta_w_rad_s": 0.0,
+    "max_delta_tau_Nm": 0.0,
+    "max_delta_pi": 0.0,
+    "max_delta_ax": 0.0,
+    "no_zero_before6_O070_front_s": [
+      5.6615
+    ]
+  }
+]

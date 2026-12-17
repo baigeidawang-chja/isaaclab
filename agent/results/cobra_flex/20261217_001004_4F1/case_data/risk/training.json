@@ -1,0 +1,10 @@
+{
+  "rows": 1165,
+  "distinct_labelled": 1057,
+  "positives": 31,
+  "by_material": {
+    "D": 540,
+    "O080": 540,
+    "O070": 85
+  }
+}

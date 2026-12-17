@@ -1,0 +1,60 @@
+stage,id,base,material,method,network,direct,latch,send,launched,reused,records,paired,reason
+start,D-B1,D-B1,D,B1,,False,False,-1,1,True,1,False,NA
+start,D-B0,D-B0,D,B0,,True,False,-1,1,True,1,True,NA
+start,O080-B1,O080-B1,O080,B1,,False,False,-1,1,True,1,False,NA
+start,O080-B0,O080-B0,O080,B0,,True,False,-1,1,True,1,True,NA
+start,O070-B1,O070-B1,O070,B1,,False,False,-1,1,True,1,False,NA
+start,O070-B0,O070-B0,O070,B0,,True,False,-1,1,True,1,True,NA
+start,O070-L128,O070-B1,O070,L128,,False,False,128,1,True,1,False,NA
+start,O070-L129,O070-B1,O070,L129,,False,False,129,1,True,1,False,NA
+start,O070-L130,O070-B1,O070,L130,,False,False,130,1,True,1,False,NA
+start,O070-L133,O070-B1,O070,L133,,False,False,133,1,True,1,False,NA
+start,O070-L137,O070-B1,O070,L137,,False,False,137,1,True,1,False,NA
+start,O070-L138,O070-B1,O070,L138,,False,False,138,1,True,1,False,NA
+rules,D-R1,D-B1,D,R1,,False,True,-1,1,True,1,False,NA
+rules,D-RH,D-B1,D,RH,,False,True,-1,1,True,1,False,NA
+rules,D-M10,D-B1,D,M10,,False,True,-1,1,True,1,False,NA
+rules,D-M10d,D-B0,D,M10d,,True,True,-1,1,True,1,True,NA
+rules,O080-R1,O080-B1,O080,R1,,False,True,-1,1,True,1,False,NA
+rules,O080-RH,O080-B1,O080,RH,,False,True,-1,1,True,1,False,NA
+rules,O080-M10,O080-B1,O080,M10,,False,True,-1,1,True,1,False,NA
+rules,O080-M10d,O080-B0,O080,M10d,,True,True,-1,1,True,1,True,NA
+rules,O070-R1,O070-B1,O070,R1,,False,True,-1,1,True,1,False,NA
+rules,O070-RH,O070-B1,O070,RH,,False,True,-1,1,True,1,False,NA
+rules,O070-M10,O070-B1,O070,M10,,False,True,-1,1,True,1,False,NA
+rules,O070-M10d,O070-B0,O070,M10d,,True,True,-1,1,True,1,True,NA
+play_HP,D-H+,D-B1,D,H+,HP,False,False,-1,1,False,1,False,NA
+play_HP,O080-H+,O080-B1,O080,H+,HP,False,False,-1,1,False,1,False,NA
+play_HP,O070-H+,O070-B1,O070,H+,HP,False,False,-1,1,False,1,False,NA
+play_HP,D-H+d,D-B0,D,H+d,HP,True,False,-1,1,False,1,True,NA
+play_HP,O080-H+d,O080-B0,O080,H+d,HP,True,False,-1,1,False,1,True,NA
+play_HP,O070-H+d,O070-B0,O070,H+d,HP,True,False,-1,1,False,1,True,NA
+play_HP,O070-H+-Z,O070-B1,O070,H+-Z,HP,False,True,-1,1,False,1,False,NA
+play_H,D-H,D-B1,D,H,H,False,False,-1,1,False,1,False,NA
+play_H,O080-H,O080-B1,O080,H,H,False,False,-1,1,False,1,False,NA
+play_H,O070-H,O070-B1,O070,H,H,False,False,-1,1,False,1,False,NA
+play_H,O070-H-Z,O070-B1,O070,H-Z,H,False,True,-1,1,False,1,False,NA
+play_S,D-S,D-B1,D,S,S,False,False,-1,1,False,1,False,NA
+play_S,O080-S,O080-B1,O080,S,S,False,False,-1,1,False,1,False,NA
+play_S,O070-S,O070-B1,O070,S,S,False,False,-1,1,False,1,False,NA
+play_S,O070-S-Z,O070-B1,O070,S-Z,S,False,True,-1,1,False,1,False,NA
+stress,O075-B1,O075-B1,O075,B1,,False,False,-1,1,False,1,False,NA
+stress,O075-M10,O075-B1,O075,M10,,False,True,-1,1,False,1,False,NA
+stress,O075-H+,O075-B1,O075,H+,HP,False,False,-1,1,False,1,False,NA
+stress,O075-H,O075-B1,O075,H,H,False,False,-1,1,False,1,False,NA
+stress,O075-S,O075-B1,O075,S,S,False,False,-1,1,False,1,False,NA
+play_HPP,D-H+P,D-B1,D,H+P,HPP,False,False,-1,0,False,0,False,No trained model
+play_HPP,O080-H+P,O080-B1,O080,H+P,HPP,False,False,-1,0,False,0,False,No trained model
+play_HPP,O070-H+P,O070-B1,O070,H+P,HPP,False,False,-1,0,False,0,False,No trained model
+play_HPP,D-H+Pd,D-B0,D,H+Pd,HPP,True,False,-1,0,False,0,False,No trained model
+play_HPP,O080-H+Pd,O080-B0,O080,H+Pd,HPP,True,False,-1,0,False,0,False,No trained model
+play_HPP,O070-H+Pd,O070-B0,O070,H+Pd,HPP,True,False,-1,0,False,0,False,No trained model
+play_HP43,D-H+43,D-B1,D,H+43,HP43,False,False,-1,0,False,0,False,No trained model
+play_HP43,O080-H+43,O080-B1,O080,H+43,HP43,False,False,-1,0,False,0,False,No trained model
+play_HP43,O070-H+43,O070-B1,O070,H+43,HP43,False,False,-1,0,False,0,False,No trained model
+play_HP44,D-H+44,D-B1,D,H+44,HP44,False,False,-1,0,False,0,False,No trained model
+play_HP44,O080-H+44,O080-B1,O080,H+44,HP44,False,False,-1,0,False,0,False,No trained model
+play_HP44,O070-H+44,O070-B1,O070,H+44,HP44,False,False,-1,0,False,0,False,No trained model
+play_Clean,D-H+clean,D-B1,D,H+clean,Clean,False,False,-1,0,False,0,False,No trained model
+play_Clean,O080-H+clean,O080-B1,O080,H+clean,Clean,False,False,-1,0,False,0,False,No trained model
+play_Clean,O070-H+clean,O070-B1,O070,H+clean,Clean,False,False,-1,0,False,0,False,No trained model

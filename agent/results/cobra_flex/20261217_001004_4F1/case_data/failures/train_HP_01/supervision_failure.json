@@ -1,0 +1,8 @@
+{
+  "reason": "Supervisor exit 143, Kit wrapper orphaned; child group manually terminated, no child exit code accepted.",
+  "runner_status": 143,
+  "kit_status": null,
+  "attempt_ended": "2026-12-17T05:10:15.771437+08:00",
+  "updates": 4,
+  "qualified": false
+}
