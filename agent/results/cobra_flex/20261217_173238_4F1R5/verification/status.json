@@ -1,0 +1,9 @@
+{
+  "start": "2026-12-17T17:46:05.377024+08:00",
+  "end": "2026-12-17T17:46:07.006827+08:00",
+  "command": "/home/chja/miniconda3/envs/env_isaaclab/bin/python scripts/user/verify_cobra_coherent.py /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5 /media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/mask_02",
+  "ok": true,
+  "rows": 7746,
+  "source": "79b8e0b1e9cfaa1da13bf435326c2a1b6ee2f4d01f4ae2c69c7878ebd277af5e",
+  "audit": "26baffb09cd8a1f8696b3312065d16d8cec380de86f109b6552adc4cbfb25c67"
+}

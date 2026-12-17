@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "timely": [
+    "R5-H",
+    "R5-HU"
+  ],
+  "registry": [
+    {
+      "model": "R5-H",
+      "first": 135,
+      "add_z": true
+    },
+    {
+      "model": "R5-HU",
+      "first": 136,
+      "add_z": true
+    }
+  ]
+}

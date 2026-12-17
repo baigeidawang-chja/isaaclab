@@ -1,0 +1,4 @@
+vehicle,source,physical_reuse,slot,equivalent,verified_packets,prefix_ticks,actual_hash,probability_error,first_received,first_revoked,events,transitions,first_blocked,blocked,seconds,actor_zero,first_blocked_speed,unauthorized,contact,paired,min_mm,confirm,exit,short,long
+D-Seq-Task,D-R4-Seq,True,0,True,600,600,e19e0551edd1c38490b626d2a70a2dc5b1ecdfeb163ddcf67b3d0d6ddb98f084,3.885780586188048e-16,NA,NA,0,0,NA,0,0.0,0,NA,0,False,False,NA,NA,17.2955,NA,NA
+O080-Seq-Task,O080-R4-Seq,True,1,True,600,600,b63969a1c8569a520fd40fb0e04e7d13b828322c92cc6a2a7a25074ca53d325f,5.551115123125783e-16,NA,NA,0,0,NA,0,0.0,0,NA,0,False,False,NA,NA,21.001,NA,NA
+O070-Seq-Task,O070-R4-Seq-Z,True,3,True,729,266,855c7d75b50c2facbfe1b3fe390b7e8f2455a7a0ed5087f9333d16ab41895bbf,4.440892098500626e-16,6.4,6.45,64,1,13.3,75,3.75,525,0.3,0,True,False,68.6312049627304,9.024,NA,True,False

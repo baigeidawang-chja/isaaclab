@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "models": {
+    "R5-H": {
+      "initial": "06649e565bcf047431cb8de2ae842af286a16130f1c07486b261edcce4e89a83",
+      "final": "e9a7bf529fbc3be2a95ba1edfd9c6b53f645ae22b138b0c214028ae4504c4f3a",
+      "error": 0.0,
+      "change": 7.237747736654183,
+      "width": 175,
+      "weight": "fd6cfccbf83787ffe6b1f2b43a6560005790e48f8687d49336437b3b79706aae",
+      "u_norm": 0.0
+    },
+    "R5-HU": {
+      "initial": "06649e565bcf047431cb8de2ae842af286a16130f1c07486b261edcce4e89a83",
+      "final": "70d0e7dc94eba0ccc801f72c2a2fb195ea407104a0548125a34b49527eb149e6",
+      "error": 0.0,
+      "change": 6.504695832887216,
+      "width": 175,
+      "weight": "b300e31b041343be7d0607ccf3b8a8f8623760d26d37c1ff51b254b7990ce00b",
+      "u_norm": 1.6278126926103813
+    }
+  },
+  "source": "01c8faa90f6543577702ef37e4c5f853c8d99555dc08924bfb1ab40765362c03",
+  "samples": 1756
+}

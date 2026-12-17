@@ -1,0 +1,5 @@
+model,medium,id,slot,comparison_valid,common_real,common_old,requested_at60,requested_at61,after,continued_zero,resumed,interval,exit,near,all_exited,contact,samples,err
+R5-H,D,D-R5-H-Pulse,0,True,True,True,False,False,0,0,3.1,0.050000000000000266,17.2955,0,True,False,600,1.3877787807814457e-16
+R5-H,O080,O080-R5-H-Pulse,1,True,True,True,False,False,4,4,3.1,0.050000000000000266,20.436,0,True,False,600,1.3877787807814457e-16
+R5-HU,D,D-R5-HU-Pulse,2,True,True,True,False,False,0,0,3.1,0.050000000000000266,17.2955,0,True,False,600,9.990923019453923e-17
+R5-HU,O080,O080-R5-HU-Pulse,3,True,True,True,False,False,0,0,3.1,0.050000000000000266,21.047,0,True,False,600,1.1102230246251565e-16

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "figures": [
+    "02_physics",
+    "03_causal",
+    "04_training",
+    "04_mask",
+    "05_outcomes",
+    "05_gates"
+  ]
+}

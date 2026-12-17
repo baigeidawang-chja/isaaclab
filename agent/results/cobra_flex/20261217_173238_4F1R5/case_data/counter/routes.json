@@ -1,0 +1,42 @@
+[
+  {
+    "method": "R5-H-Pulse",
+    "material": "D",
+    "network": "R5-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-H-Pulse",
+    "material": "O080",
+    "network": "R5-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU-Pulse",
+    "material": "D",
+    "network": "R5-HU",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU-Pulse",
+    "material": "O080",
+    "network": "R5-HU",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

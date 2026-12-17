@@ -1,0 +1,82 @@
+[
+  {
+    "method": "R5-H",
+    "material": "D",
+    "network": "R5-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-H",
+    "material": "O080",
+    "network": "R5-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-H",
+    "material": "O070",
+    "network": "R5-H",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-H-Z",
+    "material": "O070",
+    "network": "R5-H",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU",
+    "material": "D",
+    "network": "R5-HU",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU",
+    "material": "O080",
+    "network": "R5-HU",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU",
+    "material": "O070",
+    "network": "R5-HU",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "R5-HU-Z",
+    "material": "O070",
+    "network": "R5-HU",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

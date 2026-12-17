@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "files": 1972,
+  "first": "fcccde044257d33a154c1ca520a7fd2148e2591b4cad3ba576346690737dd024",
+  "joint": [
+    137
+  ],
+  "old_probabilities": [
+    0.00019472461135248384,
+    0.9400185352067052
+  ],
+  "misses": 75,
+  "segments": 63,
+  "singletons": 55,
+  "transfers_excluded": [
+    115
+  ],
+  "input_code": "9accf898fc15866167ae19126317b24152b7061e0e5428dab157a3212fcb4616"
+}

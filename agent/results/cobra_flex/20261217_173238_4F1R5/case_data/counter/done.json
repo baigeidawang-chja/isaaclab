@@ -1,0 +1,15 @@
+{
+  "names": [
+    "D-R5-H-Pulse",
+    "O080-R5-H-Pulse",
+    "D-R5-HU-Pulse",
+    "O080-R5-HU-Pulse"
+  ],
+  "ticks": [
+    600,
+    600,
+    600,
+    600
+  ],
+  "seconds": 125.39155432902044
+}

@@ -25,7 +25,22 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R4 completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R5 completed; STOP for external review (2026-12-17)
+
+Two launches, 12 new development traces, 281 tests passed. One offline fit
+per input variant. Neither pure policy sustained 30 s. R5-HU had no positive
+mission false requests on D/O080, sent at 6.85 s, confirmed at 9.031 s and
+passed the short window (28.716 mm). It resumed at 27.35 s and crossed at
+27.7585 s. HU-Z passed both behavioral windows via external continuation;
+this is NOT autonomous protection or position hold. R4-Seq-Task prevented
+75 forward packets through verified mission arbitration, reusing Seq-Z
+physics. Its 31 wheel interruptions remain. No qualified full pairs, no
+blind tests. Preserve the archives, failure logs and R4-Seq reference.
+See agent/experiments/2026-12-17_cobra_flex_4F1R5.md. Proposed HU mission
+authority check is not authorized. No more physics, training, 4F-2, hardware,
+commit or push without explicit new approval.
+
+## Historical 4F-1R4 completed (2026-12-17)
 
 Five simulator launches, 14 new development traces, 266 passing tests.
 R4-Seq achieved autonomous short-window behavior on the original three
