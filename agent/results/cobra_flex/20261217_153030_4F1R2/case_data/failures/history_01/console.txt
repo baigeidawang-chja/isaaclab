@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 92, in <module>
+    globals()[step]()
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 59, in history
+    t,ref,row,extra=previous.replay(s,r)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_first.py", line 360, in replay
+    base=base_for(r)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_first.py", line 349, in base_for
+    return Trace(stage(prev,"stress") if r.material=="O075" else start,
+NameError: name 'start' is not defined. Did you mean: 'stage'?

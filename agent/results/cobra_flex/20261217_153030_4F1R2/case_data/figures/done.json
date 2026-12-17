@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "figures": [
+    "02_boundary",
+    "03_sensing",
+    "04_learning",
+    "05_closed",
+    "05_hold"
+  ]
+}

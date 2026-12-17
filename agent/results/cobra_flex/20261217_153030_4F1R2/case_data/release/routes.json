@@ -1,0 +1,52 @@
+[
+  {
+    "method": "Open40",
+    "material": "O070",
+    "network": "",
+    "latch": false,
+    "force": -1,
+    "begin": 120,
+    "release": 161,
+    "direct": false
+  },
+  {
+    "method": "Open45",
+    "material": "O070",
+    "network": "",
+    "latch": false,
+    "force": -1,
+    "begin": 120,
+    "release": 166,
+    "direct": false
+  },
+  {
+    "method": "Open50",
+    "material": "O070",
+    "network": "",
+    "latch": false,
+    "force": -1,
+    "begin": 120,
+    "release": 171,
+    "direct": false
+  },
+  {
+    "method": "Open60",
+    "material": "O070",
+    "network": "",
+    "latch": false,
+    "force": -1,
+    "begin": 120,
+    "release": 181,
+    "direct": false
+  },
+  {
+    "method": "Open80",
+    "material": "O070",
+    "network": "",
+    "latch": false,
+    "force": -1,
+    "begin": 120,
+    "release": 201,
+    "direct": false
+  }
+]

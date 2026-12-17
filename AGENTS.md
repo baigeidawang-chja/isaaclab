@@ -25,7 +25,16 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-1R completed; STOP for external review (2026-12-17)
+## Current phase: 4F-1R2 completed; STOP for external review (2026-12-17)
+
+Five simulator launches, 26 new development traces. M11: D and O080 clean;
+O070 requested 6.40 s, sent zero 6.45 s, resumed 6.75 s and crossed at
+7.6035 s. Same-send external Z passed only the short hold. Contact and
+paired qualification 0/3, no blind evaluation. Keep failures and seals.
+See agent/experiments/2026-12-17_cobra_flex_4F1R2.md. No further runs,
+training, recovery, 4F-2, deployment, commit or push without authorization.
+
+## Historical 4F-1R completed (2026-12-17)
 
 CF-HC requested at 5.95 s and sent zero at 6.00 s on O070, but released
 and crossed the entry. The externally held reference also broke tolerance.

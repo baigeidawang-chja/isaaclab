@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "verified": 519,
+  "front": 5.6615,
+  "rear": 7.2195,
+  "weight": {
+    "CF-HC.pt": "26cf5da2dcc09d6a2eae6a5dcd4f04d551c3b8fd46021e10ddcc124a2a0d4ed5",
+    "CF-SC.pt": "518b0307906372c17bcad64b42e995aef08df3d6c8edb971dfd194a29c6a1571"
+  }
+}

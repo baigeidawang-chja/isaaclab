@@ -1,0 +1,4 @@
+medium,from_b1,imu_pre_equal,current_wheels_equal,imu_now_equal
+D,D-B1,True,True,False
+O080,O080-B1,True,True,False
+O070,O070-B1,True,True,True

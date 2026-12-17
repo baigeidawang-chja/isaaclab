@@ -1,0 +1,42 @@
+[
+  {
+    "method": "M11",
+    "material": "D",
+    "network": "M11",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "M11",
+    "material": "O080",
+    "network": "M11",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "M11",
+    "material": "O070",
+    "network": "M11",
+    "latch": false,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  },
+  {
+    "method": "M11-Z",
+    "material": "O070",
+    "network": "M11",
+    "latch": true,
+    "force": -1,
+    "begin": -1,
+    "release": 9999,
+    "direct": false
+  }
+]

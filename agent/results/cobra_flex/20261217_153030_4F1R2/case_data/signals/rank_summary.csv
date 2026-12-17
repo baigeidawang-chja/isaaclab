@@ -1,0 +1,9 @@
+feature,scope,correct,n,independent,conflicts
+S,fit,9,9,0,10
+S,blocked,7,8,0,10
+H,fit,9,9,0,9
+H,blocked,5,8,0,9
+filtered,fit,9,9,0,9
+filtered,blocked,4,8,0,9
+quality,fit,9,9,0,14
+quality,blocked,8,8,0,14

@@ -1,0 +1,53 @@
+O070-Long115 5.75 held True
+D-M11 None None False
+O080-M11 None None False
+O070-M11 6.45 unconfirmed False
+O070-M11-Z 6.45 held True
+D-M01 None None False
+O080-M01 None None False
+O070-M01 6.15 unconfirmed False
+O070-M01-Z 6.15 broken True
+D-M10-R2 None None False
+O080-M10-R2 None None False
+O070-M10-R2 6.45 unconfirmed False
+O070-M10-R2-Z 6.45 held True
+D-S11 None None False
+O080-S11 5.85 None True
+O070-S11 5.85 unconfirmed False
+O070-S11-Z 5.85 broken True
+O070-Open40 6.0 unconfirmed True
+O070-Open45 6.0 unconfirmed True
+O070-Open50 6.0 unconfirmed True
+O070-Open60 6.0 broken True
+O070-Open80 6.0 broken True
+D-M11plus None None False
+O080-M11plus None None False
+O070-M11plus 6.45 unconfirmed False
+O070-M11plus-Z 6.45 held True
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 863, in <module>
+    globals()[step]()
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 768, in audit
+    compare_methods(df)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 718, in compare_methods
+    closest_checks(frame)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_timing.py", line 681, in closest_checks
+    np.testing.assert_allclose(p,tr.d.prob,atol=1.e-9)
+  File "/home/chja/IsaacLab/_isaac_sim/extscache/omni.kit.pip_archive-0.0.0+d02c707b.lx64.cp310/pip_prebundle/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/home/chja/IsaacLab/_isaac_sim/extscache/omni.kit.pip_archive-0.0.0+d02c707b.lx64.cp310/pip_prebundle/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-09
+
+Mismatched elements: 2 / 679 (0.295%)
+Max absolute difference: 2.44365046e-07
+Max relative difference: 3.71429658e-07
+ x: array([5.530261e-05, 5.415109e-05, 5.168396e-05, 5.218582e-05,
+       5.129686e-05, 5.097698e-05, 5.078528e-05, 5.084020e-05,
+       5.075793e-05, 5.082630e-05, 5.072344e-05, 5.072137e-05,...
+ y: array([5.530261e-05, 5.415109e-05, 5.168396e-05, 5.218582e-05,
+       5.129686e-05, 5.097698e-05, 5.078528e-05, 5.084020e-05,
+       5.075793e-05, 5.082630e-05, 5.072344e-05, 5.072137e-05,...

@@ -1,0 +1,11 @@
+success,neighbor,valid,neighbor_pass
+5.75,5.7,False,NA
+5.75,5.8,True,False
+6.45,6.4,True,False
+6.45,6.5,True,False
+6.65,6.6000000000000005,True,False
+6.65,6.7,True,False
+6.85,6.8,True,False
+6.85,6.8999999999999995,True,True
+6.9,6.8500000000000005,True,True
+6.9,6.95,True,False

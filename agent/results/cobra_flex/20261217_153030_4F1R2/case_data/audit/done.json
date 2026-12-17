@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "rows": 26,
+  "primary": "M11",
+  "blind": 0,
+  "normal_pass": 2,
+  "probability_error": 4.440892098500626e-16,
+  "historical_reader_error": 1.3795606818023387e-06,
+  "contact_main": 0,
+  "qualified_main": 0
+}

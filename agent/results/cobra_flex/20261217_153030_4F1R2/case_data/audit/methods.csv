@@ -1,0 +1,7 @@
+method,pass_normal,first_s,first_train,first_resume_s,rear_s,margin_mm,short,long,contact,paired,z_margin_mm,z_short,z_long,blind
+M00,2,6.0,46.0,8.3,8.9555,-408.6365818977356,False,False,0,0,112.46587634086607,False,False,0
+M01,2,6.15,3.0,6.300000000000001,7.683,-203.46112251281738,False,False,0,0,97.98348248004912,False,False,0
+M10-R2,2,6.45,4.0,6.65,7.606,-188.03648352622986,False,False,0,0,68.6312049627304,True,False,0
+M11,2,6.45,6.0,6.75,7.6035,-215.5017375946045,False,False,0,0,68.6312049627304,True,False,0
+M11plus,2,6.45,4.0,6.65,7.652,-230.84790706634521,False,False,0,0,68.6312049627304,True,False,0
+S11,1,5.85,4.0,6.050000000000001,8.43,-39.776515960693374,False,False,1,0,126.88310742378233,False,False,0
