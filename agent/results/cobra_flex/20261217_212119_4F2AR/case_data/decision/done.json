@@ -1,0 +1,16 @@
+{
+  "verified": [
+    "P01"
+  ],
+  "cases": 4,
+  "passed": true,
+  "model": "642b27dc80b0f829ef3ba3c645d7359ab8f578dd6ce8026c52d71612fc0c342d",
+  "motion": true,
+  "teacher": "refine/O070-P01_N046",
+  "decision": null,
+  "send": null,
+  "matched": 1037,
+  "alternative": null,
+  "batch": [],
+  "ok": true
+}

@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "counts": [
+    {
+      "n": 43,
+      "cover": false,
+      "legacy": 44,
+      "fixed": 43
+    },
+    {
+      "n": 43,
+      "cover": true,
+      "legacy": 44,
+      "fixed": 43
+    },
+    {
+      "n": 96,
+      "cover": false,
+      "legacy": 97,
+      "fixed": 96
+    },
+    {
+      "n": 96,
+      "cover": true,
+      "legacy": 97,
+      "fixed": 96
+    }
+  ],
+  "classes": 3,
+  "ok": true
+}

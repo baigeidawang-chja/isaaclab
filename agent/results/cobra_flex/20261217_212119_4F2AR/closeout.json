@@ -1,0 +1,25 @@
+{
+  "campaign": "20261217_212119_4F2AR",
+  "start": "2026-12-17T21:21:19+08:00",
+  "contact_end": "2026-12-17T21:29:29+08:00",
+  "contact_elapsed_s": 490,
+  "closed": "2026-12-17T21:53:59+08:00",
+  "elapsed_s": 1960,
+  "physics_starts": 6,
+  "physics_completed": 6,
+  "vehicles": 37,
+  "offline_rejected": [
+    "covers_01"
+  ],
+  "accepted_reanalysis": "covers_02",
+  "updates": 500,
+  "additional_updates": 0,
+  "verified_files": 1201,
+  "verified_package_files": 220,
+  "tests": 320,
+  "skipped_tests": 0,
+  "sensor_replay_max_error": 2.168404344971009e-19,
+  "authorized_reverse_expired": true,
+  "active": null,
+  "status": "stopped for external review; movement only P01 and R2; no strict success"
+}

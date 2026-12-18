@@ -2,7 +2,17 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: Cobra 4F-2A stopped at the demonstration gate
+## Current task: 4F-2A-R finished; wait for external review
+
+The single-session simulated retreat permission has expired. In archive
+20261217_212119_4F2AR, the frozen 500-step supervised GRU demonstrated
+autonomous motion recovery in P01 and its R2 feedback variant. Continuous
+support and original strict acceptance remain unproven. Preserve the deeper
+P06 failure and L5 interruption failure; no test-driven refitting. The sole
+proposal for later review is identifiability of remaining retreat demand
+under matched command histories. No new authorization for 4F-2B or hardware.
+
+## Historical task: Cobra 4F-2A stopped at the demonstration gate
 
 Archived 20261217_202552_4F2A. Signed packets changed actual motion, but
 zero of 51 nonzero P01 branches met clearance and strict renewed holding.

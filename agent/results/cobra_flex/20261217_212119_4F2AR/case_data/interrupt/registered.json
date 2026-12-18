@@ -1,0 +1,26 @@
+[
+  {
+    "role": "T5",
+    "entry": "P01",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": true
+  },
+  {
+    "role": "count5",
+    "entry": "P01",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": true
+  },
+  {
+    "role": "L5",
+    "entry": "P01",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": true
+  }
+]

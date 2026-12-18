@@ -1,0 +1,3 @@
+key,recovered,displacement_m,min_speed_m_s,peak_heading_rad,rear_crossed,active,stopped,confirmation_s,drift_mm
+O070-P01_L,False,-0.11743570590290092,-0.05356342784392854,0.00047604949213564396,False,False,False,NA,NA
+O070-P06_L,False,-0.12068307104791473,-0.053507052351357415,0.0015121977776288986,False,False,False,NA,NA

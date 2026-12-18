@@ -25,7 +25,19 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-2A physical gate failed; STOP for review (2026-12-17)
+## Current phase: 4F-2A-R completed; STOP for external review (2026-12-17)
+
+Only isolated simulations were authorized. This authorization has ended.
+One supervised recovery GRU, 500 updates, no correction. Six successful
+physics batches (37 vehicle trajectories). P01 and its delayed R2 view
+passed the new movement gate, not strict continuous load/active reversal.
+P06 and five-packet override failed. No advantage over timers or counting
+established. Preserve all failures and the original 4F-2A gate unchanged.
+See agent/experiments/2026-12-17_cobra_flex_4F2AR.md. Do not restart
+simulation, reverse, train, tune on migration cases, enter 4F-2B, enable
+hardware or blind tests, commit or push without new authorization.
+
+## Historical phase: 4F-2A physical gate failed (2026-12-17)
 
 Single-session isolated reverse authorization has ended. P01 continuous
 handoff and negative T=11 verified. 51 nonzero branches, 42 exclusive

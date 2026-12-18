@@ -1,0 +1,12 @@
+{
+  "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_212119_4F2AR/fit_01/last.pt",
+  "sha": "642b27dc80b0f829ef3ba3c645d7359ab8f578dd6ce8026c52d71612fc0c342d",
+  "initial": "3685fb25c7dcc00f9ada5e71200ad59f7fcb316cbff8ea1c4daabab64dd138fa",
+  "final": "fcc58b87cb418903716c3aafb2c54f54065c1651349299d98fada98bc0ce4bdd",
+  "change": 11.584575851081139,
+  "updates": 500,
+  "total": 500,
+  "loss0": 0.6955426467763817,
+  "loss1": 0.00045433343070902163,
+  "ok": true
+}

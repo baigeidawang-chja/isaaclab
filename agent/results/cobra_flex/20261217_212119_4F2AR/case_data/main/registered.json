@@ -1,0 +1,98 @@
+[
+  {
+    "role": "Z",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z2",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "T",
+    "entry": "P01",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "L",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z",
+    "entry": "P06",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z2",
+    "entry": "P06",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "T",
+    "entry": "P06",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "L",
+    "entry": "P06",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z",
+    "entry": "R2",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z2",
+    "entry": "R2",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "T",
+    "entry": "R2",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "L",
+    "entry": "R2",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  }
+]

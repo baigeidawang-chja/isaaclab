@@ -1,0 +1,14 @@
+{
+  "end": "2026-12-17T21:29:29.103752+08:00",
+  "capacity": 512,
+  "peak_points": 56,
+  "solver": true,
+  "error": null,
+  "match": true,
+  "events": 560,
+  "reasons": {
+    "solver_contact_low_support": 556,
+    "movement_violation": 4
+  },
+  "ok": true
+}

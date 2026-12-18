@@ -1,0 +1,686 @@
+{
+  "O070-P01_Z": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P01_Z",
+      "task": "20261217_212119_4F2AR/main_01/O070-P01_Z/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P01_Z/20261217_212119_4F2AR/main_01/O070-P01_Z/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P01_Z/20261217_212119_4F2AR/main_01/O070-P01_Z/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_Z2": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P01_Z2",
+      "task": "20261217_212119_4F2AR/main_01/O070-P01_Z2/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P01_Z2/20261217_212119_4F2AR/main_01/O070-P01_Z2/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P01_Z2/20261217_212119_4F2AR/main_01/O070-P01_Z2/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_T": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P01_T",
+      "task": "20261217_212119_4F2AR/main_01/O070-P01_T/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P01_T/20261217_212119_4F2AR/main_01/O070-P01_T/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P01_T/20261217_212119_4F2AR/main_01/O070-P01_T/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_L": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P01_L",
+      "task": "20261217_212119_4F2AR/main_01/O070-P01_L/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P01_L/20261217_212119_4F2AR/main_01/O070-P01_L/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P01_L/20261217_212119_4F2AR/main_01/O070-P01_L/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P06_Z": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/2",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/2/ack",
+      "accepted_s": 10.8,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 2,
+      "monotonic_s": 10.8,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.039500001817941666,
+        0.10750000923871994,
+        0.06200000271201134,
+        0.08500000089406967
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/3",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z/20261217_212119_4F2AR/main_01/O070-P06_Z/original/3/ack",
+      "accepted_s": 32.85,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 3,
+      "monotonic_s": 32.85,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "age_s": [
+        0.06750000268220901,
+        0.04450000077486038,
+        0.08999999612569809,
+        0.11299999803304672
+      ]
+    }
+  ],
+  "O070-P06_Z2": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z2",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z2/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z2",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z2/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/2",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/2/ack",
+      "accepted_s": 10.8,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 2,
+      "monotonic_s": 10.8,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.039500001817941666,
+        0.10750000923871994,
+        0.06200000271201134,
+        0.08500000089406967
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_Z2",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_Z2/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/3",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_Z2/20261217_212119_4F2AR/main_01/O070-P06_Z2/original/3/ack",
+      "accepted_s": 32.85,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 3,
+      "monotonic_s": 32.85,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "age_s": [
+        0.06750000268220901,
+        0.04450000077486038,
+        0.08999999612569809,
+        0.11299999803304672
+      ]
+    }
+  ],
+  "O070-P06_T": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_T",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_T/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_T",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_T/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/2",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/2/ack",
+      "accepted_s": 10.8,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 2,
+      "monotonic_s": 10.8,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.039500001817941666,
+        0.10750000923871994,
+        0.06200000271201134,
+        0.08500000089406967
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_T",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_T/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/3",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_T/20261217_212119_4F2AR/main_01/O070-P06_T/original/3/ack",
+      "accepted_s": 32.85,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 3,
+      "monotonic_s": 32.85,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "age_s": [
+        0.06750000268220901,
+        0.04450000077486038,
+        0.08999999612569809,
+        0.11299999803304672
+      ]
+    }
+  ],
+  "O070-P06_L": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_L",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_L/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_L",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_L/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/2",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/2/ack",
+      "accepted_s": 10.8,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 2,
+      "monotonic_s": 10.8,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.039500001817941666,
+        0.10750000923871994,
+        0.06200000271201134,
+        0.08500000089406967
+      ]
+    },
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-P06_L",
+      "task": "20261217_212119_4F2AR/main_01/O070-P06_L/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/3",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-P06_L/20261217_212119_4F2AR/main_01/O070-P06_L/original/3/ack",
+      "accepted_s": 32.85,
+      "revoked_s": 6.8500000000000005,
+      "transition": false,
+      "sequence": 3,
+      "monotonic_s": 32.85,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "age_s": [
+        0.06750000268220901,
+        0.04450000077486038,
+        0.08999999612569809,
+        0.11299999803304672
+      ]
+    }
+  ],
+  "O070-R2_Z": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-R2_Z",
+      "task": "20261217_212119_4F2AR/main_01/O070-R2_Z/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-R2_Z/20261217_212119_4F2AR/main_01/O070-R2_Z/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-R2_Z/20261217_212119_4F2AR/main_01/O070-R2_Z/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-R2_Z2": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-R2_Z2",
+      "task": "20261217_212119_4F2AR/main_01/O070-R2_Z2/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-R2_Z2/20261217_212119_4F2AR/main_01/O070-R2_Z2/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-R2_Z2/20261217_212119_4F2AR/main_01/O070-R2_Z2/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-R2_T": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-R2_T",
+      "task": "20261217_212119_4F2AR/main_01/O070-R2_T/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-R2_T/20261217_212119_4F2AR/main_01/O070-R2_T/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-R2_T/20261217_212119_4F2AR/main_01/O070-R2_T/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-R2_L": [
+    {
+      "vehicle": "20261217_212119_4F2AR/main_01/O070-R2_L",
+      "task": "20261217_212119_4F2AR/main_01/O070-R2_L/original",
+      "event_id": "20261217_212119_4F2AR/main_01/O070-R2_L/20261217_212119_4F2AR/main_01/O070-R2_L/original/1",
+      "ack_id": "20261217_212119_4F2AR/main_01/O070-R2_L/20261217_212119_4F2AR/main_01/O070-R2_L/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ]
+}

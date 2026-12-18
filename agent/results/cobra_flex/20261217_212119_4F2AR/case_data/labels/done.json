@@ -1,0 +1,25 @@
+{
+  "eligible": true,
+  "counts": [
+    4,
+    46,
+    2,
+    474
+  ],
+  "active": [
+    "refine/O070-P01_N046",
+    "refine/O070-P01_S2",
+    "supplement/O070-P01_I14x2to43",
+    "supplement/O070-P01_I14x4to43",
+    "supplement/O070-P01_I28x2to42",
+    "supplement/O070-P01_I28x4to42"
+  ],
+  "mode": "physical_motion_masked",
+  "nonzero": 526,
+  "unique": 526,
+  "nstar": 43,
+  "conflicts": 104,
+  "baseline": "refine/O070-P01_N043",
+  "n": 64,
+  "ok": true
+}

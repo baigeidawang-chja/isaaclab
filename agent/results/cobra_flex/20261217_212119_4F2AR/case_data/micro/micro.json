@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "gradient": [
+    -0.25,
+    0.25,
+    0.0
+  ],
+  "independent": true,
+  "reload": true
+}

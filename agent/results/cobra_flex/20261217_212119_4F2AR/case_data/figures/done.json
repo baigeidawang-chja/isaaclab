@@ -1,0 +1,14 @@
+{
+  "outputs": [
+    "01_layers",
+    "02_contact",
+    "03_selection",
+    "04_fit",
+    "05_handoff",
+    "06_motion",
+    "07_transfer",
+    "08_cover"
+  ],
+  "source": "8e60345b328f2ce1128090c9b9a54e79ff50c7a1752ac584e37d96c7605c6360",
+  "ok": true
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Z",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "Z2",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "T",
+    "entry": "P01",
+    "n": 43,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  },
+  {
+    "role": "L",
+    "entry": "P01",
+    "n": 0,
+    "sequence": "",
+    "forced": "",
+    "override": false
+  }
+]

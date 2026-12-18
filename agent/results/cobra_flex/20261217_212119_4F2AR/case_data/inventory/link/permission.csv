@@ -1,0 +1,3 @@
+key,requests,blocks,ack,task,nonce,authority,denied,handoff,pending_out,prefix_error
+O070-P01_short,601,0,20261217_202552_4F2A/link_01/O070-P01_short/20261217_202552_4F2A/link_01/O070-P01_short/original/1/ack,20261217_202552_4F2A/link_01/O070-P01_short/reverse,20261217_202552_4F2A/link_01/O070-P01_short/one-shot,True,0,True,False,3.3306690738754696e-16
+O070-P01_revoke,601,0,20261217_202552_4F2A/link_01/O070-P01_revoke/20261217_202552_4F2A/link_01/O070-P01_revoke/original/1/ack,20261217_202552_4F2A/link_01/O070-P01_revoke/reverse,20261217_202552_4F2A/link_01/O070-P01_revoke/one-shot,False,299,True,False,3.3306690738754696e-16

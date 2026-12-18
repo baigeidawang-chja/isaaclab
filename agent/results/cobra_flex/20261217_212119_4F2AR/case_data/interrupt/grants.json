@@ -1,0 +1,35 @@
+[
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/interrupt_01/O070-P01_T5",
+    "revoked": "20261217_212119_4F2AR/interrupt_01/O070-P01_T5/original",
+    "task": "20261217_212119_4F2AR/interrupt_01/O070-P01_T5/reverse",
+    "ack": "20261217_212119_4F2AR/interrupt_01/O070-P01_T5/20261217_212119_4F2AR/interrupt_01/O070-P01_T5/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/interrupt_01/O070-P01_T5/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/interrupt_01/O070-P01_count5",
+    "revoked": "20261217_212119_4F2AR/interrupt_01/O070-P01_count5/original",
+    "task": "20261217_212119_4F2AR/interrupt_01/O070-P01_count5/reverse",
+    "ack": "20261217_212119_4F2AR/interrupt_01/O070-P01_count5/20261217_212119_4F2AR/interrupt_01/O070-P01_count5/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/interrupt_01/O070-P01_count5/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/interrupt_01/O070-P01_L5",
+    "revoked": "20261217_212119_4F2AR/interrupt_01/O070-P01_L5/original",
+    "task": "20261217_212119_4F2AR/interrupt_01/O070-P01_L5/reverse",
+    "ack": "20261217_212119_4F2AR/interrupt_01/O070-P01_L5/20261217_212119_4F2AR/interrupt_01/O070-P01_L5/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/interrupt_01/O070-P01_L5/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  }
+]

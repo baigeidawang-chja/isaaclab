@@ -1,0 +1,46 @@
+[
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N076",
+    "revoked": "20261217_212119_4F2AR/contact_01/O070-P01_N076/original",
+    "task": "20261217_212119_4F2AR/contact_01/O070-P01_N076/reverse",
+    "ack": "20261217_212119_4F2AR/contact_01/O070-P01_N076/20261217_212119_4F2AR/contact_01/O070-P01_N076/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/contact_01/O070-P01_N076/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop",
+    "revoked": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/original",
+    "task": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/reverse",
+    "ack": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N048",
+    "revoked": "20261217_212119_4F2AR/contact_01/O070-P01_N048/original",
+    "task": "20261217_212119_4F2AR/contact_01/O070-P01_N048/reverse",
+    "ack": "20261217_212119_4F2AR/contact_01/O070-P01_N048/20261217_212119_4F2AR/contact_01/O070-P01_N048/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/contact_01/O070-P01_N048/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  },
+  {
+    "source": "test_dispatch",
+    "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N096",
+    "revoked": "20261217_212119_4F2AR/contact_01/O070-P01_N096/original",
+    "task": "20261217_212119_4F2AR/contact_01/O070-P01_N096/reverse",
+    "ack": "20261217_212119_4F2AR/contact_01/O070-P01_N096/20261217_212119_4F2AR/contact_01/O070-P01_N096/original/1/ack",
+    "nonce": "20261217_212119_4F2AR/contact_01/O070-P01_N096/one-shot",
+    "direction": "reverse",
+    "start_s": 36.85,
+    "end_s": 52.0
+  }
+]

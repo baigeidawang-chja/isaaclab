@@ -1,0 +1,142 @@
+{
+  "O070-P01_N076": [
+    {
+      "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N076",
+      "task": "20261217_212119_4F2AR/contact_01/O070-P01_N076/original",
+      "event_id": "20261217_212119_4F2AR/contact_01/O070-P01_N076/20261217_212119_4F2AR/contact_01/O070-P01_N076/original/1",
+      "ack_id": "20261217_212119_4F2AR/contact_01/O070-P01_N076/20261217_212119_4F2AR/contact_01/O070-P01_N076/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_restartB_stop": [
+    {
+      "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop",
+      "task": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/original",
+      "event_id": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/original/1",
+      "ack_id": "20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/20261217_212119_4F2AR/contact_01/O070-P01_restartB_stop/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_N048": [
+    {
+      "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N048",
+      "task": "20261217_212119_4F2AR/contact_01/O070-P01_N048/original",
+      "event_id": "20261217_212119_4F2AR/contact_01/O070-P01_N048/20261217_212119_4F2AR/contact_01/O070-P01_N048/original/1",
+      "ack_id": "20261217_212119_4F2AR/contact_01/O070-P01_N048/20261217_212119_4F2AR/contact_01/O070-P01_N048/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ],
+  "O070-P01_N096": [
+    {
+      "vehicle": "20261217_212119_4F2AR/contact_01/O070-P01_N096",
+      "task": "20261217_212119_4F2AR/contact_01/O070-P01_N096/original",
+      "event_id": "20261217_212119_4F2AR/contact_01/O070-P01_N096/20261217_212119_4F2AR/contact_01/O070-P01_N096/original/1",
+      "ack_id": "20261217_212119_4F2AR/contact_01/O070-P01_N096/20261217_212119_4F2AR/contact_01/O070-P01_N096/original/1/ack",
+      "accepted_s": 6.800000000000001,
+      "revoked_s": 6.8500000000000005,
+      "transition": true,
+      "sequence": 1,
+      "monotonic_s": 6.800000000000001,
+      "action": "stop",
+      "stop_requested": true,
+      "replan_requested": true,
+      "message": "当前方向通行风险，申请中断前进并重新规划",
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fresh": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "age_s": [
+        0.04350000247359276,
+        0.11150000244379044,
+        0.06600000709295273,
+        0.08900000154972076
+      ]
+    }
+  ]
+}

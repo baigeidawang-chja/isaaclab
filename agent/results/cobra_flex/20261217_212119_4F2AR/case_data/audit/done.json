@@ -1,0 +1,27 @@
+{
+  "trajectories": 92,
+  "historical": 55,
+  "new": 37,
+  "physical_prefixes": 2,
+  "full_physics": 72,
+  "execution_histories": 72,
+  "feedback_histories": 3,
+  "endpoint_rows": 9540400,
+  "post_rows": 2760000,
+  "polls": 209668,
+  "probability_max": 2.168404344971009e-19,
+  "hidden_max": 0.0,
+  "mismatches": 0,
+  "predictions": 2100,
+  "assessed": 92,
+  "blind": 0,
+  "skipped": {
+    "repair": "no physical correction triggered",
+    "revise": "no physical correction triggered",
+    "tune": "no physical correction triggered",
+    "reload2": "no physical correction triggered",
+    "dev2": "no physical correction triggered",
+    "review": "no physical correction triggered"
+  },
+  "ok": true
+}

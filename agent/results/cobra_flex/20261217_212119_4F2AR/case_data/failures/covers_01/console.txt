@@ -1,0 +1,15 @@
+aligned O070-P01_T5
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_renew.py", line 51, in <module>
+    result=execute(root,s,out)
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_renew.py", line 46, in execute
+    return analyze(root,s,out)
+  File "/home/chja/IsaacLab/scripts/user/verify_cobra_renew.py", line 193, in analyze
+    return review(root,s,out)
+  File "/home/chja/IsaacLab/scripts/user/audit_cobra_renew.py", line 133, in review
+    rows,traces=inspect(root,batch,out)
+  File "/home/chja/IsaacLab/scripts/user/verify_cobra_renew.py", line 70, in inspect
+    t.auth=authority(t,CounterAudit(job,t.log) if job.role=="count5" else job,acks,pp,grants,t.log,seen)
+  File "/home/chja/IsaacLab/scripts/user/verify_cobra_retreat.py", line 84, in authority
+    assert pp.blocked.sum()==(2 if job.entry=="P06" else 0)
+AttributeError: 'CounterAudit' object has no attribute 'entry'
