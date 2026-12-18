@@ -1,0 +1,20 @@
+{
+  "timezone": "Asia/Shanghai",
+  "interpretation": "Overlapping elapsed spans, not exclusive coding or authorship time. Process totals from execution.csv; postprocessing and seal verification are not new Isaac Sim jobs.",
+  "engineering_start_to_first_sim": {
+    "start": "2026-12-18T18:57:10+08:00",
+    "end": "2026-12-18T19:01:53.870447+08:00",
+    "seconds": 283.87
+  },
+  "engineering_to_selection_freeze": {
+    "start": "2026-12-18T18:57:10+08:00",
+    "end": "2026-12-18T19:55:15.775225+08:00",
+    "seconds": 3485.775
+  },
+  "writing_and_review_through_progress_index": {
+    "start": "2026-12-18T19:35:32+08:00",
+    "end": "2026-12-18T20:16:11+08:00",
+    "seconds": 2439
+  },
+  "terminal": "See closeout.json for exact wall interval; no autonomous continuation."
+}

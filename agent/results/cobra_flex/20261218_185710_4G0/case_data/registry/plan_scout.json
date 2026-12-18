@@ -1,0 +1,224 @@
+[
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B116",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B119",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B122",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B125",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B128",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B131",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B134",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B140",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B143",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B146",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "D",
+    "method": "Q",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S05",
+    "method": "Q",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "Q",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "P",
+    "method": "Q",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q140",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q143",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q146",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q149",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q152",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q155",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q158",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q161",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q164",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q167",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "Q170",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "B130",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "B137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "B143",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S05",
+    "method": "B137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S05",
+    "method": "B143",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "D",
+    "method": "B137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "D",
+    "method": "B143",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "P",
+    "method": "B137",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "P",
+    "method": "B143",
+    "bridge": false
+  }
+]

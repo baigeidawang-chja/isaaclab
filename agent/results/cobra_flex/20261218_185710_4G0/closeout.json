@@ -1,0 +1,39 @@
+{
+  "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g0/20261218_185710_4G0",
+  "closed": "2026-12-18T20:16:20.764392+08:00",
+  "elapsed_s": 4750.7644073963165,
+  "remaining_s": 38449.23536055256,
+  "process_s": {
+    "offline": 1090.630751132965,
+    "simulation": 3844.7858324050903,
+    "train": 490.11776089668274
+  },
+  "work_intervals": {
+    "timezone": "Asia/Shanghai",
+    "interpretation": "Overlapping elapsed spans, not exclusive coding or authorship time. Process totals from execution.csv; postprocessing and seal verification are not new Isaac Sim jobs.",
+    "engineering_start_to_first_sim": {
+      "start": "2026-12-18T18:57:10+08:00",
+      "end": "2026-12-18T19:01:53.870447+08:00",
+      "seconds": 283.87
+    },
+    "engineering_to_selection_freeze": {
+      "start": "2026-12-18T18:57:10+08:00",
+      "end": "2026-12-18T19:55:15.775225+08:00",
+      "seconds": 3485.775
+    },
+    "writing_and_review_through_progress_index": {
+      "start": "2026-12-18T19:35:32+08:00",
+      "end": "2026-12-18T20:16:11+08:00",
+      "seconds": 2439
+    },
+    "terminal": "See closeout.json for exact wall interval; no autonomous continuation."
+  },
+  "physical_batches": 10,
+  "physical_slots": 314,
+  "grants_consumed": 64,
+  "active_grants": 0,
+  "originals_released": 0,
+  "active_jobs": 0,
+  "issued_to_hardware": false,
+  "external_blind_opened": false
+}

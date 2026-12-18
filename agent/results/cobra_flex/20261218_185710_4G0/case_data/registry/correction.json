@@ -1,0 +1,8 @@
+{
+  "created": "2026-12-18T19:47:08.936263+08:00",
+  "excluded": "V-S09-HU",
+  "batch": "vbase_01",
+  "reason": "Observed clear of 40-frame history at k624 after passage endpoint during active protection tail. Max p error 1.685e-6; confirmed by exact reconstruction of zero history, no action mismatch. Reject original and restart only this V slot from birth, preserve all physics and thresholds.",
+  "source": "14c3cf1dd80bb7a9fd40e9083aafb4bc9da9f464f66a9d0e8fe69e02766dd10c",
+  "gate": "Same initial state, pre-clear raw trajectory and sent command. Do not splice."
+}

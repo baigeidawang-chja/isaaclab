@@ -56,25 +56,31 @@ def spawn_robots(path, cfg, translation, orientation):
         spawn_ground_five_body(root+"/Cobra", cfg, translation, orientation)
 
 
-def tiles(stage, root, condition, terrain=None):
+def tiles(stage, root, condition, terrain=None, layout=None):
     cfg = terrain if terrain is not None else slope_strip.settings()
     g = cfg["geometry"]
     ground = UsdGeom.Xform.Define(stage, root+"/ground")
     q = slope_strip.quaternion(8)
     ground.AddOrientOp(UsdGeom.XformOp.PrecisionDouble).Set(Gf.Quatd(q[0], Gf.Vec3d(*q[1:])))
-    for name, a, b, ya, yb in long_strip.tile_specs(slope_strip.local_config(cfg)):
-        mu = cfg["conditions"][condition if name == "strip" else "dry"]
+    if layout is None:
+        layout = [(name, a, b, ya, yb, condition if name == "strip" else "dry")
+                  for name, a, b, ya, yb in long_strip.tile_specs(slope_strip.local_config(cfg))]
+    for name, a, b, ya, yb, material in layout:
+        mu = cfg["conditions"][material]
         tile = sim.CuboidCfg(size=(b-a,yb-ya,g["thickness_m"]),
             rigid_props=sim.RigidBodyPropertiesCfg(kinematic_enabled=True, disable_gravity=True),
             collision_props=sim.CollisionPropertiesCfg(contact_offset=g["contact_offset_m"], rest_offset=g["rest_offset_m"]),
             physics_material=sim.RigidBodyMaterialCfg(static_friction=mu[0], dynamic_friction=mu[1],
                 restitution=0., friction_combine_mode="min", restitution_combine_mode="min"),
             visual_material=sim.PreviewSurfaceCfg(diffuse_color=(.45,.47,.42)))
-        tile.func(root+"/ground/"+name, tile, translation=((a+b)/2,0.,-g["thickness_m"]/2))
+        tile.func(root+"/ground/"+name, tile, translation=((a+b)/2,(ya+yb)/2,-g["thickness_m"]/2))
 
 
 class PatrolEnv(gym.Env):
     """Vector API with single-environment spaces, matching skrl torch agent conventions."""
+    def tile_layout(self, medium):
+        return None
+
     def terrain_config(self):
         return slope_strip.settings()
 
@@ -118,7 +124,7 @@ class PatrolEnv(gym.Env):
         self.scene = scene = InteractiveScene(cfg)
         terrain = self.terrain_config()
         for root, (_, medium) in zip(scene.env_prim_paths, cases):
-            tiles(scene.stage, root, medium, terrain)
+            tiles(scene.stage, root, medium, terrain, self.tile_layout(medium))
         # Co-location avoids changing contact precision by translating the test track.
         if n > 1:
             scene.filter_collisions([])
@@ -145,12 +151,15 @@ class PatrolEnv(gym.Env):
             raise RuntimeError(f"Body order {roots}")
         mats = {}
         for i, root in enumerate(roots):
-            for name in ("approach","strip","exit",*[MAPPING[w]["body"] for w in WHEELS]):
+            layout = self.tile_layout(cases[i][1])
+            materials = ({row[0]:row[-1] for row in layout} if layout is not None
+                         else {"approach":"dry","strip":cases[i][1],"exit":"dry"})
+            for name in (*materials,*[MAPPING[w]["body"] for w in WHEELS]):
                 wheel = name.startswith("wheel_")
                 path = root + ("/Cobra/" if wheel else "/ground/") + name
                 shape = robot._physics_sim_view.create_rigid_body_view(path)
                 val = shape.get_material_properties()[0].cpu().numpy()
-                mu = terrain["conditions"][cases[i][1] if name=="strip" else "dry"]
+                mu = terrain["conditions"][materials.get(name,"dry")]
                 prim = scene.stage.GetPrimAtPath(path if wheel else path+"/geometry/mesh")
                 if wheel:
                     from pxr import Usd, UsdPhysics

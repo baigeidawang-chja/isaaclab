@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "lr": 0.001,
+  "decay": 0.001,
+  "updates": 300,
+  "primary": "history42",
+  "actor": "CPU float64 64 tanh 64 tanh, AdamW; training unique A only mean/std floor .02 and clip 5",
+  "loss": "equal target classes, equal mean and worst ceil(5%) BCE; de-duplicate identical inputs and mask incompatible outcomes per variant",
+  "probe": "B1 horizon: any complete common exit (all four simultaneously, no return, in lane) within observed <=75s. NO recovery requirement in this label. Equal 3-30s A histories; exclude incomplete. All scores offline/positive task shadow, threshold strictly >.5. No zero order safety guarantee.",
+  "roles": "same A trials, variants only see their own columns. No test selection. Primary history42. H and V whole trajectories. Seeds43/44 only primary. One critic-free supervised run per variant, last step.",
+  "handoff": "proposal i affects i+1. No decisions by probe; never send a shadow signal",
+  "started": "2026-12-18T19:18:29.110039+08:00"
+}

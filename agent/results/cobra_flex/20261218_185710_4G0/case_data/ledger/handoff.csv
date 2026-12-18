@@ -1,0 +1,8 @@
+id,short_C,long_C,old_endpoint,task_revocation,same_P01,paired,candidate,old_hash
+old-L-HU,True,True,True,False,True,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+H-L-HU,False,False,False,False,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+H-L-Task,False,False,False,True,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+A-L-HU,False,False,True,False,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+A-L-Task,False,False,True,True,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+V-L-HU,False,False,False,False,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1
+V-L-Task,True,False,True,True,False,False,False,7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1

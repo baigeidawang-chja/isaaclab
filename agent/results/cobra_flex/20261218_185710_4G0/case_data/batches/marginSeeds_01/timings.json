@@ -1,0 +1,114 @@
+[
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.03275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.02275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  },
+  {
+    "per_wheel_update_s": 0.091,
+    "slot_s": 0.02275,
+    "receive_latency_s": 0.03275,
+    "max_valid_age_s": 0.2,
+    "wire_order": [
+      "front_left",
+      "front_right",
+      "rear_right",
+      "rear_left"
+    ],
+    "status": "Estimated simulated sequential timing, not measured hardware. Per-wheel sample time is simulator-known/estimated; standard T1001 has no per-wheel hardware sample timestamp. Speed quantized0.1rpm. Candidate current is separate model-derived value.",
+    "phase_offset_s": 0.0
+  }
+]

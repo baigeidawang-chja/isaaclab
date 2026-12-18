@@ -1,0 +1,2 @@
+id,first_interval,last_interval,onset_s,first_observed_s,confirmation_s,bad_intervals,duration_s,recovery_start_s,recovery_observed_s,end_reason,shortfall_m,shortfall_at_confirmation_m
+V-S09-HU,138,443,6.9,6.95,7.9,306,15.300000000000002,22.200000000000003,22.250000000000004,recovered,3.014812282756746,0.14672918517234354

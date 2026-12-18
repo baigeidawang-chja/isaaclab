@@ -1,0 +1,19 @@
+V-D-B1 17.3455 True False None -4531.40754699707
+V-D-HU 17.3455 True False None -4531.40754699707
+V-D-Task 17.3455 True False None -4531.40754699707
+V-S05-B1 17.3475 True True None -4531.373691558838
+V-S05-HU 17.3475 True True None -4531.373691558838
+V-S05-Task 17.3475 True True None -4531.373691558838
+V-S09-B1 17.3485 True True None -4531.376075744629
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_grid.py", line 100, in <module>
+    write(out/"done.json",process(sys.argv[1],out))
+  File "/home/chja/IsaacLab/scripts/user/analyze_cobra_grid.py", line 33, in process
+    rows=batch_scores(folder,out)
+  File "/home/chja/IsaacLab/scripts/user/score_cobra_grid.py", line 282, in batch_scores
+    row=score(batch,i,policy,tables)
+  File "/home/chja/IsaacLab/scripts/user/score_cobra_grid.py", line 165, in score
+    s,err,bad=check(batch,i,d,raw,policy)
+  File "/home/chja/IsaacLab/scripts/user/score_cobra_grid.py", line 122, in check
+    assert err<1e-8,(err,r.key)
+AssertionError: (1.6846641701806514e-06, 'V-S09-HU')

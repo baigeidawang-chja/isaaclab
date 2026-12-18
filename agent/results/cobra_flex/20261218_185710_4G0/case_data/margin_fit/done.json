@@ -1,0 +1,78 @@
+{
+  "changed": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2
+  ],
+  "models": [
+    {
+      "kind": "M3",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g0/20261218_185710_4G0/margin_fit_01/5/M3_42.pt",
+      "sha": "98061b8931ca29f840135eebdc9387d0190849a84527723a7c88c6a265e33181",
+      "change": 1.5081637960414902,
+      "updates": 1500,
+      "parameters": 10393,
+      "classes": [
+        13,
+        172,
+        24,
+        10254
+      ],
+      "trajectories": 152,
+      "conflicts": 0,
+      "source": "11f669946837fc3d3b74547e123e7dc7d38bb34823c2a9d1624e9b44e1f0aa3f",
+      "wrong": 0,
+      "seconds": 27.365614167007152,
+      "initial": 1.096023445705289,
+      "final": 0.0007815753279633138
+    },
+    {
+      "kind": "M3",
+      "seed": 43,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g0/20261218_185710_4G0/margin_fit_01/5/M3_43.pt",
+      "sha": "634b11aee7847ff8b2671da45f5cfd5b64e9b8e348471dcaa11ebeb83a19208d",
+      "change": 1.4172085374778125,
+      "updates": 1500,
+      "parameters": 10393,
+      "classes": [
+        13,
+        172,
+        24,
+        10254
+      ],
+      "trajectories": 152,
+      "conflicts": 0,
+      "source": "11f669946837fc3d3b74547e123e7dc7d38bb34823c2a9d1624e9b44e1f0aa3f",
+      "wrong": 0,
+      "seconds": 27.175683376961388,
+      "initial": 0.8791809796405002,
+      "final": 0.001101585864108682
+    },
+    {
+      "kind": "M3",
+      "seed": 44,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g0/20261218_185710_4G0/margin_fit_01/5/M3_44.pt",
+      "sha": "305f77fcb4c496a051d9b0536dffa9b7a4c8d9aa3ec7715d76eae094447c8171",
+      "change": 1.5555323758723405,
+      "updates": 1500,
+      "parameters": 10393,
+      "classes": [
+        13,
+        172,
+        24,
+        10254
+      ],
+      "trajectories": 152,
+      "conflicts": 0,
+      "source": "11f669946837fc3d3b74547e123e7dc7d38bb34823c2a9d1624e9b44e1f0aa3f",
+      "wrong": 0,
+      "seconds": 27.361207296024077,
+      "initial": 1.2851393863198923,
+      "final": 0.0008765118936634395
+    }
+  ]
+}

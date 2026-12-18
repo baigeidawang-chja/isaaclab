@@ -1,0 +1,5 @@
+id,base,same_road,first_send,through_s,first_exact,settle,raw_max,sensor_max,flags,first_ramp,first_torque,first_wheel,first_body,first_load,first_integral,prefix_ok
+old-D-B1,A-D-B1,True,150.0,7.5,5.6575,0.0,11.456334114074707,0.36475405,True,7.5005,5.6585,5.6575,5.6575,5.6575,5.6585,False
+old-D-HU,A-D-HU,True,150.0,7.5,5.6575,0.0,11.456334114074707,0.36475405,True,7.5005,5.6585,5.6575,5.6575,5.6575,5.6585,False
+old-L-B1,A-L-B1,True,144.0,7.2,5.6575,0.0,12.563881874084473,0.5235987755982987,True,7.2005,5.6585,5.6575,5.6575,5.6575,5.6585,False
+old-L-HU,A-L-HU,True,NA,36.85,5.6575,0.0,12.563881874084473,0.7612375200000001,True,NA,5.6585,5.6575,5.6575,5.6575,5.6585,False

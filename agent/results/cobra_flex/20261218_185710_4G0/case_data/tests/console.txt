@@ -1,0 +1,13 @@
+x_state_queue_and_history_tamper (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_real_material_readback_tamper (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_registered_matrix_and_isolation (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_reverse_exit_is_not_forward_completion (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_right_censor_not_zero_exit (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_rollback_ignores_recorded_tail (test_cobra_traction_margin.TractionMarginTests) ... ok
+test_theoretical_sign_not_failure_label (test_cobra_traction_margin.TractionMarginTests) ... ok
+
+----------------------------------------------------------------------
+Ran 342 tests in 11.287s
+
+OK
+

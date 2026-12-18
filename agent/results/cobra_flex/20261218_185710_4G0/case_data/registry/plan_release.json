@@ -1,0 +1,86 @@
+[
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R145",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R146",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R147",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R148",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R149",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R150",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "S09",
+    "method": "R151",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R145",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R146",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R147",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R148",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R149",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R150",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "L",
+    "method": "R151",
+    "bridge": false
+  }
+]

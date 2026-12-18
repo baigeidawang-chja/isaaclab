@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-18T19:08:15.330140+08:00",
+  "reason": "S09 first full support near 7.07, B1-L first rear support 7.2205, HU requests both at 6.8. At most two dispatches after 7.10. Test bounded Q.",
+  "Q": "first positive HU p>.5: cap navigation from next tick to .05 for remainder; no release clock; fixed-zero diagnostics only. If timely evidence and a qualified stop, stand-alone continuation is a separate counterfactual.",
+  "probes": "coarse B116:3:146 and same-prefix Q137:3:170; refine discrete frontier and fill gaps. Include first information 130,143. Diagnostics only.",
+  "V": "all split methods A and V including D, plus B1/HU and Task. A, V, H never share branches. F effects versus dry must repeat, with qualification.",
+  "margin_start": "2026-12-18T19:06:15+08:00",
+  "margin_limit_s": 5400,
+  "margin": "Only old A per round. Eligible single-transition suffixes: measured all-zero tails after 0,1,... more R. Prefer greatest tested two-sided +/-1 or +/-2 safe neighborhood then least overrun; discrepant pending actions need common evidence from each state, never label missing. Inherit all masks. Original M3 architecture and fit_one schedule, final only seeds42,43,44. If no changed input omit identical fit.",
+  "margin_test": "New first-send W32x3, outside R2 registered A,V,G,H, P01/P06/R2. Plus nominal, P01-W21x5 and P06-W35x3. Reuse historical exact checks; compare M3 original, C50,T53,Odo75. No release to old task.",
+  "coordination": "No exclusive successes in mirror first pass. Repeat A-family with V shift to test apparent AF improvements. A1 is same mean on equal input. If A4 superior with equivalent progress add matched mean replay."
+}

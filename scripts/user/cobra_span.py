@@ -35,6 +35,9 @@ def save(name, value):
 
 
 root=out.parent
+if args.stage in ("margin4G","marginSeeds"):
+    from isaaclab_tasks.user.traction_protective_control.cobra_flex.grid_margin import MarginJob as Job
+
 registry=[Job(**kw) for kw in json.loads((out/"registered.json").read_text())]
 index=json.loads((root/"state.json").read_text())["stages"]
 

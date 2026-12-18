@@ -1,0 +1,2 @@
+id,slot,cut,ticks,max_error,reconstructed_max,mismatch,reason
+V-S09-HU,7,624,737,1.6846641701806514e-06,1.6653345369377348e-16,0,"Observed clear of 40-frame history at k624 after passage endpoint during active protection tail. Max p error 1.685e-6; confirmed by exact reconstruction of zero history, no action mismatch. Reject original and restart only this V slot from birth, preserve all physics and thresholds."

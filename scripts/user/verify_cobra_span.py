@@ -74,13 +74,14 @@ def detail(t,row):
           gap_ticks=np.flatnonzero((x[:,19:23]<=.01).any(1).reshape(300,-1).any(1)).tolist(),**extra)
 
 
-def inspect(root,batch,out):
-    old=Path(read(root/"preregistration.json")["old"])
+def inspect(root,batch,out,*,reference_root=None,job_type=Job):
+    reference_root=reference_root or root
+    old=Path(read(reference_root/"preregistration.json")["old"])
     owner=root
     events=[]
     path=stage(owner,batch)
-    jobs=[Job(**z) for z in read(path/"registered.json")]
-    hist=finished(root,"history")
+    jobs=[job_type(**z) for z in read(path/"registered.json")]
+    hist=finished(reference_root,"history")
     refs={e:Trace(Path(v["path"]),v["key"]) for e,v in hist["trace"].items() if e in {j.entry for j in jobs}}
     records=[]
     rows=[]

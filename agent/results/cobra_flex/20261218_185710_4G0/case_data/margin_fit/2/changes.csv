@@ -1,0 +1,4 @@
+round,j,history,id,old,common_action,evidence
+2,46,7b8112b367cb1c982e77c4bbdc1c096b0c343a1d369ddd1c7a82e7f77d89836d,first/O070-P01_C44_W21x5,[0],1,"{'R': {2: False, 3: True, 4: True, 5: False, 6: True, 7: True, 0: True, 8: True, 9: True, 1: True}}"
+2,48,a972a8b5a4fc74a2d65383ddabf6178df4633abcdc32c58faaf66a8bdbb269a7,anchors/O070-P01_C46_W25x5,[0],1,"{'R': {0: True, 3: True, 5: True, 1: True, 6: False, 7: True, 2: True}}"
+2,51,b6d8043da5be54a2b7b4ab8f10fd7311aaaca99787f1182718a6adcba3b094c8,correction_2/O070-P06_Sampler2p8_W35x3,"[0, 1]",1,"{'R': {0: True, 1: True, 2: True}, 'H': {0: False, 1: True}}"

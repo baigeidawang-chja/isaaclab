@@ -1,0 +1,6 @@
+{
+  "created": "2026-12-18T19:16:58.472595+08:00",
+  "reason": "Nonmonotone hold events; complete B116..146 and Q137..152. S09 vs L first recovery-aware action ticks 143 and 146. Diagnostic release including one tick before/after. No navigation grant in reverse.",
+  "rule": "Rk=Q through send k-1 then continuous B1. Qk=Q through k-1 then zero. Include opposing S09 and L suffixes. Dry B1 no Q trigger. No use of clocks for learned actions.",
+  "active": "Only fully observed post-recovery behavior and strict front stop plus contact may motivate a candidate. Distinguish missing complete B1/dry qualification. Never report a probe as closed-loop achievement."
+}

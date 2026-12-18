@@ -1,0 +1,404 @@
+[
+  {
+    "group": "H7",
+    "road": "S07",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H7",
+    "road": "S07",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H7",
+    "road": "S07",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H7",
+    "road": "S07",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H7",
+    "road": "S07",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S05",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S05",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S05",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S05",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S05",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S09",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S09",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S09",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S09",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "S09",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "L",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "L",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "L",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "L",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "L",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "P",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "P",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "P",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "P",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "P",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "D",
+    "method": "A4",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SL",
+    "method": "A4",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "H",
+    "road": "SR",
+    "method": "A4",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "D",
+    "method": "A4",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SL",
+    "method": "A4",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "B1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "HU",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "Task",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "AF",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "A1",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "AS",
+    "bridge": false
+  },
+  {
+    "group": "HD",
+    "road": "SR",
+    "method": "A4",
+    "bridge": false
+  }
+]

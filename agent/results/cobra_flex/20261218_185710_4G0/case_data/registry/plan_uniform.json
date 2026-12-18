@@ -1,0 +1,56 @@
+[
+  {
+    "group": "A",
+    "road": "D",
+    "method": "UF",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "D",
+    "method": "US",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "D",
+    "method": "U4",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SL",
+    "method": "UF",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SL",
+    "method": "US",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SL",
+    "method": "U4",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SR",
+    "method": "UF",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SR",
+    "method": "US",
+    "bridge": false
+  },
+  {
+    "group": "A",
+    "road": "SR",
+    "method": "U4",
+    "bridge": false
+  }
+]

@@ -1,0 +1,5 @@
+id,wheel,at_switch_m,inside,first_entry_s,entries,back_outs,first_back_s,near_1mm_s,near_20mm_s,last_s,max_s,peak_rollback_m
+V-S09-HU,front_left,0.4129901,True,5.758,1,0,NA,0.0195,0.3935,4.7597966,4.7597966,0.026574075
+V-S09-HU,front_right,0.4129393,True,5.758,1,0,NA,0.0195,0.393,4.759712,4.759712,0.026583476
+V-S09-HU,rear_left,0.25899014,False,22.457,1,0,NA,0.0075,0.1515,4.605797,4.605797,0.026574068
+V-S09-HU,rear_right,0.25893933,False,22.457,1,0,NA,0.0075,0.1515,4.605713,4.605713,0.02658347

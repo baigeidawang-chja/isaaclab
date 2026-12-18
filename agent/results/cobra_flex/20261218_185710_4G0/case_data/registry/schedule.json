@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-18T19:21:59.968933+08:00",
+  "merged": [
+    "fine",
+    "release",
+    "rules"
+  ],
+  "batch": "combined",
+  "note": "identical per-slot clocks. AF lowest worst mirror y of two projections on A; compare A1. No dry lifetime changes. Split only if numerically required.",
+  "remaining": 41710.030754828535
+}

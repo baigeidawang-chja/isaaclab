@@ -1,0 +1,22 @@
+{
+  "kind": "M3",
+  "seed": 44,
+  "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g0/20261218_185710_4G0/margin_fit_01/4/M3_44.pt",
+  "sha": "efd5edef84d7ced24913b667b0f98b0a279a6a6ac7b423b370a904ea945a8bec",
+  "change": 1.1154961524237064,
+  "updates": 1300,
+  "parameters": 10393,
+  "classes": [
+    12,
+    170,
+    23,
+    9432
+  ],
+  "trajectories": 140,
+  "conflicts": 0,
+  "source": "6f850c44aa4cba147faa4cc8f08ed211aec138e00cbfb2be69a2493ccc2ef5d4",
+  "wrong": 0,
+  "seconds": 25.277123213978484,
+  "initial": 0.6289320521074288,
+  "final": 0.0007772044931522537
+}

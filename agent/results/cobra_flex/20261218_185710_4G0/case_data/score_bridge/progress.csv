@@ -1,0 +1,3 @@
+id,first_interval,last_interval,onset_s,first_observed_s,confirmation_s,bad_intervals,duration_s,recovery_start_s,recovery_observed_s,end_reason,shortfall_m,shortfall_at_confirmation_m
+old-L-B1,149,1499,7.45,7.5,8.450000000000001,1351,67.55,NA,NA,horizon,13.530521671671934,0.16945844008768518
+old-L-HU,138,736,6.9,6.95,7.9,599,29.950000000000003,NA,NA,horizon,5.953855629600163,0.14638395595148943
