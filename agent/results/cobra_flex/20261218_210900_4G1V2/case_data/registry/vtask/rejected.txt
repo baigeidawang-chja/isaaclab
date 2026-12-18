@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/repair_cobra_vtask.py", line 105, in supplement
+    print(json.dumps(dict(id=ID,now=now(),stage=s,elapsed=time.time()-T0,remaining=budget(),seal=log["seal"],details=done)),file=f)
+NameError: name 'ID' is not defined

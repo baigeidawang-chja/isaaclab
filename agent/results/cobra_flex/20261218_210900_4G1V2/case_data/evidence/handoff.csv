@@ -1,0 +1,9 @@
+id,batch,revoked,events,send,long_end,old_clock,short,long,road_controls,controls,earlier_than_clock,eligible_for_review,grant,reverse
+A-L-F0Task,first_01,146.0,1,146.0,746.0,737,True,False,3,True,False,False,False,not evaluated
+A-L-F0Task,reload_01,146.0,1,146.0,746.0,737,True,False,3,True,False,False,False,not evaluated
+V-L-F0Task,reload_01,,2,139.0,739.0,737,False,False,3,False,False,False,False,not evaluated
+V-L-F0Task,vtask_01,139.0,2,139.0,739.0,737,False,False,3,False,False,False,False,not evaluated
+H1-L-F0Task,external_02,143.0,1,143.0,743.0,737,False,False,3,False,False,False,False,not evaluated
+H2-L-F0Task,external_02,143.0,1,143.0,743.0,737,False,False,2,False,False,False,False,not evaluated
+Om-L-F0Task,known_01,147.0,1,147.0,747.0,737,False,False,3,False,False,False,False,not evaluated
+Op-L-F0Task,known_01,137.0,2,137.0,737.0,737,False,False,3,False,True,False,False,not evaluated

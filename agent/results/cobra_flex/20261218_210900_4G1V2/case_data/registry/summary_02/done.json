@@ -1,0 +1,41 @@
+{
+  "id": "20261218_210900_4G1V2",
+  "generated": "2026-12-18T23:06:45.449259+08:00",
+  "seal": "e5b266c31f664f5e52f5dd3f368e4d2f461fa9ec7b3b20d63a7f7cf9ea16fed1",
+  "winner": {
+    "name": "F0",
+    "stage": "fit0",
+    "reps": "fit0r",
+    "source": [
+      "first"
+    ],
+    "cap": 0.05,
+    "kind": "history",
+    "main": "fit0/history42",
+    "aux": {
+      "43": "fit0r/history43",
+      "44": "fit0r/history44"
+    }
+  },
+  "total": 744,
+  "starts": 12,
+  "actors": 281,
+  "calls": 167669,
+  "ticks": 540306,
+  "approaches": 7,
+  "trajectories": 368,
+  "protocols": 347,
+  "epochs": 24,
+  "logit": 4.218847493575595e-15,
+  "hu": 6.106226635438361e-16,
+  "packet": 0.0,
+  "dispatch": 0,
+  "grant_count": 0,
+  "failures": [
+    "vtask_01",
+    "external_01"
+  ],
+  "completed": "2026-12-18T23:08:06.257790+08:00",
+  "receipt_source": "summary_01",
+  "summary_writer_failed": true
+}

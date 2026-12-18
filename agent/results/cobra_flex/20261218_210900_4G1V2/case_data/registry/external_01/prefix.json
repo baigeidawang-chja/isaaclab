@@ -1,0 +1,321 @@
+{
+  "source": "external_01",
+  "replay": "external_02",
+  "registered_and_raw": {
+    "extra_0050.npy": "fa62325e3c24c26f8a69b1196e8ecfd9a52c7c1fb6a8c8afdd7b470e786d9e5d",
+    "extra_0100.npy": "81525ce35f933108eb7c746e51d6ed5e89220c0da51b0d277291ec8bfb4cf658",
+    "extra_settling.npy": "0b23364976e87c0bf3932b3953aa33fbaa69f83f1895c3a4ab4fa265acc80fc5",
+    "raw_0050.npy": "7c5b0a3b0952f9bcd2ba2dff66318dc56e8b92991bdb29a5abfc550e1aaf78c5",
+    "raw_0100.npy": "3f8a604c7962768803848e3f9a483f6aca4dfaf60dafb90f8e45e2209c1bcc81",
+    "settling.npy": "2ab574dbda4e933fc768c3e9bfd3ee49dd2ee135f79b7d73cc382fcff580ef61",
+    "tiles_0050.npy": "6fdd71bf06c82ddf64995d661839ba96f530acd0db7e56b974a7451cb09bbb2c",
+    "tiles_0100.npy": "75d11d5f3310b09008c598ff93823e82967c94be0ead1c32e233300f9bf19069",
+    "tiles_settling.npy": "c458846a588ea2cf23585b4484eec6b69ff6c8a983c6a3c5e5c66cd183444270",
+    "registered.json": "b5eb0511f46d4efca168680300c8a8da02ee216cd9de0c5732357e3dbaf87965"
+  },
+  "rows": 100,
+  "tasks": [
+    {
+      "name": "H1-D-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-F043.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-F044.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-D-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-F043.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-F044.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-L-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-P-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S05-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S07-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-B1.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-Continuous.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-Direct.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-DirectTask.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-F0.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-F043.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-F044.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-F0Task.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H1-S09-Feedback.csv",
+      "sha": "fa428c133bfb380e3574e2d1aa7f60ecfd157c87cce6dbd9a28748225b64806f"
+    },
+    {
+      "name": "H2-D-B1.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-Continuous.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-Direct.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-DirectTask.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-F0.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-F043.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-F044.csv",
+      "sha": "64263219d6b90575eb03eb2a722d6af3704905685e70bd48f90280e64babd5ad"
+    },
+    {
+      "name": "H2-D-F0Task.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-D-Feedback.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-B1.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-Continuous.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-Direct.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-DirectTask.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-F0.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-F043.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-F044.csv",
+      "sha": "eb924eb2d147de9c7567e566920c43958555ce39bdc270d39ac12af2c1eb5ef9"
+    },
+    {
+      "name": "H2-L-F0Task.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-L-Feedback.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-B1.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-Continuous.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-Direct.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-DirectTask.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-F0.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-F043.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-F044.csv",
+      "sha": "64263219d6b90575eb03eb2a722d6af3704905685e70bd48f90280e64babd5ad"
+    },
+    {
+      "name": "H2-S09-F0Task.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    },
+    {
+      "name": "H2-S09-Feedback.csv",
+      "sha": "27533420cd7389afe38e39bc10d9252293ea9e9b045cbf565f3bd17ec77c6cd5"
+    }
+  ],
+  "full": false,
+  "not_scored": true
+}

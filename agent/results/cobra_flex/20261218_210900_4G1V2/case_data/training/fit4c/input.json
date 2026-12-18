@@ -1,0 +1,44 @@
+[
+  {
+    "source": "correct_01",
+    "id": "Ap-L-Z4_149",
+    "cut": 269,
+    "sha": "4466f49549430dfd4b36aabdd67c11939a5cb7a3fdacc75c4e3bdd3be06f84bf"
+  },
+  {
+    "source": "correct_01",
+    "id": "Am-L-Z4_151",
+    "cut": 271,
+    "sha": "d425df199b64de9936efc6098644f714cc955489f01433c5d99c2510d56f35e6"
+  },
+  {
+    "source": "second_01",
+    "id": "Am-S05-R4_133",
+    "cut": 600,
+    "sha": "c46036e1837571b7c516f473a2fc2f9859ad483522b90dbaff9afc86e5ec1bd5"
+  },
+  {
+    "source": "correct_01",
+    "id": "Am-S09-R4_150",
+    "cut": 600,
+    "sha": "c22d37640a372ff2c33ae8ba7e47090fc283c690ee0e91e9c0d509f8526d24b0"
+  },
+  {
+    "source": "correct_01",
+    "id": "Ap-S09-R4_145",
+    "cut": 600,
+    "sha": "c81e4c2c75377e382e45f4406aaf2264ff5962159d34740615a53f9fef725ac4"
+  },
+  {
+    "source": "forks_01",
+    "id": "A-S09-R4_147",
+    "cut": 600,
+    "sha": "099453124e13e14a898866772988fd0ed84d67f8fdad6fe7982193a152985ce6"
+  },
+  {
+    "source": "second_01",
+    "id": "A-L-XQ4_149_2",
+    "cut": 269,
+    "sha": "5a3fbf7c740b6901349ede28fbfa54c0737eb35a8fdca280dad79645f0074c86"
+  }
+]

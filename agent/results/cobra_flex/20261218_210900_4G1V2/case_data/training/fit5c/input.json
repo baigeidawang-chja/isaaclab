@@ -1,0 +1,32 @@
+[
+  {
+    "source": "scout_01",
+    "id": "A-L-Q146",
+    "cut": 266,
+    "sha": "398fca82bdb7b0f37b22a8a37a85ba06f072f00379c22a292310c623b93498b8"
+  },
+  {
+    "source": "combined_01",
+    "id": "A-S09-R146",
+    "cut": 600,
+    "sha": "c7989e69a6f64dae3f9202a64a499874c95e716fcc006abc4610095853e814b3"
+  },
+  {
+    "source": "forks_01",
+    "id": "Am-L-Z5_148",
+    "cut": 268,
+    "sha": "80f9fe68b6ceeff2802ae866c24f1f9aed0b97dbc541044af299009f2b10e074"
+  },
+  {
+    "source": "forks_01",
+    "id": "Am-S09-R5_148",
+    "cut": 600,
+    "sha": "120b9816f72e72ba80e91b425fe8632ec8c9cdf93365b078fb9c8a7d8a7fd28c"
+  },
+  {
+    "source": "first_01",
+    "id": "Am-S05-B1",
+    "cut": 600,
+    "sha": "2fea6e053e7413abd7fb239995d600725602b30f26da49c98f9a6c0c5cf67718"
+  }
+]

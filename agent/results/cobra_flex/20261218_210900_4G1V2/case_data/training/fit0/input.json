@@ -1,0 +1,20 @@
+[
+  {
+    "source": "scout_01",
+    "id": "A-L-Q146",
+    "cut": 266,
+    "sha": "398fca82bdb7b0f37b22a8a37a85ba06f072f00379c22a292310c623b93498b8"
+  },
+  {
+    "source": "combined_01",
+    "id": "A-S09-R146",
+    "cut": 600,
+    "sha": "c7989e69a6f64dae3f9202a64a499874c95e716fcc006abc4610095853e814b3"
+  },
+  {
+    "source": "combined_01",
+    "id": "A-S09-R147",
+    "cut": 600,
+    "sha": "3dfb08854ab9fa57405ac4c4ff5bde48869b70388a9391a6ec935daa474e1489"
+  }
+]

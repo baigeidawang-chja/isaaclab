@@ -1,0 +1,19 @@
+{
+  "sources": [
+    "data14",
+    "data34"
+  ],
+  "cap": 0.04,
+  "models": [
+    [
+      "history",
+      42
+    ]
+  ],
+  "updates": 400,
+  "switch_weight": 0.4,
+  "check_queue": true,
+  "created": "2026-12-18T21:49:06.580150+08:00",
+  "loss": "group-balanced .5 mean + .5 worst set CE",
+  "optimizer": "AdamW .001 wd .001 norm clip 1"
+}

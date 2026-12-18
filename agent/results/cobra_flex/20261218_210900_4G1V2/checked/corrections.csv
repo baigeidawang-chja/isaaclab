@@ -1,0 +1,85 @@
+before,after,group,road,before_k,after_k,comparison,change,before_reason,after_reason
+A-D-F0,A-D-F1,A,D,NA,NA,F0:F1,retained,no HU: bypass,no HU: bypass
+A-S05-F0,A-S05-F1,A,S05,NA,NA,F0:F1,retained,no HU: bypass,no HU: bypass
+A-S09-F0,A-S09-F1,A,S09,NA,NA,F0:F1,retained,pass,pass
+A-L-F0,A-L-F1,A,L,146.0,146.0,F0:F1,retained,short brake,short brake
+Am-D-F0,Am-D-F1,Am,D,NA,NA,F0:F1,retained,no HU: bypass,no HU: bypass
+Am-S05-F0,Am-S05-F1,Am,S05,136.0,136.0,F0:F1,still failed,passable-route STOP,passable-route STOP
+Am-S09-F0,Am-S09-F1,Am,S09,146.0,NA,F0:F1,fixed,passable-route STOP,pass
+Am-L-F0,Am-L-F1,Am,L,146.0,150.0,F0:F1,fixed,unconfirmed or broken hold,short brake
+Ap-D-F0,Ap-D-F1,Ap,D,NA,NA,F0:F1,retained,no HU: bypass,no HU: bypass
+Ap-S05-F0,Ap-S05-F1,Ap,S05,NA,NA,F0:F1,retained,no HU: bypass,no HU: bypass
+Ap-S09-F0,Ap-S09-F1,Ap,S09,148.0,NA,F0:F1,still failed,passable-route STOP,passed without load
+Ap-L-F0,Ap-L-F1,Ap,L,147.0,150.0,F0:F1,still failed,unconfirmed or broken hold,unsafe braking
+A-D-F1,A-D-F2,A,D,NA,NA,F1:F2,retained,no HU: bypass,no HU: bypass
+A-S05-F1,A-S05-F2,A,S05,NA,NA,F1:F2,retained,no HU: bypass,no HU: bypass
+A-S09-F1,A-S09-F2,A,S09,NA,NA,F1:F2,retained,pass,pass
+A-L-F1,A-L-F2,A,L,146.0,146.0,F1:F2,retained,short brake,short brake
+Am-D-F1,Am-D-F2,Am,D,NA,NA,F1:F2,retained,no HU: bypass,no HU: bypass
+Am-S05-F1,Am-S05-F2,Am,S05,136.0,NA,F1:F2,fixed,passable-route STOP,pass
+Am-S09-F1,Am-S09-F2,Am,S09,NA,NA,F1:F2,retained,pass,pass
+Am-L-F1,Am-L-F2,Am,L,150.0,148.0,F1:F2,regression,short brake,unsafe braking
+Ap-D-F1,Ap-D-F2,Ap,D,NA,NA,F1:F2,retained,no HU: bypass,no HU: bypass
+Ap-S05-F1,Ap-S05-F2,Ap,S05,NA,NA,F1:F2,retained,no HU: bypass,no HU: bypass
+Ap-S09-F1,Ap-S09-F2,Ap,S09,NA,NA,F1:F2,still failed,passed without load,passed without load
+Ap-L-F1,Ap-L-F2,Ap,L,150.0,147.0,F1:F2,still failed,unsafe braking,unconfirmed or broken hold
+A-D-F2,A-D-T2,A,D,NA,NA,F2:T2,retained,no HU: bypass,no HU: bypass
+A-S05-F2,A-S05-T2,A,S05,NA,NA,F2:T2,retained,no HU: bypass,no HU: bypass
+A-S09-F2,A-S09-T2,A,S09,NA,NA,F2:T2,retained,pass,pass
+A-L-F2,A-L-T2,A,L,146.0,146.0,F2:T2,retained,short brake,short brake
+Am-D-F2,Am-D-T2,Am,D,NA,NA,F2:T2,retained,no HU: bypass,no HU: bypass
+Am-S05-F2,Am-S05-T2,Am,S05,NA,142.0,F2:T2,regression,pass,passable-route STOP
+Am-S09-F2,Am-S09-T2,Am,S09,NA,NA,F2:T2,retained,pass,pass
+Am-L-F2,Am-L-T2,Am,L,148.0,148.0,F2:T2,still failed,unsafe braking,unsafe braking
+Ap-D-F2,Ap-D-T2,Ap,D,NA,NA,F2:T2,retained,no HU: bypass,no HU: bypass
+Ap-S05-F2,Ap-S05-T2,Ap,S05,NA,NA,F2:T2,retained,no HU: bypass,no HU: bypass
+Ap-S09-F2,Ap-S09-T2,Ap,S09,NA,NA,F2:T2,still failed,passed without load,passed without load
+Ap-L-F2,Ap-L-T2,Ap,L,147.0,147.0,F2:T2,still failed,unconfirmed or broken hold,unsafe braking
+A-D-F2,A-D-C5,A,D,NA,NA,F2:C5,retained,no HU: bypass,no HU: bypass
+A-S05-F2,A-S05-C5,A,S05,NA,NA,F2:C5,retained,no HU: bypass,no HU: bypass
+A-S09-F2,A-S09-C5,A,S09,NA,NA,F2:C5,retained,pass,pass
+A-L-F2,A-L-C5,A,L,146.0,146.0,F2:C5,retained,short brake,short brake
+Am-D-F2,Am-D-C5,Am,D,NA,NA,F2:C5,retained,no HU: bypass,no HU: bypass
+Am-S05-F2,Am-S05-C5,Am,S05,NA,NA,F2:C5,retained,pass,pass
+Am-S09-F2,Am-S09-C5,Am,S09,NA,NA,F2:C5,retained,pass,pass
+Am-L-F2,Am-L-C5,Am,L,148.0,148.0,F2:C5,fixed,unsafe braking,short brake
+Ap-D-F2,Ap-D-C5,Ap,D,NA,NA,F2:C5,retained,no HU: bypass,no HU: bypass
+Ap-S05-F2,Ap-S05-C5,Ap,S05,NA,NA,F2:C5,retained,no HU: bypass,no HU: bypass
+Ap-S09-F2,Ap-S09-C5,Ap,S09,NA,NA,F2:C5,still failed,passed without load,passed without load
+Ap-L-F2,Ap-L-C5,Ap,L,147.0,147.0,F2:C5,still failed,unconfirmed or broken hold,unsafe braking
+A-D-Q4,A-D-Q4b,A,D,NA,NA,Q4:Q4b,retained,no HU: bypass,no HU: bypass
+A-S05-Q4,A-S05-Q4b,A,S05,NA,NA,Q4:Q4b,retained,no HU: bypass,no HU: bypass
+A-S09-Q4,A-S09-Q4b,A,S09,NA,NA,Q4:Q4b,retained,pass,pass
+A-L-Q4,A-L-Q4b,A,L,150.0,152.0,Q4:Q4b,still failed,redrive,unsafe braking
+Am-D-Q4,Am-D-Q4b,Am,D,NA,NA,Q4:Q4b,retained,no HU: bypass,no HU: bypass
+Am-S05-Q4,Am-S05-Q4b,Am,S05,139.0,135.0,Q4:Q4b,still failed,passable-route STOP,passable-route STOP
+Am-S09-Q4,Am-S09-Q4b,Am,S09,142.0,NA,Q4:Q4b,fixed,passable-route STOP,pass
+Am-L-Q4,Am-L-Q4b,Am,L,142.0,151.0,Q4:Q4b,fixed,redrive,short brake
+Ap-D-Q4,Ap-D-Q4b,Ap,D,NA,NA,Q4:Q4b,retained,no HU: bypass,no HU: bypass
+Ap-S05-Q4,Ap-S05-Q4b,Ap,S05,NA,NA,Q4:Q4b,retained,no HU: bypass,no HU: bypass
+Ap-S09-Q4,Ap-S09-Q4b,Ap,S09,140.0,NA,Q4:Q4b,fixed,passable-route STOP,pass
+Ap-L-Q4,Ap-L-Q4b,Ap,L,140.0,149.0,Q4:Q4b,fixed,redrive,short brake
+A-D-Q4b,A-D-C4,A,D,NA,NA,Q4b:C4,retained,no HU: bypass,no HU: bypass
+A-S05-Q4b,A-S05-C4,A,S05,NA,NA,Q4b:C4,retained,no HU: bypass,no HU: bypass
+A-S09-Q4b,A-S09-C4,A,S09,NA,NA,Q4b:C4,retained,pass,pass
+A-L-Q4b,A-L-C4,A,L,152.0,149.0,Q4b:C4,fixed,unsafe braking,short brake
+Am-D-Q4b,Am-D-C4,Am,D,NA,NA,Q4b:C4,retained,no HU: bypass,no HU: bypass
+Am-S05-Q4b,Am-S05-C4,Am,S05,135.0,NA,Q4b:C4,fixed,passable-route STOP,pass
+Am-S09-Q4b,Am-S09-C4,Am,S09,NA,NA,Q4b:C4,retained,pass,pass
+Am-L-Q4b,Am-L-C4,Am,L,151.0,151.0,Q4b:C4,retained,short brake,short brake
+Ap-D-Q4b,Ap-D-C4,Ap,D,NA,NA,Q4b:C4,retained,no HU: bypass,no HU: bypass
+Ap-S05-Q4b,Ap-S05-C4,Ap,S05,NA,NA,Q4b:C4,retained,no HU: bypass,no HU: bypass
+Ap-S09-Q4b,Ap-S09-C4,Ap,S09,NA,NA,Q4b:C4,retained,pass,pass
+Ap-L-Q4b,Ap-L-C4,Ap,L,149.0,149.0,Q4b:C4,retained,short brake,short brake
+A-D-F0,A-D-C4,A,D,NA,NA,F0:C4,retained,no HU: bypass,no HU: bypass
+A-S05-F0,A-S05-C4,A,S05,NA,NA,F0:C4,retained,no HU: bypass,no HU: bypass
+A-S09-F0,A-S09-C4,A,S09,NA,NA,F0:C4,retained,pass,pass
+A-L-F0,A-L-C4,A,L,146.0,149.0,F0:C4,retained,short brake,short brake
+Am-D-F0,Am-D-C4,Am,D,NA,NA,F0:C4,retained,no HU: bypass,no HU: bypass
+Am-S05-F0,Am-S05-C4,Am,S05,136.0,NA,F0:C4,fixed,passable-route STOP,pass
+Am-S09-F0,Am-S09-C4,Am,S09,146.0,NA,F0:C4,fixed,passable-route STOP,pass
+Am-L-F0,Am-L-C4,Am,L,146.0,151.0,F0:C4,fixed,unconfirmed or broken hold,short brake
+Ap-D-F0,Ap-D-C4,Ap,D,NA,NA,F0:C4,retained,no HU: bypass,no HU: bypass
+Ap-S05-F0,Ap-S05-C4,Ap,S05,NA,NA,F0:C4,retained,no HU: bypass,no HU: bypass
+Ap-S09-F0,Ap-S09-C4,Ap,S09,148.0,NA,F0:C4,fixed,passable-route STOP,pass
+Ap-L-F0,Ap-L-C4,Ap,L,147.0,149.0,F0:C4,fixed,unconfirmed or broken hold,short brake

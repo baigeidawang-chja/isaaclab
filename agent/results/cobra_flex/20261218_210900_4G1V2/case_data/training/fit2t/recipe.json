@@ -1,0 +1,20 @@
+{
+  "sources": [
+    "history",
+    "data15",
+    "data2"
+  ],
+  "cap": 0.05,
+  "models": [
+    [
+      "recent",
+      42
+    ]
+  ],
+  "updates": 400,
+  "switch_weight": 0.4,
+  "check_queue": true,
+  "created": "2026-12-18T21:44:42.085208+08:00",
+  "loss": "group-balanced .5 mean + .5 worst set CE",
+  "optimizer": "AdamW .001 wd .001 norm clip 1"
+}

@@ -1,0 +1,2 @@
+name,kind,seed,updates,cap,n,width,conflict_rows,GO,PROBE,STOP,only_GO,only_PROBE,only_STOP,initial,soft_switches,sha,loss,change,errors
+history42,history,42,400,0.03,1273,175,2,904,13,358,903,11,357,e3ddbee90fd1a307a0a988e98dc9b987ef09e68f312eb5c2968b5e37e05c2b8b,2,b6a0cd0456e735834d9a89841bb2b6f9370d5a61bb7b1e66ede117878dcc159c,0.001738422827806347,5.622485509889586,0

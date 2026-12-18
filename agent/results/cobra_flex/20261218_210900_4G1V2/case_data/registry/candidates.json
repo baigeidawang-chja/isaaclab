@@ -1,0 +1,100 @@
+{
+  "id": "20261218_210900_4G1V2",
+  "now": "2026-12-18T22:17:54.992781+08:00",
+  "candidates": [
+    {
+      "name": "F0",
+      "stage": "fit0",
+      "reps": "fit0r",
+      "source": [
+        "first"
+      ],
+      "cap": 0.05,
+      "kind": "history",
+      "main": "fit0/history42",
+      "aux": {
+        "43": "fit0r/history43",
+        "44": "fit0r/history44"
+      }
+    },
+    {
+      "name": "C5",
+      "stage": "fit5c",
+      "reps": "fit5cr",
+      "source": [
+        "second"
+      ],
+      "cap": 0.05,
+      "kind": "history",
+      "main": "fit5c/history42",
+      "aux": {
+        "43": "fit5cr/history43",
+        "44": "fit5cr/history44"
+      }
+    },
+    {
+      "name": "C4",
+      "stage": "fit4c",
+      "reps": "fit4cr",
+      "source": [
+        "fourth"
+      ],
+      "cap": 0.04,
+      "kind": "history",
+      "main": "fit4c/history42",
+      "aux": {
+        "43": "fit4cr/history43",
+        "44": "fit4cr/history44"
+      }
+    }
+  ],
+  "sha": "c36e295a497ac1932240edd465400a7c9c4924e3a684f91e83508db5846d626f",
+  "ranking": "891dc539efb0a96cccad6b7cdb02ccb98a97d5bf6f16cd921ff71d92de15fef6",
+  "development": [
+    "A-D-F0",
+    "A-S05-F0",
+    "A-S09-F0",
+    "A-L-F0",
+    "A-P-F0",
+    "Am-D-F0",
+    "Am-S05-F0",
+    "Am-S09-F0",
+    "Am-L-F0",
+    "Am-P-F0",
+    "Ap-D-F0",
+    "Ap-S05-F0",
+    "Ap-S09-F0",
+    "Ap-L-F0",
+    "Ap-P-F0",
+    "A-D-C5",
+    "A-S05-C5",
+    "A-S09-C5",
+    "A-L-C5",
+    "A-P-C5",
+    "Am-D-C5",
+    "Am-S05-C5",
+    "Am-S09-C5",
+    "Am-L-C5",
+    "Am-P-C5",
+    "Ap-D-C5",
+    "Ap-S05-C5",
+    "Ap-S09-C5",
+    "Ap-L-C5",
+    "Ap-P-C5",
+    "A-D-C4",
+    "A-S05-C4",
+    "A-S09-C4",
+    "A-L-C4",
+    "A-P-C4",
+    "Am-D-C4",
+    "Am-S05-C4",
+    "Am-S09-C4",
+    "Am-L-C4",
+    "Am-P-C4",
+    "Ap-D-C4",
+    "Ap-S05-C4",
+    "Ap-S09-C4",
+    "Ap-L-C4",
+    "Ap-P-C4"
+  ]
+}

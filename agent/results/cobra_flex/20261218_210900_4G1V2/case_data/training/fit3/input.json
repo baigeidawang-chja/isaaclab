@@ -1,0 +1,32 @@
+[
+  {
+    "source": "correct_01",
+    "id": "Ap-L-Z3_146",
+    "cut": 266,
+    "sha": "76826b1ccf76db3f6ed21fdd9966cbf9e028dd38186172e6c58fdbac1061e821"
+  },
+  {
+    "source": "correct_01",
+    "id": "Ap-L-Z3_147",
+    "cut": 267,
+    "sha": "99126ee223a9347cd83ea4138436726c295caf30dd1840b5a299ce638ab00a22"
+  },
+  {
+    "source": "correct_01",
+    "id": "Ap-L-Z3_150",
+    "cut": 270,
+    "sha": "19e9f50210926e6410e92a86bfaf4ec1799087ddeaf1ce984e54485794de935d"
+  },
+  {
+    "source": "correct_01",
+    "id": "Ap-S09-R3_147",
+    "cut": 600,
+    "sha": "5e8899d8d5389bf2b7f6d36beeaba0a6e49475c9e21a125878cfa17f5598b8f1"
+  },
+  {
+    "source": "correct_01",
+    "id": "Ap-S09-R3_148",
+    "cut": 600,
+    "sha": "2e76cabd502d39c0792a5b3fee78ebb0497e0fd537f4b73a3585b09188c09d44"
+  }
+]

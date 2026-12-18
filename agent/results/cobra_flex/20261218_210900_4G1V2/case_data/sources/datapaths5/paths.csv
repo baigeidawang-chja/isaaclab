@@ -1,0 +1,15 @@
+group,road,source,id,probes,drive,zeros,conflict,selected
+A,L,scout_01,A-L-Q146,9,0,120,False,True
+A,S09,combined_01,A-S09-R146,9,454,0,False,True
+A,S09,combined_01,A-S09-R147,10,453,0,False,False
+Am,L,forks_01,Am-L-Z5_148,11,0,120,False,True
+Am,L,forks_01,Am-L-Z5_150,13,0,120,False,False
+Am,S05,errors_01,Am-S05-R5_133,0,467,0,False,False
+Am,S05,errors_01,Am-S05-R5_135,2,465,0,False,False
+Am,S05,errors_01,Am-S05-R5_136,3,464,0,False,False
+Am,S05,errors_01,Am-S05-R5_138,5,462,0,False,False
+Am,S05,first_01,Am-S05-B1,0,467,0,False,True
+Am,S09,forks_01,Am-S09-R5_148,11,452,0,False,True
+Am,S09,forks_01,Am-S09-R5_149,12,451,0,False,False
+Am,S09,forks_01,Am-S09-R5_150,13,450,0,False,False
+Am,S09,forks_01,Am-S09-R5_151,14,449,0,False,False

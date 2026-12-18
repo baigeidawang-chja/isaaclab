@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_triad.py", line 142, in go
+    time.sleep(1)
+  File "/home/chja/IsaacLab/scripts/user/run_cobra_triad.py", line 190, in interrupt
+    raise KeyboardInterrupt
+KeyboardInterrupt

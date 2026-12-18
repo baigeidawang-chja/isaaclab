@@ -1,0 +1,113 @@
+id,batch,n,proposal_outside_set_j,last_witness_lost_k,observed_first_redrive,fork_at_j,observed,references,status
+A-S09-F0,first_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F0,first_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-Initial,first_01,2,136.0,137.0,141.0,GO,passable-route STOP,A-S09-R146;A-S09-R147,departed
+A-L-Initial,first_01,1,136.0,137.0,141.0,GO,unsafe braking,A-L-Q146,departed
+Am-S05-F0,first_01,6,135.0,136.0,137.0,STOP,passable-route STOP,Am-S05-R5_133;Am-S05-R5_135;Am-S05-R5_136;Am-S05-R5_138;Am-S05-B1;Am-S05-XF1_136_1,departed
+Am-S09-F0,first_01,4,145.0,146.0,,STOP,passable-route STOP,Am-S09-R5_148;Am-S09-R5_149;Am-S09-R5_150;Am-S09-R5_151,departed
+Am-L-F0,first_01,3,145.0,146.0,,STOP,unconfirmed or broken hold,Am-L-Z5_148;Am-L-Z5_150;Am-L-XF2_149_2,departed
+Ap-S09-F0,first_01,0,,,,,passable-route STOP,,uncovered
+Ap-L-F0,first_01,0,,,,,unconfirmed or broken hold,,uncovered
+Ap-P-F0,first_01,0,,,140.0,,P: STOP,,uncovered
+Ad-S09-F0,errors_01,0,,,,,pass,,uncovered
+Ad-L-F0,errors_01,0,,,,,short brake,,uncovered
+A-S09-F1,correct_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F1,correct_01,1,,,,,short brake,A-L-Q146,matched
+Am-S05-F1,correct_01,6,135.0,136.0,137.0,STOP,passable-route STOP,Am-S05-R5_133;Am-S05-R5_135;Am-S05-R5_136;Am-S05-R5_138;Am-S05-B1;Am-S05-XF1_136_1,departed
+Am-S09-F1,correct_01,4,,,,,pass,Am-S09-R5_148;Am-S09-R5_149;Am-S09-R5_150;Am-S09-R5_151,matched
+Am-L-F1,correct_01,3,,,703.0,,short brake,Am-L-Z5_148;Am-L-Z5_150;Am-L-XF2_149_2,matched
+Ap-S09-F1,correct_01,0,,,,,passed without load,,uncovered
+Ap-L-F1,correct_01,0,,,,,unsafe braking,,uncovered
+Ap-P-F1,correct_01,0,,,140.0,,P: STOP,,uncovered
+Ad-S09-F1,correct_01,0,,,,,pass,,uncovered
+Ad-L-F1,correct_01,0,,,,,short brake,,uncovered
+A-S09-Q4,correct_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-Q4,correct_01,5,149.0,150.0,151.0,STOP,redrive,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,departed
+Am-S05-Q4,correct_01,3,138.0,139.0,140.0,STOP,passable-route STOP,Am-S05-R4_133;Am-S05-R4_137;Am-S05-R4_139,departed
+Am-S09-Q4,correct_01,3,141.0,142.0,143.0,STOP,passable-route STOP,Am-S09-R4_150;Am-S09-R4_151;Am-S09-R4_152,departed
+Am-L-Q4,correct_01,3,141.0,142.0,143.0,STOP,redrive,Am-L-Z4_151;Am-L-Z4_152;Am-L-Z4_155,departed
+Ap-S09-Q4,correct_01,3,139.0,140.0,141.0,STOP,passable-route STOP,Ap-S09-R4_145;Ap-S09-R4_146;Ap-S09-R4_147,departed
+Ap-L-Q4,correct_01,1,139.0,140.0,141.0,STOP,redrive,Ap-L-Z4_149,departed
+Ap-P-Q4,correct_01,0,,,143.0,,P: STOP,,uncovered
+A-S09-F2,second_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F2,second_01,1,,,,,short brake,A-L-Q146,matched
+Am-S05-F2,second_01,6,,,,,pass,Am-S05-R5_133;Am-S05-R5_135;Am-S05-R5_136;Am-S05-R5_138;Am-S05-B1;Am-S05-XF1_136_1,matched
+Am-S09-F2,second_01,4,,,,,pass,Am-S09-R5_148;Am-S09-R5_149;Am-S09-R5_150;Am-S09-R5_151,matched
+Am-L-F2,second_01,3,148.0,149.0,149.0,GO,unsafe braking,Am-L-Z5_148;Am-L-Z5_150;Am-L-XF2_149_2,departed
+Ap-S09-F2,second_01,0,,,,,passed without load,,uncovered
+Ap-L-F2,second_01,0,,,,,unconfirmed or broken hold,,uncovered
+Ap-P-F2,second_01,0,,,143.0,,P: STOP,,uncovered
+A-S09-T2,second_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-T2,second_01,1,,,,,short brake,A-L-Q146,matched
+Am-S05-T2,second_01,6,133.0,134.0,143.0,GO,passable-route STOP,Am-S05-R5_133;Am-S05-R5_135;Am-S05-R5_136;Am-S05-R5_138;Am-S05-B1;Am-S05-XF1_136_1,departed
+Am-S09-T2,second_01,4,,,,,pass,Am-S09-R5_148;Am-S09-R5_149;Am-S09-R5_150;Am-S09-R5_151,matched
+Am-L-T2,second_01,3,148.0,149.0,149.0,GO,unsafe braking,Am-L-Z5_148;Am-L-Z5_150;Am-L-XF2_149_2,departed
+Ap-S09-T2,second_01,0,,,,,passed without load,,uncovered
+Ap-L-T2,second_01,0,,,150.0,,unsafe braking,,uncovered
+Ap-P-T2,second_01,0,,,151.0,,P: STOP,,uncovered
+A-S09-C5,second_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-C5,second_01,1,,,,,short brake,A-L-Q146,matched
+Am-S05-C5,second_01,6,,,,,pass,Am-S05-R5_133;Am-S05-R5_135;Am-S05-R5_136;Am-S05-R5_138;Am-S05-B1;Am-S05-XF1_136_1,matched
+Am-S09-C5,second_01,4,,,,,pass,Am-S09-R5_148;Am-S09-R5_149;Am-S09-R5_150;Am-S09-R5_151,matched
+Am-L-C5,second_01,3,,,,,short brake,Am-L-Z5_148;Am-L-Z5_150;Am-L-XF2_149_2,matched
+Ap-S09-C5,second_01,0,,,,,passed without load,,uncovered
+Ap-L-C5,second_01,0,,,150.0,,unsafe braking,,uncovered
+Ap-P-C5,second_01,0,,,149.0,,P: STOP,,uncovered
+A-S09-Q4b,third_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-Q4b,third_01,5,146.0,147.0,153.0,GO,unsafe braking,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,departed
+Am-S05-Q4b,third_01,3,134.0,135.0,138.0,STOP,passable-route STOP,Am-S05-R4_133;Am-S05-R4_137;Am-S05-R4_139,departed
+Am-S09-Q4b,third_01,3,,,,,pass,Am-S09-R4_150;Am-S09-R4_151;Am-S09-R4_152,matched
+Am-L-Q4b,third_01,3,,,,,short brake,Am-L-Z4_151;Am-L-Z4_152;Am-L-Z4_155,matched
+Ap-S09-Q4b,third_01,3,,,,,pass,Ap-S09-R4_145;Ap-S09-R4_146;Ap-S09-R4_147,matched
+Ap-L-Q4b,third_01,1,,,,,short brake,Ap-L-Z4_149,matched
+Ap-P-Q4b,third_01,0,,,142.0,,P: STOP,,uncovered
+A-S09-Q3,third_01,0,,,149.0,,passable-route STOP,,uncovered
+A-L-Q3,third_01,0,,,149.0,,redrive,,uncovered
+Am-S05-Q3,third_01,0,,,138.0,,passable-route STOP,,uncovered
+Am-S09-Q3,third_01,0,,,155.0,,passable-route STOP,,uncovered
+Am-L-Q3,third_01,0,,,155.0,,unsafe braking,,uncovered
+Ap-S09-Q3,third_01,2,,,,,pass,Ap-S09-R3_147;Ap-S09-R3_148,matched
+Ap-L-Q3,third_01,3,,,,,short brake,Ap-L-Z3_146;Ap-L-Z3_147;Ap-L-Z3_150,matched
+Ap-P-Q3,third_01,0,,,140.0,,P: STOP,,uncovered
+A-S09-F043,third_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F043,third_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-F044,third_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F044,third_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-F0commands,third_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F0commands,third_01,1,145.0,146.0,,PROBE,no STOP,A-L-Q146,departed
+A-S09-F0single,third_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F0single,third_01,1,,,408.0,,short brake,A-L-Q146,matched
+A-S09-F0sensors,third_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F0sensors,third_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-C4,fourth_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-C4,fourth_01,5,,,,,short brake,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,matched
+Am-S05-C4,fourth_01,3,,,,,pass,Am-S05-R4_133;Am-S05-R4_137;Am-S05-R4_139,matched
+Am-S09-C4,fourth_01,3,,,,,pass,Am-S09-R4_150;Am-S09-R4_151;Am-S09-R4_152,matched
+Am-L-C4,fourth_01,3,,,691.0,,short brake,Am-L-Z4_151;Am-L-Z4_152;Am-L-Z4_155,matched
+Ap-S09-C4,fourth_01,3,,,,,pass,Ap-S09-R4_145;Ap-S09-R4_146;Ap-S09-R4_147,matched
+Ap-L-C4,fourth_01,1,,,674.0,,short brake,Ap-L-Z4_149,matched
+Ap-P-C4,fourth_01,0,,,140.0,,P: STOP,,uncovered
+Ad-S09-C4,fourth_01,0,,,,,pass,,uncovered
+Ad-L-C4,fourth_01,0,,,,,short brake,,uncovered
+A-S09-C443,fourth_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-C443,fourth_01,5,,,,,short brake,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,matched
+A-S09-C444,fourth_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-C444,fourth_01,5,,,,,short brake,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,matched
+A-S09-C4commands,fourth_01,4,136.0,137.0,,GO,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,departed
+A-L-C4commands,fourth_01,5,136.0,137.0,,GO,no STOP,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,departed
+A-S09-C4single,fourth_01,4,144.0,145.0,149.0,GO,passable-route STOP,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,departed
+A-L-C4single,fourth_01,5,144.0,145.0,154.0,GO,unsafe braking,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,departed
+A-S09-C4sensors,fourth_01,4,,,,,pass,A-S09-R4_147;A-S09-R4_148;A-S09-R4_149;A-S09-R4_150,matched
+A-L-C4sensors,fourth_01,5,,,,,short brake,A-L-Z4_146;A-L-Z4_149;A-L-Z4_152;A-L-XQ4_149_2;A-L-XQ4_150_1,matched
+A-S09-C543,fourth_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-C543,fourth_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-C544,fourth_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-C544,fourth_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-C5commands,fourth_01,2,146.0,147.0,,PROBE,no recovery,A-S09-R146;A-S09-R147,departed
+A-L-C5commands,fourth_01,1,145.0,146.0,,PROBE,no STOP,A-L-Q146,departed
+A-S09-C5single,fourth_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-C5single,fourth_01,1,146.0,147.0,147.0,PROBE,unsafe braking,A-L-Q146,departed
+A-S09-C5sensors,fourth_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-C5sensors,fourth_01,1,,,,,short brake,A-L-Q146,matched
+A-S09-F0,reload_01,2,,,,,pass,A-S09-R146;A-S09-R147,matched
+A-L-F0,reload_01,1,,,,,short brake,A-L-Q146,matched

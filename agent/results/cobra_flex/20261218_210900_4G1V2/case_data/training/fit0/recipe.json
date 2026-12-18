@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "history"
+  ],
+  "models": [
+    [
+      "history",
+      42
+    ]
+  ],
+  "updates": 450,
+  "cap": 0.05,
+  "created": "2026-12-18T21:15:04.363893+08:00",
+  "loss": "group-balanced .5 mean + .5 worst set CE",
+  "optimizer": "AdamW .001 wd .001 norm clip 1"
+}
