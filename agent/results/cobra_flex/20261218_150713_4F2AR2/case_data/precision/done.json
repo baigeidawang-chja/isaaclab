@@ -1,0 +1,9 @@
+{
+  "quarantine": "tradition",
+  "length": 180,
+  "unequal": 180,
+  "peak": 1.1641532182693481e-10,
+  "rerun": "two identical registered subsets of 90",
+  "reason": "nonzero yaw prefix error vs exact precondition; no scoring of rejected batch",
+  "ok": true
+}

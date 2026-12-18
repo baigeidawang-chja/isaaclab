@@ -1,0 +1,13 @@
+{
+  "trajectories": 177,
+  "included": 109,
+  "pairs": 136,
+  "sources": [
+    "first",
+    "anchors",
+    "adjacent",
+    "correction_1"
+  ],
+  "unique_traces": 158,
+  "ok": true
+}

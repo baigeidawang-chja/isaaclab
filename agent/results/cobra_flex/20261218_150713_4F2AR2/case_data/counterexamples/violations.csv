@@ -1,0 +1,3 @@
+id,wheel,confirm_s,first_break_s,postconfirm_wheel_bad_samples,postconfirm_wheel_bad_runs,at_break_rad_s,planar_speed_mm_s,end_mm,MC
+final_h1/O070-P01_M3_W6x3,rear_left,2.9535,2.9955000000000003,1,1,0.20303613,1.5506207530930858,5.849468708038319,False
+final_h1/O070-R2_M3_W6x3,rear_right,3.105,3.351,1,1,0.22337694,1.2240564676808032,13.318556547164906,False

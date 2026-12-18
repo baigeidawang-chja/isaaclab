@@ -1,0 +1,39 @@
+{
+  "names": [
+    "O070-P06_Sampler1p0_W0x0",
+    "O070-P06_Sampler1p1_W21x5",
+    "O070-P06_Sampler1p2_W15x2",
+    "O070-P06_Sampler1p3_W15x4",
+    "O070-P06_Sampler1p4_W25x5",
+    "O070-P06_Sampler1p5_W35x3",
+    "O070-P06_Sampler1p6_W29x4",
+    "O070-P06_Sampler1p7_W29x2",
+    "O070-P01_Sampler1p8_W21x5",
+    "O070-P01_Sampler1p9_W35x3",
+    "O070-P01_Sampler1p10_W9x3",
+    "O070-P01_Sampler1p11_W15x2",
+    "O070-P01_Sampler1p12_W25x5",
+    "O070-P01_Sampler1p13_W29x4",
+    "O070-P01_Sampler1p14_W15x4",
+    "O070-P01_Sampler1p15_W29x2"
+  ],
+  "ticks": [
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037,
+    1037
+  ],
+  "seconds": 256.33402064599795
+}

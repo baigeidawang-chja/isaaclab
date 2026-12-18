@@ -1,0 +1,14 @@
+aligned O070-P01_M0_W6x3
+aligned O070-P01_M1_W6x3
+aligned O070-P01_M3_W6x3
+aligned O070-P01_L_old_W6x3
+aligned O070-P01_T53_W6x3
+aligned O070-P01_C50_W6x3
+aligned O070-P01_Odo75_W6x3
+aligned O070-P06_M0_W6x3
+aligned O070-P06_M1_W6x3
+aligned O070-P06_M3_W6x3
+aligned O070-P06_L_old_W6x3
+aligned O070-P06_T53_W6x3
+aligned O070-P06_C50_W6x3
+aligned O070-P06_Odo75_W6x3

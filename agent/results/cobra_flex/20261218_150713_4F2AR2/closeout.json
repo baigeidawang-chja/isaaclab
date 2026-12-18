@@ -1,0 +1,198 @@
+{
+  "campaign": "20261218_150713_4F2AR2",
+  "run_root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2",
+  "head": "57d5b9f116ea1cecbb4cbae43067e3980747fd69",
+  "stage": "4F-2A-R2",
+  "status": "CLOSED_AWAIT_REVIEW",
+  "supervisor_closed": "2026-12-18T18:25:25+08:00",
+  "archive_checked": "2026-12-18T18:27:28.231403+08:00",
+  "clock": {
+    "start": "2026-12-18T15:07:13+08:00",
+    "at": "2026-12-18T18:27:28.231403+08:00",
+    "elapsed_s": 12015.231403,
+    "remaining_s": 31184.768597000002,
+    "batches": {
+      "first": 17,
+      "anchors": 46,
+      "adjacent": 63,
+      "train_eval_0": 90,
+      "correction_1": 16,
+      "regression_1": 90,
+      "tradition": 180,
+      "correction_2": 24,
+      "regression_2": 90,
+      "tradition_a": 90,
+      "tradition_b": 90,
+      "correction_3": 24,
+      "regression_3": 90,
+      "correction_4": 18,
+      "regression_4": 90,
+      "correction_5": 19,
+      "regression_5": 90,
+      "validation": 72,
+      "final_g": 60,
+      "final_h1": 84,
+      "final_h2": 84,
+      "repeat": 2,
+      "final_h2b": 12
+    },
+    "valid_slots": 1261,
+    "phase_seconds": {
+      "fit0": 54.08590340614319,
+      "fit_1": 26.060703992843628,
+      "fit_2": 28.07380962371826,
+      "fit_3": 32.24344301223755,
+      "fit_4": 34.07896280288696,
+      "fit_5": 36.095623254776,
+      "seeds": 184.27610898017883
+    },
+    "train_process_s": 394.9145550727844,
+    "model_stages": 42,
+    "updates": 10500,
+    "stages": 97,
+    "failed": [
+      "score_tradition_01",
+      "fit_5_01",
+      "regression_5_01",
+      "score_final_h1_01"
+    ],
+    "skipped": {},
+    "completed_slots_including_quarantine": 1441,
+    "completed_batch_seconds_including_quarantine": 7168.383488893509
+  },
+  "execution": {
+    "records": 101,
+    "physical_starts": 24,
+    "physical_completed_batches": 23,
+    "accepted_batches": 22,
+    "aborted_slots": 90,
+    "quarantine_slots": 180,
+    "eligible_traces": 1261,
+    "unique_full_phys": 520,
+    "unique_prefixes": 2,
+    "fit_processes_ok": 7,
+    "fit_incomplete_s": 13.617238,
+    "training_runs": 7,
+    "saved_stages": 42,
+    "total_accepted_optimizer_updates": 10500,
+    "correction_rounds": 5
+  },
+  "authorization": {
+    "simulation_only": true,
+    "expired": true,
+    "passage_released": false,
+    "hardware": false,
+    "external_blind": 0,
+    "next_stage": false
+  },
+  "primary": {
+    "kind": "M3",
+    "seed": 42,
+    "sha256": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "relative_path": "fit_5_02/M3_42.pt",
+    "G_MC": "4/4",
+    "repeat_MC": "2/2",
+    "H_MC": "10/12",
+    "H_complete_hits": "12/12",
+    "H_strict": "0/12"
+  },
+  "proofs": {
+    "old_weight": "642b27dc80b0f829ef3ba3c645d7359ab8f578dd6ce8026c52d71612fc0c342d",
+    "learned_slots": 718,
+    "proposal_ticks": 215400,
+    "unexplained_dispatch_mismatches": 0,
+    "unique_nonces": 1261,
+    "manifest_rechecked": 311,
+    "tests_ok": 331,
+    "skips": 0,
+    "pdf_png_checked": 9,
+    "postclosure_recompute": [
+      "first 17 verified 6",
+      "repeat 2 verified 2"
+    ]
+  },
+  "checklist": [
+    {
+      "task": "起点与旧值回归",
+      "status": "已完成",
+      "evidence": "history/historical.csv、audit/historical_forks.csv；旧模型回载，原 P01/P06/L5 轨迹哈希一致。"
+    },
+    {
+      "task": "模拟权限与旧任务互锁",
+      "status": "已完成",
+      "evidence": "score_*/permission.csv、audit/historical_normal.csv；1261 份本车专用许可，正常路只读，无后撤。"
+    },
+    {
+      "task": "实采动作、示范和分叉",
+      "status": "已完成",
+      "evidence": "labels_5/provenance.csv、masks.csv.gz、consequences.csv；195 个实测双分支。"
+    },
+    {
+      "task": "序列训练、五轮纠偏与独立回载",
+      "status": "已完成",
+      "evidence": "audit/training.csv、development.csv、retained.csv.gz、fit_5、reload_5。另存中断，未复用不完整权重。"
+    },
+    {
+      "task": "可见性和容量消融",
+      "status": "已完成",
+      "evidence": "audit/novelty.csv、conflicts.csv、matched_schedule.csv；M0/M1/M2/M3/Mask。"
+    },
+    {
+      "task": "选模与复训",
+      "status": "已完成",
+      "evidence": "shortlist、selection、seeds、seed_check、lock；先冻结后开 H，不以种子重选。"
+    },
+    {
+      "task": "无扰双入口及两个复测",
+      "status": "已完成",
+      "evidence": "audit/G.csv、replica.csv；同车完整实发与物理哈希，主模型 M+C 均通过。"
+    },
+    {
+      "task": "通信回归与已知五拍中断",
+      "status": "已完成",
+      "evidence": "audit/release_chain.csv、figures/turn_detail.csv；不是第三个物理入口，不将排队首包归因于已知解除。"
+    },
+    {
+      "task": "留出全矩阵与强基线",
+      "status": "已完成",
+      "evidence": "audit/holdout.csv、paired.csv、counterexamples/specific_pairs.csv，15×12 全部完整命中。"
+    },
+    {
+      "task": "主模型受扰全覆盖通过",
+      "status": "已执行但失败",
+      "evidence": "10/12；P01 和 R2 的 W(6,3) 各有一个原始端点越限，counterexamples/violations.csv。"
+    },
+    {
+      "task": "跨初始化稳定性",
+      "status": "已执行但失败",
+      "evidence": "43、44 均失去 P06 无扰。严格保留 42，不换权重。"
+    },
+    {
+      "task": "原严格 S",
+      "status": "已执行但失败",
+      "evidence": "全体 0；同步反驱和持续排他承载不能证明。"
+    },
+    {
+      "task": "优于全部传统方法、唯一特征贡献",
+      "status": "证据不足",
+      "evidence": "T53 为 11/12；M3 在共同成功子集有代价改善，不能归因于单一信息。"
+    },
+    {
+      "task": "实机、场景泛化和长期驻车",
+      "status": "证据不足",
+      "evidence": "授权仅为两个既有物理入口、一个延迟条件、15 s 恢复窗口的隔离仿真；非外部盲测。"
+    },
+    {
+      "task": "全量回归、图表和复算",
+      "status": "已完成",
+      "evidence": "tests/console.txt、figures、counterexamples、manifest.json。"
+    },
+    {
+      "task": "论文与技术交底",
+      "status": "已完成",
+      "evidence": "chapters.md、disclosure.md、实验报告。无检索或申请主张。"
+    }
+  ],
+  "unrun_required": [],
+  "stop_reason": "全部授权矩阵及资料交付完成，已达纠偏上限，冻结后不得按留出结果改训或换种子。未证明原严格验收、跨初始化稳定性和实车性能。"
+}

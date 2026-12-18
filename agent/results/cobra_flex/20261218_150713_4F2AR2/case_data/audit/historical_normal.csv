@@ -1,0 +1,13 @@
+campaign,model,id,ticks,requests,revoked,blocked,negative_packets,unauthorized,path
+20261217_191041_4F1R7,HU-Robust,D-C1_HU-Robust_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/c1_01
+20261217_191041_4F1R7,HU-Robust,O080-C1_HU-Robust_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/c1_01
+20261217_181615_4F1R6,HU-200,D-R1_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,O080-R1_HU-200_task,1500,1315,7.15,43,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,D-R2_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,O080-R2_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,D-R3+_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,O080-R3+_HU-200_task,1500,1309,7.15,49,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,D-R3-_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,O080-R3-_HU-200_task,1500,1330,7.1,29,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01
+20261217_181615_4F1R6,HU-200,D-R0_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/play_01
+20261217_181615_4F1R6,HU-200,O080-R0_HU-200_task,600,0,NA,0,0,0,/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/play_01

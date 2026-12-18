@@ -1,0 +1,20 @@
+{
+  "methods": [
+    {
+      "kind": "Odo",
+      "tag": "25",
+      "threshold": 0.10297666720335437
+    },
+    {
+      "kind": "Odo",
+      "tag": "50",
+      "threshold": 0.11270601211634833
+    },
+    {
+      "kind": "Odo",
+      "tag": "75",
+      "threshold": 0.11579163057292605
+    }
+  ],
+  "ok": true
+}

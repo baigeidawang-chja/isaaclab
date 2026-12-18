@@ -25,7 +25,21 @@ Do not assume that DreamerV3 is the default algorithm for the repository.
 
 ***
 
-## Current phase: 4F-2A-R completed; STOP for external review (2026-12-17)
+## Current phase: 4F-2A-R2 completed; STOP for external review (2026-12-18)
+
+The single-session isolated simulation authorization is over. The selected
+M3 seed 42 (supervised GRU, 1500 steps, five correction rounds) achieved
+M+C in P01, P06, delayed R2 and the known five-tick interruption. P01/P06
+restarts replicated the same histories. Frozen combinations: M3 10/12,
+T53 11/12; seeds 43/44 both failed unperturbed P06. Two single-endpoint
+wheel exceedances remain failures. No original S pass, independent new
+entry, hardware validation, generalization or validated position hold.
+Preserve all archives and rejections. See
+agent/experiments/2026-12-18_cobra_flex_4F2AR2.md. No new simulation,
+fitting, reverse permission, 4F-2B, opening external tests, real bus,
+restoring old navigation, commit or push without new authorization.
+
+## Historical phase: 4F-2A-R completed; STOP for external review (2026-12-17)
 
 Only isolated simulations were authorized. This authorization has ended.
 One supervised recovery GRU, 500 updates, no correction. Six successful

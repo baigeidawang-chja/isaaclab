@@ -1,0 +1,10 @@
+{
+  "bad": 2,
+  "samples": 162,
+  "learned": 718,
+  "ticks": 215400,
+  "hidden_max": 8.021361352916756e-13,
+  "prob_max": 6.837308497154028e-13,
+  "mismatches": 0,
+  "ok": true
+}

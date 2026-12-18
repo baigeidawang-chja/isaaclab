@@ -1,0 +1,68 @@
+{
+  "version": "span1:received-timestamps-0.5ms/unique-trapezoid,10x10/early,31x40/warm",
+  "base": [
+    "imu_ax/9.81",
+    "imu_yaw",
+    "front_left_encoder/8",
+    "front_left_sample_age/.2",
+    "front_left_rx_age/.2",
+    "front_left_valid",
+    "front_left_fresh",
+    "front_right_encoder/8",
+    "front_right_sample_age/.2",
+    "front_right_rx_age/.2",
+    "front_right_valid",
+    "front_right_fresh",
+    "rear_left_encoder/8",
+    "rear_left_sample_age/.2",
+    "rear_left_rx_age/.2",
+    "rear_left_valid",
+    "rear_left_fresh",
+    "rear_right_encoder/8",
+    "rear_right_sample_age/.2",
+    "rear_right_rx_age/.2",
+    "rear_right_valid",
+    "rear_right_fresh",
+    "frame_valid",
+    "front_left_prev_sent/8",
+    "front_right_prev_sent/8",
+    "rear_left_prev_sent/8",
+    "rear_right_prev_sent/8",
+    "front_left_prev_valid",
+    "front_right_prev_valid",
+    "rear_left_prev_valid",
+    "rear_right_prev_valid"
+  ],
+  "M3_extra": [
+    "signed_angle_FL",
+    "signed_angle_FR",
+    "signed_angle_RL",
+    "signed_angle_RR",
+    "front_minus_rear",
+    "tracked_minus_command_FL",
+    "tracked_minus_command_FR",
+    "tracked_minus_command_RL",
+    "tracked_minus_command_RR"
+  ],
+  "sequence_ticks": 339,
+  "warm_inclusive": [
+    698,
+    737
+  ],
+  "decisions": [
+    0,
+    298
+  ],
+  "logged_only": 299,
+  "early_context_shape": [
+    10,
+    31
+  ],
+  "encoder_horizon_physics_steps": 183,
+  "masked": {
+    "M0": "base[0:23]",
+    "Mask": "context[:,0:23]"
+  },
+  "normalization": "buffers in each archived checkpoint, A only",
+  "true_iq": false
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "entry": "P01",
+    "kind": "M3",
+    "s": 0,
+    "d": 0,
+    "n": 0,
+    "threshold": 0.0,
+    "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt",
+    "sha": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "seed": 42,
+    "sequence": "",
+    "anchor": 0,
+    "tag": ""
+  },
+  {
+    "entry": "P06",
+    "kind": "M3",
+    "s": 0,
+    "d": 0,
+    "n": 0,
+    "threshold": 0.0,
+    "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt",
+    "sha": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "seed": 42,
+    "sequence": "",
+    "anchor": 0,
+    "tag": ""
+  }
+]

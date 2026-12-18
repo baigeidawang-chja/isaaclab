@@ -1,0 +1,87 @@
+{
+  "winners": {
+    "learn": "M3",
+    "T": "T53",
+    "C": "C50",
+    "Odo": "Odo75"
+  },
+  "checkpoints": [
+    {
+      "kind": "M0",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M0_42.pt",
+      "sha": "d2dd7b38642e7af0d9c1684111ec8cdd2ecfba01ab53ad7ebb0374c7df6400bb"
+    },
+    {
+      "kind": "M1",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M1_42.pt",
+      "sha": "44ac81f70262c0ead00d6f6c9ab3610a66bdcd1674ffd217eb3fdb606383080d"
+    },
+    {
+      "kind": "M2",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M2_42.pt",
+      "sha": "86719d0104369d3b9f7a62cb1b6ce0bdc4e1930554c19e49989f6fe95a007a59"
+    },
+    {
+      "kind": "M3",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt",
+      "sha": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5"
+    },
+    {
+      "kind": "Mask",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/Mask_42.pt",
+      "sha": "c40aa532c67ca28d172030170b503486fcc433680feac019e66c80a9b03acad0"
+    },
+    {
+      "kind": "L_old",
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_212119_4F2AR/fit_01/last.pt",
+      "sha": "642b27dc80b0f829ef3ba3c645d7359ab8f578dd6ce8026c52d71612fc0c342d"
+    },
+    {
+      "kind": "T",
+      "n": 43
+    },
+    {
+      "kind": "T",
+      "n": 46
+    },
+    {
+      "kind": "T",
+      "n": 53
+    },
+    {
+      "kind": "C",
+      "n": 43
+    },
+    {
+      "kind": "C",
+      "n": 46
+    },
+    {
+      "kind": "C",
+      "n": 50
+    },
+    {
+      "kind": "Odo",
+      "tag": "75",
+      "threshold": 0.11579163057292605
+    },
+    {
+      "kind": "M3",
+      "seed": 43,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/seeds_01/r5/M3_43.pt",
+      "sha": "99e3e03bd09ae68ed562f2656554e3c937e8fe471af13af14aba240d7cb8bc69"
+    },
+    {
+      "kind": "M3",
+      "seed": 44,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/seeds_01/r5/M3_44.pt",
+      "sha": "03a4e70ed1c9a4d5ac881451d59cc469b9add6609a551dd4e5963b1dceb67a8c"
+    }
+  ],
+  "role": "historical simulation only, no authorization"
+}

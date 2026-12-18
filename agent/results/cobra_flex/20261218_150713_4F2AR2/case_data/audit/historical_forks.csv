@@ -1,0 +1,5 @@
+teacher,live,other_physical_example,s,d,first_decision,different_packet,disagreements,probability,teacher_next,live_next,teacher_R,live_R,before_MC,after_MC,mm_after,mm_before
+supplement/O070-P01_I14x2to43,tradition_b/O070-P01_L_old_W15x2,supplement/O070-P01_I14x2to44,15,2,45,46,1,0.9980882202865027,HHHHHHHHHH,RHHHHHHHHH,43,44,True,True,10.709214210510243,8.237498998641957
+supplement/O070-P01_I14x4to43,tradition_b/O070-P01_L_old_W15x4,supplement/O070-P01_I14x4to42,15,4,46,47,1,0.04695701197588999,RHHHHHHHHH,HHHHHHHHHH,43,42,True,True,5.9986293315887345,8.544671535491933
+supplement/O070-P01_I28x2to42,tradition_b/O070-P01_L_old_W29x2,supplement/O070-P01_I28x2to44,29,2,44,45,2,0.995048695650617,HHHHHHHHHH,RRHHHHHHHH,42,44,True,True,10.992336273193349,5.848366022109975
+supplement/O070-P01_I28x4to42,tradition_b/O070-P01_L_old_W29x4,supplement/O070-P01_I28x4to43,29,4,46,47,1,0.6182241197739855,HHHHHHHHHH,RHHHHHHHHH,42,43,True,True,8.71940255165099,6.1040699481964005

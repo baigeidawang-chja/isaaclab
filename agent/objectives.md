@@ -2,7 +2,17 @@
 
 Use this file for medium-term engineering objectives, not permanent Codex rules.
 
-## Current task: 4F-2A-R finished; wait for external review
+## Current task: 4F-2A-R2 finished; wait for external review
+
+The simulation-only recovery permission is no longer active. Archive
+20261218_150713_4F2AR2: fixed M3 seed 42 demonstrates two-entry recovery
+and sustained retraction after the known interruption under M+C, not S.
+Do not treat the twelve new interruption schedules as new physical entries.
+Retain T53 and C50 as strong baselines. The priority for review is whether
+the final return to zero can maintain safety margin across initializations
+without re-entry or a wheel-speed violation. No new runs or 4F-2B authorized.
+
+## Historical task: 4F-2A-R finished; wait for external review
 
 The single-session simulated retreat permission has expired. In archive
 20261217_212119_4F2AR, the frozen 500-step supervised GRU demonstrated

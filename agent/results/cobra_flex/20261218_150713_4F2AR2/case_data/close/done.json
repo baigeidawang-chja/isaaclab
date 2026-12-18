@@ -1,0 +1,54 @@
+{
+  "stages": 96,
+  "rejections": [
+    "score_tradition_01",
+    "fit_5_01",
+    "regression_5_01",
+    "score_final_h1_01"
+  ],
+  "physics": 23,
+  "elapsed_s": 11890.812458572735,
+  "control": "simulation-only expired; no jobs allowed",
+  "commitment": {
+    "common": 12,
+    "methods": 15,
+    "development": 30,
+    "kept_votes": 51748,
+    "conflict_rows": 234,
+    "schedule_class_delta": 0,
+    "wheel_checks": 9372,
+    "n": 1261,
+    "normal": 12,
+    "old_misses": 5,
+    "unique": 520,
+    "prefixes": 2,
+    "S": 0,
+    "MC": 935,
+    "winners": {
+      "learn": "M3",
+      "T": "T53",
+      "C": "C50",
+      "Odo": "Odo75"
+    },
+    "ok": true
+  },
+  "results": {
+    "summary": "331 tests in 12.299s"
+  },
+  "figures": {
+    "files": [
+      "01_handoff",
+      "02_range",
+      "03_override",
+      "04_choices",
+      "05_inputs",
+      "06_paired",
+      "07_challenges",
+      "08_evidence"
+    ],
+    "pairs": 224,
+    "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "ok": true
+  },
+  "ok": true
+}

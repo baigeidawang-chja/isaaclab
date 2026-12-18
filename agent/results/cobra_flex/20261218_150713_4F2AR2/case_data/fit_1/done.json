@@ -1,0 +1,117 @@
+{
+  "models": [
+    {
+      "kind": "M0",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_1_01/M0_42.pt",
+      "sha": "5692999e991412e0a36a1ce75bf9cf2551b6eec8ec1e56ab235f7bfda8bf2910",
+      "change": 1.8899813181625191,
+      "updates": 700,
+      "parameters": 6273,
+      "classes": [
+        6,
+        125,
+        12,
+        6188
+      ],
+      "trajectories": 98,
+      "conflicts": 20,
+      "source": "fad893203bc94f62a36912cb379ce7002b76d24a9c67f83798a5d375f0ad7e8f",
+      "wrong": 14,
+      "seconds": 20.438443539023865,
+      "initial": 0.9498017892763359,
+      "final": 0.37813286653825334
+    },
+    {
+      "kind": "M1",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_1_01/M1_42.pt",
+      "sha": "9ac2920d20af5a586e697d63bdddd787e7225623a4efa59576d07d195fd817c1",
+      "change": 1.2542769794447493,
+      "updates": 700,
+      "parameters": 6273,
+      "classes": [
+        10,
+        156,
+        16,
+        6705
+      ],
+      "trajectories": 98,
+      "conflicts": 0,
+      "source": "fad893203bc94f62a36912cb379ce7002b76d24a9c67f83798a5d375f0ad7e8f",
+      "wrong": 3,
+      "seconds": 20.017467896977905,
+      "initial": 0.42409237217242735,
+      "final": 0.008392138073816391
+    },
+    {
+      "kind": "M2",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_1_01/M2_42.pt",
+      "sha": "1e3a89aaca72ce82f7718301e3cb5fd6cc7430d98abd8afa8011be375e140bb0",
+      "change": 1.0024507643856757,
+      "updates": 700,
+      "parameters": 9529,
+      "classes": [
+        10,
+        156,
+        16,
+        6705
+      ],
+      "trajectories": 98,
+      "conflicts": 0,
+      "source": "fad893203bc94f62a36912cb379ce7002b76d24a9c67f83798a5d375f0ad7e8f",
+      "wrong": 0,
+      "seconds": 22.55126014101552,
+      "initial": 0.3239773204832752,
+      "final": 0.0022789037562577796
+    },
+    {
+      "kind": "M3",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_1_01/M3_42.pt",
+      "sha": "ca00b9dd92b3c0680a05320758c7b6e6e7ef75b6d9b396aaaf873772d04572a3",
+      "change": 1.5344719146997072,
+      "updates": 700,
+      "parameters": 10393,
+      "classes": [
+        10,
+        156,
+        16,
+        6705
+      ],
+      "trajectories": 98,
+      "conflicts": 0,
+      "source": "fad893203bc94f62a36912cb379ce7002b76d24a9c67f83798a5d375f0ad7e8f",
+      "wrong": 0,
+      "seconds": 23.07184279098874,
+      "initial": 0.6946625870041969,
+      "final": 0.001015968811257524
+    },
+    {
+      "kind": "Mask",
+      "seed": 42,
+      "model": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_1_01/Mask_42.pt",
+      "sha": "850c81451f1b101568af691eab37ac08f18bd5768cdcaed549529f84fbffd077",
+      "change": 1.161554234134872,
+      "updates": 700,
+      "parameters": 9529,
+      "classes": [
+        10,
+        156,
+        16,
+        6705
+      ],
+      "trajectories": 98,
+      "conflicts": 0,
+      "source": "fad893203bc94f62a36912cb379ce7002b76d24a9c67f83798a5d375f0ad7e8f",
+      "wrong": 0,
+      "seconds": 22.41041942097945,
+      "initial": 0.459831290647009,
+      "final": 0.002383780634270041
+    }
+  ],
+  "round": 1,
+  "labels": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/labels_1_01",
+  "ok": true
+}

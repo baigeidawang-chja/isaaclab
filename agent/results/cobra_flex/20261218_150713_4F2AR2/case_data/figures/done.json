@@ -1,0 +1,15 @@
+{
+  "files": [
+    "01_handoff",
+    "02_range",
+    "03_override",
+    "04_choices",
+    "05_inputs",
+    "06_paired",
+    "07_challenges",
+    "08_evidence"
+  ],
+  "pairs": 224,
+  "font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "ok": true
+}

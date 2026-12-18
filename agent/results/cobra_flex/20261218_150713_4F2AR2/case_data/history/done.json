@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "files": 352,
+  "robust": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01",
+  "hu": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_173238_4F1R5/fit_01",
+  "trace": {
+    "P01": {
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01",
+      "key": "O070-R0_HU-Robust_task",
+      "slot": 5,
+      "physics": "7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1",
+      "sent": "244ac016d96c401d562491df1b81dff30d41cb3038cf40a99d48fc5ca87c379d",
+      "ack": "O070-R0_HU-Robust_task/O070-R0_HU-Robust_task/original/1/ack",
+      "blocks": 0,
+      "radius": 0.03724474087357522,
+      "packet": {
+        "T": 11,
+        "M1": -128,
+        "M2": -128,
+        "M4": -128,
+        "M3": -128
+      },
+      "contact": true,
+      "paired": false
+    },
+    "R2": {
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/dev_01",
+      "key": "O070-R2_HU-Robust_task",
+      "slot": 19,
+      "physics": "7b1e6f190166a1cea17aac268c59fe1a0cf7a359b359953f3804cc38256250c1",
+      "sent": "244ac016d96c401d562491df1b81dff30d41cb3038cf40a99d48fc5ca87c379d",
+      "ack": "O070-R2_HU-Robust_task/O070-R2_HU-Robust_task/original/1/ack",
+      "blocks": 0,
+      "radius": 0.03724474087357522,
+      "packet": {
+        "T": 11,
+        "M1": -128,
+        "M2": -128,
+        "M4": -128,
+        "M3": -128
+      },
+      "contact": true,
+      "paired": false
+    },
+    "P06": {
+      "path": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_181615_4F1R6/stress_01",
+      "key": "O070-R3+_HU-200_task",
+      "slot": 38,
+      "physics": "25c75bc29ce0296774b68ae15c35c35c17d90ea24d2db3bdaa4c5f4c37971c69",
+      "sent": "2580498a502367ad6ccbb1081047248cfa231a3b22b231230f0ed44cb62e125e",
+      "ack": "O070-R3+_HU-200_task/O070-R3+_HU-200_task/original/1/ack",
+      "blocks": 2,
+      "radius": 0.03724474087357522,
+      "packet": {
+        "T": 11,
+        "M1": -128,
+        "M2": -128,
+        "M4": -128,
+        "M3": -128
+      },
+      "contact": true,
+      "paired": false
+    }
+  },
+  "contact": [
+    {
+      "role": "N076",
+      "entry": "P01",
+      "n": 76,
+      "sequence": "",
+      "forced": "",
+      "override": false
+    },
+    {
+      "role": "restartB_stop",
+      "entry": "P01",
+      "n": 84,
+      "sequence": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+      "forced": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "override": false
+    },
+    {
+      "role": "N048",
+      "entry": "P01",
+      "n": 48,
+      "sequence": "",
+      "forced": "",
+      "override": false
+    },
+    {
+      "role": "N096",
+      "entry": "P01",
+      "n": 96,
+      "sequence": "",
+      "forced": "",
+      "override": false
+    }
+  ],
+  "checked": 2652,
+  "forced": [
+    1,
+    15,
+    21,
+    29,
+    33,
+    37,
+    64,
+    85,
+    91
+  ],
+  "L_old": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_212119_4F2AR/fit_01/last.pt",
+  "prior": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_212119_4F2AR"
+}
