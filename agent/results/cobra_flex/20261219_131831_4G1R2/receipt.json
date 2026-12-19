@@ -1,0 +1,142 @@
+{
+  "closure": {
+    "closed": true,
+    "at": "2026-12-19T17:07:02.867334+08:00",
+    "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r2/20261219_131831_4G1R2",
+    "start_unix": 1797657511.673571,
+    "model": "ppoJ1/policy.pt",
+    "sha": "fa798c844c14310386d54e3cad5ee68768daa3fe004f0c3a0dc44a87331d2750",
+    "manifest": "53ba8390854d61cfc80dd81c25432359e78ad0682f43295850f39854f59d1d61",
+    "reserve_final": 8388608,
+    "seconds_left": 29488.805418166972
+  },
+  "logical_bytes": 718629893,
+  "allocated_bytes": 721430528,
+  "start_free": 217145507840,
+  "end_free": 216424140800,
+  "volume_delta": 721367040,
+  "controlled_sampled_peak": 721446400,
+  "conservative_upper": 3414189568,
+  "registered_limit": 8589934592,
+  "external_history_hashes_match": true,
+  "model_hash": "fa798c844c14310386d54e3cad5ee68768daa3fe004f0c3a0dc44a87331d2750",
+  "grouped_positions": {
+    "B": [
+      0,
+      -5000,
+      5000,
+      -1500,
+      1500,
+      -9500,
+      9500,
+      -14500,
+      14500
+    ],
+    "C": [
+      -500,
+      500,
+      -3500,
+      3500,
+      -6500,
+      6500,
+      -8500,
+      8500,
+      -12500,
+      12500
+    ],
+    "D": [
+      -1250,
+      1250,
+      -5750,
+      5750,
+      -9750,
+      9750,
+      -14250,
+      14250
+    ],
+    "V": [
+      -3250,
+      3250,
+      -11250,
+      11250
+    ],
+    "H": [
+      -2750,
+      2750,
+      -7250,
+      7250,
+      -13250,
+      13250
+    ]
+  },
+  "held_vehicle_count": 32,
+  "gate": {
+    "at": "2026-12-19T16:54:31.528627+08:00",
+    "model": "ppoJ1/policy.pt",
+    "scores": {
+      "ppoJ1/policy.pt": [
+        3,
+        0,
+        4,
+        0,
+        0,
+        438.38650000000007
+      ],
+      "ppoG1/policy.pt": [
+        3,
+        0,
+        5,
+        0,
+        0,
+        438.38650000000007
+      ],
+      "ppoM1/policy.pt": [
+        3,
+        0,
+        4,
+        0,
+        0,
+        438.38750000000005
+      ]
+    },
+    "stage": "V2R",
+    "pool": "237ba715a382d3ca6850e2b97a151eedb892880a33e78429a812be7c62f1c5c4"
+  },
+  "reload": {
+    "at": "2026-12-19T16:56:49.131593+08:00",
+    "stages": [
+      "anchors",
+      "reloadDev"
+    ],
+    "matched": [
+      {
+        "slot": 0,
+        "error": 0.0
+      },
+      {
+        "slot": 1,
+        "error": 0.0
+      }
+    ],
+    "keys": [
+      "um",
+      "road",
+      "sensor",
+      "packets",
+      "hu",
+      "zero",
+      "success",
+      "redrive",
+      "C",
+      "lost",
+      "confirm",
+      "margin_mm",
+      "proposal",
+      "exit",
+      "behavior",
+      "limit",
+      "recovery"
+    ],
+    "winner": "0105136fd2c1bc53723b9845bd4891cfd1f47b9dea67443b520d1ebdf8d2e434"
+  }
+}
