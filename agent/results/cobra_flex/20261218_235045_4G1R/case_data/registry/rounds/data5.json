@@ -1,0 +1,51 @@
+{
+  "seen": [
+    "A0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "sources": [
+    "challenge1",
+    "fork1a",
+    "challenge2",
+    "mixed2",
+    "complete2a",
+    "deviation1",
+    "repairtest",
+    "challenge3",
+    "mixed3",
+    "complete3a",
+    "complete3b",
+    "pulse2",
+    "fix2prev",
+    "pilotQ",
+    "pilotPlus",
+    "challenge4",
+    "mixed4",
+    "complete4a",
+    "complete4b",
+    "challenge5",
+    "mixed5",
+    "complete5a",
+    "complete5b",
+    "trace4",
+    "pulse5"
+  ],
+  "signals": [
+    "1",
+    "2",
+    "C2",
+    "3",
+    "C3",
+    "4",
+    "C4",
+    "5",
+    "C5"
+  ],
+  "cap": 0.05,
+  "paired_short": true,
+  "matched_switches": true
+}

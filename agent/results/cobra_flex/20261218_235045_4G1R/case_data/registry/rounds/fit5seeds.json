@@ -1,0 +1,67 @@
+{
+  "source": "data5",
+  "models": {
+    "M143": {
+      "kind": "history",
+      "seed": 43,
+      "aux": [],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6
+    },
+    "M144": {
+      "kind": "history",
+      "seed": 44,
+      "aux": [],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6
+    },
+    "M243": {
+      "kind": "history",
+      "seed": 43,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6
+    },
+    "M244": {
+      "kind": "history",
+      "seed": 44,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6
+    },
+    "Recent43": {
+      "kind": "recent",
+      "seed": 43,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6,
+      "hidden_dropout": 0.15
+    },
+    "Recent44": {
+      "kind": "recent",
+      "seed": 44,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 450,
+      "cap": 0.05,
+      "tail": 6,
+      "hidden_dropout": 0.15
+    }
+  }
+}

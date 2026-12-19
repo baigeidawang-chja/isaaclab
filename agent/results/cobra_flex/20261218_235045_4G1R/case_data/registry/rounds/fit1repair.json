@@ -1,0 +1,22 @@
+{
+  "source": "data1repair",
+  "models": {
+    "Repair": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [],
+      "updates": 450,
+      "cap": 0.05
+    },
+    "RepairAux": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 450,
+      "cap": 0.05
+    }
+  }
+}

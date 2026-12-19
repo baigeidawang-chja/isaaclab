@@ -1,0 +1,34 @@
+{
+  "ID": "20261218_235045_4G1R",
+  "t0": "2026-12-18T23:50:45+08:00",
+  "end": "2026-12-19T08:26:03.611353+08:00",
+  "elapsed_seconds": 30918.611,
+  "monotonic_seconds": 30918.611,
+  "budget_s": 43200,
+  "closed": true,
+  "locks": "GPU and CPU acquired exclusively; both inactive",
+  "active_pids": [],
+  "hashes": {
+    "cpu.json": "714f8420b620df5e28bad8b8d758ded83e5585307e69e383023e07a4238b40e6",
+    "state.json": "47c452b647e2dc2cda111d7c3e862d63767fa7e23b4c06e8ba765d5307767c07",
+    "freeze.json": "321da0fa1dba33032e5c89bd1b71a75d451b7f995dd7fa60839aa656afdf5b23",
+    "verified_reload.json": "17e4a1a42fbdf59b1d310986e406e533ef554270fd4728313254b240ed449704",
+    "supervision.log": "d2945e31a13cd9a37dbd6a156315ebece6f213653db963b6679535d030ed8a7c",
+    "preregistration.json": "feab298dc772f5a08e16a81bedec6ad06dce7ff0f2e4cbb908bcaaaa47768fab",
+    "state_progress.jsonl": "b419b0ad60d04363390b27eebfd4ace1f7f8d5ab0cb44894d2d88472fda19ce7",
+    "cpu_progress.jsonl": "6b2524236139feeb363f418dc50be683b90aab67fdf24ad82287ccf321ae3bf7",
+    "instructions.md": "3db093792efe2c7883e902ec09951923477f6e1cfa539b2d9b05f55931f32c48"
+  },
+  "available_GiB": 14.082805633544922,
+  "tests": {
+    "summary": "370 tests in 12.576s\n\nOK\n"
+  },
+  "physics": 51,
+  "cpu": 118,
+  "failed": {
+    "state": [],
+    "cpu": [
+      "audit_challenge2_01"
+    ]
+  }
+}

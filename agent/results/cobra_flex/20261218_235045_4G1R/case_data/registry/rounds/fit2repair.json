@@ -1,0 +1,32 @@
+{
+  "source": "data2repair",
+  "models": {
+    "FixM1": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [],
+      "updates": 400,
+      "cap": 0.05
+    },
+    "FixM2": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 400,
+      "cap": 0.05
+    },
+    "FixRecent": {
+      "kind": "recent",
+      "seed": 42,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 400,
+      "cap": 0.05
+    }
+  }
+}

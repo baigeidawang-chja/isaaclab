@@ -1,0 +1,31 @@
+{
+  "seen": [
+    "A0",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "sources": [
+    "challenge1",
+    "fork1a",
+    "challenge2",
+    "mixed2",
+    "complete2a",
+    "deviation1",
+    "repairtest",
+    "challenge3",
+    "mixed3",
+    "complete3a",
+    "complete3b",
+    "pulse2",
+    "fix2prev"
+  ],
+  "signals": [
+    "1",
+    "2",
+    "C2",
+    "3",
+    "C3"
+  ],
+  "cap": 0.05
+}

@@ -1,0 +1,14 @@
+{
+  "seen": [
+    "A0",
+    "R1"
+  ],
+  "sources": [
+    "challenge1",
+    "fork1a"
+  ],
+  "signals": [
+    "1"
+  ],
+  "cap": 0.05
+}

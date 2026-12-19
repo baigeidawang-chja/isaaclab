@@ -1,0 +1,32 @@
+{
+  "source": "data2",
+  "models": {
+    "M1": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [],
+      "updates": 400,
+      "cap": 0.05
+    },
+    "M2": {
+      "kind": "history",
+      "seed": 42,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 400,
+      "cap": 0.05
+    },
+    "Recent": {
+      "kind": "recent",
+      "seed": 42,
+      "aux": [
+        0,
+        1
+      ],
+      "updates": 400,
+      "cap": 0.05
+    }
+  }
+}

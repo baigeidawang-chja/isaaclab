@@ -1,0 +1,17 @@
+{
+  "core": "M1, M2 match data4 architecture and weights. 450 updates on R5 plus successful new trace4, no V/H.",
+  "cause": "J=0 for incoming 8 nominal R5; R4M2 16/20 previous nominal vs 0/8. High-variance training support; no fitted solution can be called general.",
+  "recent": "Recent integrates the old six-frame temporal increments and packet-aligned residuals. Supervised dropout on hidden activations only: .15, anneal over last 100; coefficient .4 added mean action set CE; no extra steps; auxiliary pair BCE. Not an isolated recent-feature ablation. M1 vs M2 still matched.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "primary": 42,
+  "ablations": [
+    "OnlyCmd",
+    "Sensors",
+    "Single",
+    "NoProbe"
+  ]
+}

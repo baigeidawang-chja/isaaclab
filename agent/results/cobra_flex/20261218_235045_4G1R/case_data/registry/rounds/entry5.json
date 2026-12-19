@@ -1,0 +1,45 @@
+{
+  "entrant": "R4M2",
+  "prior": 4,
+  "sha": "fb2127aad16094021bac36943e74d34e4d89e21012418a6bad13cea8628f1917",
+  "ranking": [
+    {
+      "method": "R4M2",
+      "order": 1,
+      "weight": "fb2127aad16094021bac36943e74d34e4d89e21012418a6bad13cea8628f1917",
+      "rear_loss": 3,
+      "crossing": 3,
+      "J": 4,
+      "short_C": 4,
+      "four": 2,
+      "false_stop": 3,
+      "anchor": 16,
+      "margin": -71.3328540325165,
+      "cost": 588.0374999999999
+    },
+    {
+      "method": "R4M1",
+      "order": 0,
+      "weight": "2d635d4d2279e13321e8d5864b1123610d6de5bd114e595c003b1d2f76bec52d",
+      "rear_loss": 4,
+      "crossing": 4,
+      "J": 4,
+      "short_C": 4,
+      "four": 2,
+      "false_stop": 3,
+      "anchor": 16,
+      "margin": -108.5873067378998,
+      "cost": 588.117
+    }
+  ],
+  "unseen": [
+    "R5m30",
+    "R5p30",
+    "R5m60",
+    "R5p60",
+    "R5m90",
+    "R5p90",
+    "R5m130",
+    "R5p130"
+  ]
+}

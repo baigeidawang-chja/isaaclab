@@ -1,0 +1,10 @@
+{
+  "names": {
+    "audit_cobra_triad": "audit_cobra_probe_replay",
+    "cobra_triad": "cobra_probe_physics",
+    "learn_cobra_triad": "anchor_cobra_probe"
+  },
+  "now": "2026-12-19T00:22:20.115565+08:00",
+  "identical": true,
+  "original_verified": "d1ca4d86ec0936adf74719a42d8a8d3101259e2df328c60edf7fefeb1e2fe685"
+}

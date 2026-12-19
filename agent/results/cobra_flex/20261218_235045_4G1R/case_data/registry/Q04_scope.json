@@ -1,0 +1,14 @@
+{
+  "groups": [
+    "Ap",
+    "R2m125",
+    "R3m85",
+    "R3p85",
+    "R3p35",
+    "R3p85d"
+  ],
+  "cap": 0.04,
+  "reason": "Measured adjacent 0.05 failures after legal information: contact, late re-entry or intermittent hold. Not a change to the main policy.",
+  "comparison": "Own HU and actual continuous probe prefix. Query GO j=T..T+2 and brake T-1..T+4, T=first legal IMU or received fresh encoder pair difference after support recovers. Also GO on L at T.",
+  "promotion": "At least two distinct previously uncovered physical approaches gain S09 and L certified compatible continuations at/after measured feedback. Extra delays do not count twice. No promotion by merely positive clearance. No .04 sample enters .05."
+}

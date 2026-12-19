@@ -1,0 +1,58 @@
+{
+  "study": "20261218_235045_4G1R",
+  "completed": "2026-12-19T06:16:06.478892+08:00",
+  "models": [
+    {
+      "name": "OnlyCmd",
+      "kind": "commands",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "bdeea4790ab0fbd51dca14cb86ecb2450285816fb79bc5afefc59dadfe2fb015",
+      "sha": "c241af1ab748cf957f0deff34867dc48b2fc871cdae1494690074b73dff87a69",
+      "updates": 450,
+      "loss": 0.8049960019409753,
+      "change": 5.351615178426352,
+      "errors": 272,
+      "switches": 7,
+      "switch_errors": 1,
+      "rows": 8073,
+      "conflicts": 182,
+      "aux": "[]"
+    },
+    {
+      "name": "Sensors",
+      "kind": "sensors",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "203aaca00be3f05a02853228803ceef3d5de1db0df2af1350a74b26cc4c71b6c",
+      "sha": "249e1b0afb26c1952d276c12be63ceee6000196253cf92257c77524fc3c9f36c",
+      "updates": 450,
+      "loss": 0.2912160173334518,
+      "change": 6.739247581717517,
+      "errors": 1,
+      "switches": 81,
+      "switch_errors": 1,
+      "rows": 29513,
+      "conflicts": 0,
+      "aux": "[]"
+    },
+    {
+      "name": "Single",
+      "kind": "single",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "83d830c0ca4224fad51b5d778c3a09334edd06f1f4d665569e71897a61cb2c43",
+      "sha": "deb5665d84bf8c248e5d37c8340907a275ea20bcfbcb94e05a355e17e7bb3fa1",
+      "updates": 450,
+      "loss": 0.7652744307961373,
+      "change": 4.5951703027196364,
+      "errors": 319,
+      "switches": 81,
+      "switch_errors": 25,
+      "rows": 29513,
+      "conflicts": 0,
+      "aux": "[]"
+    }
+  ],
+  "samples": 29884
+}

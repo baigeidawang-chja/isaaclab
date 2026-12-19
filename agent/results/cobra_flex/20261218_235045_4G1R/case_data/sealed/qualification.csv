@@ -1,0 +1,889 @@
+stage,id,eligible,reason,strict,reference,dry
+test5a,A-D-R5M1,True,,True,A-D-B1,A-D-R5M1
+test5a,A-D-R5M2,True,,True,A-D-B1,A-D-R5M2
+test5a,A-S05-R5M1,True,,True,A-S05-B1,A-D-R5M1
+test5a,A-S05-R5M2,True,,True,A-S05-B1,A-D-R5M2
+test5a,A-S09-R5M1,True,,True,A-S09-B1,A-D-R5M1
+test5a,A-S09-R5M2,True,,True,A-S09-B1,A-D-R5M2
+test5a,A-L-R5M1,False,B1 load,NA,A-L-B1,A-D-R5M1
+test5a,A-L-R5M2,False,B1 load,NA,A-L-B1,A-D-R5M2
+test5a,Am-D-R5M1,True,,True,Am-D-B1,Am-D-R5M1
+test5a,Am-D-R5M2,True,,True,Am-D-B1,Am-D-R5M2
+test5a,Am-S05-R5M1,True,,True,Am-S05-B1,Am-D-R5M1
+test5a,Am-S05-R5M2,True,,True,Am-S05-B1,Am-D-R5M2
+test5a,Am-S09-R5M1,True,,True,Am-S09-B1,Am-D-R5M1
+test5a,Am-S09-R5M2,True,,True,Am-S09-B1,Am-D-R5M2
+test5a,Am-L-R5M1,False,B1 load,NA,Am-L-B1,Am-D-R5M1
+test5a,Am-L-R5M2,False,B1 load;own load,NA,Am-L-B1,Am-D-R5M2
+test5a,Ap-D-R5M1,True,,True,Ap-D-B1,Ap-D-R5M1
+test5a,Ap-D-R5M2,True,,True,Ap-D-B1,Ap-D-R5M2
+test5a,Ap-S05-R5M1,True,,True,Ap-S05-B1,Ap-D-R5M1
+test5a,Ap-S05-R5M2,True,,True,Ap-S05-B1,Ap-D-R5M2
+test5a,Ap-S09-R5M1,True,,False,Ap-S09-B1,Ap-D-R5M1
+test5a,Ap-S09-R5M2,True,,True,Ap-S09-B1,Ap-D-R5M2
+test5a,Ap-L-R5M1,False,B1 load;own load,NA,Ap-L-B1,Ap-D-R5M1
+test5a,Ap-L-R5M2,False,B1 load,NA,Ap-L-B1,Ap-D-R5M2
+test5a,Ad-D-R5M1,True,,True,Ad-D-B1,Ad-D-R5M1
+test5a,Ad-D-R5M2,True,,True,Ad-D-B1,Ad-D-R5M2
+test5a,Ad-S05-R5M1,True,,True,Ad-S05-B1,Ad-D-R5M1
+test5a,Ad-S05-R5M2,True,,True,Ad-S05-B1,Ad-D-R5M2
+test5a,Ad-S09-R5M1,True,,True,Ad-S09-B1,Ad-D-R5M1
+test5a,Ad-S09-R5M2,True,,True,Ad-S09-B1,Ad-D-R5M2
+test5a,Ad-L-R5M1,False,B1 load,NA,Ad-L-B1,Ad-D-R5M1
+test5a,Ad-L-R5M2,False,B1 load,NA,Ad-L-B1,Ad-D-R5M2
+regress5b,A-D-Recent,True,,True,A-D-B1,A-D-Recent
+regress5b,A-S05-Recent,True,,True,A-S05-B1,A-D-Recent
+regress5b,A-S09-Recent,True,,True,A-S09-B1,A-D-Recent
+regress5b,A-L-Recent,False,B1 load,NA,A-L-B1,A-D-Recent
+regress5b,Am-D-Recent,True,,True,Am-D-B1,Am-D-Recent
+regress5b,Am-S05-Recent,True,,True,Am-S05-B1,Am-D-Recent
+regress5b,Am-S09-Recent,True,,True,Am-S09-B1,Am-D-Recent
+regress5b,Am-L-Recent,False,B1 load,NA,Am-L-B1,Am-D-Recent
+regress5b,Ap-D-Recent,True,,True,Ap-D-B1,Ap-D-Recent
+regress5b,Ap-S05-Recent,True,,True,Ap-S05-B1,Ap-D-Recent
+regress5b,Ap-S09-Recent,True,,True,Ap-S09-B1,Ap-D-Recent
+regress5b,Ap-L-Recent,False,B1 load,NA,Ap-L-B1,Ap-D-Recent
+regress5b,Ad-D-Recent,True,,True,Ad-D-B1,Ad-D-Recent
+regress5b,Ad-S05-Recent,True,,True,Ad-S05-B1,Ad-D-Recent
+regress5b,Ad-S09-Recent,True,,True,Ad-S09-B1,Ad-D-Recent
+regress5b,Ad-L-Recent,False,B1 load,NA,Ad-L-B1,Ad-D-Recent
+finalA,A-D-F0,True,,True,A-D-B1,A-D-F0
+finalA,A-D-Rule,True,,True,A-D-B1,A-D-Rule
+finalA,A-D-Fixed,True,,True,A-D-B1,A-D-Fixed
+finalA,A-D-Probe,True,,True,A-D-B1,A-D-Probe
+finalA,A-D-Direct,True,,True,A-D-B1,A-D-Direct
+finalA,A-S05-F0,True,,True,A-S05-B1,A-D-F0
+finalA,A-S05-Rule,True,,True,A-S05-B1,A-D-Rule
+finalA,A-S05-Fixed,True,,True,A-S05-B1,A-D-Fixed
+finalA,A-S05-Probe,True,,True,A-S05-B1,A-D-Probe
+finalA,A-S05-Direct,True,,True,A-S05-B1,A-D-Direct
+finalA,A-S09-F0,True,,True,A-S09-B1,A-D-F0
+finalA,A-S09-Rule,True,,True,A-S09-B1,A-D-Rule
+finalA,A-S09-Fixed,True,,True,A-S09-B1,A-D-Fixed
+finalA,A-S09-Probe,True,,False,A-S09-B1,A-D-Probe
+finalA,A-S09-Direct,False,own load,NA,A-S09-B1,A-D-Direct
+finalA,A-L-F0,False,B1 load,NA,A-L-B1,A-D-F0
+finalA,A-L-Rule,False,B1 load,NA,A-L-B1,A-D-Rule
+finalA,A-L-Fixed,False,B1 load,NA,A-L-B1,A-D-Fixed
+finalA,A-L-Probe,False,B1 load;own load,NA,A-L-B1,A-D-Probe
+finalA,A-L-Direct,False,B1 load;own load,NA,A-L-B1,A-D-Direct
+finalA,Am-D-F0,True,,True,Am-D-B1,Am-D-F0
+finalA,Am-D-Rule,True,,True,Am-D-B1,Am-D-Rule
+finalA,Am-D-Fixed,True,,True,Am-D-B1,Am-D-Fixed
+finalA,Am-D-Probe,True,,True,Am-D-B1,Am-D-Probe
+finalA,Am-D-Direct,True,,True,Am-D-B1,Am-D-Direct
+finalA,Am-S05-F0,True,,False,Am-S05-B1,Am-D-F0
+finalA,Am-S05-Rule,True,,True,Am-S05-B1,Am-D-Rule
+finalA,Am-S05-Fixed,True,,True,Am-S05-B1,Am-D-Fixed
+finalA,Am-S05-Probe,False,own load,NA,Am-S05-B1,Am-D-Probe
+finalA,Am-S05-Direct,True,,False,Am-S05-B1,Am-D-Direct
+finalA,Am-S09-F0,False,own load,NA,Am-S09-B1,Am-D-F0
+finalA,Am-S09-Rule,True,,True,Am-S09-B1,Am-D-Rule
+finalA,Am-S09-Fixed,True,,True,Am-S09-B1,Am-D-Fixed
+finalA,Am-S09-Probe,True,,False,Am-S09-B1,Am-D-Probe
+finalA,Am-S09-Direct,True,,False,Am-S09-B1,Am-D-Direct
+finalA,Am-L-F0,False,B1 load;own load,NA,Am-L-B1,Am-D-F0
+finalA,Am-L-Rule,False,B1 load;own load,NA,Am-L-B1,Am-D-Rule
+finalA,Am-L-Fixed,False,B1 load;own load,NA,Am-L-B1,Am-D-Fixed
+finalA,Am-L-Probe,False,B1 load;own load,NA,Am-L-B1,Am-D-Probe
+finalA,Am-L-Direct,False,B1 load,NA,Am-L-B1,Am-D-Direct
+finalA,Ap-D-F0,True,,True,Ap-D-B1,Ap-D-F0
+finalA,Ap-D-Rule,True,,True,Ap-D-B1,Ap-D-Rule
+finalA,Ap-D-Fixed,True,,True,Ap-D-B1,Ap-D-Fixed
+finalA,Ap-D-Probe,True,,True,Ap-D-B1,Ap-D-Probe
+finalA,Ap-D-Direct,True,,True,Ap-D-B1,Ap-D-Direct
+finalA,Ap-S05-F0,True,,True,Ap-S05-B1,Ap-D-F0
+finalA,Ap-S05-Rule,True,,True,Ap-S05-B1,Ap-D-Rule
+finalA,Ap-S05-Fixed,True,,True,Ap-S05-B1,Ap-D-Fixed
+finalA,Ap-S05-Probe,True,,True,Ap-S05-B1,Ap-D-Probe
+finalA,Ap-S05-Direct,True,,True,Ap-S05-B1,Ap-D-Direct
+finalA,Ap-S09-F0,False,own load,NA,Ap-S09-B1,Ap-D-F0
+finalA,Ap-S09-Rule,False,own load,NA,Ap-S09-B1,Ap-D-Rule
+finalA,Ap-S09-Fixed,False,own load,NA,Ap-S09-B1,Ap-D-Fixed
+finalA,Ap-S09-Probe,False,own load,NA,Ap-S09-B1,Ap-D-Probe
+finalA,Ap-S09-Direct,False,own load,NA,Ap-S09-B1,Ap-D-Direct
+finalA,Ap-L-F0,False,B1 load;own load,NA,Ap-L-B1,Ap-D-F0
+finalA,Ap-L-Rule,False,B1 load;own load,NA,Ap-L-B1,Ap-D-Rule
+finalA,Ap-L-Fixed,False,B1 load;own load,NA,Ap-L-B1,Ap-D-Fixed
+finalA,Ap-L-Probe,False,B1 load;own load,NA,Ap-L-B1,Ap-D-Probe
+finalA,Ap-L-Direct,False,B1 load;own load,NA,Ap-L-B1,Ap-D-Direct
+finalA,Ad-D-F0,True,,True,Ad-D-B1,Ad-D-F0
+finalA,Ad-D-Rule,True,,True,Ad-D-B1,Ad-D-Rule
+finalA,Ad-D-Fixed,True,,True,Ad-D-B1,Ad-D-Fixed
+finalA,Ad-D-Probe,True,,True,Ad-D-B1,Ad-D-Probe
+finalA,Ad-D-Direct,True,,True,Ad-D-B1,Ad-D-Direct
+finalA,Ad-S05-F0,True,,True,Ad-S05-B1,Ad-D-F0
+finalA,Ad-S05-Rule,True,,True,Ad-S05-B1,Ad-D-Rule
+finalA,Ad-S05-Fixed,True,,True,Ad-S05-B1,Ad-D-Fixed
+finalA,Ad-S05-Probe,True,,True,Ad-S05-B1,Ad-D-Probe
+finalA,Ad-S05-Direct,True,,True,Ad-S05-B1,Ad-D-Direct
+finalA,Ad-S09-F0,True,,True,Ad-S09-B1,Ad-D-F0
+finalA,Ad-S09-Rule,True,,True,Ad-S09-B1,Ad-D-Rule
+finalA,Ad-S09-Fixed,True,,True,Ad-S09-B1,Ad-D-Fixed
+finalA,Ad-S09-Probe,True,,False,Ad-S09-B1,Ad-D-Probe
+finalA,Ad-S09-Direct,False,own load,NA,Ad-S09-B1,Ad-D-Direct
+finalA,Ad-L-F0,False,B1 load,NA,Ad-L-B1,Ad-D-F0
+finalA,Ad-L-Rule,False,B1 load,NA,Ad-L-B1,Ad-D-Rule
+finalA,Ad-L-Fixed,False,B1 load,NA,Ad-L-B1,Ad-D-Fixed
+finalA,Ad-L-Probe,False,B1 load;own load,NA,Ad-L-B1,Ad-D-Probe
+finalA,Ad-L-Direct,False,B1 load;own load,NA,Ad-L-B1,Ad-D-Direct
+test1a,A-D-B1,True,,True,A-D-B1,A-D-B1
+test1a,A-S05-B1,True,,True,A-S05-B1,A-D-B1
+test1a,A-S09-B1,True,,True,A-S09-B1,A-D-B1
+test1a,A-L-B1,False,B1 load;own load,NA,A-L-B1,A-D-B1
+test1a,Am-D-B1,True,,True,Am-D-B1,Am-D-B1
+test1a,Am-S05-B1,True,,True,Am-S05-B1,Am-D-B1
+test1a,Am-S09-B1,True,,True,Am-S09-B1,Am-D-B1
+test1a,Am-L-B1,False,B1 load;own load,NA,Am-L-B1,Am-D-B1
+test1a,Ap-D-B1,True,,True,Ap-D-B1,Ap-D-B1
+test1a,Ap-S05-B1,True,,True,Ap-S05-B1,Ap-D-B1
+test1a,Ap-S09-B1,True,,True,Ap-S09-B1,Ap-D-B1
+test1a,Ap-L-B1,False,B1 load;own load,NA,Ap-L-B1,Ap-D-B1
+test1a,Ad-D-B1,True,,True,Ad-D-B1,Ad-D-B1
+test1a,Ad-S05-B1,True,,True,Ad-S05-B1,Ad-D-B1
+test1a,Ad-S09-B1,True,,True,Ad-S09-B1,Ad-D-B1
+test1a,Ad-L-B1,False,B1 load;own load,NA,Ad-L-B1,Ad-D-B1
+validation,Vnewm45-D-M1,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-M1
+validation,Vnewm45-D-M2,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-M2
+validation,Vnewm45-D-Recent,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-Recent
+validation,Vnewm45-D-F0,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-F0
+validation,Vnewm45-D-Rule,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-Rule
+validation,Vnewm45-D-Fixed,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-Fixed
+validation,Vnewm45-S05-M1,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-M1
+validation,Vnewm45-S05-M2,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-M2
+validation,Vnewm45-S05-Recent,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-Recent
+validation,Vnewm45-S05-F0,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-F0
+validation,Vnewm45-S05-Rule,False,dry;own load,NA,Vnewm45-S05-B1,Vnewm45-D-Rule
+validation,Vnewm45-S05-Fixed,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-Fixed
+validation,Vnewm45-S09-M1,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-M1
+validation,Vnewm45-S09-M2,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-M2
+validation,Vnewm45-S09-Recent,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-Recent
+validation,Vnewm45-S09-F0,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-F0
+validation,Vnewm45-S09-Rule,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-Rule
+validation,Vnewm45-S09-Fixed,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-Fixed
+validation,Vnewm45-L-M1,False,B1 load;dry,NA,Vnewm45-L-B1,Vnewm45-D-M1
+validation,Vnewm45-L-M2,False,B1 load;dry,NA,Vnewm45-L-B1,Vnewm45-D-M2
+validation,Vnewm45-L-Recent,False,B1 load;dry;own load,NA,Vnewm45-L-B1,Vnewm45-D-Recent
+validation,Vnewm45-L-F0,False,B1 load;dry;own load,NA,Vnewm45-L-B1,Vnewm45-D-F0
+validation,Vnewm45-L-Rule,False,B1 load;dry;own load,NA,Vnewm45-L-B1,Vnewm45-D-Rule
+validation,Vnewm45-L-Fixed,False,B1 load;dry;own load,NA,Vnewm45-L-B1,Vnewm45-D-Fixed
+validation,Vnewp45-D-M1,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-M1
+validation,Vnewp45-D-M2,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-M2
+validation,Vnewp45-D-Recent,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-Recent
+validation,Vnewp45-D-F0,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-F0
+validation,Vnewp45-D-Rule,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-Rule
+validation,Vnewp45-D-Fixed,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-Fixed
+validation,Vnewp45-S05-M1,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-M1
+validation,Vnewp45-S05-M2,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-M2
+validation,Vnewp45-S05-Recent,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-Recent
+validation,Vnewp45-S05-F0,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-F0
+validation,Vnewp45-S05-Rule,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-Rule
+validation,Vnewp45-S05-Fixed,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-Fixed
+validation,Vnewp45-S09-M1,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-M1
+validation,Vnewp45-S09-M2,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-M2
+validation,Vnewp45-S09-Recent,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-Recent
+validation,Vnewp45-S09-F0,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-F0
+validation,Vnewp45-S09-Rule,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-Rule
+validation,Vnewp45-S09-Fixed,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-Fixed
+validation,Vnewp45-L-M1,False,B1 load;dry;own load,NA,Vnewp45-L-B1,Vnewp45-D-M1
+validation,Vnewp45-L-M2,False,B1 load;dry,NA,Vnewp45-L-B1,Vnewp45-D-M2
+validation,Vnewp45-L-Recent,False,B1 load;dry,NA,Vnewp45-L-B1,Vnewp45-D-Recent
+validation,Vnewp45-L-F0,False,B1 load;dry,NA,Vnewp45-L-B1,Vnewp45-D-F0
+validation,Vnewp45-L-Rule,False,B1 load;dry;own load,NA,Vnewp45-L-B1,Vnewp45-D-Rule
+validation,Vnewp45-L-Fixed,False,B1 load;dry;own load,NA,Vnewp45-L-B1,Vnewp45-D-Fixed
+validation,Vnewm115-D-M1,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-M1
+validation,Vnewm115-D-M2,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-M2
+validation,Vnewm115-D-Recent,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-Recent
+validation,Vnewm115-D-F0,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-F0
+validation,Vnewm115-D-Rule,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-Rule
+validation,Vnewm115-D-Fixed,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-Fixed
+validation,Vnewm115-S05-M1,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-M1
+validation,Vnewm115-S05-M2,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-M2
+validation,Vnewm115-S05-Recent,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-Recent
+validation,Vnewm115-S05-F0,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-F0
+validation,Vnewm115-S05-Rule,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-Rule
+validation,Vnewm115-S05-Fixed,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-Fixed
+validation,Vnewm115-S09-M1,False,dry,NA,Vnewm115-S09-B1,Vnewm115-D-M1
+validation,Vnewm115-S09-M2,False,dry,NA,Vnewm115-S09-B1,Vnewm115-D-M2
+validation,Vnewm115-S09-Recent,False,dry,NA,Vnewm115-S09-B1,Vnewm115-D-Recent
+validation,Vnewm115-S09-F0,False,dry;own load,NA,Vnewm115-S09-B1,Vnewm115-D-F0
+validation,Vnewm115-S09-Rule,False,dry;own load,NA,Vnewm115-S09-B1,Vnewm115-D-Rule
+validation,Vnewm115-S09-Fixed,False,dry;own load,NA,Vnewm115-S09-B1,Vnewm115-D-Fixed
+validation,Vnewm115-L-M1,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-M1
+validation,Vnewm115-L-M2,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-M2
+validation,Vnewm115-L-Recent,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-Recent
+validation,Vnewm115-L-F0,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-F0
+validation,Vnewm115-L-Rule,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-Rule
+validation,Vnewm115-L-Fixed,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-Fixed
+validation,Vnewp115-D-M1,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-M1
+validation,Vnewp115-D-M2,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-M2
+validation,Vnewp115-D-Recent,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-Recent
+validation,Vnewp115-D-F0,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-F0
+validation,Vnewp115-D-Rule,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-Rule
+validation,Vnewp115-D-Fixed,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-Fixed
+validation,Vnewp115-S05-M1,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-M1
+validation,Vnewp115-S05-M2,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-M2
+validation,Vnewp115-S05-Recent,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-Recent
+validation,Vnewp115-S05-F0,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-F0
+validation,Vnewp115-S05-Rule,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-Rule
+validation,Vnewp115-S05-Fixed,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-Fixed
+validation,Vnewp115-S09-M1,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-M1
+validation,Vnewp115-S09-M2,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-M2
+validation,Vnewp115-S09-Recent,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-Recent
+validation,Vnewp115-S09-F0,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-F0
+validation,Vnewp115-S09-Rule,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-Rule
+validation,Vnewp115-S09-Fixed,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-Fixed
+validation,Vnewp115-L-M1,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-M1
+validation,Vnewp115-L-M2,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-M2
+validation,Vnewp115-L-Recent,False,B1 load;dry,NA,Vnewp115-L-B1,Vnewp115-D-Recent
+validation,Vnewp115-L-F0,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-F0
+validation,Vnewp115-L-Rule,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-Rule
+validation,Vnewp115-L-Fixed,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-Fixed
+reload,A-D-M2Task,True,,True,A-D-B1,A-D-M2Task
+reload,A-S05-M2Task,True,,True,A-S05-B1,A-D-M2Task
+reload,A-S09-M2Task,True,,True,A-S09-B1,A-D-M2Task
+reload,A-L-M2Task,False,B1 load,NA,A-L-B1,A-D-M2Task
+reload,Vnewm45-D-M2Task,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-M2Task
+reload,Vnewm45-S05-M2Task,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-M2Task
+reload,Vnewm45-S09-M2Task,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-M2Task
+reload,Vnewm45-L-M2Task,False,B1 load;dry,NA,Vnewm45-L-B1,Vnewm45-D-M2Task
+reload,Vnewp45-D-M2Task,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-M2Task
+reload,Vnewp45-S05-M2Task,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-M2Task
+reload,Vnewp45-S09-M2Task,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-M2Task
+reload,Vnewp45-L-M2Task,False,B1 load;dry,NA,Vnewp45-L-B1,Vnewp45-D-M2Task
+reload,Vnewm115-D-M2Task,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-M2Task
+reload,Vnewm115-S05-M2Task,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-M2Task
+reload,Vnewm115-S09-M2Task,False,dry;own load,NA,Vnewm115-S09-B1,Vnewm115-D-M2Task
+reload,Vnewm115-L-M2Task,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-M2Task
+reload,Vnewp115-D-M2Task,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-M2Task
+reload,Vnewp115-S05-M2Task,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-M2Task
+reload,Vnewp115-S09-M2Task,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-M2Task
+reload,Vnewp115-L-M2Task,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-M2Task
+mainhelda,Hnewm25-D-M2,True,,True,Hnewm25-D-B1,Hnewm25-D-M2
+mainhelda,Hnewm25-D-F0,True,,True,Hnewm25-D-B1,Hnewm25-D-F0
+mainhelda,Hnewm25-S05-M2,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-M2
+mainhelda,Hnewm25-S05-F0,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-F0
+mainhelda,Hnewm25-S09-M2,True,,False,Hnewm25-S09-B1,Hnewm25-D-M2
+mainhelda,Hnewm25-S09-F0,True,,False,Hnewm25-S09-B1,Hnewm25-D-F0
+mainhelda,Hnewm25-L-M2,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-M2
+mainhelda,Hnewm25-L-F0,False,B1 load,NA,Hnewm25-L-B1,Hnewm25-D-F0
+mainhelda,Hnewp25-D-M2,True,,True,Hnewp25-D-B1,Hnewp25-D-M2
+mainhelda,Hnewp25-D-F0,True,,True,Hnewp25-D-B1,Hnewp25-D-F0
+mainhelda,Hnewp25-S05-M2,True,,True,Hnewp25-S05-B1,Hnewp25-D-M2
+mainhelda,Hnewp25-S05-F0,True,,True,Hnewp25-S05-B1,Hnewp25-D-F0
+mainhelda,Hnewp25-S09-M2,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-M2
+mainhelda,Hnewp25-S09-F0,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-F0
+mainhelda,Hnewp25-L-M2,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-M2
+mainhelda,Hnewp25-L-F0,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-F0
+mainhelda,Hnewm75-D-M2,True,,True,Hnewm75-D-B1,Hnewm75-D-M2
+mainhelda,Hnewm75-D-F0,True,,True,Hnewm75-D-B1,Hnewm75-D-F0
+mainhelda,Hnewm75-S05-M2,True,,True,Hnewm75-S05-B1,Hnewm75-D-M2
+mainhelda,Hnewm75-S05-F0,True,,True,Hnewm75-S05-B1,Hnewm75-D-F0
+mainhelda,Hnewm75-S09-M2,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-M2
+mainhelda,Hnewm75-S09-F0,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-F0
+mainhelda,Hnewm75-L-M2,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-M2
+mainhelda,Hnewm75-L-F0,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-F0
+mainhelda,Hnewp75-D-M2,True,,True,Hnewp75-D-B1,Hnewp75-D-M2
+mainhelda,Hnewp75-D-F0,True,,True,Hnewp75-D-B1,Hnewp75-D-F0
+mainhelda,Hnewp75-S05-M2,True,,True,Hnewp75-S05-B1,Hnewp75-D-M2
+mainhelda,Hnewp75-S05-F0,True,,True,Hnewp75-S05-B1,Hnewp75-D-F0
+mainhelda,Hnewp75-S09-M2,True,,False,Hnewp75-S09-B1,Hnewp75-D-M2
+mainhelda,Hnewp75-S09-F0,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-F0
+mainhelda,Hnewp75-L-M2,False,B1 load,NA,Hnewp75-L-B1,Hnewp75-D-M2
+mainhelda,Hnewp75-L-F0,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-F0
+mainhelda,Hnewm135-D-M2,True,,True,Hnewm135-D-B1,Hnewm135-D-M2
+mainhelda,Hnewm135-D-F0,True,,True,Hnewm135-D-B1,Hnewm135-D-F0
+mainhelda,Hnewm135-S05-M2,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-M2
+mainhelda,Hnewm135-S05-F0,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-F0
+mainhelda,Hnewm135-S09-M2,True,,False,Hnewm135-S09-B1,Hnewm135-D-M2
+mainhelda,Hnewm135-S09-F0,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-F0
+mainhelda,Hnewm135-L-M2,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-M2
+mainhelda,Hnewm135-L-F0,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-F0
+mainhelda,Hnewp135-D-M2,True,,True,Hnewp135-D-B1,Hnewp135-D-M2
+mainhelda,Hnewp135-D-F0,True,,True,Hnewp135-D-B1,Hnewp135-D-F0
+mainhelda,Hnewp135-S05-M2,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-M2
+mainhelda,Hnewp135-S05-F0,False,B1 load,NA,Hnewp135-S05-B1,Hnewp135-D-F0
+mainhelda,Hnewp135-S09-M2,False,own load,NA,Hnewp135-S09-B1,Hnewp135-D-M2
+mainhelda,Hnewp135-S09-F0,True,,False,Hnewp135-S09-B1,Hnewp135-D-F0
+mainhelda,Hnewp135-L-M2,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-M2
+mainhelda,Hnewp135-L-F0,False,B1 load,NA,Hnewp135-L-B1,Hnewp135-D-F0
+mainhelda,Hnewm25-D-Fixed,True,,True,Hnewm25-D-B1,Hnewm25-D-Fixed
+mainhelda,Hnewm25-D-Rule,True,,True,Hnewm25-D-B1,Hnewm25-D-Rule
+mainhelda,Hnewm25-S05-Fixed,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Fixed
+mainhelda,Hnewm25-S05-Rule,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Rule
+mainhelda,Hnewp25-D-Fixed,True,,True,Hnewp25-D-B1,Hnewp25-D-Fixed
+mainhelda,Hnewp25-D-Rule,True,,True,Hnewp25-D-B1,Hnewp25-D-Rule
+mainhelda,Hnewp25-S05-Fixed,True,,True,Hnewp25-S05-B1,Hnewp25-D-Fixed
+mainhelda,Hnewp25-S05-Rule,True,,True,Hnewp25-S05-B1,Hnewp25-D-Rule
+mainhelda,Hnewm75-D-Fixed,True,,True,Hnewm75-D-B1,Hnewm75-D-Fixed
+mainhelda,Hnewm75-D-Rule,True,,True,Hnewm75-D-B1,Hnewm75-D-Rule
+mainhelda,Hnewm75-S05-Fixed,True,,True,Hnewm75-S05-B1,Hnewm75-D-Fixed
+mainhelda,Hnewm75-S05-Rule,True,,True,Hnewm75-S05-B1,Hnewm75-D-Rule
+mainhelda,Hnewp75-D-Fixed,True,,True,Hnewp75-D-B1,Hnewp75-D-Fixed
+mainhelda,Hnewp75-D-Rule,True,,True,Hnewp75-D-B1,Hnewp75-D-Rule
+mainhelda,Hnewp75-S05-Fixed,True,,True,Hnewp75-S05-B1,Hnewp75-D-Fixed
+mainhelda,Hnewp75-S05-Rule,True,,True,Hnewp75-S05-B1,Hnewp75-D-Rule
+mainhelda,Hnewm135-D-Fixed,True,,True,Hnewm135-D-B1,Hnewm135-D-Fixed
+mainhelda,Hnewm135-D-Rule,True,,True,Hnewm135-D-B1,Hnewm135-D-Rule
+mainhelda,Hnewm135-S05-Fixed,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Fixed
+mainhelda,Hnewm135-S05-Rule,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Rule
+mainhelda,Hnewp135-D-Fixed,True,,True,Hnewp135-D-B1,Hnewp135-D-Fixed
+mainhelda,Hnewp135-D-Rule,True,,True,Hnewp135-D-B1,Hnewp135-D-Rule
+mainhelda,Hnewp135-S05-Fixed,False,B1 load,NA,Hnewp135-S05-B1,Hnewp135-D-Fixed
+mainhelda,Hnewp135-S05-Rule,False,B1 load,NA,Hnewp135-S05-B1,Hnewp135-D-Rule
+mainhelda,Hnewm75d-D-M2,True,,True,Hnewm75d-D-B1,Hnewm75d-D-M2
+mainhelda,Hnewm75d-D-F0,True,,True,Hnewm75d-D-B1,Hnewm75d-D-F0
+mainhelda,Hnewm75d-S09-M2,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-M2
+mainhelda,Hnewm75d-S09-F0,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-F0
+mainhelda,Hnewm75d-L-M2,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-M2
+mainhelda,Hnewm75d-L-F0,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-F0
+mainhelda,Hnewp75d-D-M2,True,,True,Hnewp75d-D-B1,Hnewp75d-D-M2
+mainhelda,Hnewp75d-D-F0,True,,True,Hnewp75d-D-B1,Hnewp75d-D-F0
+mainhelda,Hnewp75d-S09-M2,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-M2
+mainhelda,Hnewp75d-S09-F0,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-F0
+mainhelda,Hnewp75d-L-M2,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-M2
+mainhelda,Hnewp75d-L-F0,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-F0
+mainhelda,Hnewm135d-D-M2,True,,True,Hnewm135d-D-B1,Hnewm135d-D-M2
+mainhelda,Hnewm135d-D-F0,True,,True,Hnewm135d-D-B1,Hnewm135d-D-F0
+mainhelda,Hnewm135d-S09-M2,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-M2
+mainhelda,Hnewm135d-S09-F0,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-F0
+mainhelda,Hnewm135d-L-M2,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-M2
+mainhelda,Hnewm135d-L-F0,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-F0
+mainhelda,Hnewp135d-D-M2,True,,True,Hnewp135d-D-B1,Hnewp135d-D-M2
+mainhelda,Hnewp135d-D-F0,True,,True,Hnewp135d-D-B1,Hnewp135d-D-F0
+mainhelda,Hnewp135d-S09-M2,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-M2
+mainhelda,Hnewp135d-S09-F0,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-F0
+mainhelda,Hnewp135d-L-M2,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-M2
+mainhelda,Hnewp135d-L-F0,False,B1 load,NA,Hnewp135d-L-B1,Hnewp135d-D-F0
+latencya,Hnewm25-S09-B1,True,,True,Hnewm25-S09-B1,Hnewm25-D-B1
+latencya,Hnewm25-S09-Probe,True,,False,Hnewm25-S09-B1,Hnewm25-D-Probe
+latencya,Hnewm25-S09-Fixed,True,,True,Hnewm25-S09-B1,Hnewm25-D-Fixed
+latencya,Hnewm25-S09-Rule,False,own load,NA,Hnewm25-S09-B1,Hnewm25-D-Rule
+latencya,Hnewm25-L-B1,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-B1
+latencya,Hnewm25-L-Probe,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Probe
+latencya,Hnewm25-L-Fixed,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Fixed
+latencya,Hnewm25-L-Rule,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Rule
+latencya,Hnewp25-S09-B1,True,,True,Hnewp25-S09-B1,Hnewp25-D-B1
+latencya,Hnewp25-S09-Probe,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-Probe
+latencya,Hnewp25-S09-Fixed,True,,True,Hnewp25-S09-B1,Hnewp25-D-Fixed
+latencya,Hnewp25-S09-Rule,True,,True,Hnewp25-S09-B1,Hnewp25-D-Rule
+latencya,Hnewp25-L-B1,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-B1
+latencya,Hnewp25-L-Probe,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Probe
+latencya,Hnewp25-L-Fixed,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Fixed
+latencya,Hnewp25-L-Rule,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Rule
+latencya,Hnewm75-S09-B1,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-B1
+latencya,Hnewm75-S09-Probe,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-Probe
+latencya,Hnewm75-S09-Fixed,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-Fixed
+latencya,Hnewm75-S09-Rule,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-Rule
+latencya,Hnewm75-L-B1,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-B1
+latencya,Hnewm75-L-Probe,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Probe
+latencya,Hnewm75-L-Fixed,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Fixed
+latencya,Hnewm75-L-Rule,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Rule
+latencya,Hnewp75-S09-B1,True,,True,Hnewp75-S09-B1,Hnewp75-D-B1
+latencya,Hnewp75-S09-Probe,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-Probe
+latencya,Hnewp75-S09-Fixed,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-Fixed
+latencya,Hnewp75-S09-Rule,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-Rule
+latencya,Hnewp75-L-B1,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-B1
+latencya,Hnewp75-L-Probe,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-Probe
+latencya,Hnewp75-L-Fixed,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-Fixed
+latencya,Hnewp75-L-Rule,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-Rule
+latencya,Hnewm135-S09-B1,True,,True,Hnewm135-S09-B1,Hnewm135-D-B1
+latencya,Hnewm135-S09-Probe,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-Probe
+latencya,Hnewm135-S09-Fixed,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-Fixed
+latencya,Hnewm135-S09-Rule,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-Rule
+latencya,Hnewm135-L-B1,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-B1
+latencya,Hnewm135-L-Probe,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-Probe
+latencya,Hnewm135-L-Fixed,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-Fixed
+latencya,Hnewm135-L-Rule,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-Rule
+latencya,Hnewp135-S09-B1,True,,True,Hnewp135-S09-B1,Hnewp135-D-B1
+latencya,Hnewp135-S09-Probe,True,,False,Hnewp135-S09-B1,Hnewp135-D-Probe
+latencya,Hnewp135-S09-Fixed,True,,True,Hnewp135-S09-B1,Hnewp135-D-Fixed
+latencya,Hnewp135-S09-Rule,True,,True,Hnewp135-S09-B1,Hnewp135-D-Rule
+latencya,Hnewp135-L-B1,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-B1
+latencya,Hnewp135-L-Probe,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-Probe
+latencya,Hnewp135-L-Fixed,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-Fixed
+latencya,Hnewp135-L-Rule,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-Rule
+latencya,Hnewm75d-S09-B1,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-B1
+latencya,Hnewm75d-S09-Probe,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-Probe
+latencya,Hnewm75d-S09-Fixed,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-Fixed
+latencya,Hnewm75d-S09-Rule,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-Rule
+latencya,Hnewm75d-L-B1,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-B1
+latencya,Hnewm75d-L-Probe,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-Probe
+latencya,Hnewm75d-L-Fixed,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-Fixed
+latencya,Hnewm75d-L-Rule,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-Rule
+latencya,Hnewp75d-S09-B1,True,,True,Hnewp75d-S09-B1,Hnewp75d-D-B1
+latencya,Hnewp75d-S09-Probe,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-Probe
+latencya,Hnewp75d-S09-Fixed,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-Fixed
+latencya,Hnewp75d-S09-Rule,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-Rule
+latencya,Hnewp75d-L-B1,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-B1
+latencya,Hnewp75d-L-Probe,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-Probe
+latencya,Hnewp75d-L-Fixed,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-Fixed
+latencya,Hnewp75d-L-Rule,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-Rule
+latencya,Hnewm135d-S09-B1,True,,True,Hnewm135d-S09-B1,Hnewm135d-D-B1
+latencya,Hnewm135d-S09-Probe,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-Probe
+latencya,Hnewm135d-S09-Fixed,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-Fixed
+latencya,Hnewm135d-S09-Rule,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-Rule
+latencya,Hnewm135d-L-B1,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-B1
+latencya,Hnewm135d-L-Probe,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-Probe
+latencya,Hnewm135d-L-Fixed,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-Fixed
+latencya,Hnewm135d-L-Rule,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-Rule
+latencya,Hnewp135d-S09-B1,True,,True,Hnewp135d-S09-B1,Hnewp135d-D-B1
+latencya,Hnewp135d-S09-Probe,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-Probe
+latencya,Hnewp135d-S09-Fixed,True,,True,Hnewp135d-S09-B1,Hnewp135d-D-Fixed
+latencya,Hnewp135d-S09-Rule,False,own load,NA,Hnewp135d-S09-B1,Hnewp135d-D-Rule
+latencya,Hnewp135d-L-B1,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-B1
+latencya,Hnewp135d-L-Probe,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-Probe
+latencya,Hnewp135d-L-Fixed,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-Fixed
+latencya,Hnewp135d-L-Rule,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-Rule
+latencya,Vnewm45-S09-B1,False,dry,NA,Vnewm45-S09-B1,Vnewm45-D-B1
+latencya,Vnewm45-S09-Probe,False,missing control,NA,NA,NA
+latencya,Vnewm45-L-B1,False,B1 load;dry;own load,NA,Vnewm45-L-B1,Vnewm45-D-B1
+latencya,Vnewm45-L-Probe,False,missing control,NA,NA,NA
+latencya,Vnewp45-S09-B1,False,dry,NA,Vnewp45-S09-B1,Vnewp45-D-B1
+latencya,Vnewp45-S09-Probe,False,missing control,NA,NA,NA
+latencya,Vnewp45-L-B1,False,B1 load;dry;own load,NA,Vnewp45-L-B1,Vnewp45-D-B1
+latencya,Vnewp45-L-Probe,False,missing control,NA,NA,NA
+latencya,Vnewm115-S09-B1,False,dry,NA,Vnewm115-S09-B1,Vnewm115-D-B1
+latencya,Vnewm115-S09-Probe,False,missing control,NA,NA,NA
+latencya,Vnewm115-L-B1,False,B1 load;dry;own load,NA,Vnewm115-L-B1,Vnewm115-D-B1
+latencya,Vnewm115-L-Probe,False,missing control,NA,NA,NA
+latencya,Vnewp115-S09-B1,False,dry,NA,Vnewp115-S09-B1,Vnewp115-D-B1
+latencya,Vnewp115-S09-Probe,False,missing control,NA,NA,NA
+latencya,Vnewp115-L-B1,False,B1 load;dry;own load,NA,Vnewp115-L-B1,Vnewp115-D-B1
+latencya,Vnewp115-L-Probe,False,missing control,NA,NA,NA
+systemsa,Hnewm25-D-Direct,True,,True,Hnewm25-D-B1,Hnewm25-D-Direct
+systemsa,Hnewm25-D-M2Task,True,,True,Hnewm25-D-B1,Hnewm25-D-M2Task
+systemsa,Hnewm25-S05-Direct,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Direct
+systemsa,Hnewm25-S05-M2Task,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-M2Task
+systemsa,Hnewm25-S09-Direct,True,,False,Hnewm25-S09-B1,Hnewm25-D-Direct
+systemsa,Hnewm25-S09-M2Task,True,,False,Hnewm25-S09-B1,Hnewm25-D-M2Task
+systemsa,Hnewm25-L-Direct,False,B1 load,NA,Hnewm25-L-B1,Hnewm25-D-Direct
+systemsa,Hnewm25-L-M2Task,False,B1 load,NA,Hnewm25-L-B1,Hnewm25-D-M2Task
+systemsa,Hnewp25-D-Direct,True,,True,Hnewp25-D-B1,Hnewp25-D-Direct
+systemsa,Hnewp25-D-M2Task,True,,True,Hnewp25-D-B1,Hnewp25-D-M2Task
+systemsa,Hnewp25-S05-Direct,True,,True,Hnewp25-S05-B1,Hnewp25-D-Direct
+systemsa,Hnewp25-S05-M2Task,True,,True,Hnewp25-S05-B1,Hnewp25-D-M2Task
+systemsa,Hnewp25-S09-Direct,True,,False,Hnewp25-S09-B1,Hnewp25-D-Direct
+systemsa,Hnewp25-S09-M2Task,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-M2Task
+systemsa,Hnewp25-L-Direct,False,B1 load,NA,Hnewp25-L-B1,Hnewp25-D-Direct
+systemsa,Hnewp25-L-M2Task,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-M2Task
+systemsa,Hnewm75-D-Direct,True,,True,Hnewm75-D-B1,Hnewm75-D-Direct
+systemsa,Hnewm75-D-M2Task,True,,True,Hnewm75-D-B1,Hnewm75-D-M2Task
+systemsa,Hnewm75-S05-Direct,True,,True,Hnewm75-S05-B1,Hnewm75-D-Direct
+systemsa,Hnewm75-S05-M2Task,True,,True,Hnewm75-S05-B1,Hnewm75-D-M2Task
+systemsa,Hnewm75-S09-Direct,False,B1 load,NA,Hnewm75-S09-B1,Hnewm75-D-Direct
+systemsa,Hnewm75-S09-M2Task,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-M2Task
+systemsa,Hnewm75-L-Direct,False,B1 load,NA,Hnewm75-L-B1,Hnewm75-D-Direct
+systemsa,Hnewm75-L-M2Task,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-M2Task
+systemsa,Hnewp75-D-Direct,True,,True,Hnewp75-D-B1,Hnewp75-D-Direct
+systemsa,Hnewp75-D-M2Task,True,,True,Hnewp75-D-B1,Hnewp75-D-M2Task
+systemsa,Hnewp75-S05-Direct,True,,True,Hnewp75-S05-B1,Hnewp75-D-Direct
+systemsa,Hnewp75-S05-M2Task,True,,True,Hnewp75-S05-B1,Hnewp75-D-M2Task
+systemsa,Hnewp75-S09-Direct,True,,False,Hnewp75-S09-B1,Hnewp75-D-Direct
+systemsa,Hnewp75-S09-M2Task,True,,False,Hnewp75-S09-B1,Hnewp75-D-M2Task
+systemsa,Hnewp75-L-Direct,False,B1 load,NA,Hnewp75-L-B1,Hnewp75-D-Direct
+systemsa,Hnewp75-L-M2Task,False,B1 load,NA,Hnewp75-L-B1,Hnewp75-D-M2Task
+systemsa,Hnewm135-D-Direct,True,,True,Hnewm135-D-B1,Hnewm135-D-Direct
+systemsa,Hnewm135-D-M2Task,True,,True,Hnewm135-D-B1,Hnewm135-D-M2Task
+systemsa,Hnewm135-S05-Direct,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Direct
+systemsa,Hnewm135-S05-M2Task,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-M2Task
+systemsa,Hnewm135-S09-Direct,True,,False,Hnewm135-S09-B1,Hnewm135-D-Direct
+systemsa,Hnewm135-S09-M2Task,True,,False,Hnewm135-S09-B1,Hnewm135-D-M2Task
+systemsa,Hnewm135-L-Direct,False,B1 load,NA,Hnewm135-L-B1,Hnewm135-D-Direct
+systemsa,Hnewm135-L-M2Task,False,B1 load,NA,Hnewm135-L-B1,Hnewm135-D-M2Task
+systemsa,Hnewp135-D-Direct,True,,True,Hnewp135-D-B1,Hnewp135-D-Direct
+systemsa,Hnewp135-D-M2Task,True,,True,Hnewp135-D-B1,Hnewp135-D-M2Task
+systemsa,Hnewp135-S05-Direct,False,B1 load,NA,Hnewp135-S05-B1,Hnewp135-D-Direct
+systemsa,Hnewp135-S05-M2Task,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-M2Task
+systemsa,Hnewp135-S09-Direct,True,,False,Hnewp135-S09-B1,Hnewp135-D-Direct
+systemsa,Hnewp135-S09-M2Task,False,own load,NA,Hnewp135-S09-B1,Hnewp135-D-M2Task
+systemsa,Hnewp135-L-Direct,False,B1 load,NA,Hnewp135-L-B1,Hnewp135-D-Direct
+systemsa,Hnewp135-L-M2Task,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-M2Task
+systemsa,Hnewm25-D-B1,True,,True,Hnewm25-D-B1,Hnewm25-D-B1
+systemsa,Hnewm25-D-Probe,True,,True,Hnewm25-D-B1,Hnewm25-D-Probe
+systemsa,Hnewm25-S05-B1,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-B1
+systemsa,Hnewm25-S05-Probe,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Probe
+systemsa,Hnewp25-D-B1,True,,True,Hnewp25-D-B1,Hnewp25-D-B1
+systemsa,Hnewp25-D-Probe,True,,True,Hnewp25-D-B1,Hnewp25-D-Probe
+systemsa,Hnewp25-S05-B1,True,,True,Hnewp25-S05-B1,Hnewp25-D-B1
+systemsa,Hnewp25-S05-Probe,True,,True,Hnewp25-S05-B1,Hnewp25-D-Probe
+systemsa,Hnewm75-D-B1,True,,True,Hnewm75-D-B1,Hnewm75-D-B1
+systemsa,Hnewm75-D-Probe,True,,True,Hnewm75-D-B1,Hnewm75-D-Probe
+systemsa,Hnewm75-S05-B1,True,,True,Hnewm75-S05-B1,Hnewm75-D-B1
+systemsa,Hnewm75-S05-Probe,True,,True,Hnewm75-S05-B1,Hnewm75-D-Probe
+systemsa,Hnewp75-D-B1,True,,True,Hnewp75-D-B1,Hnewp75-D-B1
+systemsa,Hnewp75-D-Probe,True,,True,Hnewp75-D-B1,Hnewp75-D-Probe
+systemsa,Hnewp75-S05-B1,True,,True,Hnewp75-S05-B1,Hnewp75-D-B1
+systemsa,Hnewp75-S05-Probe,True,,True,Hnewp75-S05-B1,Hnewp75-D-Probe
+systemsa,Hnewm135-D-B1,True,,True,Hnewm135-D-B1,Hnewm135-D-B1
+systemsa,Hnewm135-D-Probe,True,,True,Hnewm135-D-B1,Hnewm135-D-Probe
+systemsa,Hnewm135-S05-B1,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-B1
+systemsa,Hnewm135-S05-Probe,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Probe
+systemsa,Hnewp135-D-B1,True,,True,Hnewp135-D-B1,Hnewp135-D-B1
+systemsa,Hnewp135-D-Probe,True,,True,Hnewp135-D-B1,Hnewp135-D-Probe
+systemsa,Hnewp135-S05-B1,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-B1
+systemsa,Hnewp135-S05-Probe,False,B1 load,NA,Hnewp135-S05-B1,Hnewp135-D-Probe
+systemsa,Vnewm45-D-B1,False,B1 load;dry;own load,NA,Vnewm45-D-B1,Vnewm45-D-B1
+systemsa,Vnewm45-S05-B1,False,dry,NA,Vnewm45-S05-B1,Vnewm45-D-B1
+systemsa,Vnewp45-D-B1,False,B1 load;dry;own load,NA,Vnewp45-D-B1,Vnewp45-D-B1
+systemsa,Vnewp45-S05-B1,False,dry,NA,Vnewp45-S05-B1,Vnewp45-D-B1
+systemsa,Vnewm115-D-B1,False,B1 load;dry;own load,NA,Vnewm115-D-B1,Vnewm115-D-B1
+systemsa,Vnewm115-S05-B1,False,dry,NA,Vnewm115-S05-B1,Vnewm115-D-B1
+systemsa,Vnewp115-D-B1,False,B1 load;dry;own load,NA,Vnewp115-D-B1,Vnewp115-D-B1
+systemsa,Vnewp115-S05-B1,False,dry,NA,Vnewp115-S05-B1,Vnewp115-D-B1
+systemsa,Vnewm45-S09-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewm45-L-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewp45-S09-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewp45-L-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewm115-S09-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewm115-L-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewp115-S09-Direct,False,missing control,NA,NA,NA
+systemsa,Vnewp115-L-Direct,False,missing control,NA,NA,NA
+systemsa,Hnewm75d-D-Fixed,True,,True,Hnewm75d-D-B1,Hnewm75d-D-Fixed
+systemsa,Hnewm75d-D-Rule,True,,True,Hnewm75d-D-B1,Hnewm75d-D-Rule
+systemsa,Hnewp75d-D-Fixed,True,,True,Hnewp75d-D-B1,Hnewp75d-D-Fixed
+systemsa,Hnewp75d-D-Rule,True,,True,Hnewp75d-D-B1,Hnewp75d-D-Rule
+systemsa,Hnewm135d-D-Fixed,True,,True,Hnewm135d-D-B1,Hnewm135d-D-Fixed
+systemsa,Hnewm135d-D-Rule,True,,True,Hnewm135d-D-B1,Hnewm135d-D-Rule
+systemsa,Hnewp135d-D-Fixed,True,,True,Hnewp135d-D-B1,Hnewp135d-D-Fixed
+systemsa,Hnewp135d-D-Rule,True,,True,Hnewp135d-D-B1,Hnewp135d-D-Rule
+modelsa,Hnewm25-D-M1,True,,True,Hnewm25-D-B1,Hnewm25-D-M1
+modelsa,Hnewm25-D-Recent,True,,True,Hnewm25-D-B1,Hnewm25-D-Recent
+modelsa,Hnewm25-D-M243,True,,True,Hnewm25-D-B1,Hnewm25-D-M243
+modelsa,Hnewm25-D-M244,True,,True,Hnewm25-D-B1,Hnewm25-D-M244
+modelsa,Hnewm25-S05-M1,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-M1
+modelsa,Hnewm25-S05-Recent,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Recent
+modelsa,Hnewm25-S05-M243,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-M243
+modelsa,Hnewm25-S05-M244,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-M244
+modelsa,Hnewm25-S09-M1,True,,False,Hnewm25-S09-B1,Hnewm25-D-M1
+modelsa,Hnewm25-S09-Recent,False,own load,NA,Hnewm25-S09-B1,Hnewm25-D-Recent
+modelsa,Hnewm25-S09-M243,False,own load,NA,Hnewm25-S09-B1,Hnewm25-D-M243
+modelsa,Hnewm25-S09-M244,False,own load,NA,Hnewm25-S09-B1,Hnewm25-D-M244
+modelsa,Hnewm25-L-M1,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-M1
+modelsa,Hnewm25-L-Recent,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Recent
+modelsa,Hnewm25-L-M243,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-M243
+modelsa,Hnewm25-L-M244,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-M244
+modelsa,Hnewp25-D-M1,True,,True,Hnewp25-D-B1,Hnewp25-D-M1
+modelsa,Hnewp25-D-Recent,True,,True,Hnewp25-D-B1,Hnewp25-D-Recent
+modelsa,Hnewp25-D-M243,True,,True,Hnewp25-D-B1,Hnewp25-D-M243
+modelsa,Hnewp25-D-M244,True,,True,Hnewp25-D-B1,Hnewp25-D-M244
+modelsa,Hnewp25-S05-M1,True,,True,Hnewp25-S05-B1,Hnewp25-D-M1
+modelsa,Hnewp25-S05-Recent,True,,True,Hnewp25-S05-B1,Hnewp25-D-Recent
+modelsa,Hnewp25-S05-M243,True,,True,Hnewp25-S05-B1,Hnewp25-D-M243
+modelsa,Hnewp25-S05-M244,True,,True,Hnewp25-S05-B1,Hnewp25-D-M244
+modelsa,Hnewp25-S09-M1,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-M1
+modelsa,Hnewp25-S09-Recent,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-Recent
+modelsa,Hnewp25-S09-M243,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-M243
+modelsa,Hnewp25-S09-M244,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-M244
+modelsa,Hnewp25-L-M1,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-M1
+modelsa,Hnewp25-L-Recent,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Recent
+modelsa,Hnewp25-L-M243,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-M243
+modelsa,Hnewp25-L-M244,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-M244
+modelsa,Hnewm75-D-M1,True,,True,Hnewm75-D-B1,Hnewm75-D-M1
+modelsa,Hnewm75-D-Recent,True,,True,Hnewm75-D-B1,Hnewm75-D-Recent
+modelsa,Hnewm75-D-M243,True,,True,Hnewm75-D-B1,Hnewm75-D-M243
+modelsa,Hnewm75-D-M244,True,,True,Hnewm75-D-B1,Hnewm75-D-M244
+modelsa,Hnewm75-S05-M1,True,,True,Hnewm75-S05-B1,Hnewm75-D-M1
+modelsa,Hnewm75-S05-Recent,True,,True,Hnewm75-S05-B1,Hnewm75-D-Recent
+modelsa,Hnewm75-S05-M243,True,,True,Hnewm75-S05-B1,Hnewm75-D-M243
+modelsa,Hnewm75-S05-M244,True,,True,Hnewm75-S05-B1,Hnewm75-D-M244
+modelsa,Hnewm75-S09-M1,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-M1
+modelsa,Hnewm75-S09-Recent,False,B1 load,NA,Hnewm75-S09-B1,Hnewm75-D-Recent
+modelsa,Hnewm75-S09-M243,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-M243
+modelsa,Hnewm75-S09-M244,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-M244
+modelsa,Hnewm75-L-M1,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-M1
+modelsa,Hnewm75-L-Recent,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Recent
+modelsa,Hnewm75-L-M243,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-M243
+modelsa,Hnewm75-L-M244,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-M244
+modelsa,Hnewp75-D-M1,True,,True,Hnewp75-D-B1,Hnewp75-D-M1
+modelsa,Hnewp75-D-Recent,True,,True,Hnewp75-D-B1,Hnewp75-D-Recent
+modelsa,Hnewp75-D-M243,True,,True,Hnewp75-D-B1,Hnewp75-D-M243
+modelsa,Hnewp75-D-M244,True,,True,Hnewp75-D-B1,Hnewp75-D-M244
+modelsa,Hnewp75-S05-M1,True,,True,Hnewp75-S05-B1,Hnewp75-D-M1
+modelsa,Hnewp75-S05-Recent,True,,True,Hnewp75-S05-B1,Hnewp75-D-Recent
+modelsa,Hnewp75-S05-M243,True,,True,Hnewp75-S05-B1,Hnewp75-D-M243
+modelsa,Hnewp75-S05-M244,True,,True,Hnewp75-S05-B1,Hnewp75-D-M244
+modelsa,Hnewp75-S09-M1,True,,True,Hnewp75-S09-B1,Hnewp75-D-M1
+modelsa,Hnewp75-S09-Recent,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-Recent
+modelsa,Hnewp75-S09-M243,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-M243
+modelsa,Hnewp75-S09-M244,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-M244
+modelsa,Hnewp75-L-M1,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-M1
+modelsa,Hnewp75-L-Recent,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-Recent
+modelsa,Hnewp75-L-M243,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-M243
+modelsa,Hnewp75-L-M244,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-M244
+modelsa,Hnewm135-D-M1,True,,True,Hnewm135-D-B1,Hnewm135-D-M1
+modelsa,Hnewm135-D-Recent,True,,True,Hnewm135-D-B1,Hnewm135-D-Recent
+modelsa,Hnewm135-D-M243,True,,True,Hnewm135-D-B1,Hnewm135-D-M243
+modelsa,Hnewm135-D-M244,True,,True,Hnewm135-D-B1,Hnewm135-D-M244
+modelsa,Hnewm135-S05-M1,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-M1
+modelsa,Hnewm135-S05-Recent,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Recent
+modelsa,Hnewm135-S05-M243,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-M243
+modelsa,Hnewm135-S05-M244,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-M244
+modelsa,Hnewm135-S09-M1,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-M1
+modelsa,Hnewm135-S09-Recent,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-Recent
+modelsa,Hnewm135-S09-M243,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-M243
+modelsa,Hnewm135-S09-M244,True,,False,Hnewm135-S09-B1,Hnewm135-D-M244
+modelsa,Hnewm135-L-M1,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-M1
+modelsa,Hnewm135-L-Recent,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-Recent
+modelsa,Hnewm135-L-M243,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-M243
+modelsa,Hnewm135-L-M244,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-M244
+modelsa,Hnewp135-D-M1,True,,True,Hnewp135-D-B1,Hnewp135-D-M1
+modelsa,Hnewp135-D-Recent,True,,True,Hnewp135-D-B1,Hnewp135-D-Recent
+modelsa,Hnewp135-D-M243,True,,True,Hnewp135-D-B1,Hnewp135-D-M243
+modelsa,Hnewp135-D-M244,True,,True,Hnewp135-D-B1,Hnewp135-D-M244
+modelsa,Hnewp135-S05-M1,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-M1
+modelsa,Hnewp135-S05-Recent,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-Recent
+modelsa,Hnewp135-S05-M243,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-M243
+modelsa,Hnewp135-S05-M244,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-M244
+modelsa,Hnewp135-S09-M1,True,,False,Hnewp135-S09-B1,Hnewp135-D-M1
+modelsa,Hnewp135-S09-Recent,False,own load,NA,Hnewp135-S09-B1,Hnewp135-D-Recent
+modelsa,Hnewp135-S09-M243,True,,True,Hnewp135-S09-B1,Hnewp135-D-M243
+modelsa,Hnewp135-S09-M244,True,,False,Hnewp135-S09-B1,Hnewp135-D-M244
+modelsa,Hnewp135-L-M1,False,B1 load,NA,Hnewp135-L-B1,Hnewp135-D-M1
+modelsa,Hnewp135-L-Recent,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-Recent
+modelsa,Hnewp135-L-M243,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-M243
+modelsa,Hnewp135-L-M244,False,B1 load,NA,Hnewp135-L-B1,Hnewp135-D-M244
+ablatea,Hnewm25-D-OnlyCmd,True,,True,Hnewm25-D-B1,Hnewm25-D-OnlyCmd
+ablatea,Hnewm25-D-Sensors,True,,True,Hnewm25-D-B1,Hnewm25-D-Sensors
+ablatea,Hnewm25-D-Single,True,,True,Hnewm25-D-B1,Hnewm25-D-Single
+ablatea,Hnewm25-D-NoProbe,True,,True,Hnewm25-D-B1,Hnewm25-D-NoProbe
+ablatea,Hnewm25-S05-OnlyCmd,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-OnlyCmd
+ablatea,Hnewm25-S05-Sensors,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Sensors
+ablatea,Hnewm25-S05-Single,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-Single
+ablatea,Hnewm25-S05-NoProbe,False,B1 load;own load,NA,Hnewm25-S05-B1,Hnewm25-D-NoProbe
+ablatea,Hnewm25-S09-OnlyCmd,True,,True,Hnewm25-S09-B1,Hnewm25-D-OnlyCmd
+ablatea,Hnewm25-S09-Sensors,False,own load,NA,Hnewm25-S09-B1,Hnewm25-D-Sensors
+ablatea,Hnewm25-S09-Single,True,,False,Hnewm25-S09-B1,Hnewm25-D-Single
+ablatea,Hnewm25-S09-NoProbe,True,,True,Hnewm25-S09-B1,Hnewm25-D-NoProbe
+ablatea,Hnewm25-L-OnlyCmd,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-OnlyCmd
+ablatea,Hnewm25-L-Sensors,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Sensors
+ablatea,Hnewm25-L-Single,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-Single
+ablatea,Hnewm25-L-NoProbe,False,B1 load;own load,NA,Hnewm25-L-B1,Hnewm25-D-NoProbe
+ablatea,Hnewp25-D-OnlyCmd,True,,True,Hnewp25-D-B1,Hnewp25-D-OnlyCmd
+ablatea,Hnewp25-D-Sensors,True,,True,Hnewp25-D-B1,Hnewp25-D-Sensors
+ablatea,Hnewp25-D-Single,True,,True,Hnewp25-D-B1,Hnewp25-D-Single
+ablatea,Hnewp25-D-NoProbe,True,,True,Hnewp25-D-B1,Hnewp25-D-NoProbe
+ablatea,Hnewp25-S05-OnlyCmd,True,,True,Hnewp25-S05-B1,Hnewp25-D-OnlyCmd
+ablatea,Hnewp25-S05-Sensors,True,,True,Hnewp25-S05-B1,Hnewp25-D-Sensors
+ablatea,Hnewp25-S05-Single,True,,True,Hnewp25-S05-B1,Hnewp25-D-Single
+ablatea,Hnewp25-S05-NoProbe,True,,True,Hnewp25-S05-B1,Hnewp25-D-NoProbe
+ablatea,Hnewp25-S09-OnlyCmd,True,,True,Hnewp25-S09-B1,Hnewp25-D-OnlyCmd
+ablatea,Hnewp25-S09-Sensors,False,own load,NA,Hnewp25-S09-B1,Hnewp25-D-Sensors
+ablatea,Hnewp25-S09-Single,True,,True,Hnewp25-S09-B1,Hnewp25-D-Single
+ablatea,Hnewp25-S09-NoProbe,True,,True,Hnewp25-S09-B1,Hnewp25-D-NoProbe
+ablatea,Hnewp25-L-OnlyCmd,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-OnlyCmd
+ablatea,Hnewp25-L-Sensors,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Sensors
+ablatea,Hnewp25-L-Single,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-Single
+ablatea,Hnewp25-L-NoProbe,False,B1 load;own load,NA,Hnewp25-L-B1,Hnewp25-D-NoProbe
+ablatea,Hnewm75-D-OnlyCmd,True,,True,Hnewm75-D-B1,Hnewm75-D-OnlyCmd
+ablatea,Hnewm75-D-Sensors,True,,True,Hnewm75-D-B1,Hnewm75-D-Sensors
+ablatea,Hnewm75-D-Single,True,,True,Hnewm75-D-B1,Hnewm75-D-Single
+ablatea,Hnewm75-D-NoProbe,True,,True,Hnewm75-D-B1,Hnewm75-D-NoProbe
+ablatea,Hnewm75-S05-OnlyCmd,True,,True,Hnewm75-S05-B1,Hnewm75-D-OnlyCmd
+ablatea,Hnewm75-S05-Sensors,True,,True,Hnewm75-S05-B1,Hnewm75-D-Sensors
+ablatea,Hnewm75-S05-Single,True,,True,Hnewm75-S05-B1,Hnewm75-D-Single
+ablatea,Hnewm75-S05-NoProbe,True,,True,Hnewm75-S05-B1,Hnewm75-D-NoProbe
+ablatea,Hnewm75-S09-OnlyCmd,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-OnlyCmd
+ablatea,Hnewm75-S09-Sensors,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-Sensors
+ablatea,Hnewm75-S09-Single,False,B1 load,NA,Hnewm75-S09-B1,Hnewm75-D-Single
+ablatea,Hnewm75-S09-NoProbe,False,B1 load;own load,NA,Hnewm75-S09-B1,Hnewm75-D-NoProbe
+ablatea,Hnewm75-L-OnlyCmd,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-OnlyCmd
+ablatea,Hnewm75-L-Sensors,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Sensors
+ablatea,Hnewm75-L-Single,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-Single
+ablatea,Hnewm75-L-NoProbe,False,B1 load;own load,NA,Hnewm75-L-B1,Hnewm75-D-NoProbe
+ablatea,Hnewp75-D-OnlyCmd,True,,True,Hnewp75-D-B1,Hnewp75-D-OnlyCmd
+ablatea,Hnewp75-D-Sensors,True,,True,Hnewp75-D-B1,Hnewp75-D-Sensors
+ablatea,Hnewp75-D-Single,True,,True,Hnewp75-D-B1,Hnewp75-D-Single
+ablatea,Hnewp75-D-NoProbe,True,,True,Hnewp75-D-B1,Hnewp75-D-NoProbe
+ablatea,Hnewp75-S05-OnlyCmd,True,,True,Hnewp75-S05-B1,Hnewp75-D-OnlyCmd
+ablatea,Hnewp75-S05-Sensors,True,,True,Hnewp75-S05-B1,Hnewp75-D-Sensors
+ablatea,Hnewp75-S05-Single,True,,True,Hnewp75-S05-B1,Hnewp75-D-Single
+ablatea,Hnewp75-S05-NoProbe,True,,True,Hnewp75-S05-B1,Hnewp75-D-NoProbe
+ablatea,Hnewp75-S09-OnlyCmd,True,,True,Hnewp75-S09-B1,Hnewp75-D-OnlyCmd
+ablatea,Hnewp75-S09-Sensors,False,own load,NA,Hnewp75-S09-B1,Hnewp75-D-Sensors
+ablatea,Hnewp75-S09-Single,True,,False,Hnewp75-S09-B1,Hnewp75-D-Single
+ablatea,Hnewp75-S09-NoProbe,True,,True,Hnewp75-S09-B1,Hnewp75-D-NoProbe
+ablatea,Hnewp75-L-OnlyCmd,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-OnlyCmd
+ablatea,Hnewp75-L-Sensors,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-Sensors
+ablatea,Hnewp75-L-Single,False,B1 load,NA,Hnewp75-L-B1,Hnewp75-D-Single
+ablatea,Hnewp75-L-NoProbe,False,B1 load;own load,NA,Hnewp75-L-B1,Hnewp75-D-NoProbe
+ablatea,Hnewm135-D-OnlyCmd,True,,True,Hnewm135-D-B1,Hnewm135-D-OnlyCmd
+ablatea,Hnewm135-D-Sensors,True,,True,Hnewm135-D-B1,Hnewm135-D-Sensors
+ablatea,Hnewm135-D-Single,True,,True,Hnewm135-D-B1,Hnewm135-D-Single
+ablatea,Hnewm135-D-NoProbe,True,,True,Hnewm135-D-B1,Hnewm135-D-NoProbe
+ablatea,Hnewm135-S05-OnlyCmd,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-OnlyCmd
+ablatea,Hnewm135-S05-Sensors,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Sensors
+ablatea,Hnewm135-S05-Single,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-Single
+ablatea,Hnewm135-S05-NoProbe,False,B1 load;own load,NA,Hnewm135-S05-B1,Hnewm135-D-NoProbe
+ablatea,Hnewm135-S09-OnlyCmd,True,,True,Hnewm135-S09-B1,Hnewm135-D-OnlyCmd
+ablatea,Hnewm135-S09-Sensors,False,own load,NA,Hnewm135-S09-B1,Hnewm135-D-Sensors
+ablatea,Hnewm135-S09-Single,True,,False,Hnewm135-S09-B1,Hnewm135-D-Single
+ablatea,Hnewm135-S09-NoProbe,True,,False,Hnewm135-S09-B1,Hnewm135-D-NoProbe
+ablatea,Hnewm135-L-OnlyCmd,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-OnlyCmd
+ablatea,Hnewm135-L-Sensors,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-Sensors
+ablatea,Hnewm135-L-Single,False,B1 load,NA,Hnewm135-L-B1,Hnewm135-D-Single
+ablatea,Hnewm135-L-NoProbe,False,B1 load;own load,NA,Hnewm135-L-B1,Hnewm135-D-NoProbe
+ablatea,Hnewp135-D-OnlyCmd,True,,True,Hnewp135-D-B1,Hnewp135-D-OnlyCmd
+ablatea,Hnewp135-D-Sensors,True,,True,Hnewp135-D-B1,Hnewp135-D-Sensors
+ablatea,Hnewp135-D-Single,True,,True,Hnewp135-D-B1,Hnewp135-D-Single
+ablatea,Hnewp135-D-NoProbe,True,,True,Hnewp135-D-B1,Hnewp135-D-NoProbe
+ablatea,Hnewp135-S05-OnlyCmd,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-OnlyCmd
+ablatea,Hnewp135-S05-Sensors,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-Sensors
+ablatea,Hnewp135-S05-Single,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-Single
+ablatea,Hnewp135-S05-NoProbe,False,B1 load;own load,NA,Hnewp135-S05-B1,Hnewp135-D-NoProbe
+ablatea,Hnewp135-S09-OnlyCmd,True,,True,Hnewp135-S09-B1,Hnewp135-D-OnlyCmd
+ablatea,Hnewp135-S09-Sensors,True,,True,Hnewp135-S09-B1,Hnewp135-D-Sensors
+ablatea,Hnewp135-S09-Single,True,,False,Hnewp135-S09-B1,Hnewp135-D-Single
+ablatea,Hnewp135-S09-NoProbe,True,,False,Hnewp135-S09-B1,Hnewp135-D-NoProbe
+ablatea,Hnewp135-L-OnlyCmd,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-OnlyCmd
+ablatea,Hnewp135-L-Sensors,False,B1 load,NA,Hnewp135-L-B1,Hnewp135-D-Sensors
+ablatea,Hnewp135-L-Single,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-Single
+ablatea,Hnewp135-L-NoProbe,False,B1 load;own load,NA,Hnewp135-L-B1,Hnewp135-D-NoProbe
+extraa,Hnewm75d-D-M1,True,,True,Hnewm75d-D-B1,Hnewm75d-D-M1
+extraa,Hnewm75d-D-Recent,True,,True,Hnewm75d-D-B1,Hnewm75d-D-Recent
+extraa,Hnewm75d-D-M243,True,,True,Hnewm75d-D-B1,Hnewm75d-D-M243
+extraa,Hnewm75d-D-M244,True,,True,Hnewm75d-D-B1,Hnewm75d-D-M244
+extraa,Hnewm75d-D-M2Task,True,,True,Hnewm75d-D-B1,Hnewm75d-D-M2Task
+extraa,Hnewm75d-D-Direct,True,,True,Hnewm75d-D-B1,Hnewm75d-D-Direct
+extraa,Hnewm75d-S09-M1,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-M1
+extraa,Hnewm75d-S09-Recent,False,B1 load,NA,Hnewm75d-S09-B1,Hnewm75d-D-Recent
+extraa,Hnewm75d-S09-M243,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-M243
+extraa,Hnewm75d-S09-M244,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-M244
+extraa,Hnewm75d-S09-M2Task,False,B1 load;own load,NA,Hnewm75d-S09-B1,Hnewm75d-D-M2Task
+extraa,Hnewm75d-S09-Direct,False,B1 load,NA,Hnewm75d-S09-B1,Hnewm75d-D-Direct
+extraa,Hnewm75d-L-M1,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-M1
+extraa,Hnewm75d-L-Recent,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-Recent
+extraa,Hnewm75d-L-M243,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-M243
+extraa,Hnewm75d-L-M244,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-M244
+extraa,Hnewm75d-L-M2Task,False,B1 load;own load,NA,Hnewm75d-L-B1,Hnewm75d-D-M2Task
+extraa,Hnewm75d-L-Direct,False,B1 load,NA,Hnewm75d-L-B1,Hnewm75d-D-Direct
+extraa,Hnewp75d-D-M1,True,,True,Hnewp75d-D-B1,Hnewp75d-D-M1
+extraa,Hnewp75d-D-Recent,True,,True,Hnewp75d-D-B1,Hnewp75d-D-Recent
+extraa,Hnewp75d-D-M243,True,,True,Hnewp75d-D-B1,Hnewp75d-D-M243
+extraa,Hnewp75d-D-M244,True,,True,Hnewp75d-D-B1,Hnewp75d-D-M244
+extraa,Hnewp75d-D-M2Task,True,,True,Hnewp75d-D-B1,Hnewp75d-D-M2Task
+extraa,Hnewp75d-D-Direct,True,,True,Hnewp75d-D-B1,Hnewp75d-D-Direct
+extraa,Hnewp75d-S09-M1,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-M1
+extraa,Hnewp75d-S09-Recent,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-Recent
+extraa,Hnewp75d-S09-M243,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-M243
+extraa,Hnewp75d-S09-M244,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-M244
+extraa,Hnewp75d-S09-M2Task,False,own load,NA,Hnewp75d-S09-B1,Hnewp75d-D-M2Task
+extraa,Hnewp75d-S09-Direct,True,,False,Hnewp75d-S09-B1,Hnewp75d-D-Direct
+extraa,Hnewp75d-L-M1,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-M1
+extraa,Hnewp75d-L-Recent,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-Recent
+extraa,Hnewp75d-L-M243,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-M243
+extraa,Hnewp75d-L-M244,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-M244
+extraa,Hnewp75d-L-M2Task,False,B1 load;own load,NA,Hnewp75d-L-B1,Hnewp75d-D-M2Task
+extraa,Hnewp75d-L-Direct,False,B1 load,NA,Hnewp75d-L-B1,Hnewp75d-D-Direct
+extraa,Hnewm135d-D-M1,True,,True,Hnewm135d-D-B1,Hnewm135d-D-M1
+extraa,Hnewm135d-D-Recent,True,,True,Hnewm135d-D-B1,Hnewm135d-D-Recent
+extraa,Hnewm135d-D-M243,True,,True,Hnewm135d-D-B1,Hnewm135d-D-M243
+extraa,Hnewm135d-D-M244,True,,True,Hnewm135d-D-B1,Hnewm135d-D-M244
+extraa,Hnewm135d-D-M2Task,True,,True,Hnewm135d-D-B1,Hnewm135d-D-M2Task
+extraa,Hnewm135d-D-Direct,True,,True,Hnewm135d-D-B1,Hnewm135d-D-Direct
+extraa,Hnewm135d-S09-M1,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-M1
+extraa,Hnewm135d-S09-Recent,True,,False,Hnewm135d-S09-B1,Hnewm135d-D-Recent
+extraa,Hnewm135d-S09-M243,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-M243
+extraa,Hnewm135d-S09-M244,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-M244
+extraa,Hnewm135d-S09-M2Task,False,own load,NA,Hnewm135d-S09-B1,Hnewm135d-D-M2Task
+extraa,Hnewm135d-S09-Direct,True,,False,Hnewm135d-S09-B1,Hnewm135d-D-Direct
+extraa,Hnewm135d-L-M1,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-M1
+extraa,Hnewm135d-L-Recent,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-Recent
+extraa,Hnewm135d-L-M243,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-M243
+extraa,Hnewm135d-L-M244,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-M244
+extraa,Hnewm135d-L-M2Task,False,B1 load;own load,NA,Hnewm135d-L-B1,Hnewm135d-D-M2Task
+extraa,Hnewm135d-L-Direct,False,B1 load,NA,Hnewm135d-L-B1,Hnewm135d-D-Direct
+extraa,Hnewp135d-D-M1,True,,True,Hnewp135d-D-B1,Hnewp135d-D-M1
+extraa,Hnewp135d-D-Recent,True,,True,Hnewp135d-D-B1,Hnewp135d-D-Recent
+extraa,Hnewp135d-D-M243,True,,True,Hnewp135d-D-B1,Hnewp135d-D-M243
+extraa,Hnewp135d-D-M244,True,,True,Hnewp135d-D-B1,Hnewp135d-D-M244
+extraa,Hnewp135d-D-M2Task,True,,True,Hnewp135d-D-B1,Hnewp135d-D-M2Task
+extraa,Hnewp135d-D-Direct,True,,True,Hnewp135d-D-B1,Hnewp135d-D-Direct
+extraa,Hnewp135d-S09-M1,True,,True,Hnewp135d-S09-B1,Hnewp135d-D-M1
+extraa,Hnewp135d-S09-Recent,False,own load,NA,Hnewp135d-S09-B1,Hnewp135d-D-Recent
+extraa,Hnewp135d-S09-M243,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-M243
+extraa,Hnewp135d-S09-M244,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-M244
+extraa,Hnewp135d-S09-M2Task,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-M2Task
+extraa,Hnewp135d-S09-Direct,True,,False,Hnewp135d-S09-B1,Hnewp135d-D-Direct
+extraa,Hnewp135d-L-M1,False,B1 load,NA,Hnewp135d-L-B1,Hnewp135d-D-M1
+extraa,Hnewp135d-L-Recent,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-Recent
+extraa,Hnewp135d-L-M243,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-M243
+extraa,Hnewp135d-L-M244,False,B1 load;own load,NA,Hnewp135d-L-B1,Hnewp135d-D-M244
+extraa,Hnewp135d-L-M2Task,False,B1 load,NA,Hnewp135d-L-B1,Hnewp135d-D-M2Task
+extraa,Hnewp135d-L-Direct,False,B1 load,NA,Hnewp135d-L-B1,Hnewp135d-D-Direct
+extraa,Hnewm75d-D-B1,True,,True,Hnewm75d-D-B1,Hnewm75d-D-B1
+extraa,Hnewm75d-D-Probe,True,,True,Hnewm75d-D-B1,Hnewm75d-D-Probe
+extraa,Hnewp75d-D-B1,True,,True,Hnewp75d-D-B1,Hnewp75d-D-B1
+extraa,Hnewp75d-D-Probe,True,,True,Hnewp75d-D-B1,Hnewp75d-D-Probe
+extraa,Hnewm135d-D-B1,True,,True,Hnewm135d-D-B1,Hnewm135d-D-B1
+extraa,Hnewm135d-D-Probe,True,,True,Hnewm135d-D-B1,Hnewm135d-D-Probe
+extraa,Hnewp135d-D-B1,True,,True,Hnewp135d-D-B1,Hnewp135d-D-B1
+extraa,Hnewp135d-D-Probe,True,,True,Hnewp135d-D-B1,Hnewp135d-D-Probe
+extraa,Hnewm75-S07-M2,False,B1 load;own load,NA,Hnewm75-S07-B1,Hnewm75-D-M2
+extraa,Hnewm75-S07-B1,False,B1 load;own load,NA,Hnewm75-S07-B1,Hnewm75-D-B1
+extraa,Hnewp75-S07-M2,False,own load,NA,Hnewp75-S07-B1,Hnewp75-D-M2
+extraa,Hnewp75-S07-B1,True,,True,Hnewp75-S07-B1,Hnewp75-D-B1
+extraa,Hnewm135-P-M2,False,B1 load;own load,NA,Hnewm135-P-B1,Hnewm135-D-M2
+extraa,Hnewm135-P-B1,False,B1 load;own load,NA,Hnewm135-P-B1,Hnewm135-D-B1
+extraa,Hnewp135-P-M2,False,B1 load;own load,NA,Hnewp135-P-B1,Hnewp135-D-M2
+extraa,Hnewp135-P-B1,False,B1 load;own load,NA,Hnewp135-P-B1,Hnewp135-D-B1
+knowna,V-D-M2,False,B1 load;dry;own load,NA,V-D-B1,V-D-M2
+knowna,V-D-M2Task,False,B1 load;dry;own load,NA,V-D-B1,V-D-M2Task
+knowna,V-D-B1,False,B1 load;dry;own load,NA,V-D-B1,V-D-B1
+knowna,V-S05-M2,False,dry,NA,V-S05-B1,V-D-M2
+knowna,V-S05-M2Task,False,dry,NA,V-S05-B1,V-D-M2Task
+knowna,V-S05-B1,False,dry,NA,V-S05-B1,V-D-B1
+knowna,V-S09-M2,False,dry;own load,NA,V-S09-B1,V-D-M2
+knowna,V-S09-M2Task,False,dry;own load,NA,V-S09-B1,V-D-M2Task
+knowna,V-S09-B1,False,dry,NA,V-S09-B1,V-D-B1
+knowna,V-L-M2,False,B1 load;dry;own load,NA,V-L-B1,V-D-M2
+knowna,V-L-M2Task,False,B1 load;dry;own load,NA,V-L-B1,V-D-M2Task
+knowna,V-L-B1,False,B1 load;dry;own load,NA,V-L-B1,V-D-B1
+knowna,H1-D-M2,True,,True,H1-D-B1,H1-D-M2
+knowna,H1-D-M2Task,True,,True,H1-D-B1,H1-D-M2Task
+knowna,H1-D-B1,True,,True,H1-D-B1,H1-D-B1
+knowna,H1-S05-M2,True,,True,H1-S05-B1,H1-D-M2
+knowna,H1-S05-M2Task,True,,True,H1-S05-B1,H1-D-M2Task
+knowna,H1-S05-B1,True,,True,H1-S05-B1,H1-D-B1
+knowna,H1-S09-M2,True,,False,H1-S09-B1,H1-D-M2
+knowna,H1-S09-M2Task,False,own load,NA,H1-S09-B1,H1-D-M2Task
+knowna,H1-S09-B1,True,,True,H1-S09-B1,H1-D-B1
+knowna,H1-L-M2,False,B1 load;own load,NA,H1-L-B1,H1-D-M2
+knowna,H1-L-M2Task,False,B1 load;own load,NA,H1-L-B1,H1-D-M2Task
+knowna,H1-L-B1,False,B1 load;own load,NA,H1-L-B1,H1-D-B1
+knowna,H2-D-M2,True,,True,H2-D-B1,H2-D-M2
+knowna,H2-D-M2Task,True,,True,H2-D-B1,H2-D-M2Task
+knowna,H2-D-B1,True,,True,H2-D-B1,H2-D-B1
+knowna,H2-S05-M2,True,,True,H2-S05-B1,H2-D-M2
+knowna,H2-S05-M2Task,True,,True,H2-S05-B1,H2-D-M2Task
+knowna,H2-S05-B1,True,,True,H2-S05-B1,H2-D-B1
+knowna,H2-S09-M2,True,,True,H2-S09-B1,H2-D-M2
+knowna,H2-S09-M2Task,True,,True,H2-S09-B1,H2-D-M2Task
+knowna,H2-S09-B1,True,,True,H2-S09-B1,H2-D-B1
+knowna,H2-L-M2,False,B1 load;own load,NA,H2-L-B1,H2-D-M2
+knowna,H2-L-M2Task,False,B1 load,NA,H2-L-B1,H2-D-M2Task
+knowna,H2-L-B1,False,B1 load;own load,NA,H2-L-B1,H2-D-B1
+knowna,Om-D-M2,False,B1 load;dry;own load,NA,Om-D-B1,Om-D-M2
+knowna,Om-D-M2Task,False,B1 load;dry;own load,NA,Om-D-B1,Om-D-M2Task
+knowna,Om-D-B1,False,B1 load;dry;own load,NA,Om-D-B1,Om-D-B1
+knowna,Om-S05-M2,False,dry,NA,Om-S05-B1,Om-D-M2
+knowna,Om-S05-M2Task,False,dry,NA,Om-S05-B1,Om-D-M2Task
+knowna,Om-S05-B1,False,dry,NA,Om-S05-B1,Om-D-B1
+knowna,Om-S09-M2,False,dry;own load,NA,Om-S09-B1,Om-D-M2
+knowna,Om-S09-M2Task,False,dry;own load,NA,Om-S09-B1,Om-D-M2Task
+knowna,Om-S09-B1,False,dry,NA,Om-S09-B1,Om-D-B1
+knowna,Om-L-M2,False,B1 load;dry;own load,NA,Om-L-B1,Om-D-M2
+knowna,Om-L-M2Task,False,B1 load;dry;own load,NA,Om-L-B1,Om-D-M2Task
+knowna,Om-L-B1,False,B1 load;dry;own load,NA,Om-L-B1,Om-D-B1
+knowna,Op-D-M2,True,,True,Op-D-B1,Op-D-M2
+knowna,Op-D-M2Task,True,,True,Op-D-B1,Op-D-M2Task
+knowna,Op-D-B1,True,,True,Op-D-B1,Op-D-B1
+knowna,Op-S05-M2,True,,False,Op-S05-B1,Op-D-M2
+knowna,Op-S05-M2Task,True,,False,Op-S05-B1,Op-D-M2Task
+knowna,Op-S05-B1,True,,True,Op-S05-B1,Op-D-B1
+knowna,Op-S09-M2,True,,False,Op-S09-B1,Op-D-M2
+knowna,Op-S09-M2Task,False,own load,NA,Op-S09-B1,Op-D-M2Task
+knowna,Op-S09-B1,True,,True,Op-S09-B1,Op-D-B1
+knowna,Op-L-M2,False,B1 load;own load,NA,Op-L-B1,Op-D-M2
+knowna,Op-L-M2Task,False,B1 load;own load,NA,Op-L-B1,Op-D-M2Task
+knowna,Op-L-B1,False,B1 load;own load,NA,Op-L-B1,Op-D-B1

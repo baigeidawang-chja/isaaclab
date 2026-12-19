@@ -1,0 +1,58 @@
+{
+  "study": "20261218_235045_4G1R",
+  "completed": "2026-12-19T06:08:47.154138+08:00",
+  "models": [
+    {
+      "name": "M1",
+      "kind": "history",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "72dc0da4497d54a1696b16867906c20545c91dc04db1a38b34503ab0e02c21ee",
+      "sha": "355f590e5a820468d1b04c6e1b6bf5d9aaf36612f231370895ae4b7204a40352",
+      "updates": 450,
+      "loss": 0.27793842515484335,
+      "change": 6.650481595584398,
+      "errors": 7,
+      "switches": 81,
+      "switch_errors": 0,
+      "rows": 29513,
+      "conflicts": 0,
+      "aux": "[]"
+    },
+    {
+      "name": "M2",
+      "kind": "history",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "72dc0da4497d54a1696b16867906c20545c91dc04db1a38b34503ab0e02c21ee",
+      "sha": "35f247ad2ec8242686174515aad0af7ccf0eaf0a9524e52e7e57fe66a52c9206",
+      "updates": 450,
+      "loss": 0.36174229302163036,
+      "change": 7.271166202466042,
+      "errors": 3,
+      "switches": 81,
+      "switch_errors": 0,
+      "rows": 29513,
+      "conflicts": 0,
+      "aux": "[0, 1]"
+    },
+    {
+      "name": "Recent",
+      "kind": "recent",
+      "seed": 42,
+      "cap": 0.05,
+      "initial": "631424b1c3499dac343f3314edb0c9921146779a8f6f240801e04c877cd8350b",
+      "sha": "b60c99f44ae669b7bb182d3323328754fce1eb3bcd91cbb66a933d938540a1cf",
+      "updates": 450,
+      "loss": 0.2283616528093242,
+      "change": 7.891965216087368,
+      "errors": 0,
+      "switches": 81,
+      "switch_errors": 0,
+      "rows": 29513,
+      "conflicts": 0,
+      "aux": "[0, 1]"
+    }
+  ],
+  "samples": 29884
+}

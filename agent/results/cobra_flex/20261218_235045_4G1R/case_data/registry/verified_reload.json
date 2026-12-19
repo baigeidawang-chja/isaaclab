@@ -1,0 +1,187 @@
+{
+  "freeze": "321da0fa1dba33032e5c89bd1b71a75d451b7f995dd7fa60839aa656afdf5b23",
+  "checks": [
+    {
+      "id": "Vnewm45-D-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm45-S05-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm45-S09-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm45-L-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp45-D-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp45-S05-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp45-S09-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp45-L-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm115-D-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm115-S05-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm115-S09-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewm115-L-M2",
+      "wire": true,
+      "trajectory": false,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp115-D-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp115-S05-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp115-S09-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    },
+    {
+      "id": "Vnewp115-L-M2",
+      "wire": true,
+      "trajectory": true,
+      "own": true,
+      "input_delta": null,
+      "action": null,
+      "nav": null,
+      "sent": null
+    }
+  ],
+  "replay": {
+    "study": "20261218_235045_4G1R",
+    "completed": "2026-12-19T06:50:25.646352+08:00",
+    "n": 40,
+    "calls": 13548,
+    "logit_max": 2.6645352591003757e-15,
+    "packet_max": 0.0,
+    "prefix_count": 0,
+    "rejected": 0
+  },
+  "original": {
+    "study": "20261218_235045_4G1R",
+    "completed": "2026-12-19T06:45:57.490042+08:00",
+    "n": 96,
+    "calls": 23116,
+    "logit_max": 4.440892098500626e-15,
+    "packet_max": 0.0,
+    "prefix_count": 0,
+    "rejected": 0
+  },
+  "identical_physical_result": true,
+  "created": "2026-12-19T06:50:32.769106+08:00"
+}

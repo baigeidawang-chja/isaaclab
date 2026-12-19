@@ -1,0 +1,129 @@
+{
+  "checked": {
+    "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0_01/history42.pt": "386d23fb433ab0a77ad60a2ef79ba24e4a5e1993a13ec75a8af4836b13c7b6bb",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0_01/history42_init.pt": "88b05999243ddc0e4aa7b6175bde0f6dcf5b396a51551293fc446c932c8b11ad",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/commands42.pt": "3efa8309f9ac2e2d9d54d17d44c825c7baa287fc876883838eb407bb32a23778",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/commands42_init.pt": "1924e72722e5b6cb9e7d902617b696a2b6cb1e78d20c327a8defb64c89617e6f",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/history43.pt": "a8de061f922bb689b5afc088bcf8e4d7d67ebb1f56064a142023a294cd63dc8c",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/history43_init.pt": "3fceee2db1e4551aefb109e1386d4cd7f02e24344ae33d6ca5144a3f260a6c97",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/history44.pt": "78645a6e5f9e6f7be184119660ba2596d0f1c5b72edbe1b23df5d8796eaaa217",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/history44_init.pt": "9e3c338f46f53e89edf3091a35dbcc6b64f6f4a2960c4990d4795886d5b2678b",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/sensors42.pt": "54b4d8302988654075a77cf64c1c775847b1429bd9340e03cd2dc02bbd668501",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/sensors42_init.pt": "6c35da99a62ee2cd6e221bfb82b47f51834da6b232a581aabbd6ce8e329aff67",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/single42.pt": "3475aad2b6890f4e76efcf60e0faeecf293539e00680af272e037df5dfc2cb02",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit0r_01/single42_init.pt": "36399f728fc662cd5b34130ba0241723c6226a2c321b8821b339ee5dc22430a9",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit1_01/history42.pt": "8ebfc93e2a7d820c2e0185665d26562bacd79c3a1c3dbb21091ec835778a4fbe",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit1_01/history42_init.pt": "a95ed9e449c329a60625f26498915ce4b5510ddf2884670d3daac0c163723a21",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4_01/history42.pt": "0dcd43459cbf3f82855aa28cab47d477a17e5452b35fa0789df897429ddc9bfa",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4_01/history42_init.pt": "480ded104b35253d12944989595db1f99a83f73dada7b393263532b762b67507",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit2_01/history42.pt": "fd6103f802363fc4b3f9905a5d204eb09f1bdeaee054bced4592dcb2387db853",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit2_01/history42_init.pt": "0301da5aee62484a6b112cda06e4d47740c7f324d9aa97bb0e710d921a5807de",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit2t_01/recent42.pt": "e8698fd25e85ec430841e4c6f2a4618d22d969ac1d5fcb625d653f827beed52b",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit2t_01/recent42_init.pt": "3f683328de2a8fa12c36e9004936c1fb4b92d1096f6e663d55bb8c4413bed73b",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5c_01/history42.pt": "4db68843bd9df1776b579440c648f1de7dde43007a0862cc581a1d67796ec8c1",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5c_01/history42_init.pt": "053ae2b158bf013bdad35e0297e4b250a30f30bed5847ee566a1999d5e3c65a1",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4b_01/history42.pt": "fa9f551700f7802b6fb6ca27135a18698952eb3668537bd4f54d8b0f4ba97648",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4b_01/history42_init.pt": "359d36aa9174f22f67d77c0c5e3c3fd8bf8d999031a6b8fc04f5f46b9859f49a",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit3_01/history42.pt": "b6a0cd0456e735834d9a89841bb2b6f9370d5a61bb7b1e66ede117878dcc159c",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit3_01/history42_init.pt": "e3ddbee90fd1a307a0a988e98dc9b987ef09e68f312eb5c2968b5e37e05c2b8b",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/commands42.pt": "c0f3544e0fe7c7a49348fad7cc0b7324c0f5eb6e7de44dc40e101154d9587f73",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/commands42_init.pt": "c221f43fb643491080fc91297b01247c23cbccf6e750570ec2f9adf719ab86b8",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/history43.pt": "6bc515440b76e3b081e0ad85e377928d76a5dea18703f893980cf6eba57b30da",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/history43_init.pt": "04c7065137e7b9b8211c73ed3a61bc88f44f64d399d53e788762482ce1177ebb",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/history44.pt": "8f91fea3e780cea2a18ef871aaf478f2643dc4b5c8a66ec40a0b064aaa751160",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/history44_init.pt": "57336417d503e6e23e41ef59ddbaeb3a3725c2b65cf85146d99eda5f2db64a76",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/sensors42.pt": "61d9dd935d0ff61152271c11499a1f9019c3b6e7179cf8da2bf914a6f63e05bf",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/sensors42_init.pt": "fd3122c29b530b9a0bcce2b4d0fa3884055e0fb7450c5e941e13292546c1ab39",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/single42.pt": "1b575003e3cd5a15fc8e46b41c57dee6848910752b52615c2f8077091a684802",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit5cr_01/single42_init.pt": "c7761e75e2eb325a68ca25eb455e7e5de5c202fb47bca2cdbc2d8c42c36d4ff1",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4c_01/history42.pt": "bdccc287610f97963778611e2cee09dd01ca493f74fd856cd0680699acd1d0ae",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4c_01/history42_init.pt": "97ab780fdfcfcaba7f14f7e20af005ff532a2312019b45456955b560bd345258",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/commands42.pt": "d009e4e296c97a5723331d9e1be4ab93064167b24d088ada0fbd65a5ff22f824",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/commands42_init.pt": "1bab44030cfd9bd9b6a04f68db563d9ee7717a661b1cdc5b6742b54b8752679d",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/history43.pt": "0ef47b07dd49bc16e0bc1f7db4a01916a4edccf4e2750a7fe3a4047f1cc97745",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/history43_init.pt": "0cce5417fa690752810b220783de2f3a54404a2d6d7c5b5d402145f321bc10c9",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/history44.pt": "2659f56da7d22c78d8ecb41f3c454bac6129d4a6af05cd60c4ef7de07cc629c5",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/history44_init.pt": "ef7c5aa85e027c095715bf859e0f56d0b11f7ba82a0f1bc570936633e2b4976b",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/sensors42.pt": "707196be303d3703f25b085b9468d585e63ad0fe040c4337fa9b21cd5925d560",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/sensors42_init.pt": "97cfd2aaebe3425e41ec25fdf4d3d4739e1b40686f763f19b98d3a9124f97674",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/single42.pt": "af7acbab350e9f4032589b50886f84a517002bd25a8f24805503ec1e3709b9fd",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1/20261218_210900_4G1V2/fit4cr_01/single42_init.pt": "6c695764919f52f17f3effa8af1e9c834f3797bb5e0c46155179cb684a30f83b"
+  },
+  "baseline": [
+    {
+      "group": "Am",
+      "start": 136,
+      "proposal": 145,
+      "post": 147,
+      "delta": -2,
+      "source": "first"
+    },
+    {
+      "group": "Ap",
+      "start": 136,
+      "proposal": 146,
+      "post": 143,
+      "delta": 3,
+      "source": "first"
+    },
+    {
+      "group": "Ad",
+      "start": 136,
+      "proposal": 145,
+      "post": 145,
+      "delta": 0,
+      "source": "errors"
+    },
+    {
+      "group": "V",
+      "start": 128,
+      "proposal": 138,
+      "post": 162,
+      "delta": -24,
+      "source": "validation"
+    },
+    {
+      "group": "A",
+      "start": 136,
+      "proposal": 145,
+      "post": 145,
+      "delta": 0,
+      "source": "third"
+    },
+    {
+      "group": "H1",
+      "start": 132,
+      "proposal": 142,
+      "post": 143,
+      "delta": -1,
+      "source": "external"
+    },
+    {
+      "group": "H2",
+      "start": 132,
+      "proposal": 142,
+      "post": 143,
+      "delta": -1,
+      "source": "external"
+    },
+    {
+      "group": "Om",
+      "start": 136,
+      "proposal": 146,
+      "post": 149,
+      "delta": -3,
+      "source": "known"
+    },
+    {
+      "group": "Op",
+      "start": 127,
+      "proposal": 136,
+      "post": 152,
+      "delta": -16,
+      "source": "known"
+    }
+  ],
+  "previous": "e5b266c31f664f5e52f5dd3f368e4d2f461fa9ec7b3b20d63a7f7cf9ea16fed1"
+}

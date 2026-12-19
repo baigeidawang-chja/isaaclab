@@ -1,0 +1,5 @@
+{
+  "stage": "timer",
+  "reason": "Pre-execution size cap removed one side; not dispatched. Superseded by balanced clockdev.",
+  "timestamp": "2026-12-19T00:10:18.895713+08:00"
+}

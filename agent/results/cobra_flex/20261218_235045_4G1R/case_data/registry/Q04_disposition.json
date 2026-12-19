@@ -1,0 +1,29 @@
+{
+  "promotion": false,
+  "added_offsets": [],
+  "screen": {
+    "matched": [
+      "Ap",
+      "R3p85d"
+    ],
+    "offsets": [
+      0.005,
+      0.0085
+    ],
+    "potential": true
+  },
+  "same_cap05": {
+    "Ap": [
+      "pilotQ/Ap-S09-FEarly2_G143",
+      "pilotPlus/Ap-L-FAdj2_Z144",
+      "first distinct j142 matched packets x_linf .130889"
+    ],
+    "R3p85d": [
+      "complete3b/R3p85d-S09-FG144",
+      "complete3a/R3p85d-L-FZ144",
+      "first distinct j143 matched packets x_linf .05236"
+    ]
+  },
+  "criterion": "At least two distinct previously uncovered physical approaches gain S09 and L certified compatible continuations at/after measured feedback. Extra delays do not count twice. No promotion by merely positive clearance. No .04 sample enters .05.",
+  "note": "Both screening hits already have certified .05 alternatives; no evidence of two new physical approaches. .04 is not promoted."
+}

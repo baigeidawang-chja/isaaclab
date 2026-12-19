@@ -1,0 +1,73 @@
+{
+  "entrant": "Tail2",
+  "prior": 3,
+  "sha": "031158a974cbf0c67f9794922fcccba3369084511b3170f05c6aca371c575356",
+  "ranking": [
+    {
+      "method": "Tail2",
+      "order": 3,
+      "weight": "031158a974cbf0c67f9794922fcccba3369084511b3170f05c6aca371c575356",
+      "rear_loss": 2,
+      "crossing": 2,
+      "J": 5,
+      "short_C": 5,
+      "four": 3,
+      "false_stop": 1,
+      "anchor": 14,
+      "margin": -104.7285318374634,
+      "cost": 472.783
+    },
+    {
+      "method": "Tail1",
+      "order": 2,
+      "weight": "ec5e33108a3bdd4a2db912caca9134d8295b26ee3b554142847758b2c80b194e",
+      "rear_loss": 3,
+      "crossing": 3,
+      "J": 5,
+      "short_C": 5,
+      "four": 3,
+      "false_stop": 1,
+      "anchor": 14,
+      "margin": -69.96641755104066,
+      "cost": 472.783
+    },
+    {
+      "method": "R3M2",
+      "order": 1,
+      "weight": "48ecdfbacc2c2335bd35ab6d4f044bf2d494ef091b8d4ef116c4e8fbba9d5a8e",
+      "rear_loss": 3,
+      "crossing": 3,
+      "J": 3,
+      "short_C": 4,
+      "four": 2,
+      "false_stop": 2,
+      "anchor": 14,
+      "margin": -123.09758067131044,
+      "cost": 530.4585
+    },
+    {
+      "method": "R3M1",
+      "order": 0,
+      "weight": "65a8dfef57d1105372cd69b839086cfd162463e2acfd2e295b45032ca4c31854",
+      "rear_loss": 3,
+      "crossing": 3,
+      "J": 2,
+      "short_C": 3,
+      "four": 2,
+      "false_stop": 3,
+      "anchor": 14,
+      "margin": -49.7561812400818,
+      "cost": 588.187
+    }
+  ],
+  "unseen": [
+    "R4m20",
+    "R4p20",
+    "R4m70",
+    "R4p70",
+    "R4m120",
+    "R4p120",
+    "R4m140",
+    "R4p140"
+  ]
+}
