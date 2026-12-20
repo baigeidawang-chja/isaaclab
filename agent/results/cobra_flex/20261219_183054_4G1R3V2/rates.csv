@@ -1,0 +1,7 @@
+grid,stage,road,n,passage,stopped,both,strict
+10,Hmain,S05,6,5,3,3,0
+10,Hmain,S06,6,6,3,3,0
+10,Hmain,S07,6,6,3,3,0
+8,Hnew,U55,6,5,2,1,0
+8,Hnew,U65,6,5,2,1,0
+10,Hcomm,S06,2,1,0,0,0
