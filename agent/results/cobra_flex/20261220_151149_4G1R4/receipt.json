@@ -1,0 +1,158 @@
+{
+  "closure": {
+    "closed": true,
+    "at": "2026-12-20T21:30:35.867396+08:00",
+    "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r4/20261220_151149_4G1R4",
+    "start_unix": 1797750709.917035,
+    "model": "lastPPO/batch_01/updated.pt",
+    "sha": "5856cdccf6d4e07f2065b662afa4a2a5fb8a84310012c2214fc82abd122f605a",
+    "manifest": "9ad4bfa64ca4d2b71178ff09f792c4a1e51c5276ff8885edeb5d2c0e94b563e1",
+    "reserve_final": 8388608,
+    "seconds_left": 6073.949373483658
+  },
+  "logical_bytes": 5848387797,
+  "allocated_bytes": 5853521408,
+  "start_free": 214219862016,
+  "end_free": 208366366720,
+  "volume_delta": 5853495296,
+  "controlled_sampled_peak": 5853521408,
+  "conservative_upper": 7362302976,
+  "registered_limit": 8589934592,
+  "external_history_hashes_match": true,
+  "model_hash": "5856cdccf6d4e07f2065b662afa4a2a5fb8a84310012c2214fc82abd122f605a",
+  "grouped_positions": {
+    "A": [
+      -1800,
+      -2650,
+      -8250,
+      -13600,
+      7200,
+      4200,
+      11350,
+      8850
+    ],
+    "B": [
+      -300,
+      -4350,
+      -9550,
+      -11600,
+      5650,
+      4650,
+      13650,
+      10700
+    ],
+    "V": [
+      -6700,
+      -13300,
+      3650,
+      14050
+    ],
+    "H": [
+      -6200,
+      5100,
+      -2300,
+      6750,
+      -550,
+      6050,
+      -9050,
+      12400,
+      -8750,
+      9200,
+      -12650,
+      13450
+    ],
+    "comm": [
+      -6200,
+      -9050,
+      5100,
+      12400
+    ],
+    "fixed": [
+      0,
+      -1250,
+      1250,
+      -9750,
+      9750
+    ]
+  },
+  "held_vehicle_count": 136,
+  "gate": {
+    "at": "2026-12-20T20:45:06.065228+08:00",
+    "model": "lastPPO/batch_01/updated.pt",
+    "scores": {
+      "fixRollB/batch_00/updated.pt": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -8,
+        -3,
+        158.85848999023438,
+        0,
+        0
+      ],
+      "lastPPO/batch_01/updated.pt": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        -2,
+        -2,
+        -8,
+        -3,
+        148.4638273715973,
+        0,
+        1
+      ]
+    },
+    "stages": [
+      "VY",
+      "V0",
+      "V1"
+    ],
+    "qualified": false,
+    "anchor": "anchor1",
+    "pool": "25f8b30dd0f38ac940ca6d5b47101377418d9f0e47978a29196900448b18e260"
+  },
+  "reload": {
+    "at": "2026-12-20T20:47:33.070109+08:00",
+    "stages": [
+      "anchor1",
+      "reload4"
+    ],
+    "matched": [
+      {
+        "slot": 0,
+        "error": 0.0
+      },
+      {
+        "slot": 1,
+        "error": 0.0
+      }
+    ],
+    "keys": [
+      "um",
+      "road",
+      "sensor",
+      "packets",
+      "hu",
+      "zero",
+      "success",
+      "redrive",
+      "C",
+      "lost",
+      "confirm",
+      "margin_mm",
+      "proposal",
+      "exit",
+      "behavior",
+      "limit",
+      "recovery"
+    ],
+    "winner": "534cf43b0ddaa9cbb24ad3b286d8ea102ca45f9c8c9a5c47cfd41a4d8b5bf7cf"
+  }
+}

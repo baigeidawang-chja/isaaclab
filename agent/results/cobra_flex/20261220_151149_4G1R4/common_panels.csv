@@ -1,0 +1,22 @@
+panel,sources,positions,D,S05,S06,S07,L,safe,restart,B06,active06,J06,D_false
+A13,fixedY baseA,13,13,12,13,13,6,9,1,6,5,0,0
+A13,fixedSuperA,13,13,11,12,9,6,10,0,5,4,0,0
+A13,courseA/pure_00,13,13,11,13,9,7,11,0,7,6,0,0
+A13,courseA/pure_01,13,13,12,12,9,7,11,0,7,6,0,0
+A13,finishA/pure_00,13,13,11,12,9,4,10,0,3,3,0,0
+A13,fixRollA/pure_00,13,13,11,12,9,7,10,0,6,5,0,0
+B13,fixedY baseB,13,13,13,12,13,8,11,0,8,7,0,0
+B13,courseA/pure_00 firstB,13,13,13,12,9,8,12,0,8,7,0,0
+B13,superB,13,13,13,12,11,10,12,0,9,8,0,0
+B13,courseB/pure_00,13,13,13,13,11,6,8,1,6,5,0,0
+B13,courseB/pure_01,13,13,13,13,10,7,8,0,7,7,0,0
+B13,fixRollB/pure_00,13,13,13,13,11,8,13,0,8,7,0,0
+B13,fixRollB/pure_01,13,13,13,13,11,4,10,0,4,4,0,0
+additional13,fixRollB/pure_00 regB,13,13,12,13,11,7,10,0,7,6,0,0
+additional13,lastSuper,13,13,11,13,13,4,10,1,4,4,0,0
+additional13,lastPPO/pure_00,13,13,11,13,10,7,11,0,7,6,0,0
+additional13,lastPPO/pure_01,13,13,12,13,10,9,11,1,9,8,0,0
+all21,fixedY baseA baseB,21,21,20,20,21,9,15,1,9,8,0,0
+all21,courseA/pure_00 firstB,21,21,19,20,15,10,18,0,10,9,0,0
+all21,fixRollB/pure_00 regB,21,21,20,21,18,11,18,0,11,10,0,0
+all21,lastPPO/pure_01 regLast,21,21,20,21,18,11,17,1,11,10,0,0

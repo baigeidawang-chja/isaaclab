@@ -1,0 +1,36 @@
+parent,slot,um,road,delay,phase,hu,original,eligible,tested_stop,plan_safe,plan_complete,handback_stop_success,handback_move_success,hu_stop_plan,original_missed_stop
+baseA,32,-8250,L,0.0,0.0,135,lost_without_zero,13,"[135, 139, 142]","[139, 142]",[142],[],[139],False,True
+baseA,34,-1800,L,0.0,0.0,133,lost_without_zero,3,[133],[],[],[],[],False,False
+baseA,12,4200,L,0.0,0.0,134,ineffective_brake,13,"[134, 141, 143]","[134, 141, 143]",[],[],[],False,False
+baseA,19,7200,L,0.0,0.0,131,restart,13,"[131, 135, 138]","[135, 138]",[],[],[],False,False
+baseA,5,-2650,L,0.0,0.0,132,hold_interruption,10,"[142, 144]","[142, 144]",[144],[144],[],NA,False
+baseA,11,11350,L,0.0,0.0,127,hold_interruption,10,"[137, 139]","[137, 139]",[139],[139],[],NA,False
+baseA,16,8850,L,0.0,0.0,132,hold_interruption,10,"[134, 136]","[134, 136]",[],[],[134],NA,False
+twinA,0,-1800,L,0.0,0.0,133,lost_without_zero,10,"[142, 145]","[142, 145]","[142, 145]","[142, 145]",[],NA,True
+twinA,1,7200,L,0.0,0.0,131,restart,2,[131],[],[],[],[],NA,False
+twinA,2,4200,L,0.0,0.0,134,ineffective_brake,5,[142],[142],[142],[142],[],NA,True
+twinA,3,-8250,S05,0.0,0.0,136,false_stop,6,"[141, 142]",[],[],[],[],NA,False
+twinA,4,-8250,S06,0.0,0.0,137,pass,4,"[139, 142]",[],[],[],"[139, 142]",NA,False
+twinA,5,-1800,S06,0.0,0.0,132,pass,3,"[145, 146]",[],[],[],[145],NA,False
+twinA,6,4200,S06,0.0,0.0,134,pass,2,[141],[],[],[],[],NA,False
+releaseA,0,-8250,S05,0.0,0.0,136,false_stop,6,"[139, 140]",[],[],[],[140],NA,False
+releaseA,1,7200,L,0.0,0.0,131,restart,4,"[132, 136]",[],[],[],[],NA,False
+twinLB,0,-4350,L,0.0,0.0,133,lost_without_zero,15,"[133, 144, 146]","[133, 144, 146]","[144, 146]","[144, 146]",[133],False,True
+twinLB,1,4650,L,0.0,0.0,125,hold_interruption,7,"[138, 140]","[138, 140]",[],[],[],NA,False
+twinHB,0,-300,L,0.0,0.0,134,hold_interruption,10,"[140, 141]","[140, 141]",[140],[140],[],NA,False
+twinHB,1,-9550,L,0.0,0.0,136,hold_interruption,10,"[139, 140]","[139, 140]",[139],[139],[140],NA,False
+twinHB,2,5650,L,0.0,0.0,136,hold_interruption,7,"[137, 138]","[137, 138]",[137],[137],[137],NA,False
+twinRB,0,4650,S06,0.0,0.0,125,false_stop,6,"[142, 143]",[],[],[],[],NA,False
+twinRB,1,-300,S07,0.0,0.0,134,false_stop,6,"[141, 143]",[],[],[],"[141, 143]",NA,False
+twinRB,2,10700,S07,0.0,0.0,127,false_stop,4,[139],[],[],[],[],NA,False
+twinRB,3,-4350,S06,0.0,0.0,133,pass,2,[],[],[],[],[139],NA,False
+patchB,0,4650,S06,0.0,0.0,125,false_stop,6,"[140, 141]",[],[],[],"[140, 141]",NA,False
+patchB,1,10700,S07,0.0,0.0,127,false_stop,6,"[137, 138]",[],[],[],"[137, 138]",NA,False
+patchB,2,4650,L,0.0,0.0,125,hold_interruption,3,"[139, 140]",[],[],[139],[139],NA,False
+critical,0,-13600,L,0.0,0.0,128,lost_without_zero,10,"[142, 146]","[142, 146]",[],[],[],NA,False
+critical,1,4200,S07,0.0,0.0,134,false_stop,0,[],[],[],[],[],NA,False
+criticalHand,0,-13600,L,0.0,0.0,128,lost_without_zero,5,"[141, 143]",[141],[],[143],[],NA,True
+criticalHand,1,4200,S07,0.0,0.0,134,false_stop,6,"[138, 140]",[],[],[],[138],NA,False
+criticalHand,2,-8250,L,0.0,0.0,135,lost_without_zero,10,"[141, 144]","[141, 144]","[141, 144]","[141, 144]",[141],NA,True
+criticalHand,3,7200,L,0.0,0.0,131,ineffective_brake,10,"[136, 141]","[136, 141]",[141],[],[],NA,True
+criticalHand,4,7200,S05,0.0,0.0,133,false_stop,3,[300],[],[],[],[],NA,False

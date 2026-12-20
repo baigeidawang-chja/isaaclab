@@ -1,0 +1,22 @@
+panel,metric,n,Y,R4,both,gain,drop,neither,gain_um,drop_um
+nominal,D,12,12,12,12,0,0,0,[],[]
+nominal,S05,12,11,12,11,1,0,0,[-12650],[]
+nominal,S06,12,12,11,11,0,1,0,[],[6750]
+nominal,S07,12,12,12,12,0,0,0,[],[]
+nominal,safe,12,11,7,7,0,4,1,[],"[-6200, -550, 5100, 6050]"
+nominal,complete_stop,12,2,4,1,3,1,7,"[-8750, 6750, 9200]",[-550]
+nominal,B06,12,2,3,1,2,1,8,"[-8750, 9200]",[-550]
+nominal,active06,12,2,3,1,2,1,8,"[-8750, 9200]",[-550]
+nominal,J06,12,0,0,0,0,0,12,[],[]
+nominal,geometry,12,11,7,7,0,4,1,[],"[-6200, -550, 5100, 6050]"
+nominal,real06,12,12,11,11,0,1,0,[],[6750]
+nominal,restart,12,0,0,0,0,0,12,[],[]
+communication,S06,4,4,4,4,0,0,0,[],[]
+communication,safe,4,2,2,1,1,1,1,[12400],[-9050]
+communication,complete_stop,4,2,0,0,0,2,2,[],"[-9050, 5100]"
+communication,B06,4,2,0,0,0,2,2,[],"[-9050, 5100]"
+communication,active06,4,1,0,0,0,1,3,[],[5100]
+communication,J06,4,0,0,0,0,0,4,[],[]
+communication,geometry,4,2,2,1,1,1,1,[12400],[-9050]
+communication,real06,4,3,3,3,0,0,1,[],[]
+communication,restart,4,0,0,0,0,0,4,[],[]
