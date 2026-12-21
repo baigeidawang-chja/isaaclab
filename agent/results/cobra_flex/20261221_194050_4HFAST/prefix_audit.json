@@ -1,0 +1,198 @@
+{
+  "counts": [
+    {
+      "slot": 0,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 1,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 2,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 3,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 4,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 5,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 6,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 7,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 8,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 7,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 9,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 10,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    },
+    {
+      "slot": 11,
+      "common": 400,
+      "available": 400,
+      "different_fields": {
+        "raw": 0,
+        "extra": 0,
+        "tiles": 0,
+        "rx": 0,
+        "wire": 0
+      },
+      "identical_rows": true
+    }
+  ],
+  "differences": [
+    {
+      "slot": 8,
+      "column": "raw",
+      "coordinates": [
+        [
+          27080,
+          22
+        ],
+        [
+          27250,
+          22
+        ],
+        [
+          27366,
+          22
+        ],
+        [
+          27415,
+          22
+        ],
+        [
+          27476,
+          22
+        ],
+        [
+          27571,
+          22
+        ],
+        [
+          27594,
+          22
+        ]
+      ],
+      "peak": 9.5367431640625e-07,
+      "n": 40000
+    }
+  ]
+}

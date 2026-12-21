@@ -1,0 +1,1988 @@
+{
+  "forks": {
+    "D0": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    },
+    "F": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    },
+    "M": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    }
+  },
+  "paired": [
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E3",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "F",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E3",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "D0",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E3",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E4",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "F",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E4",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "D0",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E4",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E5",
+      "conflicts_after_replay": 0,
+      "end_tick": 571,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "F",
+      "new_goal_task": null,
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "budget_exhausted_after_recovery",
+      "replan_at": [
+        571
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E5",
+      "conflicts_after_replay": 0,
+      "end_tick": 571,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "D0",
+      "new_goal_task": null,
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "budget_exhausted_after_recovery",
+      "replan_at": [
+        571
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E5",
+      "conflicts_after_replay": 0,
+      "end_tick": 571,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "budget_exhausted_after_recovery",
+      "replan_at": [
+        571
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E6",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "F",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 1,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E6",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "D0",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 1,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E6",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "R",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "opposite",
+      "conflicts_after_replay": 2,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "F",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 1,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "opposite",
+      "conflicts_after_replay": 2,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "D0",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 1,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "opposite",
+      "conflicts_after_replay": 2,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "RL",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 1,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "R": "already_started"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "8c3c934414a540a0dd14b7fe533a52e190463e2df2599c12d99413a8bc2e33c1",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "stale",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [
+        "incomparable_route"
+      ],
+      "method": "F",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "2c8cee353ddfb2df4a42068aab8e9ebb88a496ec16c80423a7a352a1fdf6dc7f",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "stale",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [
+        "incomparable_route"
+      ],
+      "method": "D0",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "2c8cee353ddfb2df4a42068aab8e9ebb88a496ec16c80423a7a352a1fdf6dc7f",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "stale",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "L",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [
+        "incomparable_route"
+      ],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "LR",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_started"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "2c8cee353ddfb2df4a42068aab8e9ebb88a496ec16c80423a7a352a1fdf6dc7f",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    }
+  ],
+  "variants": [
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E1",
+      "conflicts_after_replay": 0,
+      "end_tick": 7,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [
+        7
+      ],
+      "goal_requested_at": [
+        6
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [
+        6
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [],
+      "suggestions": [],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E2",
+      "conflicts_after_replay": 0,
+      "end_tick": 7,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [
+        7
+      ],
+      "goal_requested_at": [
+        6
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [
+        6
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [],
+      "snapshot": "4e8c5ef7d99b8776d3492122ef7d42a36ec4bc0459c89536da4369ade492f2cc",
+      "starts": [],
+      "suggestions": [],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E7_mid",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "R",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "body_boundary"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "642132d652bd8f19634fa9a64957e2dc6110d0fdb18df1f9be68433707446abd",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E7_stale",
+      "conflicts_after_replay": 0,
+      "end_tick": 187,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "no_eligible_candidate",
+      "replan_at": [
+        187
+      ],
+      "rounds": [
+        {
+          "eligible": 0,
+          "including_reference": 3,
+          "rejected": {
+            "C": "stale_pose",
+            "L": "stale_pose",
+            "R": "stale_pose"
+          },
+          "selected": null,
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "8a6c43689df501ed0ac7553cffe397ff2bd487fef31450bdc8e9c9ce0da107fb",
+      "starts": [],
+      "suggestions": [],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E8_no_exit",
+      "conflicts_after_replay": 0,
+      "end_tick": 192,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "timeout_verify",
+      "replan_at": [
+        192
+      ],
+      "rounds": [],
+      "snapshot": "fc1b52a28db320623720b5afa7b15ba836e55b8bb31295eff542bc8ac2ad2133",
+      "starts": [],
+      "suggestions": [],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [
+        188
+      ],
+      "arrivals": [],
+      "case": "E9_cancel_start",
+      "conflicts_after_replay": 0,
+      "end_tick": 189,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "cancelled",
+      "replan_at": [
+        189
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "265d1da6b0cfdb9f95528b23c7585c0bff4c0ecd4d134495c28da52cf87beb62",
+      "starts": [],
+      "suggestions": [
+        187
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [],
+      "case": "E9_cancel_after",
+      "conflicts_after_replay": 0,
+      "end_tick": 190,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "cancelled",
+      "replan_at": [
+        190
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "a42c247d0713ec2a669de61edf27976dadd0c69a1a61a1b2142a560751910a62",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [
+        188
+      ],
+      "arrivals": [],
+      "case": "E9_expired",
+      "conflicts_after_replay": 0,
+      "end_tick": 189,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "permission_expired",
+      "replan_at": [
+        189
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "2a6b27050895125011958054637a4d9c2c5df056874fb7224e0b403d433cb755",
+      "starts": [],
+      "suggestions": [
+        187
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E9_duplicate",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "L",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "L",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "672fcfcdb5ca60c2d06fb652fc78d900f2918e50b513d1267b508299b10518f7",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E9_foreign",
+      "conflicts_after_replay": 0,
+      "end_tick": 195,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "timeout_bid",
+      "replan_at": [
+        195
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "d56794c25f9f1fe5ceb4d9c62a2bd16bda980707a1cb2c027c0280999296e670",
+      "starts": [],
+      "suggestions": [
+        187
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 0,
+      "approvals": [],
+      "arrivals": [],
+      "case": "E9_deny",
+      "conflicts_after_replay": 0,
+      "end_tick": 189,
+      "first": "L",
+      "first_discriminating_samples": [],
+      "first_new_samples": [],
+      "goal_completed_at": [],
+      "goal_requested_at": [],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": null,
+      "order": "",
+      "over_budget": 0,
+      "pass_at": [],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.0,
+      "prior_alert_reentries": 0,
+      "reason": "no_eligible_candidate",
+      "replan_at": [
+        189
+      ],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_requested"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 188
+        },
+        {
+          "eligible": 0,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "L": "already_requested",
+            "R": "already_requested"
+          },
+          "selected": null,
+          "side_candidates": 2,
+          "tick": 189
+        }
+      ],
+      "snapshot": "c545ecdfa9c9e8a4397b1c8f5845592185807408dd6167da75fbea9e88e88996",
+      "starts": [],
+      "suggestions": [
+        187,
+        188
+      ],
+      "terminal": "REPLAN",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 2,
+      "approvals": [
+        188,
+        380
+      ],
+      "arrivals": [
+        191,
+        383
+      ],
+      "case": "E10_E3",
+      "conflicts_after_replay": 0,
+      "end_tick": 491,
+      "first": "R",
+      "first_discriminating_samples": [
+        271,
+        463
+      ],
+      "first_new_samples": [
+        192,
+        384
+      ],
+      "goal_completed_at": [
+        491
+      ],
+      "goal_requested_at": [
+        490
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "RL",
+      "over_budget": 0,
+      "pass_at": [
+        490
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.08254543225273281,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 187
+        },
+        {
+          "eligible": 1,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only",
+            "R": "already_started"
+          },
+          "selected": "L",
+          "side_candidates": 2,
+          "tick": 379
+        }
+      ],
+      "snapshot": "4ba19ed45254d68eb73b2c99df03c9b26b8cc57083366168202502edb13fa1e4",
+      "starts": [
+        189,
+        381
+      ],
+      "suggestions": [
+        187,
+        379
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    },
+    {
+      "actual_starts": 1,
+      "approvals": [
+        188
+      ],
+      "arrivals": [
+        191
+      ],
+      "case": "E10_E4",
+      "conflicts_after_replay": 0,
+      "end_tick": 299,
+      "first": "R",
+      "first_discriminating_samples": [
+        271
+      ],
+      "first_new_samples": [
+        192
+      ],
+      "goal_completed_at": [
+        299
+      ],
+      "goal_requested_at": [
+        298
+      ],
+      "isolated": [],
+      "method": "M",
+      "new_goal_task": "goal/new",
+      "order": "R",
+      "over_budget": 0,
+      "pass_at": [
+        298
+      ],
+      "physical": "NOT_EVALUATED",
+      "planned_extra_m": 0.016977765302336856,
+      "prior_alert_reentries": 0,
+      "reason": "synthetic_goal_complete",
+      "replan_at": [],
+      "rounds": [
+        {
+          "eligible": 2,
+          "including_reference": 3,
+          "rejected": {
+            "C": "reference_only"
+          },
+          "selected": "R",
+          "side_candidates": 2,
+          "tick": 187
+        }
+      ],
+      "snapshot": "4ba19ed45254d68eb73b2c99df03c9b26b8cc57083366168202502edb13fa1e4",
+      "starts": [
+        189
+      ],
+      "suggestions": [
+        187
+      ],
+      "terminal": "DONE",
+      "unauthorized": 0
+    }
+  ]
+}

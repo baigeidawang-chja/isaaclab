@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-21T20:32:22.473415+08:00",
+  "closure": {
+    "stamp": "2026-12-21T20:32:14.751284+08:00",
+    "space": {
+      "bytes_used": 572525568,
+      "free": 197908152320
+    },
+    "exits": {
+      "dev1": "177aa94d7ff841091450639fea230a588b3cd49c43f96dd31e49c7654079b40d",
+      "dev2": "2e0b8abceeaefb2a256a7ab41d05e813b7cce727be73bdc6ed0d7ec1fa6f2426",
+      "dry0": "9806872d14c05f3392f9eb02dc060676c3226171c75160bd92d8d0ea40184a77",
+      "dry1": "9e4f40647fa0ec9144b03c7d5bfd5ca4d6b78e2b4aea853d1f389d7e90745e83",
+      "main6": "392bb7ac10d65ec39eb2cc54cbaed51688f7a4eeb2ef4716d5e9159e67473867",
+      "main6retry": "cca8abe4a7cc2c0d641f87d4de46d930d877878599a0722c52cc4ff8c3242ecd",
+      "noSide": "d92ec2272cb147a5cf064137a9d9c7c54dd61f18971bf26712ba6366466a5490"
+    }
+  },
+  "code": {
+    "scripts/user/run_cobra_4hfast.py": "52812d55be7b2e77941f7381a6f65fca237ab52390092564d7d734959eb0b209",
+    "scripts/user/replay_decisions_4hfast.py": "16c93c0e58481c41547f4019737db154aa98331632148a360a3b8c82514d5978",
+    "scripts/user/freeze_cobra_4hfast.py": "4933dca21ec43630bba153e0daf46578014f98c3e64314d8529481b39672b378",
+    "scripts/user/shadow_4hfast.py": "3f94abdfbc31239b64965e986e3b208b9453e98e0f5967a2a947cf214dea7b69",
+    "scripts/user/plot_cobra_4hfast.py": "e78c74747eb4f4445673a04d8378b033d4603dc4663eec37a44472c556368b7c",
+    "scripts/user/analyze_cobra_4hfast.py": "6aa70e2085aeee87d5817c5467e1ea289f51c79f1c746a14a01bfb7da8306d8c",
+    "scripts/user/diagnose_cobra_4hfast.py": "8ffec64242543e377b5cf368553c0b0deff045e7bca010a0509f929daabf1c44",
+    "scripts/user/sim_cobra_4hfast.py": "c3ed95cdd396c9d02336bf97b8d13ebc67e0a0e545ac735d8a482a5821674c5a",
+    "scripts/user/check_cobra_4hfast.py": "a0460b7d6f88e1a6bf67c82b5b0cdf71f9dd8a50dc4cb87e5a42269e65c481e6",
+    "scripts/user/export_cobra_4hfast.py": "ec2ec178572a9ffee6fb9ac8e069517371dbef20cce35272453ee9778a8ff0cb",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_physics/controller.py": "fc262fbfb6ae9700c960085cfa51d14fe6176695af487f76b0fdb155604e863e",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_physics/__init__.py": "dc29b1f469f78a3322a885cc113fb99bc77bc24b80893d2ae1f77abb1ff7330a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_physics/authority.py": "069d65c4ffdd6200dc9ac91f8e981b372c0e9af2048f26610244a9a97e13ccc9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_physics/mission.py": "4c35f2902b76f5e9f672a1232a16880ccfcbda14ecc3ae8b216ac7052a66c66a"
+  },
+  "files": {
+    "03_risk_map.pdf": "58970ef5d18038250231bea59b768dea099e96a4f9af0ae559824ee90df2c2a1",
+    "events.jsonl": "7fe2e38d6ffa15500dfb1c8afb0bbbecda1ac21966d3416edb446c04caf89338",
+    "01_comparison.pdf": "511c43f053673074825db85c9f883ee7a1c1fd4ab5155901b4438fcdbb99cd38",
+    "S5_H_movie.json": "35ef685edec2a5190a94b5f4255e986d4ecefa1fddafcee2c1d0c1b206d44bf6",
+    "01_comparison.png": "c492da72f46de6edda8001e713e62e8b556e5af4588946e73981f7a32e147c3b",
+    "S5_H_frame_0000.png": "5efcaf075d97a719dcf663a262f5f973e618c2948154c5843673261b826d8c7c",
+    "risk_records.jsonl": "dbfe8d559355355cc6a83c0070603f4be038e2ef2d4de692661aab0f0e9ce3be",
+    "02_protection.pdf": "2233b04712a524387f79ca2dd006534f8ae3e00d55b37faf52cd73d72919acd6",
+    "stops.json": "fd1965d91dae13fe61095979269e052d7a1582fed16671fb23ef45ec65305e01",
+    "tracks.csv": "ca4e2ec70ff543c064a3a7929ef402a937af31cff9e268053373355b607a7936",
+    "S5_H_frame_0511.png": "e3606e981ed5b7c5921083dbdb1605f700439f18105e6eb07a66c6680666cd92",
+    "S5_H_frame_0470.png": "8bb259f97689c1ceb530dd6c21dcac434235ffe9e1d75c70c21948bbbe19828a",
+    "S5_H_frame_0768.png": "9bd085a5453500ad21297c25e5eab3eb11f6eff8b3b8f58330ff0b85a0e39f9f",
+    "decision_replay.json": "d7dd6e69ad6418bca01853d4ee761fd2156c50b8eb91ab90e174798ed1aae6ff",
+    "S4_H_movie.json": "d1306cab387b539109bea0beaf38903f0f211e9dc74471a5730a5c70cc02c5f2",
+    "02_protection.png": "2e2019685cd6fb23aa291cf4d0e4ed9a2a35710366ceb8e535a477db0ef2185b",
+    "manifest.json": "b5fee9e5213cb72286ea4a3ce9736f34835372a5aa50e9c23da731417f81d736",
+    "cases.csv": "a291aefb43fc5e8a4c65c183b66df928352c3ec0e01d5a4c2de1ced995011f55",
+    "S5_H_frame_0140.png": "207955db4053ddcca05c53e8c399f141805f2faddc6509699d69ecfa8a5282cd",
+    "metrics.csv": "4210f2237c71403e13c9cb6424b6f61ddd2da6694ea7bd35e827f37f8ce32e35",
+    "S4_H_frame_0140.png": "21573b41cc124281940154623aa4de03da5443c8962cf5a3335b2c157c7743f2",
+    "S4_H_frame_0840.png": "f984241158bbaf93bb3d76be7fdce7c98734ecdd3d914fc262ccd97c92fae292",
+    "prefix.csv": "15bfedbdd32e59e3020399cb0048197f904f84117efd6bf6c8d10b752de17688",
+    "S4_H_frame_0000.png": "958fa1d708e7a32988de01ff127265dcefff9c592d2d4ab295362647585b537c",
+    "diagnostics.csv": "98547096f656f975e0a80b1298b30596bf61c37440447f5aebd083c9ca8f4439",
+    "03_risk_map.png": "28b53e3a3955aed4282dacc0afbb4935435b3a5a0f7a43a76cd05d959f550960",
+    "prefix_audit.json": "1f917a8d91752dbc71e5a91cadbaf0c9f2953c3f36bfbb00aa8cb77f23639988",
+    "README.md": "1c76cde8fc53b923f907b8bc73a1b681578fa0f024343cda0ae6b8439d955e94"
+  },
+  "mp4": {
+    "dev2_S4_H.mp4": "30b9d44bf9319b6ae8af2028ad9d4950a3e08cc74dc0af3dfb4ae7c1dd4d14bb",
+    "main6retry_S4_H.mp4": "de33c0a33e2dc7a08bff717e61a6a134d9527c2aa854ed15bbfef425bb3d2db7",
+    "main6retry_S5_H.mp4": "e11ef94658a2d2e5e092a526fb0b6c6eaf24cfadee6ec9a0129d71057ef46753"
+  },
+  "offline_tests": {
+    "B": 129,
+    "skips": 0,
+    "permissions": true,
+    "protocol": true,
+    "side_limit": true
+  },
+  "receipts": true,
+  "all_slot_hashes": true,
+  "case_count": 29,
+  "formal_count": 12,
+  "side_off_count": 2,
+  "formal_qualified_contact": 0,
+  "archive_training": {
+    "counts": {
+      "train": {
+        "cars": 105,
+        "frames": 14342,
+        "positives": 0,
+        "positive_cars": 0
+      },
+      "validation": {
+        "cars": 80,
+        "frames": 9800,
+        "positives": 0,
+        "positive_cars": 0
+      }
+    },
+    "trained": false,
+    "direction": "not observed",
+    "time": "k to k+20, preintervention"
+  },
+  "wire_replay": {
+    "n": 5797,
+    "different": 0
+  },
+  "tracking_csv_rows": 22057
+}

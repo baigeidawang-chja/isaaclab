@@ -1,0 +1,86 @@
+{
+  "main6retry": [
+    {
+      "case": "S1_H",
+      "wire_count": 600,
+      "wire_differences": 0,
+      "hu_max_error": 3.885780586188048e-16,
+      "y_count": 0,
+      "y_max_error": null,
+      "m3_count": 0,
+      "m3_max_error": null
+    },
+    {
+      "case": "S2_H",
+      "wire_count": 600,
+      "wire_differences": 0,
+      "hu_max_error": 3.885780586188048e-16,
+      "y_count": 473,
+      "y_max_error": 0.0,
+      "m3_count": 0,
+      "m3_max_error": null
+    },
+    {
+      "case": "S3_H",
+      "wire_count": 680,
+      "wire_differences": 0,
+      "hu_max_error": 8.881784197001252e-16,
+      "y_count": 6,
+      "y_max_error": 0.0,
+      "m3_count": 300,
+      "m3_max_error": 0.0
+    },
+    {
+      "case": "S4_H",
+      "wire_count": 841,
+      "wire_differences": 0,
+      "hu_max_error": 8.881784197001252e-16,
+      "y_count": 13,
+      "y_max_error": 0.0,
+      "m3_count": 0,
+      "m3_max_error": null
+    },
+    {
+      "case": "S5_H",
+      "wire_count": 769,
+      "wire_differences": 0,
+      "hu_max_error": 3.885780586188048e-16,
+      "y_count": 8,
+      "y_max_error": 0.0,
+      "m3_count": 300,
+      "m3_max_error": 0.0
+    },
+    {
+      "case": "S6_H",
+      "wire_count": 769,
+      "wire_differences": 0,
+      "hu_max_error": 3.885780586188048e-16,
+      "y_count": 8,
+      "y_max_error": 0.0,
+      "m3_count": 300,
+      "m3_max_error": 0.0
+    }
+  ],
+  "noSide": [
+    {
+      "case": "S5_no_side",
+      "wire_count": 769,
+      "wire_differences": 0,
+      "hu_max_error": 4.996003610813204e-16,
+      "y_count": 8,
+      "y_max_error": 0.0,
+      "m3_count": 300,
+      "m3_max_error": 0.0
+    },
+    {
+      "case": "S6_no_side",
+      "wire_count": 769,
+      "wire_differences": 0,
+      "hu_max_error": 4.996003610813204e-16,
+      "y_count": 8,
+      "y_max_error": 0.0,
+      "m3_count": 300,
+      "m3_max_error": 0.0
+    }
+  ]
+}

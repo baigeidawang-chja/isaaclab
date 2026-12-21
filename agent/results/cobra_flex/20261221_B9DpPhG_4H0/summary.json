@@ -1,0 +1,128 @@
+{
+  "failed": 0,
+  "groups": {
+    "A": 4,
+    "B": 4,
+    "C": 3,
+    "D": 4,
+    "E": 11,
+    "F": 10,
+    "G": 2,
+    "H": 5,
+    "I": 4,
+    "J": 2
+  },
+  "mode": "synthetic_offline",
+  "passed": 49,
+  "tests": [
+    "test_flow.ANavigation.test_bypass_takeover_recovery",
+    "test_flow.ANavigation.test_hu_alone_and_forward_close",
+    "test_flow.ANavigation.test_idle_and_zero_demand",
+    "test_flow.ATaskStart.test_leave_idle_by_explicit_new_task",
+    "test_flow.BInterrupt.test_ineligible_stop",
+    "test_flow.BInterrupt.test_quantized_pause_and_override",
+    "test_flow.BInterrupt.test_redrive_preserved_old_authority_denied",
+    "test_flow.BInterrupt.test_stale_positive_queued_after_revoke",
+    "test_flow.CReceipts.test_delay_duplicate_and_order",
+    "test_flow.CReceipts.test_forgery_origin_scope_sequence_and_time",
+    "test_flow.CReceipts.test_missing_ack_and_guard",
+    "test_flow.DPrerequisites.test_earliest_handoff",
+    "test_flow.DPrerequisites.test_evidence_and_task",
+    "test_flow.DPrerequisites.test_lost_first_zero",
+    "test_flow.DPrerequisites.test_no_pending_zero",
+    "test_flow.EDefensive.test_clear_replay",
+    "test_flow.EDefensive.test_evidence_conflicting_same_timestamp",
+    "test_flow.EDefensive.test_foreign_queue_in_navigation",
+    "test_flow.EDefensive.test_late_cancel",
+    "test_flow.EDefensive.test_receiver_error",
+    "test_flow.EDefensive.test_replaced_recovery_action",
+    "test_flow.EPermissions.test_bad_clock_drops_queue",
+    "test_flow.EPermissions.test_bad_permits",
+    "test_flow.EPermissions.test_cancel_before_acceptance",
+    "test_flow.EPermissions.test_clearance_revocation_before_dispatch",
+    "test_flow.EPermissions.test_replay_across_generations",
+    "test_flow.FContinuity.test_fault_on_bad_observation_before_dequeue",
+    "test_flow.FContinuity.test_overlap_and_signed_previous",
+    "test_flow.GConversion.test_threshold_and_malformed_probability",
+    "test_flow.GConversion.test_units_order_and_rounding",
+    "test_flow.HChains.test_cancel_before_dequeue",
+    "test_flow.HChains.test_hand_oracle_and_shift",
+    "test_flow.HChains.test_nonempty_positive_and_no_reverse_counterexamples",
+    "test_flow.HChains.test_two_vehicles_and_foreign_control",
+    "test_flow.HRecordAudit.test_all_exported_ticks",
+    "test_flow.IClosure.test_explicit_close_without_result",
+    "test_flow.IClosure.test_hold_then_reverse",
+    "test_flow.IClosure.test_timeout_never_success",
+    "test_flow.IClosure.test_zero_only_until_expiry",
+    "test_flow.JCausality.test_no_truth_inputs",
+    "test_flow.JCausality.test_prefix_is_independent_of_future_and_labels",
+    "test_history.FHistory.test_bad_inputs_are_atomic",
+    "test_history.FHistory.test_cache_age_limit",
+    "test_history.FHistory.test_cache_and_watermarks",
+    "test_history.FHistory.test_context_and_long_wait",
+    "test_history.FHistory.test_early_boundary",
+    "test_history.FHistory.test_gap_duplicate_and_foreign_scope",
+    "test_history.FHistory.test_layout_and_age",
+    "test_history.FHistory.test_unknown_is_not_a_zero_packet"
+  ],
+  "traces": {
+    "cancel": {
+      "anchor": 101,
+      "ended": "cancelled",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [],
+      "sha256": "7ad1b55d593db857e7de97c30ecb7794f5f54a4c84fe815679aab37587f4f0f1",
+      "ticks": 187
+    },
+    "close": {
+      "anchor": 101,
+      "ended": "closed",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [
+        181
+      ],
+      "sha256": "2b901b3d470e58b84a1747d41f4f6e0dbe5fa690d459db04d9c9227e77584765",
+      "ticks": 187
+    },
+    "expiry": {
+      "anchor": 101,
+      "ended": "permit_expired",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [
+        181,
+        183
+      ],
+      "sha256": "1cefbfe067781a026ef98a18a72f72a7d5bfce1e96ceac9d57117a6de9bb719f",
+      "ticks": 187
+    },
+    "missing_ack": {
+      "anchor": null,
+      "ended": null,
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 101,
+      "first_wire_diff": 102,
+      "handoff": null,
+      "reverse": [],
+      "sha256": "34bb594012f671b1d7e19e029e463f27c1bb250c6c6376d402f5af2e25d3b8ee",
+      "ticks": 187
+    }
+  },
+  "untested": 0
+}

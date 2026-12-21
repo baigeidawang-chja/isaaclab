@@ -1,0 +1,897 @@
+{
+  "baseline": {
+    "cancel": {
+      "anchor": 101,
+      "ended": "cancelled",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [],
+      "sha256": "7ad1b55d593db857e7de97c30ecb7794f5f54a4c84fe815679aab37587f4f0f1",
+      "ticks": 187
+    },
+    "close": {
+      "anchor": 101,
+      "ended": "closed",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [
+        181
+      ],
+      "sha256": "2b901b3d470e58b84a1747d41f4f6e0dbe5fa690d459db04d9c9227e77584765",
+      "ticks": 187
+    },
+    "expiry": {
+      "anchor": 101,
+      "ended": "permit_expired",
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 180,
+      "first_wire_diff": 181,
+      "handoff": 180,
+      "reverse": [
+        181,
+        183
+      ],
+      "sha256": "1cefbfe067781a026ef98a18a72f72a7d5bfce1e96ceac9d57117a6de9bb719f",
+      "ticks": 187
+    },
+    "missing_ack": {
+      "anchor": null,
+      "ended": null,
+      "event_ticks": [
+        100
+      ],
+      "first_diff": 101,
+      "first_wire_diff": 102,
+      "handoff": null,
+      "reverse": [],
+      "sha256": "34bb594012f671b1d7e19e029e463f27c1bb250c6c6376d402f5af2e25d3b8ee",
+      "ticks": 187
+    }
+  },
+  "cases": {
+    "cancel": {
+      "ack_id": "A/forward/1/ack",
+      "approaches": 1,
+      "archive_sha256": "e564ca455397e994b3ffb582bdccb014179a06eb0b0efb7d3dc8405c6541929f",
+      "back_task": "back",
+      "candidates": 22,
+      "disposition": [
+        {
+          "ack": "A/forward/1/ack",
+          "action": "MOVE",
+          "at_s": 5.0,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:100",
+          "reverse": false,
+          "revoked": false,
+          "source": "4G",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 5.05,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:101",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 9.0,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:180",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": null,
+          "at_s": 9.05,
+          "authorized": false,
+          "end": "cancelled",
+          "event": "A/forward/1",
+          "ref": "4H0:181",
+          "reverse": false,
+          "revoked": true,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": {
+        "at": 3.95,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 3.95,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav79",
+          "est79"
+        ],
+        "revision": 83,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [
+        "A/forward/1"
+      ],
+      "evidence": "PROTECTION_PENDING",
+      "handoff_s": 9.0,
+      "m3": [
+        {
+          "anchor": 101,
+          "full": 181,
+          "p": 0.8,
+          "sha256": "9ffc8094dcdb6eb0fb6fd7b9570b6a4555ac9387f349c39de3aab35b8ca81cd0",
+          "tick": 180,
+          "x": 40
+        }
+      ],
+      "marks": 1,
+      "passage": "UNKNOWN",
+      "phase_end": "cancelled",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {
+        "after_end": 2
+      },
+      "reverse_ticks": [],
+      "segments": 21,
+      "ticks": 187,
+      "updates": 313
+    },
+    "close": {
+      "ack_id": "A/forward/1/ack",
+      "approaches": 1,
+      "archive_sha256": "6501360b5602f01bcbe21dd2886fa27621dcb775b57b95d2e80cc667898ebdbf",
+      "back_task": "back",
+      "candidates": 22,
+      "disposition": [
+        {
+          "ack": "A/forward/1/ack",
+          "action": "MOVE",
+          "at_s": 5.0,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:100",
+          "reverse": false,
+          "revoked": false,
+          "source": "4G",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 5.05,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:101",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 9.0,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:180",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "R",
+          "at_s": 9.05,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:181",
+          "reverse": true,
+          "revoked": true,
+          "source": "M3",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "H",
+          "at_s": 9.1,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:182",
+          "reverse": false,
+          "revoked": true,
+          "source": "M3",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "H",
+          "at_s": 9.15,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:183",
+          "reverse": false,
+          "revoked": true,
+          "source": "M3",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": null,
+          "at_s": 9.2,
+          "authorized": false,
+          "end": "closed",
+          "event": "A/forward/1",
+          "ref": "4H0:184",
+          "reverse": false,
+          "revoked": true,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": {
+        "at": 3.95,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 3.95,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav79",
+          "est79"
+        ],
+        "revision": 83,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [
+        "A/forward/1"
+      ],
+      "evidence": "PROTECTION_PENDING",
+      "handoff_s": 9.0,
+      "m3": [
+        {
+          "anchor": 101,
+          "full": 181,
+          "p": 0.8,
+          "sha256": "9ffc8094dcdb6eb0fb6fd7b9570b6a4555ac9387f349c39de3aab35b8ca81cd0",
+          "tick": 180,
+          "x": 40
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.5,
+          "sha256": "14bf2f0211aaa5777ede0d73fbc73954a13ca8989ed068cc2ce0f3493f9e87fb",
+          "tick": 181,
+          "x": 1
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.5,
+          "sha256": "6135964bd7f571773ba88b4cec607989beb942dd353be3e3d918051ee6006765",
+          "tick": 182,
+          "x": 1
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.5,
+          "sha256": "14bf2f0211aaa5777ede0d73fbc73954a13ca8989ed068cc2ce0f3493f9e87fb",
+          "tick": 183,
+          "x": 1
+        }
+      ],
+      "marks": 1,
+      "passage": "UNKNOWN",
+      "phase_end": "closed",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {
+        "forward_frozen": 1
+      },
+      "reverse_ticks": [
+        181
+      ],
+      "segments": 24,
+      "ticks": 187,
+      "updates": 315
+    },
+    "expiry": {
+      "ack_id": "A/forward/1/ack",
+      "approaches": 1,
+      "archive_sha256": "c3275e4647f7957b518db1f0a80438a855e53940bc82544368f0c386a4cf05a5",
+      "back_task": "back",
+      "candidates": 22,
+      "disposition": [
+        {
+          "ack": "A/forward/1/ack",
+          "action": "MOVE",
+          "at_s": 5.0,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:100",
+          "reverse": false,
+          "revoked": false,
+          "source": "4G",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 5.05,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:101",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "STOP",
+          "at_s": 9.0,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:180",
+          "reverse": false,
+          "revoked": true,
+          "source": "4G",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "R",
+          "at_s": 9.05,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:181",
+          "reverse": true,
+          "revoked": true,
+          "source": "M3",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "H",
+          "at_s": 9.1,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:182",
+          "reverse": false,
+          "revoked": true,
+          "source": "M3",
+          "zero": true
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": "R",
+          "at_s": 9.15,
+          "authorized": true,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:183",
+          "reverse": true,
+          "revoked": true,
+          "source": "M3",
+          "zero": false
+        },
+        {
+          "ack": "A/forward/1/ack",
+          "action": null,
+          "at_s": 9.2,
+          "authorized": false,
+          "end": "permit_expired",
+          "event": "A/forward/1",
+          "ref": "4H0:184",
+          "reverse": false,
+          "revoked": true,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": {
+        "at": 3.95,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 3.95,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav79",
+          "est79"
+        ],
+        "revision": 83,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [
+        "A/forward/1"
+      ],
+      "evidence": "PROTECTION_PENDING",
+      "handoff_s": 9.0,
+      "m3": [
+        {
+          "anchor": 101,
+          "full": 181,
+          "p": 0.8,
+          "sha256": "9ffc8094dcdb6eb0fb6fd7b9570b6a4555ac9387f349c39de3aab35b8ca81cd0",
+          "tick": 180,
+          "x": 40
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.5,
+          "sha256": "14bf2f0211aaa5777ede0d73fbc73954a13ca8989ed068cc2ce0f3493f9e87fb",
+          "tick": 181,
+          "x": 1
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.8,
+          "sha256": "4e95bccd39ef3a5db95b511ac9d55f981e44b7238b8d6825cc53b7a729ef80f4",
+          "tick": 182,
+          "x": 1
+        },
+        {
+          "anchor": 101,
+          "full": null,
+          "p": 0.8,
+          "sha256": "1507b667f48f0ca8fb74b1748de69372f7adaedb439ebc0e83ba7a709c4dcc9f",
+          "tick": 183,
+          "x": 1
+        }
+      ],
+      "marks": 1,
+      "passage": "UNKNOWN",
+      "phase_end": "permit_expired",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {
+        "forward_frozen": 1
+      },
+      "reverse_ticks": [
+        181,
+        183
+      ],
+      "segments": 24,
+      "ticks": 187,
+      "updates": 315
+    },
+    "missing_ack": {
+      "ack_id": null,
+      "approaches": 1,
+      "archive_sha256": "3b3e9687c367fb853088b61ac527b82a2d9ce669ef5f43c244c8e8070ed7b0fa",
+      "back_task": null,
+      "candidates": 22,
+      "disposition": [
+        {
+          "ack": null,
+          "action": "MOVE",
+          "at_s": 5.0,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:100",
+          "reverse": false,
+          "revoked": false,
+          "source": "4G",
+          "zero": false
+        },
+        {
+          "ack": null,
+          "action": "STOP",
+          "at_s": 5.05,
+          "authorized": false,
+          "end": null,
+          "event": "A/forward/1",
+          "ref": "4H0:101",
+          "reverse": false,
+          "revoked": false,
+          "source": "4G",
+          "zero": true
+        }
+      ],
+      "entry": {
+        "at": 3.95,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 3.95,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav79",
+          "est79"
+        ],
+        "revision": 83,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [
+        "A/forward/1"
+      ],
+      "evidence": "PROTECTION_PENDING",
+      "handoff_s": null,
+      "m3": [],
+      "marks": 1,
+      "passage": "UNKNOWN",
+      "phase_end": null,
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {},
+      "reverse_ticks": [],
+      "segments": 21,
+      "ticks": 187,
+      "updates": 315
+    },
+    "normal": {
+      "ack_id": null,
+      "approaches": 1,
+      "archive_sha256": "a3fbd72fe1f69f600ceb41435f1cc8e1ec85502cabf0c8bd1aab2440f648d3c9",
+      "back_task": null,
+      "candidates": 0,
+      "disposition": [
+        {
+          "ack": null,
+          "action": null,
+          "at_s": 0.25,
+          "authorized": false,
+          "end": "closed",
+          "event": null,
+          "ref": "4H0:5",
+          "reverse": false,
+          "revoked": false,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": null,
+      "episodes": 0,
+      "event_ids": [],
+      "evidence": "PASS_RECORDED",
+      "handoff_s": null,
+      "m3": [],
+      "marks": 1,
+      "passage": "NORMAL_ONCE",
+      "phase_end": "closed",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {},
+      "reverse_ticks": [],
+      "segments": 5,
+      "ticks": 6,
+      "updates": 20
+    },
+    "pending": {
+      "ack_id": null,
+      "approaches": 1,
+      "archive_sha256": "265ae88f647a152d512db6e2fffbe9396596d7379d193a16afdc6fa4801a2a1a",
+      "back_task": null,
+      "candidates": 3,
+      "disposition": [
+        {
+          "ack": null,
+          "action": null,
+          "at_s": 0.25,
+          "authorized": false,
+          "end": "closed",
+          "event": null,
+          "ref": "4H0:5",
+          "reverse": false,
+          "revoked": false,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": {
+        "at": 0.0,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 0.0,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav0",
+          "est0"
+        ],
+        "revision": 4,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [],
+      "evidence": "PENDING",
+      "handoff_s": null,
+      "m3": [],
+      "marks": 1,
+      "passage": "UNKNOWN",
+      "phase_end": "closed",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {},
+      "reverse_ticks": [],
+      "segments": 5,
+      "ticks": 6,
+      "updates": 19
+    },
+    "short": {
+      "ack_id": null,
+      "approaches": 1,
+      "archive_sha256": "2be6a99555630896faee07a5d9a2b524fdcc5a86851432d8a9988d8045fa3007",
+      "back_task": null,
+      "candidates": 3,
+      "disposition": [
+        {
+          "ack": null,
+          "action": null,
+          "at_s": 0.25,
+          "authorized": false,
+          "end": "closed",
+          "event": null,
+          "ref": "4H0:5",
+          "reverse": false,
+          "revoked": false,
+          "source": null,
+          "zero": false
+        }
+      ],
+      "entry": {
+        "at": 0.0,
+        "bounds_m": [
+          1.3929200000000002,
+          1.40708
+        ],
+        "conflict": false,
+        "effective_s": 0.0,
+        "error_reason": null,
+        "front_m": 1.477,
+        "point_m": 1.4000000000000001,
+        "refs": [
+          "nav0",
+          "est0"
+        ],
+        "revision": 4,
+        "rho": 0.5
+      },
+      "episodes": 1,
+      "event_ids": [],
+      "evidence": "PASS_RECORDED",
+      "handoff_s": null,
+      "m3": [],
+      "marks": 1,
+      "passage": "ANOMALY_PASSED",
+      "phase_end": "closed",
+      "physical": {
+        "accuracy": "NOT_EVALUATED",
+        "contact": "NOT_EVALUATED",
+        "exit": "NOT_EVALUATED",
+        "hold": "NOT_EVALUATED",
+        "reentry": "NOT_EVALUATED",
+        "stopped": "NOT_EVALUATED",
+        "success": "NOT_EVALUATED",
+        "support": "NOT_EVALUATED"
+      },
+      "rejected": {},
+      "reverse_ticks": [],
+      "segments": 5,
+      "ticks": 6,
+      "updates": 20
+    }
+  },
+  "failed": 0,
+  "mode": "synthetic_offline",
+  "passed": {
+    "4H-0": 49,
+    "4H-2A": 30,
+    "joint": 13
+  },
+  "skipped": 0,
+  "tests": {
+    "4H-0": [
+      "test_flow.ANavigation.test_bypass_takeover_recovery",
+      "test_flow.ANavigation.test_hu_alone_and_forward_close",
+      "test_flow.ANavigation.test_idle_and_zero_demand",
+      "test_flow.ATaskStart.test_leave_idle_by_explicit_new_task",
+      "test_flow.BInterrupt.test_ineligible_stop",
+      "test_flow.BInterrupt.test_quantized_pause_and_override",
+      "test_flow.BInterrupt.test_redrive_preserved_old_authority_denied",
+      "test_flow.BInterrupt.test_stale_positive_queued_after_revoke",
+      "test_flow.CReceipts.test_delay_duplicate_and_order",
+      "test_flow.CReceipts.test_forgery_origin_scope_sequence_and_time",
+      "test_flow.CReceipts.test_missing_ack_and_guard",
+      "test_flow.DPrerequisites.test_earliest_handoff",
+      "test_flow.DPrerequisites.test_evidence_and_task",
+      "test_flow.DPrerequisites.test_lost_first_zero",
+      "test_flow.DPrerequisites.test_no_pending_zero",
+      "test_flow.EDefensive.test_clear_replay",
+      "test_flow.EDefensive.test_evidence_conflicting_same_timestamp",
+      "test_flow.EDefensive.test_foreign_queue_in_navigation",
+      "test_flow.EDefensive.test_late_cancel",
+      "test_flow.EDefensive.test_receiver_error",
+      "test_flow.EDefensive.test_replaced_recovery_action",
+      "test_flow.EPermissions.test_bad_clock_drops_queue",
+      "test_flow.EPermissions.test_bad_permits",
+      "test_flow.EPermissions.test_cancel_before_acceptance",
+      "test_flow.EPermissions.test_clearance_revocation_before_dispatch",
+      "test_flow.EPermissions.test_replay_across_generations",
+      "test_flow.FContinuity.test_fault_on_bad_observation_before_dequeue",
+      "test_flow.FContinuity.test_overlap_and_signed_previous",
+      "test_flow.GConversion.test_threshold_and_malformed_probability",
+      "test_flow.GConversion.test_units_order_and_rounding",
+      "test_flow.HChains.test_cancel_before_dequeue",
+      "test_flow.HChains.test_hand_oracle_and_shift",
+      "test_flow.HChains.test_nonempty_positive_and_no_reverse_counterexamples",
+      "test_flow.HChains.test_two_vehicles_and_foreign_control",
+      "test_flow.HRecordAudit.test_all_exported_ticks",
+      "test_flow.IClosure.test_explicit_close_without_result",
+      "test_flow.IClosure.test_hold_then_reverse",
+      "test_flow.IClosure.test_timeout_never_success",
+      "test_flow.IClosure.test_zero_only_until_expiry",
+      "test_flow.JCausality.test_no_truth_inputs",
+      "test_flow.JCausality.test_prefix_is_independent_of_future_and_labels",
+      "test_history.FHistory.test_bad_inputs_are_atomic",
+      "test_history.FHistory.test_cache_age_limit",
+      "test_history.FHistory.test_cache_and_watermarks",
+      "test_history.FHistory.test_context_and_long_wait",
+      "test_history.FHistory.test_early_boundary",
+      "test_history.FHistory.test_gap_duplicate_and_foreign_scope",
+      "test_history.FHistory.test_layout_and_age",
+      "test_history.FHistory.test_unknown_is_not_a_zero_packet"
+    ],
+    "4H-2A": [
+      "risk4h2a.test_geometry.GeometryTests.test_bad_bounds",
+      "risk4h2a.test_geometry.GeometryTests.test_coverage_boundaries",
+      "risk4h2a.test_geometry.GeometryTests.test_coverage_union",
+      "risk4h2a.test_geometry.GeometryTests.test_domain_and_finite_inputs",
+      "risk4h2a.test_geometry.GeometryTests.test_error_propagation",
+      "risk4h2a.test_geometry.GeometryTests.test_independent_pairs",
+      "risk4h2a.test_geometry.GeometryTests.test_invalid_segments",
+      "risk4h2a.test_geometry.GeometryTests.test_reference_and_units",
+      "risk4h2a.test_marking.LedgerTests.test_blank_and_union_on_reload",
+      "risk4h2a.test_marking.LedgerTests.test_dedup_and_conflicting_id",
+      "risk4h2a.test_marking.LedgerTests.test_incomparable_domains_and_lanes",
+      "risk4h2a.test_marking.LedgerTests.test_inference_never_counts_as_observed",
+      "risk4h2a.test_marking.LedgerTests.test_outcomes_do_not_start_approaches",
+      "risk4h2a.test_marking.LedgerTests.test_scope_interleaving",
+      "risk4h2a.test_marking.RevisionTests.test_conflicting_alternative_remains_searchable",
+      "risk4h2a.test_marking.RevisionTests.test_delayed_result_and_untrusted_task",
+      "risk4h2a.test_marking.RevisionTests.test_foreign_interleaving_does_not_change_episode_identity",
+      "risk4h2a.test_marking.RevisionTests.test_normal_requires_continuity_and_independent_result",
+      "risk4h2a.test_marking.RevisionTests.test_out_of_order_check_both_sides",
+      "risk4h2a.test_marking.RevisionTests.test_replay_after_reload",
+      "risk4h2a.test_marking.RevisionTests.test_separate_pending_fragment",
+      "risk4h2a.test_marking.TimingTests.test_aligned_series_without_hu_reset",
+      "risk4h2a.test_marking.TimingTests.test_bad_positions_do_not_fabricate_entry",
+      "risk4h2a.test_marking.TimingTests.test_estimate_domain_and_no_dry_inference",
+      "risk4h2a.test_marking.TimingTests.test_future_and_stale",
+      "risk4h2a.test_marking.TimingTests.test_no_error_basis_and_disagreeing_estimates",
+      "risk4h2a.test_marking.TimingTests.test_nonstandard_json_rejected",
+      "risk4h2a.test_marking.TimingTests.test_relocation_requires_explicit_rebase",
+      "risk4h2a.test_marking.TimingTests.test_shift_and_late_supplement",
+      "risk4h2a.test_marking.TimingTests.test_unsourced_or_unobserved_completion"
+    ],
+    "joint": [
+      "risk4h2a.test_joint.JointTests.test_conflicting_measurement_when_no_handoff",
+      "risk4h2a.test_joint.JointTests.test_control_unchanged_in_four_modes",
+      "risk4h2a.test_joint.JointTests.test_fault_and_immutable_copy",
+      "risk4h2a.test_joint.JointTests.test_hu_only",
+      "risk4h2a.test_joint.JointTests.test_identical_replay_and_archive",
+      "risk4h2a.test_joint.JointTests.test_misstop_and_later_pass",
+      "risk4h2a.test_joint.JointTests.test_no_location_at_protection",
+      "risk4h2a.test_joint.JointTests.test_original_chains_and_associations",
+      "risk4h2a.test_joint.JointTests.test_pass_and_protection_coexist",
+      "risk4h2a.test_joint.JointTests.test_prefix_and_invisible_labels",
+      "risk4h2a.test_joint.JointTests.test_protection_does_not_validate_an_unconstrained_rho",
+      "risk4h2a.test_joint.JointTests.test_reverse_task_cannot_open_new_approach",
+      "risk4h2a.test_joint.JointTests.test_without_stop"
+    ]
+  }
+}

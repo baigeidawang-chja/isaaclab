@@ -1,0 +1,139 @@
+{
+  "candidate_rows": 129,
+  "failed": 0,
+  "forks": {
+    "D0": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    },
+    "F": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    },
+    "M": {
+      "E3": [
+        271,
+        "L",
+        "NAV",
+        "UNKNOWN",
+        "OBSERVE",
+        1
+      ],
+      "E4": [
+        271,
+        "L",
+        "NAV",
+        "PENDING",
+        "OBSERVE",
+        1
+      ],
+      "first_marker": 271,
+      "first_old_control": 272
+    }
+  },
+  "inherited": {
+    "failed": 0,
+    "mode": "synthetic_offline",
+    "passed": {
+      "4H-0": 49,
+      "4H-2A": 30,
+      "joint": 13
+    },
+    "short_sha256": "2be6a99555630896faee07a5d9a2b524fdcc5a86851432d8a9988d8045fa3007",
+    "skipped": 0,
+    "summary_sha256": "be4f44bd6e5b7bb159942a0a7a2d456d5c8f71f15265057ad932fae38b43039c"
+  },
+  "inputs": {
+    "interfaces.csv": "8b11633c2f0c47ccd79d15a5ad702087d6fd9af01ee0b6fa7bee4ec68feef1b2",
+    "protocol.json": "1de3f5fc3b811a5b707354d482ef0b50de06f13a2f15cad663aae07029017d20"
+  },
+  "mode": "synthetic_offline",
+  "over_budget": 0,
+  "paired": 18,
+  "passed": {
+    "4H-0": 49,
+    "4H-2A": 30,
+    "4H-3A": 14,
+    "joint_0_2A": 13,
+    "joint_0_2A_3A": 23
+  },
+  "physical": "NOT_EVALUATED",
+  "skipped": 0,
+  "tests": {
+    "4H-3A": [
+      "explore4h3a.test_memory.MemoryTests.test_arithmetic",
+      "explore4h3a.test_memory.MemoryTests.test_baselines_ignore_evidence_for_ranking",
+      "explore4h3a.test_memory.MemoryTests.test_domain_and_time_checks",
+      "explore4h3a.test_memory.MemoryTests.test_filters_are_not_score_terms",
+      "explore4h3a.test_memory.MemoryTests.test_one_wheel_overlap_and_conflict",
+      "explore4h3a.test_memory.MemoryTests.test_query_causes_overlap_only_on_the_recorded_side",
+      "explore4h3a.test_memory.MemoryTests.test_unknown_is_not_a_safety_conclusion",
+      "explore4h3a.test_paths.PathTests.test_duplicate_and_center_relabel",
+      "explore4h3a.test_paths.PathTests.test_fail_closed_geometry_and_pose",
+      "explore4h3a.test_paths.PathTests.test_full_switch_keeps_destination_identity",
+      "explore4h3a.test_paths.PathTests.test_midpath_not_just_endpoint",
+      "explore4h3a.test_paths.PathTests.test_separate_wheel_envelope_and_steering_limits",
+      "explore4h3a.test_paths.PathTests.test_straight_hand_margins",
+      "explore4h3a.test_paths.PathTests.test_three_segments_and_four_wheels"
+    ],
+    "joint_0_2A_3A": [
+      "explore4h3a.test_approach.ApproachTests.test_identical_prefix_and_first_arrival",
+      "explore4h3a.test_approach.ApproachTests.test_independent_passage",
+      "explore4h3a.test_approach.ApproachTests.test_new_task_independent_queue_and_permission",
+      "explore4h3a.test_approach.ApproachTests.test_no_early_or_replayed_signal",
+      "explore4h3a.test_approach.ApproachTests.test_original_timing_and_model_inputs",
+      "explore4h3a.test_matrix.MatrixTests.test_E10_future_cancel_does_not_change_earlier_approval",
+      "explore4h3a.test_matrix.MatrixTests.test_E10_order_and_mirror",
+      "explore4h3a.test_matrix.MatrixTests.test_E1_E2_no_exploration",
+      "explore4h3a.test_matrix.MatrixTests.test_E3_E4_causal_fork",
+      "explore4h3a.test_matrix.MatrixTests.test_E5_budget_after_final_recovery",
+      "explore4h3a.test_matrix.MatrixTests.test_E6_prior_and_wrong_prior",
+      "explore4h3a.test_matrix.MatrixTests.test_E7_bad_and_mid_sweep",
+      "explore4h3a.test_matrix.MatrixTests.test_E8_external_confirmations_mandatory",
+      "explore4h3a.test_matrix.MatrixTests.test_E9_authority",
+      "explore4h3a.test_matrix.MatrixTests.test_E9_cancellation_precedes_every_receipt",
+      "explore4h3a.test_matrix.MatrixTests.test_duplicate_geometry_and_no_repeat",
+      "explore4h3a.test_matrix.MatrixTests.test_first_decision_is_independent_of_outcome_for_all_methods",
+      "explore4h3a.test_matrix.MatrixTests.test_no_goal_or_pass_inferred",
+      "explore4h3a.test_matrix.MatrixTests.test_no_hidden_feedback_early",
+      "explore4h3a.test_matrix.MatrixTests.test_no_recovery_bypass_or_stale_frame",
+      "explore4h3a.test_matrix.MatrixTests.test_observer_isolation",
+      "explore4h3a.test_matrix.MatrixTests.test_rear_clearance_ready_and_reverse_authority_are_required",
+      "explore4h3a.test_matrix.MatrixTests.test_reverse_example_preserves_cross_journal_conflict"
+    ]
+  },
+  "unauthorized": 0,
+  "variants": 13
+}

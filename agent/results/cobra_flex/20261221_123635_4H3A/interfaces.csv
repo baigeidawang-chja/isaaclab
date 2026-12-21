@@ -1,0 +1,6 @@
+阶段,已核实接口,只读字段,缺项和适配
+4H-0,Coordinator.step 后 adapter.snapshot,scope tick event_id sequence ack_id revoked first_zero_at authorized back_task handoff_at reverse sent_zero ended,无退净结论。独立合成上层确认退出和再停车并核对后撤关闭
+4H-0,StandIn.step 与原回放,真实 x full anchor probability 和 raw candidate queued sent denied permit,仅测试侧按调用内容核对。新任务独立协调实例和时钟偏移
+4H-2A,Journal.push 与 view,Start Location Estimate Result 及 ControlView 和 attempts sections,旧段按任务局部拍归档。全局时刻加偏移。估计只用于直线观测段
+4H-2A,"Journal.query(vehicle,route,lo,hi,as_of=...)",observed_m anomaly_m inferred_m uncovered_m hints conflicts references revision,无横向轮迹。另挂同版本同条件的显式合成测量与映射。无映射隔离
+4H-3A,上层公开输入,恢复位姿 道路 车辆几何 预算 确认与限时凭证,只给几何建议和任务消息。无底盘转向跟踪或运动执行
