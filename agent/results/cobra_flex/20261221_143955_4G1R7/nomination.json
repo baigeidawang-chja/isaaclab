@@ -1,0 +1,7392 @@
+{
+  "at": "2026-12-21T18:48:28.978611+08:00",
+  "model": null,
+  "sha": null,
+  "tests": [
+    {
+      "tag": "A02",
+      "eligible": false,
+      "rank": [
+        -3,
+        0,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        2,
+        "A"
+      ],
+      "reasons": [
+        "S05",
+        "S07",
+        "joint"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": -1
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 1
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 2,
+          "drop_um": [
+            100,
+            750
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 5,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 2,
+          "drop_um": [
+            100,
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": -1
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 2,
+          "both": 0,
+          "both_um": [],
+          "gain": 2,
+          "gain_um": [
+            100,
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            11300
+          ],
+          "net": 1
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            -6950
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 1
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -10400
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 2,
+          "drop_um": [
+            100,
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -2
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 2,
+          "drop_um": [
+            100,
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -2
+        }
+      }
+    },
+    {
+      "tag": "B02",
+      "eligible": false,
+      "rank": [
+        -4,
+        0,
+        0,
+        0,
+        -4,
+        0,
+        0,
+        2,
+        "B"
+      ],
+      "reasons": [
+        "S05"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": -1
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            750,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900
+          ],
+          "net": 1
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 1
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            750,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900
+          ],
+          "net": 1
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            750,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            -6950
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 1
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -10400
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 2,
+          "drop_um": [
+            100,
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -2
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 2,
+          "drop_um": [
+            100,
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -2
+        }
+      }
+    },
+    {
+      "tag": "C02",
+      "eligible": false,
+      "rank": [
+        -4,
+        -1,
+        0,
+        0,
+        -4,
+        -1,
+        1,
+        2,
+        "C"
+      ],
+      "reasons": [
+        "S07"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 1
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 1
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            12300
+          ],
+          "net": -1
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 5,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": -1
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            12300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "net": 1
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -10400
+          ],
+          "net": 1
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        }
+      }
+    },
+    {
+      "tag": "A04",
+      "eligible": false,
+      "rank": [
+        -2,
+        1,
+        1,
+        0,
+        -2,
+        0,
+        0,
+        4,
+        "A"
+      ],
+      "reasons": [
+        "stop",
+        "joint"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750,
+            12300
+          ],
+          "net": -1
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 4,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750,
+            12300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750,
+            12300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 5,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -10400
+          ],
+          "net": -1
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        }
+      }
+    },
+    {
+      "tag": "B04",
+      "eligible": false,
+      "rank": [
+        -3,
+        0,
+        0,
+        0,
+        -3,
+        -2,
+        0,
+        4,
+        "B"
+      ],
+      "reasons": [
+        "S05",
+        "joint"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            12300
+          ],
+          "net": 1
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -10400
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 1
+        }
+      }
+    },
+    {
+      "tag": "C04",
+      "eligible": false,
+      "rank": [
+        -4,
+        0,
+        1,
+        0,
+        -4,
+        0,
+        1,
+        4,
+        "C"
+      ],
+      "reasons": [
+        "comm_lost",
+        "comm_restart"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            -10400,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            750
+          ],
+          "net": 1
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 4,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            -10400,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            750
+          ],
+          "net": 1
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 4,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 2,
+          "gain_um": [
+            -10400,
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            750
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            12300
+          ],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 5,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -6950,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -10400
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            100
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": 1
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            100
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": 1
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 3,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": 0
+        }
+      }
+    },
+    {
+      "tag": "A08",
+      "eligible": false,
+      "rank": [
+        -3,
+        1,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        8,
+        "A"
+      ],
+      "reasons": [
+        "S05",
+        "joint",
+        "comm_lost"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": -1
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 1
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            750
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            750
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            -6950
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 1
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -10400,
+            750
+          ],
+          "net": -1
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -12300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -900,
+            100,
+            11300
+          ],
+          "net": 1
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -12300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -12300
+          ],
+          "net": -1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            -12300
+          ],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            11300
+          ],
+          "net": -1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            11300
+          ],
+          "net": -1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 3,
+          "base": 3,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        }
+      }
+    },
+    {
+      "tag": "B08",
+      "eligible": false,
+      "rank": [
+        -3,
+        0,
+        0,
+        0,
+        -3,
+        -2,
+        0,
+        8,
+        "B"
+      ],
+      "reasons": [
+        "joint"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            -900,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 6,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -10400
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            750,
+            12300
+          ],
+          "net": 0
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 5,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -10400
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            750,
+            12300
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -10400
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            750,
+            12300
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            12300
+          ],
+          "net": 0
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            12300
+          ],
+          "net": 0
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 1,
+          "both": 1,
+          "both_um": [
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "shared_hold": {
+          "n": 6,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -10400
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            750
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            11300
+          ],
+          "net": 1
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -900,
+            11300
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 1
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": -1
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        }
+      }
+    },
+    {
+      "tag": "C08",
+      "eligible": false,
+      "rank": [
+        -3,
+        0,
+        1,
+        0,
+        -3,
+        -2,
+        1,
+        8,
+        "C"
+      ],
+      "reasons": [
+        "S05",
+        "joint"
+      ],
+      "nominal": {
+        "safe": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "lost": {
+          "n": 8,
+          "base": 2,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            -900
+          ],
+          "gain": 1,
+          "gain_um": [
+            -6950
+          ],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -10400,
+            100,
+            750,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 5,
+          "both_um": [
+            -12300,
+            -10400,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 0
+        },
+        "stop": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "restart": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 8,
+          "base": 5,
+          "trial": 5,
+          "both": 4,
+          "both_um": [
+            -10400,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "B06": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "joint": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 1,
+          "drop_um": [
+            -6950
+          ],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -10400,
+            -900,
+            750
+          ],
+          "net": 0
+        },
+        "J06": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S07": {
+          "n": 8,
+          "base": 7,
+          "trial": 8,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 1
+        },
+        "S07_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 7,
+          "both": 6,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            100,
+            750,
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "S07_false": {
+          "n": 8,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "net": -1
+        },
+        "S06": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "S06_active": {
+          "n": 8,
+          "base": 6,
+          "trial": 6,
+          "both": 6,
+          "both_um": [
+            -10400,
+            -6950,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 2,
+          "neither_um": [
+            -12300,
+            -900
+          ],
+          "net": 0
+        },
+        "S06_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D": {
+          "n": 8,
+          "base": 8,
+          "trial": 8,
+          "both": 8,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "D_active": {
+          "n": 8,
+          "base": 3,
+          "trial": 3,
+          "both": 3,
+          "both_um": [
+            -10400,
+            -900,
+            750
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 5,
+          "neither_um": [
+            -12300,
+            -6950,
+            100,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "D_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 8,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300,
+            12300
+          ],
+          "net": 0
+        },
+        "S05": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_active": {
+          "n": 8,
+          "base": 8,
+          "trial": 7,
+          "both": 7,
+          "both_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            12300
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "S05_false": {
+          "n": 8,
+          "base": 0,
+          "trial": 1,
+          "both": 0,
+          "both_um": [],
+          "gain": 1,
+          "gain_um": [
+            12300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 7,
+          "neither_um": [
+            -12300,
+            -10400,
+            -6950,
+            -900,
+            100,
+            750,
+            11300
+          ],
+          "net": 1
+        },
+        "shared_hold": {
+          "n": 5,
+          "base": 2,
+          "trial": 2,
+          "both": 2,
+          "both_um": [
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -10400,
+            750
+          ],
+          "net": 0
+        }
+      },
+      "joint": {
+        "safe": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "lost": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "geometry": {
+          "n": 4,
+          "base": 4,
+          "trial": 4,
+          "both": 4,
+          "both_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "stop": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 2,
+          "drop_um": [
+            -900,
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        },
+        "restart": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "active_safe": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "B06": {
+          "n": 4,
+          "base": 2,
+          "trial": 2,
+          "both": 0,
+          "both_um": [],
+          "gain": 2,
+          "gain_um": [
+            -12300,
+            11300
+          ],
+          "drop": 2,
+          "drop_um": [
+            -900,
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": 0
+        },
+        "joint": {
+          "n": 4,
+          "base": 1,
+          "trial": 2,
+          "both": 0,
+          "both_um": [],
+          "gain": 2,
+          "gain_um": [
+            -12300,
+            11300
+          ],
+          "drop": 1,
+          "drop_um": [
+            100
+          ],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "J06": {
+          "n": 4,
+          "base": 0,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 4,
+          "neither_um": [
+            -12300,
+            -900,
+            100,
+            11300
+          ],
+          "net": 0
+        },
+        "S06": {
+          "n": 4,
+          "base": 3,
+          "trial": 4,
+          "both": 3,
+          "both_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 0,
+          "neither_um": [],
+          "net": 1
+        },
+        "S06_active": {
+          "n": 4,
+          "base": 2,
+          "trial": 3,
+          "both": 2,
+          "both_um": [
+            -12300,
+            100
+          ],
+          "gain": 1,
+          "gain_um": [
+            11300
+          ],
+          "drop": 0,
+          "drop_um": [],
+          "neither": 1,
+          "neither_um": [
+            -900
+          ],
+          "net": 1
+        },
+        "S06_false": {
+          "n": 4,
+          "base": 1,
+          "trial": 0,
+          "both": 0,
+          "both_um": [],
+          "gain": 0,
+          "gain_um": [],
+          "drop": 1,
+          "drop_um": [
+            11300
+          ],
+          "neither": 3,
+          "neither_um": [
+            -12300,
+            -900,
+            100
+          ],
+          "net": -1
+        },
+        "shared_hold": {
+          "n": 4,
+          "base": 3,
+          "trial": 2,
+          "both": 1,
+          "both_um": [
+            11300
+          ],
+          "gain": 1,
+          "gain_um": [
+            -12300
+          ],
+          "drop": 2,
+          "drop_um": [
+            -900,
+            100
+          ],
+          "neither": 0,
+          "neither_um": [],
+          "net": -1
+        }
+      }
+    }
+  ],
+  "code": {
+    "scripts/user/audit_cobra_r3.py": "bb9b94465d3507ad219e813c6351343375e49894843ad149b7658277073ad3c6",
+    "scripts/user/audit_cobra_r7.py": "65fd2983ab90f2effc56b72bb08f753c9d13624095c7ef64f92fb70f45951b80",
+    "scripts/user/baseline_cobra_r7.py": "ba758521b1035ec4dc66c50960a449e386051fd33bd5d367f55528853698c09e",
+    "scripts/user/check_cobra_r7.py": "a9261bd233c4bf1ff50735daa5efa3ce434d08234d9f040ee65a020069253fa0",
+    "scripts/user/cobra_r3_config.py": "2715cc15c7565d1b34989b527085efaa5b32277a736a80ea088cf5b91c9d26c5",
+    "scripts/user/cobra_r7_config.py": "8b2f1b1d1c03e7b75d6704da981abbc06463e5cf52ec5146c2a371511b0fd0f4",
+    "scripts/user/finalize_cobra_r3.py": "ea02a1cf3f5ee70c1fd9513e08fc007851bb1f4cb1958116243194662a6f0c8f",
+    "scripts/user/fit_cobra_r3.py": "263a49c82c839376b65ab0e4bccc6d532385031a1551d553f9a0e3f0270ad41e",
+    "scripts/user/metrics_cobra_r6.py": "8b9d93d0fe17e2909a403227ed9676bd7385c9700f390387c7d9c36913cbc026",
+    "scripts/user/plan_cobra_r7.py": "b79f5c2df3fe143ca7155d33aba95a94e6caeae297e9d801e6e5920690c9fd0a",
+    "scripts/user/plot_cobra_r3.py": "7654eee95a0ad64685d38ba8b51e5f5189eab2d7910012e0dcf8264f0d5ffad1",
+    "scripts/user/plot_cobra_r7.py": "a2b8c81adb8cf854ccca3701f2b65955a3f25a0bea231ee70a155e047f13700f",
+    "scripts/user/ppo_cobra_r3.py": "776278b968889d46a8274455e65545b5b05f8c1cc7b3e14788d7c79f2581bea2",
+    "scripts/user/ppo_cobra_r7.py": "307c121736ce83a64b617ad1586ee4bff948f1d94e3d41a5b5cd09b3cad35b0c",
+    "scripts/user/record_cobra_r3.py": "1d9ff76164a652406449d0993bda838022f75947ce3ee9f39f1131b73cdf0edd",
+    "scripts/user/report_cobra_r3.py": "60a4994542782d84ce080863f4156cf24732c1a40106ef05cbaf3760d21d5e3e",
+    "scripts/user/report_cobra_r7.py": "16cfb81da48fd050c049b103ad6886e39717371b8cfae2b639dd02c42bccb6e7",
+    "scripts/user/run_cobra_r3.py": "87faf3d7a8d4ba04007ec9b3c78e08c89d50be9b7f07a402d76f493372dcd042",
+    "scripts/user/run_cobra_r4.py": "fcd52a27d253b3c01bf89663197d6d64650815ddf551a5cc5983d18f3a19ea2e",
+    "scripts/user/run_cobra_r7.py": "1fe7b0393fb867dab1af8e8ffaad0c6c119d56851f32173fc1ca4fee831423f2",
+    "scripts/user/score_cobra_r3.py": "d427214c6871436a8e052caa0d7e550eec2348020676e92c85890c4a4adb4805",
+    "scripts/user/score_cobra_r7.py": "930cf039b4095a02314791d46743dd1825363231e080bf054b508f62f98939cf",
+    "scripts/user/seal_cobra_r3.py": "c22fe083aa5a39015b3fddaf08ea31b4041b58860e651a03ad1d53ba487c4ada",
+    "scripts/user/seal_cobra_r7.py": "36ce5ed2bd43a8b7999aa5c3b49c35107a115de1dbbbd5e3e68e098bac922b93",
+    "scripts/user/sim_cobra_r3.py": "7c638ca3599c28c2e304dd2a51b5acb5955c5b499b847b2394e2815dd96d43d8",
+    "scripts/user/sim_cobra_r7.py": "ce4abd25dfb642098ce16a6e14df0c791efd4e8679744cb4f983a555f3daca7c",
+    "scripts/user/test_cobra_r3.py": "99dd37ac32d5dfeb23522c3f062fafe7809bffefb77be1a95a62eca400a7c2a3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/axis_gru.py": "f54ba2b8cadf14c3dc90050d8dfdd36d3cea69b5ad4705c35ee2a7c2675b06b2",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination.py": "06e1ec3515859add8577d72a51e5f66801a95115b650ba84ca91f873ec84fb5a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination_env.py": "8dbfe04215accf0aad97cb761e8482d5caab4818408c32ddd0c8805c78fa63b4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/critical_passage.py": "20193e235f7328a270a81381fd3b4085f7cfe91f0e0ce3a1d33a2ecef1f7c593",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/distance_gru.py": "c71d6aee0a6693b0884368a282d733a4f23ed9122cf3388f6718053c3bb3eb56",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/grid_plan.py": "2a385402c5f7346a9d91f8bfb17f8789dbec66c4b69523d60d8500536f8b7ca9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/hybrid_gru.py": "2d6081f5cb9de715f04533f3522e9418efda4004667fe7a95188c0f536d8dac2",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol.py": "a895b9b2b307fb0f49ed4935c6b27dbfb20a8a1301a29a75b171eb5103e67dd8",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol_env.py": "0081ffcc4f2226eba7c501213f0533a9f096f4971aba3c6df12928fd665c4414",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_stop.py": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/robust_actor.py": "455c82e23c2c518f056b98fffb89ef999184937edf6b928168070e1b2925e8fc",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/robust_plan.py": "a9ff42e36bc88693cb63509c60ff4a070bd485d477a8d1d150b1f227dc1a5e1f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3"
+  },
+  "reg": "2d8c731f50d90594d46f897c5156d51c8830e2587536c51fd952620c6c91200e",
+  "stop": {
+    "A": false,
+    "B": false,
+    "C": false
+  },
+  "order": [
+    "anchor",
+    "VY",
+    "V7",
+    "reload",
+    "H1Y",
+    "H17",
+    "H2Y",
+    "H27",
+    "H3Y",
+    "H37"
+  ]
+}

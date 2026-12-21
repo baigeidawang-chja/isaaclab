@@ -1,0 +1,57 @@
+{
+  "lease": 240,
+  "isolated_test_wire": [
+    2.68082573106329,
+    2.68082573106329,
+    1.340412865531645,
+    1.340412865531645
+  ],
+  "rear_residual": -0.44041286553164494,
+  "short_exit": 0.9896993366533776,
+  "long_exit": 0.24000113016470348,
+  "anchors": [
+    {
+      "arm": "A",
+      "road": "S06",
+      "slot": 15,
+      "logit_mu_v_max": 7.105427357601002e-15,
+      "matched": 462
+    },
+    {
+      "arm": "B",
+      "road": "S06",
+      "slot": 15,
+      "logit_mu_v_max": 7.105427357601002e-15,
+      "matched": 462
+    },
+    {
+      "arm": "C",
+      "road": "S06",
+      "slot": 15,
+      "logit_mu_v_max": 7.105427357601002e-15,
+      "matched": 462
+    },
+    {
+      "arm": "A",
+      "road": "L",
+      "slot": 0,
+      "logit_mu_v_max": 1.0658141036401503e-14,
+      "matched": 974
+    },
+    {
+      "arm": "B",
+      "road": "L",
+      "slot": 0,
+      "logit_mu_v_max": 1.0658141036401503e-14,
+      "matched": 974
+    },
+    {
+      "arm": "C",
+      "road": "L",
+      "slot": 0,
+      "logit_mu_v_max": 1.0658141036401503e-14,
+      "matched": 974
+    }
+  ],
+  "ok": true
+}

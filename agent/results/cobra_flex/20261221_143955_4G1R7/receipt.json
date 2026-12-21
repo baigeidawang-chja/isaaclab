@@ -1,0 +1,273 @@
+{
+  "closed": true,
+  "at": "2026-12-21T18:54:48.684173+08:00",
+  "elapsed_s": 15293.68473482132,
+  "id": "20261221_143955_4G1R7",
+  "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r7/20261221_143955_4G1R7",
+  "reg": "2d8c731f50d90594d46f897c5156d51c8830e2587536c51fd952620c6c91200e",
+  "results": {
+    "DY": {
+      "ok": true,
+      "receipt": "dd9167fd8043baf6016b9a2c10d4207d7a1892e40f8c8160eea11a5f12a8d589"
+    },
+    "A01": {
+      "ok": true,
+      "receipt": "01c2465c0655f3836dbaec1fea6da830b1711af43a9a5d47cfcf768f21d2ca73"
+    },
+    "A02": {
+      "ok": true,
+      "receipt": "1747285604dc04aca866ab9f04cbba519efcdf5318c347f228cc0a53e0d624a7"
+    },
+    "DA02": {
+      "ok": true,
+      "receipt": "baa1489147bdf5200c88fd04ee018d3999826202bf3c95134cdbacd8330360c2"
+    },
+    "B01": {
+      "ok": true,
+      "receipt": "3e61be4f26e903a886d883ec731871d889da6947832828c77be394cb37e72d2c"
+    },
+    "B02": {
+      "ok": true,
+      "receipt": "091a28bac4fb450a45edc8f9095a2d70da77ddfcd1fbbb16d755c2a3fb9fdd17"
+    },
+    "DB02": {
+      "ok": true,
+      "receipt": "8da0199ff3ab7eacd1d1b1940c11ecccc336c2b1493b4f32525cba5bfd54bb90"
+    },
+    "C01": {
+      "ok": true,
+      "receipt": "fd4ae8b1e2660a72de9644c5e7c4c90e3dc93d01c1e108927642743b0795d31f"
+    },
+    "C02": {
+      "ok": true,
+      "receipt": "f991f172054c060aee5f45365d1f2e11a97f27f4c8b205d9db040741ebe3add6"
+    },
+    "DC02": {
+      "ok": true,
+      "receipt": "6ef86e2163b08240ce472215347322e431accc9a06f9bda598d708eb4d28a180"
+    },
+    "A03": {
+      "ok": true,
+      "receipt": "17a72e16d3bad2d86f51499ac76dcabaab7cf1e3f2fecbced76c05cea3146af9"
+    },
+    "A04": {
+      "ok": true,
+      "receipt": "b8e1dffd718ce5c73e24afff653dfc3a1a13b84f05cb58784f6c827ff8905fab"
+    },
+    "DA04": {
+      "ok": true,
+      "receipt": "47db233bc6adaad59a4e4f21f70ac3499f1ab94be48aa0735ba74cf5d1dd3d11"
+    },
+    "B03": {
+      "ok": true,
+      "receipt": "f065c82641e7a46a4ac6be06c5bf3f8955b7b1fad252dbbf875b127e2c14793b"
+    },
+    "B04": {
+      "ok": true,
+      "receipt": "a64e74b9860132fb377f54c4682e629f99ca7fa73b2f73c0d234695a9e4df660"
+    },
+    "DB04": {
+      "ok": true,
+      "receipt": "3008297c221da015f8903058ca92c46d16ef2040bfd61635737a24d358d77488"
+    },
+    "C03": {
+      "ok": true,
+      "receipt": "aae8605fef19f0f3345959d88b651d3cb7a4196d31c912453969c65fe3c83044"
+    },
+    "C04": {
+      "ok": true,
+      "receipt": "5955da720f440f557e69d19cb308b02c1d32bf3a2bc09b4347bf8a9f657c3ce4"
+    },
+    "DC04": {
+      "ok": true,
+      "receipt": "dc6ede9dc9af54963b6cb651459e953d5dd701dbdbba7c370a19f3af43186497"
+    },
+    "A05": {
+      "ok": true,
+      "receipt": "8076672f8922a1b3e69e82180293d7d4a01cf84b2823ca5757ab6fcac9449689"
+    },
+    "A06": {
+      "ok": true,
+      "receipt": "7b90a24e25dfac73e784e95a3c1c58b8afe0380cbbb80c806be0d6dc6dad5252"
+    },
+    "B05": {
+      "ok": true,
+      "receipt": "ad9e13f693b6e790d641030bad4c5ff532414bc9a949fbce751b95c22b72dc44"
+    },
+    "B06": {
+      "ok": true,
+      "receipt": "dfdc46288b5dacde6603e19b36189d7f5fd10b64456234ec7fc7afeebba92cf2"
+    },
+    "C05": {
+      "ok": true,
+      "receipt": "15e38d53982e9d189d5dbcf6093b061d5330d9666e9581546e4ee367d2f9a523"
+    },
+    "C06": {
+      "ok": true,
+      "receipt": "484ee72e1c412e1168cdda12f135e3216b25f36e20bdfec45b164a854f7f3306"
+    },
+    "A07": {
+      "ok": true,
+      "receipt": "ffe68dc46c269bc5e69cb5082da9f378a43f516c7601df08517e76adffb0733e"
+    },
+    "A08": {
+      "ok": true,
+      "receipt": "9bf121f46f69046ebbb589e7a0b6310cf2c31643e22aab0db0064f0b75f0395a"
+    },
+    "DA08": {
+      "ok": true,
+      "receipt": "a97d16797480346c28b8b03d481f8e2f615762ed604263c150834d551cfedf98"
+    },
+    "B07": {
+      "ok": true,
+      "receipt": "af6429c3a0d054a15d677fea67d18c91bc04320c33d62cfacd7f8b89cad0c7eb"
+    },
+    "B08": {
+      "ok": true,
+      "receipt": "8a93d06b4d5d76d4e5444bd8f7cd0ec724eea2ac538b185781993cfcfe1f0273"
+    },
+    "DB08": {
+      "ok": true,
+      "receipt": "b3a18e60f06c87b4963a8f2bfccf524541ccc34fd9af7b4c05482435c92121f7"
+    },
+    "C07": {
+      "ok": true,
+      "receipt": "38cb56d0aa39ec5b027134ccc0bc2f8d115c328b98b1069928b1f8655d293aea"
+    },
+    "C08": {
+      "ok": true,
+      "receipt": "ca1a761f8a60a78e08f4c87d454b9be2df364026090c2b60d7847696d722e214"
+    },
+    "DC08": {
+      "ok": true,
+      "receipt": "8d341ed9c1ad6a992bc9daa143411f631887824cce3dba98d731aadd1e4b999c"
+    }
+  },
+  "grouped_positions": {
+    "T": [
+      -3350,
+      -5700,
+      -6100,
+      -100,
+      -11150,
+      -9800,
+      -11900,
+      -10150,
+      4100,
+      6800,
+      4700,
+      5050,
+      9900,
+      8200,
+      12600,
+      9550
+    ],
+    "D": [
+      -900,
+      -6950,
+      -12300,
+      -10400,
+      100,
+      750,
+      11300,
+      12300
+    ],
+    "V": [
+      -6750,
+      -7750,
+      1700,
+      14150
+    ],
+    "H": [
+      -2350,
+      -1150,
+      -4300,
+      -8900,
+      -7350,
+      -10750,
+      2700,
+      5700,
+      300,
+      9350,
+      10200,
+      11050
+    ],
+    "commD": [
+      -900,
+      -12300,
+      100,
+      11300
+    ],
+    "commH": [
+      -2350,
+      -8900,
+      2700,
+      9350
+    ],
+    "open": [
+      -2100,
+      -5300,
+      -8300,
+      -12150,
+      6550,
+      7100,
+      14350,
+      11600,
+      -350,
+      -6400,
+      -8800,
+      -11650,
+      4250,
+      3350,
+      8350,
+      11150,
+      0,
+      -1250,
+      1250,
+      -9750,
+      9750
+    ]
+  },
+  "model": null,
+  "keep": "Y",
+  "reason": "None of nine D7 checkpoints eligible; no extra training, V7 or H7.",
+  "starts": 34,
+  "train": 1632,
+  "development": 480,
+  "steps": 144,
+  "storage_before_closure": {
+    "free": 198480691200,
+    "logical": 950316744,
+    "allocated": 955682304,
+    "at": "2026-12-21T18:54:48.684154+08:00"
+  },
+  "monitored_peak": 955682304,
+  "evidence": {
+    "axes.csv": "4d9eba3fb4784b03098038b7abb019e27e3f08511dea23710225ca53db98a21c",
+    "03_axles.png": "b9808b3e72f7b7dff19b1413391d694e0c08a71bf8bb1570e9a40faf8e79aec3",
+    "source_02_pairs.csv": "9de6c5992d0daea073a150cd1e58b102cc543dca2921e37896b111552f92c213",
+    "03_axles.pdf": "116512fd472c9c9766a0f5a65b3eda3363a35406b5bd57061cfb2af062812c07",
+    "training_cars.csv": "79d2fb770ea474dab0b3e852c4726925441f288d55429172f89ff606fd472037",
+    "01_training.pdf": "2bf6d40d25217f94d1013dcfebcecd79bf80ea3168e7901612fc6e290cafa68d",
+    "source_03_axles.csv": "dad3eac185ef36064d3ed92681d1fcd730192ee7f2b9d66823169ded1ced98a1",
+    "rates.csv": "324519f7f33adc45d45db8a147dbc66cefae2d0bf8fb8a9df0cc7176db384a68",
+    "nomination.json": "27fcb27c01696729f8221d14a19c88b4171f21b94d9b8b4193cfff504b6413c9",
+    "01_training.png": "5508c06055ae8b5d57c228b2f4c67d65f225cfed061bdfa0642e33b6604d0b24",
+    "preregistration.json": "2d8c731f50d90594d46f897c5156d51c8830e2587536c51fd952620c6c91200e",
+    "02_pairs.pdf": "c03a310b0871a2590513a48514ce20c5a3ca75e6d93e6b2e231c1f9e3b13e00d",
+    "nomination.csv": "76303c327afc87e82f01427f3d0308d93f8a291fb18f880aec9a6e086ddb6bcc",
+    "ppo.csv": "f0d656780415e82f5ca4010e22a602328eb978473461d21e9ba96b2edc6a7016",
+    "axis_distribution.csv": "05887e9592b974a30bf05c4bce41f7e34bb01a1e5c982cd4efd71ef7e0ce3190",
+    "vehicles.csv": "a0fbbb78602c1334b04cc448f711183b6e437510db1194d2f338ae0642e901bd",
+    "steps.csv": "ab01e41155321dbefa8254b06a2fe127f66213f899cadd74003f9ba3f3a15fa4",
+    "positions.csv": "739c40dd6360ac9802958808739aaa07065f39569ce4404704bf8441362f2cf3",
+    "tests.json": "5d3df14e54132d25685bbf4b4075fb48fdb4c9e8c05a11de497d21b07cb8ca3f",
+    "models.csv": "41d2f8461fd6df7daba7bd6884a8b23f6a7bbc8d35595d6117fbd28097100a70",
+    "paired_changes.csv": "414f0f001768df98c559a1ed13ad72b410dd4ff47c907c74feb8df77fef9fa4a",
+    "launch_index.csv": "a7163bbb432b7219bba437a7cc6c034fe187a7a77e7898d076291db92f0ce903",
+    "reward_distribution.csv": "4a768c7075db6c04cc68990d7988443e0fd605e63c3f4f2a198f7616f0aabc5c",
+    "02_pairs.png": "5b518a19d25b8d0669472044af9547879715a499f295b6d029a0e5ab513f89c6",
+    "replay.csv": "641c3def17e17ed35406fed93c2200ae1932e2a67421ad70c56df1651a3d5e87",
+    "source_01_training.csv": "e023027f7801397b1dcf630c482e6bc48eeb307a47f0cdd8f32a9d501eb2907c"
+  }
+}
