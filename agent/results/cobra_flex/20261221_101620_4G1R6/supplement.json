@@ -1,0 +1,305 @@
+{
+  "one_supplement": true,
+  "count": 88,
+  "prior": 61,
+  "reason": "A new unsafe and short losses, matched safe hold failures; restart B from Y",
+  "plan": [
+    [
+      "repairY",
+      "baseB",
+      [
+        [
+          -6400,
+          "L",
+          "nominal",
+          [
+            [
+              140,
+              "s m taper"
+            ],
+            [
+              142,
+              "s m"
+            ]
+          ]
+        ],
+        [
+          -8800,
+          "L",
+          "nominal",
+          [
+            [
+              139,
+              "m taper ms"
+            ],
+            [
+              140,
+              "s"
+            ]
+          ]
+        ],
+        [
+          4250,
+          "L",
+          "nominal",
+          [
+            [
+              139,
+              "m taper ms"
+            ],
+            [
+              140,
+              "s"
+            ]
+          ]
+        ],
+        [
+          -11650,
+          "L",
+          "nominal",
+          [
+            [
+              141,
+              "m taper ms"
+            ],
+            [
+              142,
+              "s"
+            ]
+          ]
+        ],
+        [
+          -350,
+          "L",
+          "nominal",
+          [
+            [
+              142,
+              "s m taper"
+            ],
+            [
+              144,
+              "s m"
+            ]
+          ]
+        ],
+        [
+          11150,
+          "L",
+          "nominal",
+          [
+            [
+              138,
+              "s m taper"
+            ],
+            [
+              140,
+              "s m"
+            ]
+          ]
+        ],
+        [
+          3350,
+          "L",
+          "nominal",
+          [
+            [
+              139,
+              "s m taper"
+            ],
+            [
+              141,
+              "s m"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "repairSA",
+      "superA",
+      [
+        [
+          -5300,
+          "L",
+          "nominal",
+          [
+            [
+              140,
+              "s m ms"
+            ],
+            [
+              142,
+              "s m taper"
+            ]
+          ]
+        ],
+        [
+          -1250,
+          "S06",
+          "nominal",
+          [
+            [
+              140,
+              "m go up"
+            ],
+            [
+              141,
+              "m go up"
+            ]
+          ]
+        ],
+        [
+          -1250,
+          "S07",
+          "nominal",
+          [
+            [
+              142,
+              "m go up"
+            ]
+          ]
+        ],
+        [
+          0,
+          "S07",
+          "nominal",
+          [
+            [
+              143,
+              "up m"
+            ],
+            [
+              144,
+              "m go gentle"
+            ]
+          ]
+        ],
+        [
+          -1250,
+          "L",
+          "nominal",
+          [
+            [
+              138,
+              "m ms taper"
+            ]
+          ]
+        ],
+        [
+          0,
+          "L",
+          "nominal",
+          [
+            [
+              141,
+              "m ms taper"
+            ]
+          ]
+        ],
+        [
+          6550,
+          "L",
+          "nominal",
+          [
+            [
+              140,
+              "m ms taper"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "repairComm",
+      "commSA",
+      [
+        [
+          6550,
+          "L",
+          "delay",
+          [
+            [
+              139,
+              "s m taper"
+            ],
+            [
+              141,
+              "s m ms"
+            ]
+          ]
+        ],
+        [
+          -8300,
+          "L",
+          "delay",
+          [
+            [
+              141,
+              "s m taper"
+            ],
+            [
+              143,
+              "s m ms"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "repairB",
+      "firstB",
+      [
+        [
+          -6400,
+          "L",
+          "nominal",
+          [
+            [
+              140,
+              "s m taper"
+            ]
+          ]
+        ],
+        [
+          8350,
+          "L",
+          "nominal",
+          [
+            [
+              136,
+              "m taper ms"
+            ]
+          ]
+        ],
+        [
+          -8800,
+          "S06",
+          "nominal",
+          [
+            [
+              143,
+              "m go up"
+            ],
+            [
+              144,
+              "m go gentle"
+            ]
+          ]
+        ],
+        [
+          3350,
+          "L",
+          "nominal",
+          [
+            [
+              140,
+              "s m taper"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "time": "2026-12-21T11:27:03.335579+08:00"
+}

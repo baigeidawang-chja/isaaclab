@@ -1,0 +1,1577 @@
+{
+  "at": "2026-12-21T12:41:51.172233+08:00",
+  "candidates": [
+    "fitB/trained.pt"
+  ],
+  "hashes": {
+    "frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+    "frozenR5/policy.pt": "2ac08d7ab3954a4817d9d3967630a6533b0b64aa3827e5aceb6009eb037750ee",
+    "fitB/trained.pt": "f680b5d2a6329f94a7470e28d4e42c6263646b23a298cc66c4cd425ca997833e"
+  },
+  "code": {
+    "scripts/user/audit_cobra_r3.py": "bb9b94465d3507ad219e813c6351343375e49894843ad149b7658277073ad3c6",
+    "scripts/user/audit_cobra_r4.py": "5b361e8fd0f2ec1f5de6ce33ba44e3a63053347e4c24c5a86a4d8f9fd27f0ceb",
+    "scripts/user/audit_cobra_r5.py": "97d03287a1f40fceb84d8863ee3396a2093040957f2e25f65deda64f2923ae9e",
+    "scripts/user/audit_cobra_r6.py": "3e8954017f2ba52910c14a1c4683bd4bb6b7065d7e3c0f0e26d55be1ccecfeec",
+    "scripts/user/check_cobra_r4.py": "0fe14fcc86145aee59a6a3c050b628fc69b8ced61b6f3e358c0ffddc243ec3bb",
+    "scripts/user/check_cobra_r5.py": "cae0aee05e1cefb9a6dc03b885f974b14eaaf2c73ec12ae31700c3127bf37cf6",
+    "scripts/user/check_cobra_r6.py": "8914a500a43843d61cb9980d81aa381e6c3e6834cef0f8598d1c45a8afc7dd3c",
+    "scripts/user/cobra_r3_config.py": "2715cc15c7565d1b34989b527085efaa5b32277a736a80ea088cf5b91c9d26c5",
+    "scripts/user/cobra_r4_config.py": "d631150f9d0429a58ac0a272620cd591b5e3202c6571fdaf053362761df28506",
+    "scripts/user/cobra_r5_config.py": "8a04182f37c11672f2a37f38271316848b0e12c92c2671c3dc0ac1ce0a80a909",
+    "scripts/user/cobra_r6_config.py": "808a29244e2cf058fd472ebd1fbbd71b5461ab2d17b0a1df5cc5b481031300e1",
+    "scripts/user/data_cobra_r4.py": "18e14711f319d442e0f5bd1930cf906e2e136f1eb017019bdd4159bbf3776070",
+    "scripts/user/data_cobra_r5.py": "500efed77413a229934b3646d2f4409f098ac15f7151495a2374dc0f5497c9ff",
+    "scripts/user/data_cobra_r6.py": "de29466a2521ed4a25bcb02f4147f68be26bbb84be9f2300e1970b10cd527755",
+    "scripts/user/evidence_cobra_r6.py": "92bc24ff577c486d28054c1fcef2d23729e43adf35734c25e1d6935296b69047",
+    "scripts/user/finalize_cobra_r3.py": "ea02a1cf3f5ee70c1fd9513e08fc007851bb1f4cb1958116243194662a6f0c8f",
+    "scripts/user/finalize_cobra_r4.py": "bb00a49c1c13626c05c3d54323de360990c509ec15cd0548b68005690538b3bb",
+    "scripts/user/finalize_cobra_r5.py": "c0effc027bbaad06e3eb3e5237e4abcbf051757d7f19b82c7db1efae9f7f708c",
+    "scripts/user/finalize_cobra_r6.py": "aafa4083c154b86b345ec6f383eaf475172a1033828929f3aa56ce82ba904baf",
+    "scripts/user/fit_cobra_r3.py": "263a49c82c839376b65ab0e4bccc6d532385031a1551d553f9a0e3f0270ad41e",
+    "scripts/user/fit_cobra_r4.py": "b0bb80d8772107db3656a3c3489878e6cbbab5eb14760e6bbd3c6f4165f3a956",
+    "scripts/user/fit_cobra_r5.py": "3f0ef3895277469fd7614ebbb9ce3341af6aa8f538dbe5a9f8dde653670b145b",
+    "scripts/user/fit_cobra_r6.py": "c00626c4043f862fea247e36f989501cfa80485e258d03928d38159343b099b7",
+    "scripts/user/metrics_cobra_r6.py": "8b9d93d0fe17e2909a403227ed9676bd7385c9700f390387c7d9c36913cbc026",
+    "scripts/user/plan_cobra_r5.py": "ccdd965f59542fb0b8512b7fb2925e5f02da232159fc245c6262299389023425",
+    "scripts/user/plan_cobra_r6.py": "64ed07596da1e56ec880dc6ff72384dedfe58debf874abad6032d983f32d3bbe",
+    "scripts/user/plot_cobra_r3.py": "7654eee95a0ad64685d38ba8b51e5f5189eab2d7910012e0dcf8264f0d5ffad1",
+    "scripts/user/plot_cobra_r4.py": "fa962975125ecdd2b030bfcc9a454c64268a3474e7267207f839a60fe7085ef0",
+    "scripts/user/plot_cobra_r5.py": "bf82a5df576f7604e0434f522341c95d50170841a809ee8c450776d0f39f23e4",
+    "scripts/user/plot_cobra_r6.py": "ef204eb63ad0770524fb0ff7543ad2e745c8656c35e27b5f1a61a73b8027ba2b",
+    "scripts/user/policy_cobra_r6.py": "1058d95e31f588b8ad6ddd401ab6e72f0e4b4a71376f4f45ca4ae94f909da34f",
+    "scripts/user/ppo_cobra_r3.py": "776278b968889d46a8274455e65545b5b05f8c1cc7b3e14788d7c79f2581bea2",
+    "scripts/user/ppo_cobra_r5.py": "f3c97541e6dda8adeea081751ca83021fc545c403b9e76d645d1a9d90c773802",
+    "scripts/user/ppo_cobra_r6.py": "a3034f6f2e4c76a2eb7b9123d3a675533dbe2acf77e5c98c5360eeebecb64690",
+    "scripts/user/record_cobra_r3.py": "1d9ff76164a652406449d0993bda838022f75947ce3ee9f39f1131b73cdf0edd",
+    "scripts/user/report_cobra_r3.py": "60a4994542782d84ce080863f4156cf24732c1a40106ef05cbaf3760d21d5e3e",
+    "scripts/user/report_cobra_r4.py": "e3cd02443d069f273d9ef4bd65b74fbebebfb2cdb4a092ac22021a35062f263a",
+    "scripts/user/report_cobra_r5.py": "518553866cec368219c13339146774578b3d470441bbd4bf782a30ac048447f3",
+    "scripts/user/report_cobra_r6.py": "a5a5d38a2b04f2b63c1286f2c259652d0cc9c1779ad79f8474062d47fc47ace5",
+    "scripts/user/rollback_cobra_r4.py": "c7fdcd6c67538a810073bea6514aae094ab90f0f7cb3fb394f7900180cb5fae5",
+    "scripts/user/run_cobra_r3.py": "87faf3d7a8d4ba04007ec9b3c78e08c89d50be9b7f07a402d76f493372dcd042",
+    "scripts/user/run_cobra_r4.py": "fcd52a27d253b3c01bf89663197d6d64650815ddf551a5cc5983d18f3a19ea2e",
+    "scripts/user/run_cobra_r5.py": "ba48847927fd43a8e6231c00cb603b7f0a9e4563d439888f13887f38284cdc3f",
+    "scripts/user/run_cobra_r6.py": "ef01ea200f1177af5350e889f4d5a66c549731ba43699ce6120b9cbe356125d4",
+    "scripts/user/score_cobra_r3.py": "d427214c6871436a8e052caa0d7e550eec2348020676e92c85890c4a4adb4805",
+    "scripts/user/seal_cobra_r3.py": "c22fe083aa5a39015b3fddaf08ea31b4041b58860e651a03ad1d53ba487c4ada",
+    "scripts/user/seal_cobra_r4.py": "6905444d4b944352e68a794ff6732f66eb06efff48d4652d1eac5d5cedf72b44",
+    "scripts/user/seal_cobra_r5.py": "7c9ff5b5c55f79306aa35963539a6f72a3bed57dff7e29ca347eb1b07ba3a857",
+    "scripts/user/seal_cobra_r6.py": "c1f0ba3fd1f5082e0cc9bdeebe50282611ea3b1fd62522ee5270ae2897da0662",
+    "scripts/user/sim_cobra_r3.py": "7c638ca3599c28c2e304dd2a51b5acb5955c5b499b847b2394e2815dd96d43d8",
+    "scripts/user/sim_cobra_r4.py": "66944b0ecc5d7ae94e08ebbafbaafe0cebe0a8d8b1b8ef90faa442c4bca19129",
+    "scripts/user/sim_cobra_r5.py": "6f62c94aacfb2ec0ff8ad1340d549bbce6fbd6f0ebe6418d7caaf53390035d04",
+    "scripts/user/sim_cobra_r6.py": "5b9a9e36347a9248269767d1aa2118a73a3f9c44fe3a14ab96edaf804f98bd61",
+    "scripts/user/test_cobra_r3.py": "99dd37ac32d5dfeb23522c3f062fafe7809bffefb77be1a95a62eca400a7c2a3",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/actuator.py": "8833639460557590cde962ae6d1222851867babca5a45fa76d9735b19764f0ef",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination.py": "06e1ec3515859add8577d72a51e5f66801a95115b650ba84ca91f873ec84fb5a",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/coordination_env.py": "8dbfe04215accf0aad97cb761e8482d5caab4818408c32ddd0c8805c78fa63b4",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/critical_passage.py": "20193e235f7328a270a81381fd3b4085f7cfe91f0e0ce3a1d33a2ecef1f7c593",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/distance_gru.py": "c71d6aee0a6693b0884368a282d733a4f23ed9122cf3388f6718053c3bb3eb56",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/grid_plan.py": "2a385402c5f7346a9d91f8bfb17f8789dbec66c4b69523d60d8500536f8b7ca9",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/hybrid_gru.py": "2d6081f5cb9de715f04533f3522e9418efda4004667fe7a95188c0f536d8dac2",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol.py": "a895b9b2b307fb0f49ed4935c6b27dbfb20a8a1301a29a75b171eb5103e67dd8",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/patrol_env.py": "0081ffcc4f2226eba7c501213f0533a9f096f4971aba3c6df12928fd665c4414",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/protocol.py": "d4a7977f11bab1acf6810b3eea670d650368f392c425bc40e75859dca53e34c0",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/review_servo.py": "4221488f767ababe92033cecc6398cbb959d5a21697457ab7c8db752dc47c40d",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/risk_stop.py": "1c7523cafdd68dc32858031ed264faa4ab47e26e3aa6d9f950bb9c2365f2ac12",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/robust_actor.py": "455c82e23c2c518f056b98fffb89ef999184937edf6b928168070e1b2925e8fc",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/robust_plan.py": "a9ff42e36bc88693cb63509c60ff4a070bd485d477a8d1d150b1f227dc1a5e1f",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/timed_feedback.py": "c7d311b8734498145b05daa9959d7e8ec2bcb3b93e25dfd6db7e19d464cd87d3"
+  },
+  "rule": "R6 section 5.1 exclusions then prefer S06 and safe 4/4, autonomous joint, shared-safe hold gain, stops, B06, joint-clock autonomous joint, min margin, less D slowdown, supervised, nomination",
+  "registry": "afcd515c7b518f58937a6f5fb6f82879bef98a325a51cd416f1d88e8bfff0011",
+  "batches": {
+    "VY": {
+      "kind": "validate",
+      "model": "frozenY/policy.pt",
+      "cases": [
+        {
+          "um": 10050,
+          "road": "S06"
+        },
+        {
+          "um": -650,
+          "road": "S05"
+        },
+        {
+          "um": 5600,
+          "road": "D"
+        },
+        {
+          "um": -7950,
+          "road": "S07"
+        },
+        {
+          "um": 10050,
+          "road": "L"
+        },
+        {
+          "um": 10050,
+          "road": "S07"
+        },
+        {
+          "um": 5600,
+          "road": "S05"
+        },
+        {
+          "um": -650,
+          "road": "D"
+        },
+        {
+          "um": -650,
+          "road": "L"
+        },
+        {
+          "um": 5600,
+          "road": "S06"
+        },
+        {
+          "um": 10050,
+          "road": "D"
+        },
+        {
+          "um": -7950,
+          "road": "S05"
+        },
+        {
+          "um": 5600,
+          "road": "S07"
+        },
+        {
+          "um": -650,
+          "road": "S06"
+        },
+        {
+          "um": 5600,
+          "road": "L"
+        },
+        {
+          "um": -7950,
+          "road": "D"
+        },
+        {
+          "um": 10050,
+          "road": "S05"
+        },
+        {
+          "um": -7950,
+          "road": "L"
+        },
+        {
+          "um": -650,
+          "road": "S07"
+        },
+        {
+          "um": -7950,
+          "road": "S06"
+        },
+        {
+          "um": 5600,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 10050,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 10050,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 5600,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        }
+      ]
+    },
+    "V0": {
+      "kind": "validate",
+      "model": "fitB/trained.pt",
+      "cases": [
+        {
+          "um": 10050,
+          "road": "S06"
+        },
+        {
+          "um": -650,
+          "road": "S05"
+        },
+        {
+          "um": 5600,
+          "road": "D"
+        },
+        {
+          "um": -7950,
+          "road": "S07"
+        },
+        {
+          "um": 10050,
+          "road": "L"
+        },
+        {
+          "um": 10050,
+          "road": "S07"
+        },
+        {
+          "um": 5600,
+          "road": "S05"
+        },
+        {
+          "um": -650,
+          "road": "D"
+        },
+        {
+          "um": -650,
+          "road": "L"
+        },
+        {
+          "um": 5600,
+          "road": "S06"
+        },
+        {
+          "um": 10050,
+          "road": "D"
+        },
+        {
+          "um": -7950,
+          "road": "S05"
+        },
+        {
+          "um": 5600,
+          "road": "S07"
+        },
+        {
+          "um": -650,
+          "road": "S06"
+        },
+        {
+          "um": 5600,
+          "road": "L"
+        },
+        {
+          "um": -7950,
+          "road": "D"
+        },
+        {
+          "um": 10050,
+          "road": "S05"
+        },
+        {
+          "um": -7950,
+          "road": "L"
+        },
+        {
+          "um": -650,
+          "road": "S07"
+        },
+        {
+          "um": -7950,
+          "road": "S06"
+        },
+        {
+          "um": 5600,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 10050,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 10050,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 5600,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        }
+      ]
+    },
+    "reload6": {
+      "kind": "reload",
+      "model": null,
+      "cases": [
+        {
+          "um": 0,
+          "road": "S06"
+        },
+        {
+          "um": 0,
+          "road": "L"
+        }
+      ]
+    },
+    "H1Y": {
+      "kind": "held",
+      "model": "frozenY/policy.pt",
+      "cases": [
+        {
+          "um": 4550,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "L"
+        },
+        {
+          "um": 4950,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S06"
+        },
+        {
+          "um": 4950,
+          "road": "D"
+        },
+        {
+          "um": -1600,
+          "road": "S05"
+        },
+        {
+          "um": -6600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S06"
+        },
+        {
+          "um": 7300,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "S06"
+        },
+        {
+          "um": -6600,
+          "road": "S05"
+        },
+        {
+          "um": -1600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S07"
+        },
+        {
+          "um": 4950,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "L"
+        },
+        {
+          "um": -6600,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S07"
+        },
+        {
+          "um": -6600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "L"
+        },
+        {
+          "um": 7300,
+          "road": "D"
+        },
+        {
+          "um": -6600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "D"
+        },
+        {
+          "um": -5650,
+          "road": "L"
+        },
+        {
+          "um": -1600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "S06"
+        }
+      ]
+    },
+    "H1R5": {
+      "kind": "held",
+      "model": "frozenR5/policy.pt",
+      "cases": [
+        {
+          "um": 4550,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "L"
+        },
+        {
+          "um": 4950,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S06"
+        },
+        {
+          "um": 4950,
+          "road": "D"
+        },
+        {
+          "um": -1600,
+          "road": "S05"
+        },
+        {
+          "um": -6600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S06"
+        },
+        {
+          "um": 7300,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "S06"
+        },
+        {
+          "um": -6600,
+          "road": "S05"
+        },
+        {
+          "um": -1600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S07"
+        },
+        {
+          "um": 4950,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "L"
+        },
+        {
+          "um": -6600,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S07"
+        },
+        {
+          "um": -6600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "L"
+        },
+        {
+          "um": 7300,
+          "road": "D"
+        },
+        {
+          "um": -6600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "D"
+        },
+        {
+          "um": -5650,
+          "road": "L"
+        },
+        {
+          "um": -1600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "S06"
+        }
+      ]
+    },
+    "H1R6": {
+      "kind": "held",
+      "model": null,
+      "cases": [
+        {
+          "um": 4550,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "L"
+        },
+        {
+          "um": 4950,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S06"
+        },
+        {
+          "um": 4950,
+          "road": "D"
+        },
+        {
+          "um": -1600,
+          "road": "S05"
+        },
+        {
+          "um": -6600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S06"
+        },
+        {
+          "um": 7300,
+          "road": "S07"
+        },
+        {
+          "um": -1600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "S06"
+        },
+        {
+          "um": -6600,
+          "road": "S05"
+        },
+        {
+          "um": -1600,
+          "road": "L"
+        },
+        {
+          "um": -5650,
+          "road": "S07"
+        },
+        {
+          "um": 4950,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "L"
+        },
+        {
+          "um": -6600,
+          "road": "S06"
+        },
+        {
+          "um": 4550,
+          "road": "S05"
+        },
+        {
+          "um": 4550,
+          "road": "S07"
+        },
+        {
+          "um": -6600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "L"
+        },
+        {
+          "um": 7300,
+          "road": "D"
+        },
+        {
+          "um": -6600,
+          "road": "S07"
+        },
+        {
+          "um": -5650,
+          "road": "D"
+        },
+        {
+          "um": -5650,
+          "road": "L"
+        },
+        {
+          "um": -1600,
+          "road": "D"
+        },
+        {
+          "um": 7300,
+          "road": "S05"
+        },
+        {
+          "um": 4950,
+          "road": "S06"
+        }
+      ]
+    },
+    "H2Y": {
+      "kind": "held",
+      "model": "frozenY/policy.pt",
+      "cases": [
+        {
+          "um": 11400,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "L"
+        },
+        {
+          "um": 14100,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S06"
+        },
+        {
+          "um": 14100,
+          "road": "D"
+        },
+        {
+          "um": -13650,
+          "road": "S05"
+        },
+        {
+          "um": -9450,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S06"
+        },
+        {
+          "um": 13150,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "S06"
+        },
+        {
+          "um": -9450,
+          "road": "S05"
+        },
+        {
+          "um": -13650,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S07"
+        },
+        {
+          "um": 14100,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "L"
+        },
+        {
+          "um": -9450,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S07"
+        },
+        {
+          "um": -9450,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "L"
+        },
+        {
+          "um": 13150,
+          "road": "D"
+        },
+        {
+          "um": -9450,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "D"
+        },
+        {
+          "um": -7650,
+          "road": "L"
+        },
+        {
+          "um": -13650,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "S06"
+        }
+      ]
+    },
+    "H2R5": {
+      "kind": "held",
+      "model": "frozenR5/policy.pt",
+      "cases": [
+        {
+          "um": 11400,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "L"
+        },
+        {
+          "um": 14100,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S06"
+        },
+        {
+          "um": 14100,
+          "road": "D"
+        },
+        {
+          "um": -13650,
+          "road": "S05"
+        },
+        {
+          "um": -9450,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S06"
+        },
+        {
+          "um": 13150,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "S06"
+        },
+        {
+          "um": -9450,
+          "road": "S05"
+        },
+        {
+          "um": -13650,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S07"
+        },
+        {
+          "um": 14100,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "L"
+        },
+        {
+          "um": -9450,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S07"
+        },
+        {
+          "um": -9450,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "L"
+        },
+        {
+          "um": 13150,
+          "road": "D"
+        },
+        {
+          "um": -9450,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "D"
+        },
+        {
+          "um": -7650,
+          "road": "L"
+        },
+        {
+          "um": -13650,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "S06"
+        }
+      ]
+    },
+    "H2R6": {
+      "kind": "held",
+      "model": null,
+      "cases": [
+        {
+          "um": 11400,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "L"
+        },
+        {
+          "um": 14100,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S06"
+        },
+        {
+          "um": 14100,
+          "road": "D"
+        },
+        {
+          "um": -13650,
+          "road": "S05"
+        },
+        {
+          "um": -9450,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S06"
+        },
+        {
+          "um": 13150,
+          "road": "S07"
+        },
+        {
+          "um": -13650,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "S06"
+        },
+        {
+          "um": -9450,
+          "road": "S05"
+        },
+        {
+          "um": -13650,
+          "road": "L"
+        },
+        {
+          "um": -7650,
+          "road": "S07"
+        },
+        {
+          "um": 14100,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "L"
+        },
+        {
+          "um": -9450,
+          "road": "S06"
+        },
+        {
+          "um": 11400,
+          "road": "S05"
+        },
+        {
+          "um": 11400,
+          "road": "S07"
+        },
+        {
+          "um": -9450,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "L"
+        },
+        {
+          "um": 13150,
+          "road": "D"
+        },
+        {
+          "um": -9450,
+          "road": "S07"
+        },
+        {
+          "um": -7650,
+          "road": "D"
+        },
+        {
+          "um": -7650,
+          "road": "L"
+        },
+        {
+          "um": -13650,
+          "road": "D"
+        },
+        {
+          "um": 13150,
+          "road": "S05"
+        },
+        {
+          "um": 14100,
+          "road": "S06"
+        }
+      ]
+    },
+    "TY": {
+      "kind": "held",
+      "model": "frozenY/policy.pt",
+      "cases": [
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        }
+      ]
+    },
+    "TR5": {
+      "kind": "held",
+      "model": "frozenR5/policy.pt",
+      "cases": [
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        }
+      ]
+    },
+    "TR6": {
+      "kind": "held",
+      "model": null,
+      "cases": [
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": 14100,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -5650,
+          "road": "S06",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": 14100,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        },
+        {
+          "um": 4950,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.0,
+          "phase": 0.25
+        },
+        {
+          "um": -7650,
+          "road": "S06",
+          "delay": 0.01,
+          "phase": 0.0
+        },
+        {
+          "um": -7650,
+          "road": "L",
+          "delay": 0.01,
+          "phase": 0.25
+        }
+      ]
+    }
+  },
+  "anchors": [
+    "anchor0"
+  ]
+}

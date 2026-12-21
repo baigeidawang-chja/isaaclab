@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-21T12:55:38.433242+08:00",
+  "model": null,
+  "scores": {
+    "fitB/trained.pt": [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      88.89878988265993,
+      278,
+      0,
+      0
+    ]
+  },
+  "stages": [
+    "VY",
+    "V0"
+  ],
+  "qualified": false,
+  "anchor": null,
+  "pool": "d15f2ae72da0626fb7b7d703ee92dc0bc2842b4829243db7a2bc83d73b0e0249"
+}

@@ -1,0 +1,112 @@
+{
+  "closure": {
+    "closed": true,
+    "at": "2026-12-21T12:58:52.876531+08:00",
+    "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6",
+    "start_unix": 1797819380.0,
+    "model": null,
+    "sha": null,
+    "manifest": "26b4d25baa70b47b980d45662ce1cf639346da66c7d8b2b4c664a9d0683ac695",
+    "reserve_final": 8388608,
+    "seconds_left": 11847.074530515005
+  },
+  "logical_bytes": 3716417217,
+  "allocated_bytes": 3718871040,
+  "start_free": 203155247104,
+  "end_free": 199436394496,
+  "volume_delta": 3718852608,
+  "controlled_sampled_peak": 3718871040,
+  "conservative_upper": 5264456192,
+  "registered_limit": 8589934592,
+  "external_history_hashes_match": true,
+  "model_hash": null,
+  "grouped_positions": {
+    "A": [
+      -2100,
+      -5300,
+      -8300,
+      -12150,
+      6550,
+      7100,
+      14350,
+      11600
+    ],
+    "B": [
+      -350,
+      -6400,
+      -8800,
+      -11650,
+      4250,
+      3350,
+      8350,
+      11150
+    ],
+    "V": [
+      -650,
+      -7950,
+      5600,
+      10050
+    ],
+    "H": [
+      -5650,
+      4950,
+      -6600,
+      7300,
+      -1600,
+      4550,
+      -7650,
+      14100,
+      -9450,
+      13150,
+      -13650,
+      11400
+    ],
+    "comm": [
+      -5650,
+      -7650,
+      4950,
+      14100
+    ],
+    "commA": [
+      -2100,
+      -8300,
+      6550,
+      14350
+    ],
+    "fixed": [
+      0,
+      -1250,
+      1250,
+      -9750,
+      9750
+    ]
+  },
+  "held_vehicle_count": 0,
+  "gate": {
+    "at": "2026-12-21T12:55:38.433242+08:00",
+    "model": null,
+    "scores": {
+      "fitB/trained.pt": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        88.89878988265993,
+        278,
+        0,
+        0
+      ]
+    },
+    "stages": [
+      "VY",
+      "V0"
+    ],
+    "qualified": false,
+    "anchor": null,
+    "pool": "d15f2ae72da0626fb7b7d703ee92dc0bc2842b4829243db7a2bc83d73b0e0249"
+  },
+  "reload": null
+}

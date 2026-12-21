@@ -1,0 +1,15 @@
+{
+  "files": {
+    "preregistration": "afcd515c7b518f58937a6f5fb6f82879bef98a325a51cd416f1d88e8bfff0011",
+    "supplement": "00f62ec81a2a149671871a90e10a17c36e3d1d27cdf2adc2f0cc34a61e52e6b6",
+    "roundA": "481d1582f201e7a24cd59e55633825ce758a81b96111acb3a4f44f7280c224eb",
+    "candidates": "d15f2ae72da0626fb7b7d703ee92dc0bc2842b4829243db7a2bc83d73b0e0249",
+    "winner": "ddada58acf926bc6cb1074bee2c41dbc4357369d36092c8c18d4748fd429ab6e",
+    "development": "f2b11c36305df9512981f107590cd39c9940e2d251659fb11a76a9e35bd0120a",
+    "micro": "46d50e9bd2dab163f42d9bfdf096336575198e0cc1665a151669efa0182b8579"
+  },
+  "registry": "afcd515c7b518f58937a6f5fb6f82879bef98a325a51cd416f1d88e8bfff0011",
+  "git_status": "## main...origin/main\n M .vscode/browse.vc.db-shm\n m WheeledLab\n m tdmpc2/tdmpc2\n?? agent/results/cobra_flex/20261221_101620_4G1R6/\n?? scripts/user/audit_cobra_r6.py\n?? scripts/user/check_cobra_r6.py\n?? scripts/user/cobra_r6_config.py\n?? scripts/user/data_cobra_r6.py\n?? scripts/user/evidence_cobra_r6.py\n?? scripts/user/export_cobra_4g1r6_review.py\n?? scripts/user/finalize_cobra_r6.py\n?? scripts/user/fit_cobra_r6.py\n?? scripts/user/metrics_cobra_r6.py\n?? scripts/user/plan_cobra_r6.py\n?? scripts/user/plot_cobra_r6.py\n?? scripts/user/policy_cobra_r6.py\n?? scripts/user/ppo_cobra_r6.py\n?? scripts/user/report_cobra_r6.py\n?? scripts/user/run_cobra_r6.py\n?? scripts/user/seal_cobra_r6.py\n?? scripts/user/sim_cobra_r6.py\n",
+  "export_adapter": "1bc712cac1d902eb2daa1c5c79810fc261d20bf13a2f797db4a7a6c4a11fa960",
+  "note": "R3 summarize omits separate est. Check x[:,42:] == est on every original vehicle array before using est. No new scoring."
+}
