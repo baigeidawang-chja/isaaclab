@@ -1,0 +1,184 @@
+{
+  "shutdown_log": {
+    "console.log": {
+      "stage": "repairY",
+      "prefix_length": 7933,
+      "prefix_sha": "b9017c3f72c4ce3a3258a1c7c14651c1538e07c81dfa585f0f462ffc0effd3eb",
+      "appended": "[INFO]: Simulation is stopped. Shutting down the app.\n",
+      "final_sha": "854cb57680c3bd9af66185ffd1b2d1ece9d4d7b3b05bb1fb79b5f32012be6c62"
+    },
+    "kit.log": {
+      "stage": "repairY",
+      "prefix_length": 305283,
+      "prefix_sha": "0a490a2b8053a028603606fedc60158a13b49f0d273d9cc109900a359225656f",
+      "appended": "2026-12-20 15:36:44 [130,391ms] [Info] [omni.physx.plugin] Using CUDA device ordinal 0.\n",
+      "final_sha": "6d4ec7577036e131a37325541a6e81d2166623275806c7edd8521b3ae1a9deb7"
+    }
+  },
+  "closure": {
+    "closed": true,
+    "at": "2026-12-21T02:01:33.448776+08:00",
+    "root": "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r5/20261220_224640_4G1R5",
+    "start_unix": 1797778000.0,
+    "model": "micro1/policy.pt",
+    "sha": "2ac08d7ab3954a4817d9d3967630a6533b0b64aa3827e5aceb6009eb037750ee",
+    "manifest": "60d96ec474fd29ff8f08768411361fb7c0e77cf7f692927c804568c1a86f89bb",
+    "reserve_final": 8388608,
+    "seconds_left": 17106.495781091042
+  },
+  "logical_bytes": 5207902467,
+  "allocated_bytes": 5211128832,
+  "start_free": 208366366720,
+  "end_free": 203155247104,
+  "volume_delta": 5211119616,
+  "controlled_sampled_peak": 5211128832,
+  "conservative_upper": 6587947520,
+  "registered_limit": 8589934592,
+  "external_history_hashes_match": true,
+  "model_hash": "2ac08d7ab3954a4817d9d3967630a6533b0b64aa3827e5aceb6009eb037750ee",
+  "grouped_positions": {
+    "A": [
+      -2250,
+      -5250,
+      -13900,
+      -7850,
+      4000,
+      2350,
+      13750,
+      13100
+    ],
+    "B": [
+      -800,
+      -4450,
+      -7400,
+      -8650,
+      6450,
+      3700,
+      12800,
+      11650
+    ],
+    "V": [
+      -1550,
+      -12600,
+      1450,
+      9400
+    ],
+    "H": [
+      -2800,
+      3100,
+      -6150,
+      5850,
+      -4800,
+      2600,
+      -12200,
+      7400,
+      -12950,
+      14300,
+      -10650,
+      8450
+    ],
+    "comm": [
+      -2800,
+      -12200,
+      3100,
+      7400
+    ],
+    "mesh": [
+      -6150,
+      -12950,
+      5850,
+      14300
+    ],
+    "fixed": [
+      0,
+      -1250,
+      1250,
+      -9750,
+      9750
+    ]
+  },
+  "held_vehicle_count": 152,
+  "gate": {
+    "at": "2026-12-21T01:11:49.761774+08:00",
+    "model": "micro1/policy.pt",
+    "scores": {
+      "fitB/trained.pt": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -3,
+        -3,
+        -3,
+        -4,
+        -3,
+        1.2371063232421986,
+        490,
+        0
+      ],
+      "micro1/policy.pt": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -3,
+        -3,
+        -3,
+        -4,
+        -4,
+        -10.208356380462636,
+        454,
+        1
+      ]
+    },
+    "stages": [
+      "VY",
+      "V0",
+      "V1"
+    ],
+    "qualified": true,
+    "anchor": "anchor1",
+    "pool": "3c8e0d772dbccb7e38d3c5188df790708e10d81f02757aaa97ea304c3087b1b1"
+  },
+  "reload": {
+    "at": "2026-12-21T01:14:11.165796+08:00",
+    "stages": [
+      "anchor1",
+      "reload5"
+    ],
+    "matched": [
+      {
+        "slot": 0,
+        "error": 0.0
+      },
+      {
+        "slot": 1,
+        "error": 0.0
+      }
+    ],
+    "keys": [
+      "um",
+      "road",
+      "sensor",
+      "packets",
+      "hu",
+      "zero",
+      "success",
+      "redrive",
+      "C",
+      "lost",
+      "confirm",
+      "margin_mm",
+      "proposal",
+      "exit",
+      "behavior",
+      "limit",
+      "recovery"
+    ],
+    "winner": "f17e29ffc847ad00128c696f57b63b62439f48053c109ce18e371ae75e5ac32a"
+  }
+}
