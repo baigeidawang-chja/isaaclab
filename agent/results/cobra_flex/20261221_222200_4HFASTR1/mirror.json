@@ -1,0 +1,33 @@
+{
+  "B1": {
+    "first_zero_based_index": {
+      "raw": 21878,
+      "extra": 21878,
+      "tiles": 21878,
+      "rx": 219,
+      "wire": 353
+    },
+    "compared_packets": 724,
+    "first_physical_s": 10.9395
+  },
+  "R1": {
+    "first_zero_based_index": {
+      "raw": null,
+      "extra": null,
+      "tiles": null,
+      "rx": null,
+      "wire": null
+    },
+    "compared_packets": 420
+  },
+  "noSide": {
+    "first_zero_based_index": {
+      "raw": null,
+      "extra": null,
+      "tiles": null,
+      "rx": null,
+      "wire": null
+    },
+    "compared_packets": 420
+  }
+}

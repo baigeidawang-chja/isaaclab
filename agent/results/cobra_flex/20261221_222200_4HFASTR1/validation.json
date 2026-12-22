@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "MLP",
+    "head": "onset",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 18,
+    "positive_early_FP": 0,
+    "min_lead_ticks": 30,
+    "median_lead_ticks": 34.5,
+    "threshold": 0.8824411034584045
+  },
+  {
+    "kind": "MLP",
+    "head": "violation",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 0,
+    "positive_early_FP": 0,
+    "min_lead_ticks": 3,
+    "median_lead_ticks": 9.5,
+    "threshold": 0.998576283454895
+  },
+  {
+    "kind": "GRU",
+    "head": "onset",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 24,
+    "positive_early_FP": 4,
+    "min_lead_ticks": 25,
+    "median_lead_ticks": 28.0,
+    "threshold": 0.32834306359291077
+  },
+  {
+    "kind": "GRU",
+    "head": "violation",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 0,
+    "positive_early_FP": 0,
+    "min_lead_ticks": 1,
+    "median_lead_ticks": 3.0,
+    "threshold": 0.9712380170822144
+  },
+  {
+    "kind": "GRU_no_ref",
+    "head": "onset",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 20,
+    "positive_early_FP": 2,
+    "min_lead_ticks": 33,
+    "median_lead_ticks": 35.0,
+    "threshold": 0.8374192714691162
+  },
+  {
+    "kind": "GRU_no_ref",
+    "head": "violation",
+    "positives": 6,
+    "negatives": 24,
+    "missed": 0,
+    "negative_FP": 7,
+    "positive_early_FP": 0,
+    "min_lead_ticks": 1,
+    "median_lead_ticks": 37.5,
+    "threshold": 0.857890784740448
+  }
+]

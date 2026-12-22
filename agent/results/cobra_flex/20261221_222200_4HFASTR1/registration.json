@@ -1,0 +1,1425 @@
+{
+  "id": "20261221_222200_4HFASTR1",
+  "created": "2026-12-21T22:24:57.789307+08:00",
+  "start": 1797862920.0,
+  "start_mono": 2331.843828732306,
+  "deadline": 1797906120.0,
+  "seed": 42,
+  "split": {
+    "train": [
+      -2550,
+      -2850,
+      10100,
+      11000,
+      7600,
+      -8550
+    ],
+    "val": [
+      6650,
+      -8350,
+      6300
+    ],
+    "test": [
+      -7600,
+      -7300,
+      -1450
+    ]
+  },
+  "grid_um": [
+    -14600,
+    14600,
+    50
+  ],
+  "space": {
+    "used": 0,
+    "free": 197908148224
+  },
+  "r7_manifest": "2d8c731f50d90594d46f897c5156d51c8830e2587536c51fd952620c6c91200e",
+  "old": "b5fee9e5213cb72286ea4a3ce9736f34835372a5aa50e9c23da731417f81d736",
+  "models": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6/frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0"
+  },
+  "head": "c84f5e7598e71f8d491d12a56a484505f00d103f",
+  "dirty": "## main...origin/main\n M .vscode/browse.vc.db-shm\n M .vscode/browse.vc.db-wal\n m WheeledLab\n m tdmpc2/tdmpc2\n?? scripts/user/run_cobra_4hfast_r1.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_r1/\n",
+  "fixed": {
+    "id": "20261221_194050_4HFAST",
+    "start": 1797853250,
+    "stamp": "2026-12-21T19:45:16.677164+08:00",
+    "git": "7c3fee4cdb0684655b84e16d0b5bca8168b992eb",
+    "dirty": "## main...origin/main\n M .vscode/browse.vc.db-shm\n M .vscode/browse.vc.db-wal\n m WheeledLab\n m tdmpc2/tdmpc2\n?? agent/experiments/2026-12-21_cobra_flex_4H0.md\n?? agent/experiments/2026-12-21_cobra_flex_4H2A.md\n?? agent/experiments/2026-12-21_cobra_flex_4H3A.md\n?? agent/results/cobra_flex/20261221_120332_4H2A/\n?? agent/results/cobra_flex/20261221_123635_4H3A/\n?? agent/results/cobra_flex/20261221_B9DpPhG_4H0/\n?? scripts/user/flow4h_offline/\n?? scripts/user/run_cobra_4hfast.py\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h/\n?? source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/flow4h_physics/\n",
+    "disk": {
+      "bytes_used": 0,
+      "free": 198480678912
+    },
+    "models": {
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6/frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+      "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+      "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0"
+    },
+    "scenarios": {
+      "S1": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band0L",
+          0.3,
+          0.377,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band0R",
+          0.3,
+          0.377,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band1L",
+          0.377,
+          0.3924,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band1R",
+          0.377,
+          0.3924,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band2L",
+          0.3924,
+          0.4078,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band2R",
+          0.3924,
+          0.4078,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band3L",
+          0.4078,
+          2.3,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band3R",
+          0.4078,
+          2.3,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ],
+      "S2": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band0L",
+          0.3,
+          0.377,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band0R",
+          0.3,
+          0.377,
+          -2.0,
+          0.0,
+          "O070"
+        ],
+        [
+          "band1L",
+          0.377,
+          0.3924,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band1R",
+          0.377,
+          0.3924,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band2L",
+          0.3924,
+          0.4078,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band2R",
+          0.3924,
+          0.4078,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band3L",
+          0.4078,
+          2.3,
+          0.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band3R",
+          0.4078,
+          2.3,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ],
+      "S3": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band0L",
+          0.3,
+          0.377,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band0R",
+          0.3,
+          0.377,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band1L",
+          0.377,
+          0.3924,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band1R",
+          0.377,
+          0.3924,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band2L",
+          0.3924,
+          0.4078,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band2R",
+          0.3924,
+          0.4078,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "band3L",
+          0.4078,
+          2.3,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band3R",
+          0.4078,
+          2.3,
+          -2.0,
+          0.0,
+          "D"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ],
+      "S4": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band0L",
+          0.3,
+          0.377,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band0R",
+          0.3,
+          0.377,
+          -2.0,
+          0.0,
+          "O070"
+        ],
+        [
+          "band1L",
+          0.377,
+          0.3924,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band1R",
+          0.377,
+          0.3924,
+          -2.0,
+          0.0,
+          "O070"
+        ],
+        [
+          "band2L",
+          0.3924,
+          0.4078,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band2R",
+          0.3924,
+          0.4078,
+          -2.0,
+          0.0,
+          "O070"
+        ],
+        [
+          "band3L",
+          0.4078,
+          2.3,
+          0.0,
+          2.0,
+          "O070"
+        ],
+        [
+          "band3R",
+          0.4078,
+          2.3,
+          -2.0,
+          0.0,
+          "O070"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ],
+      "S5": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band02",
+          0.3,
+          0.377,
+          0.14,
+          2.0,
+          "D"
+        ],
+        [
+          "band01",
+          0.3,
+          0.377,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band00",
+          0.3,
+          0.377,
+          -2.0,
+          -0.14,
+          "O070"
+        ],
+        [
+          "band12",
+          0.377,
+          0.3924,
+          0.14,
+          2.0,
+          "D"
+        ],
+        [
+          "band11",
+          0.377,
+          0.3924,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band10",
+          0.377,
+          0.3924,
+          -2.0,
+          -0.14,
+          "O070"
+        ],
+        [
+          "band22",
+          0.3924,
+          0.4078,
+          0.14,
+          2.0,
+          "D"
+        ],
+        [
+          "band21",
+          0.3924,
+          0.4078,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band20",
+          0.3924,
+          0.4078,
+          -2.0,
+          -0.14,
+          "O070"
+        ],
+        [
+          "band32",
+          0.4078,
+          2.3,
+          0.14,
+          2.0,
+          "D"
+        ],
+        [
+          "band31",
+          0.4078,
+          2.3,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band30",
+          0.4078,
+          2.3,
+          -2.0,
+          -0.14,
+          "O070"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ],
+      "S6": [
+        [
+          "approach",
+          -3.0,
+          0.3,
+          -2.0,
+          2.0,
+          "D"
+        ],
+        [
+          "band02",
+          0.3,
+          0.377,
+          0.14,
+          2.0,
+          "O070"
+        ],
+        [
+          "band01",
+          0.3,
+          0.377,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band00",
+          0.3,
+          0.377,
+          -2.0,
+          -0.14,
+          "D"
+        ],
+        [
+          "band12",
+          0.377,
+          0.3924,
+          0.14,
+          2.0,
+          "O070"
+        ],
+        [
+          "band11",
+          0.377,
+          0.3924,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band10",
+          0.377,
+          0.3924,
+          -2.0,
+          -0.14,
+          "D"
+        ],
+        [
+          "band22",
+          0.3924,
+          0.4078,
+          0.14,
+          2.0,
+          "O070"
+        ],
+        [
+          "band21",
+          0.3924,
+          0.4078,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band20",
+          0.3924,
+          0.4078,
+          -2.0,
+          -0.14,
+          "D"
+        ],
+        [
+          "band32",
+          0.4078,
+          2.3,
+          0.14,
+          2.0,
+          "O070"
+        ],
+        [
+          "band31",
+          0.4078,
+          2.3,
+          -0.14,
+          0.14,
+          "O070"
+        ],
+        [
+          "band30",
+          0.4078,
+          2.3,
+          -2.0,
+          -0.14,
+          "D"
+        ],
+        [
+          "exit",
+          2.3,
+          8.0,
+          -2.0,
+          2.0,
+          "D"
+        ]
+      ]
+    },
+    "seed": 42,
+    "offset_m": {
+      "dev": 0.0,
+      "demo": 0.0113
+    },
+    "version": "4H-FAST/1",
+    "dt": [
+      0.0005,
+      0.001,
+      0.05
+    ],
+    "slope": 0.08,
+    "friction": {
+      "D": [
+        0.8,
+        0.6
+      ],
+      "O070": [
+        0.1,
+        0.07
+      ]
+    },
+    "warmup": 1.0,
+    "tracking": {
+      "lateral": 0.05,
+      "heading_deg": 5,
+      "speed_abs": 0.03,
+      "speed_fraction": 0.25,
+      "maximum_s": 2.0,
+      "insufficient": "20 x 50ms <50%, omit startup 1s",
+      "finish": "all wheels beyond line +1s sustained .19-.21, no reentry"
+    },
+    "park": {
+      "v": 0.01,
+      "yaw": 0.05,
+      "stable": 0.5,
+      "hold": 2.0,
+      "max_displacement": 0.02,
+      "strict_check_to_end": true
+    },
+    "strictC": {
+      "threshold": 0.01,
+      "share": 0.95,
+      "gap_ms": 2,
+      "both": true,
+      "tile_error": 0.0001
+    },
+    "timeout": {
+      "direct": 75,
+      "explore": 180
+    },
+    "test_route": {
+      "shift": 0.32,
+      "patch_half": 0.14,
+      "bbox": [
+        0.13,
+        0.1
+      ],
+      "reference": "symmetric shift, parallel, return",
+      "initial": {
+        "speed": 0.115,
+        "gain": 4.0,
+        "turn_cap": 1.2,
+        "rate_damping": 0.38,
+        "length": 1.55
+      }
+    },
+    "criteria": "4H-FAST sec 6; public route fixed per matched methods before launch. No scoring feedback.",
+    "training": "only optional CPU shadow, original T positions only; no policy changes"
+  },
+  "surfaces": {
+    "S1": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0L",
+        0.3,
+        0.377,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0R",
+        0.3,
+        0.377,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band1L",
+        0.377,
+        0.3924,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band1R",
+        0.377,
+        0.3924,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band2L",
+        0.3924,
+        0.4078,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band2R",
+        0.3924,
+        0.4078,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band3L",
+        0.4078,
+        2.3,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band3R",
+        0.4078,
+        2.3,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "S2": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0L",
+        0.3,
+        0.377,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band0R",
+        0.3,
+        0.377,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band1L",
+        0.377,
+        0.3924,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band1R",
+        0.377,
+        0.3924,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band2L",
+        0.3924,
+        0.4078,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band2R",
+        0.3924,
+        0.4078,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band3L",
+        0.4078,
+        2.3,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band3R",
+        0.4078,
+        2.3,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "S3": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0L",
+        0.3,
+        0.377,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band0R",
+        0.3,
+        0.377,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band1L",
+        0.377,
+        0.3924,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band1R",
+        0.377,
+        0.3924,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band2L",
+        0.3924,
+        0.4078,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band2R",
+        0.3924,
+        0.4078,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "band3L",
+        0.4078,
+        2.3,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band3R",
+        0.4078,
+        2.3,
+        -2.0,
+        0.0,
+        "D"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "S4": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0L",
+        0.3,
+        0.377,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band0R",
+        0.3,
+        0.377,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band1L",
+        0.377,
+        0.3924,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band1R",
+        0.377,
+        0.3924,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band2L",
+        0.3924,
+        0.4078,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band2R",
+        0.3924,
+        0.4078,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band3L",
+        0.4078,
+        2.3,
+        0.0,
+        2.0,
+        "O070"
+      ],
+      [
+        "band3R",
+        0.4078,
+        2.3,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "S5": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band02",
+        0.3,
+        0.377,
+        0.14,
+        2.0,
+        "D"
+      ],
+      [
+        "band01",
+        0.3,
+        0.377,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band00",
+        0.3,
+        0.377,
+        -2.0,
+        -0.14,
+        "O070"
+      ],
+      [
+        "band12",
+        0.377,
+        0.3924,
+        0.14,
+        2.0,
+        "D"
+      ],
+      [
+        "band11",
+        0.377,
+        0.3924,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band10",
+        0.377,
+        0.3924,
+        -2.0,
+        -0.14,
+        "O070"
+      ],
+      [
+        "band22",
+        0.3924,
+        0.4078,
+        0.14,
+        2.0,
+        "D"
+      ],
+      [
+        "band21",
+        0.3924,
+        0.4078,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band20",
+        0.3924,
+        0.4078,
+        -2.0,
+        -0.14,
+        "O070"
+      ],
+      [
+        "band32",
+        0.4078,
+        2.3,
+        0.14,
+        2.0,
+        "D"
+      ],
+      [
+        "band31",
+        0.4078,
+        2.3,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band30",
+        0.4078,
+        2.3,
+        -2.0,
+        -0.14,
+        "O070"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "S6": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band02",
+        0.3,
+        0.377,
+        0.14,
+        2.0,
+        "O070"
+      ],
+      [
+        "band01",
+        0.3,
+        0.377,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band00",
+        0.3,
+        0.377,
+        -2.0,
+        -0.14,
+        "D"
+      ],
+      [
+        "band12",
+        0.377,
+        0.3924,
+        0.14,
+        2.0,
+        "O070"
+      ],
+      [
+        "band11",
+        0.377,
+        0.3924,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band10",
+        0.377,
+        0.3924,
+        -2.0,
+        -0.14,
+        "D"
+      ],
+      [
+        "band22",
+        0.3924,
+        0.4078,
+        0.14,
+        2.0,
+        "O070"
+      ],
+      [
+        "band21",
+        0.3924,
+        0.4078,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band20",
+        0.3924,
+        0.4078,
+        -2.0,
+        -0.14,
+        "D"
+      ],
+      [
+        "band32",
+        0.4078,
+        2.3,
+        0.14,
+        2.0,
+        "O070"
+      ],
+      [
+        "band31",
+        0.4078,
+        2.3,
+        -0.14,
+        0.14,
+        "O070"
+      ],
+      [
+        "band30",
+        0.4078,
+        2.3,
+        -2.0,
+        -0.14,
+        "D"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "SR": [
+      [
+        "approach",
+        -3.0,
+        0.3,
+        -2.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0L",
+        0.3,
+        0.377,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band0R",
+        0.3,
+        0.377,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band1L",
+        0.377,
+        0.3924,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band1R",
+        0.377,
+        0.3924,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band2L",
+        0.3924,
+        0.4078,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band2R",
+        0.3924,
+        0.4078,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "band3L",
+        0.4078,
+        2.3,
+        0.0,
+        2.0,
+        "D"
+      ],
+      [
+        "band3R",
+        0.4078,
+        2.3,
+        -2.0,
+        0.0,
+        "O070"
+      ],
+      [
+        "exit",
+        2.3,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ],
+    "solid": [
+      [
+        "solid",
+        -3.0,
+        8.0,
+        -2.0,
+        2.0,
+        "D"
+      ]
+    ]
+  },
+  "ticks": [
+    60,
+    149
+  ],
+  "vehicle_kg": 2.375,
+  "dry": {
+    "speed": 0.09,
+    "arc": 0.72,
+    "pivot": 1.45,
+    "interval": [
+      4,
+      10
+    ],
+    "tail": 2,
+    "paired_if_missing": true,
+    "screening": "no simultaneous gap >=10ms, body and wheel envelope, direction stable in final 3 s"
+  },
+  "manoeuvre": {
+    "max_length": 2.34,
+    "parallel": 0.6,
+    "return_s": 2.85,
+    "shift": 0.32,
+    "max_attempts": 2
+  },
+  "handoff": {
+    "zero_ticks": 51,
+    "rear": 0.85,
+    "pose_error": 0.003,
+    "delay": 0.05,
+    "stop_margin": 0.02,
+    "budget_s": 12,
+    "hold_envelope": 0.02,
+    "expiry_m3": 15
+  },
+  "supplement": {
+    "guard": 0.012,
+    "estimate": 0.015,
+    "latency": 0.003,
+    "coast": 0.01,
+    "footprint": 0.012,
+    "extra_time_s": 10,
+    "max_reverse_m": 0.2,
+    "limit_units": 128,
+    "yaw_deg": 5,
+    "brake_m": 0.003
+  },
+  "collection": {
+    "roads": [
+      "S1",
+      "S2",
+      "S3",
+      "SR",
+      "S4"
+    ],
+    "seconds": 15,
+    "cruise": [
+      0.2,
+      0.15
+    ],
+    "extension": "only if classes missing",
+    "tasks": "warning onset k+1..20 confirmed by 20 intervals; violation >40 intervals within 60, censor incomplete",
+    "fit": "seed42 train-only scale MLP GRU32 GRU32-no-demand AdamW .001 30 patience5",
+    "threshold": "validation highest threshold detecting each positive car in its first predictive window; compare false alarms",
+    "candidate": "one capped MOVE at 0.65 for up to .5 s on first visible predicted tracking risk; Y STOP always wins"
+  },
+  "limits": {
+    "physics": 0.0005,
+    "servo": 0.001,
+    "control": 0.05,
+    "hold": 0.5,
+    "observe": 2,
+    "max_shift": 0.02,
+    "grade": 8,
+    "timeouts": [
+      75,
+      180
+    ],
+    "contact_gap_ms": 2,
+    "invalid_four_ms": 10,
+    "budget": 8589934592,
+    "reserve": 9663676416
+  }
+}

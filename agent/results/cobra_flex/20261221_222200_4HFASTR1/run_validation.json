@@ -1,0 +1,15 @@
+{
+  "starts": 10,
+  "successful_batches": 9,
+  "scored_demo": 14,
+  "scored_development": 9,
+  "complete_slots": 155,
+  "lost": [
+    "S4_B1"
+  ],
+  "controls": 56595,
+  "formal_contact_pass": 0,
+  "actual_explorations": 0,
+  "blind": 0,
+  "geometric_turn": "BLOCKED"
+}
