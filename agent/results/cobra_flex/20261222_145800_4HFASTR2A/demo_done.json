@@ -1,0 +1,26 @@
+{
+  "S5_noSide": {
+    "k": 419,
+    "reason": "replan"
+  },
+  "S6_noSide": {
+    "k": 419,
+    "reason": "replan"
+  },
+  "S6_B1": {
+    "k": 723,
+    "reason": "end_of_route"
+  },
+  "S5_R2A": {
+    "k": 1812,
+    "reason": "arc_stop"
+  },
+  "S6_R2A": {
+    "k": 1812,
+    "reason": "arc_stop"
+  },
+  "S5_B1": {
+    "k": 3599,
+    "reason": "timeout"
+  }
+}

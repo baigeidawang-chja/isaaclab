@@ -1,0 +1,3 @@
+tag,slot,wheel,send_s,yaw_send_deg,entry_margin_at_send_mm,peak_after_send_s,min_margin_after_send_mm,body_progress_to_peak_mm,wheel_relative_change_mm,yaw_peak_position_deg,first_cross_s,first_load_s,max_risk_Fz_N,end_heading_deg,end_ready,end_room,end_status
+s6mirror,2,RL,100.5,-14.45767,15.098023414611806,107.98100000000001,-1.8816411495208851,-35.9617755486768,52.94144011280949,-43.855835,103.9725,100.66550000000001,11.725726,-43.910614,True,2.9409222119899656,not_ready
+s6mirror,2,RR,100.5,-14.45767,53.296673297882066,100.679,42.65995621681212,11.462176474426766,-0.82545939335682,-15.331283,NA,NA,0.0,-43.910614,True,2.9409222119899656,not_ready

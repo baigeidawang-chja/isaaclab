@@ -66,6 +66,35 @@ class Check(unittest.TestCase):
             self.assertTrue((follow(.01,psi,.03724474)>=0).all())
             self.assertFalse(follow(0.,psi,.03724474).any())
 
+    def test_transfer(self):
+        from evidence import authority
+        if not (ROOT/"S5_pass.json").exists():
+            self.skipTest("no S5 completion")
+        tag=read(ROOT/"S5_pass.json")["tag"]
+        o,d=load_slot(ROOT/tag,2)
+        tickets=authority(tag,2,o,d)
+        self.assertEqual([q["role"] for q in tickets],
+                         ["M3","supplement","stage","change","trial","return","final"])
+        self.assertTrue(tickets[2]["stage_park"]["okay"])
+        self.assertTrue(tail(d,o,len(o),5.6)["valid"])
+        k=tickets[4]["first_nonzero"]
+        o[k]["issued"]=k
+        with self.assertRaises(AssertionError):
+            authority(tag,2,o,d)
+
+    def test_mirror(self):
+        from evidence import side_stop
+        if not (ROOT/"s6mirror/analysis.json").exists():
+            self.skipTest("mirror pending")
+        o,d=load_slot(ROOT/"s6mirror",2)
+        a,b=side_stop("s6mirror",2,o,d)
+        self.assertLess(a["first_load_s"],a["first_cross_s"])
+        self.assertLess(a["min_margin_after_send_mm"],0.)
+        self.assertGreater(b["min_margin_after_send_mm"],0.)
+        self.assertAlmostEqual(a["body_progress_to_peak_mm"]+a["wheel_relative_change_mm"],
+                               a["entry_margin_at_send_mm"]-a["min_margin_after_send_mm"])
+        self.assertFalse(d["wire"][round(a["send_s"]/.05):].any())
+
     def test_next(self):
         b=Bench(dict(timeout=35,sign=1,v=.15,w=1.2))
         prev=np.zeros(4)
@@ -134,6 +163,27 @@ class Check(unittest.TestCase):
     def test_gate(self):
         self.assertEqual(identity(),read(REG)["models"])
         self.assertFalse(any("r2b" in x.name.lower() for x in source_list()))
+
+    def test_frozen_demo(self):
+        from evidence import authority
+        from score import runtime
+        if not (ROOT/"demo/analysis.json").exists():
+            self.skipTest("no frozen public demonstration")
+        self.assertEqual(runtime(),read(ROOT/"frozen.json")["runtime"])
+        for i,c,o,d in verified("demo"):
+            tag="s5trim_full" if i<3 else "s6mirror"
+            dev=read(ROOT/tag/"launch.json")["cases"][i%3]
+            self.assertEqual(c,dict(dev,offset=.01130))
+            authority("demo",i,o,d)
+            if i in (2,5):
+                k=next(r["k"] for r in o if any(e["event"]=="safety_cancel" for e in r["events"]))
+                self.assertEqual(o[k]["arc_guard"],41)
+                self.assertFalse(d["wire"][k+1:].any())
+                self.assertFalse(any(r["phase"]=="trial" for r in o))
+        _,a=load_slot(ROOT/"demo",2)
+        _,b=load_slot(ROOT/"demo",5)
+        for k in ("raw","wire","rx"):
+            np.testing.assert_equal(a[k],b[k])
 
     def test_actual(self):
         for folder in batches():

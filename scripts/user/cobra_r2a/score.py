@@ -91,8 +91,13 @@ def assess(tag):
             # Two verified 320 mm shifts with a separate retreat after centering.
             q=selection()
             side_room=q["reservation_m"]+.42+.15<2.8
-            store(ROOT/"S5_pass.json",dict(chain=True,tag=tag,sha=sha(dst),side_room=bool(side_room),
-                                              qualification=sha(ROOT/"qualification.json")))
+            proof=dict(chain=True,tag=tag,sha=sha(dst),side_room=bool(side_room),
+                       qualification=sha(ROOT/"qualification.json"))
+            path=ROOT/"S5_pass.json"
+            if path.exists():
+                assert read(path)==proof
+            else:
+                store(path,proof)
 
 
 def process(a):

@@ -1,0 +1,4888 @@
+[
+  {
+    "summary": {
+      "name": "S6_B1",
+      "seconds": 180.0,
+      "done": "timeout",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": false,
+      "cross": null,
+      "tail": false,
+      "attempts": 0,
+      "exploration": false,
+      "handled": null,
+      "first_stop": null,
+      "rear_mm": null,
+      "clearance_mm": null,
+      "C": false,
+      "gap_ms": 6.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724975138902664,
+      "height_max": 0.03727807104587555,
+      "s_end": 0.37736878395641693,
+      "lat_peak": 0.053739916533231735,
+      "yaw_peak_deg": 6.3185601234436035,
+      "corridor": true,
+      "path_m": 1.0851888555438405,
+      "deficit_s": 172.55,
+      "wheel_delta_max": 9.457586288452148,
+      "first_failure": "tracking"
+    },
+    "events": [],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 180.0,
+        "ds_m": 0.41372048411888024,
+        "low_first_s": 7.45,
+        "low_confirm_s": 8.450000000000001,
+        "low_time_s": 172.55,
+        "peak_abs_yaw": 0.4112596809864044,
+        "mean_speed": 0.0022984471339937786,
+        "speed_ref": 0.19419444444444445,
+        "peak_y": 0.053492698818445206,
+        "peak_deg": 6.298478863438457,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 6.944444444444445e-06,
+        "lateral_mae": 0.03609293888472987,
+        "lateral_peak": 0.053492698818445206,
+        "heading_mae": 0.09974490632357946,
+        "heading_peak": 6.298478863438457,
+        "speed_mae": 0.1922028356487161,
+        "speed_peak": 0.2985919313418904,
+        "yaw_mae": 0.011082432755553479,
+        "yaw_peak": 0.4112596809864044,
+        "lateral_total_s": 0.25,
+        "lateral_longest_s": 0.25,
+        "heading_total_s": 1.3,
+        "heading_longest_s": 1.3,
+        "speed_total_s": 172.65,
+        "speed_longest_s": 172.55,
+        "any_total_s": 172.65,
+        "any_longest_s": 172.55,
+        "tracking": false,
+        "requested_peak_per_wheel": [
+          8.052949168701836,
+          8.052949168701836,
+          8.052949168701836,
+          8.052949168701836
+        ],
+        "measured_peak_per_wheel": [
+          8.853318214416504,
+          8.958365440368652,
+          9.055452346801758,
+          9.587606430053711
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          2.777777777777778e-05
+        ],
+        "ds_goal_m": 34.955000000000005,
+        "peak_wheel_delta": 9.457586288452148,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.995525,
+        0.9927722222222222,
+        0.9968861111111111,
+        0.9972472222222222
+      ],
+      "gap_ms": [
+        6.0,
+        4.0,
+        4.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0
+    },
+    "marks": [],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.995525,
+        0.9927722222222222,
+        0.9968861111111111,
+        0.9972472222222222
+      ],
+      "gap_ms": [
+        6.0,
+        4.0,
+        4.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724975138902664,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 120.65997314453125,
+      "gravity_z_max": -0.9968087077140808,
+      "severe": false,
+      "y_clearance": 1.6427409648895264,
+      "sweep_s_min": -0.19296656690376568,
+      "sweep_s_max": 0.5635595928962129
+    }
+  },
+  {
+    "summary": {
+      "name": "S6_noSide",
+      "seconds": 21.200000000000003,
+      "done": "replan",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": true,
+      "cross": null,
+      "tail": false,
+      "attempts": 0,
+      "exploration": false,
+      "handled": true,
+      "first_stop": 143,
+      "rear_mm": 14.058399200439442,
+      "clearance_mm": 42.79883503913878,
+      "C": false,
+      "gap_ms": 2.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724968433380127,
+      "height_max": 0.03726278245449066,
+      "s_end": 0.18009763971290324,
+      "lat_peak": 0.00014921562978997827,
+      "yaw_peak_deg": 0.07786446809768677,
+      "corridor": true,
+      "path_m": 0.6391681680751906,
+      "deficit_s": 0.0,
+      "wheel_delta_max": 1.2223718166351318,
+      "first_failure": "no_turn_permission"
+    },
+    "events": [
+      {
+        "k": 134,
+        "t": 6.7,
+        "event": "hu_takeover",
+        "task": 0
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "notice_ack",
+        "task": 0,
+        "notice": [
+          "1",
+          0,
+          142
+        ],
+        "effect": 143
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "recorded",
+        "task": 0,
+        "key": "1/0/142",
+        "exit_limit": 0.29848286285795744
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "exit_target",
+        "task": 0,
+        "value": 0.25848286285795746
+      },
+      {
+        "k": 143,
+        "t": 7.15,
+        "event": "withdrawn",
+        "task": 0,
+        "old": 0
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "grant",
+        "task": 1,
+        "grant": {
+          "vehicle": "1",
+          "parent": 0,
+          "task": 1,
+          "role": "M3",
+          "first": 203,
+          "end": 502,
+          "clearance": 3.0208551894814275,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "handoff",
+        "task": 1,
+        "anchor": 143,
+        "h": 202
+      },
+      {
+        "k": 203,
+        "t": 10.15,
+        "event": "first_reverse",
+        "task": 1
+      },
+      {
+        "k": 248,
+        "t": 12.4,
+        "event": "reverse_zero",
+        "task": 1
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "M3_closed",
+        "task": 1,
+        "error": 0.049629887097279446
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "grant",
+        "task": 2,
+        "grant": {
+          "vehicle": "1",
+          "parent": 1,
+          "task": 2,
+          "role": "supplement",
+          "first": 304,
+          "end": 503,
+          "clearance": 2.9008960372605177,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "supplement_closed",
+        "task": 2,
+        "error": -0.0012794823620383422
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "retired",
+        "task": 2,
+        "exit_limit": 0.25848286285795746
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "request_replan",
+        "task": 2
+      }
+    ],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 7.15,
+        "ds_m": 0.39655607005581917,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0035193918738514185,
+        "mean_speed": 0.0554623874203943,
+        "speed_ref": 0.058041958041958025,
+        "peak_y": 0.00012793051428161561,
+        "peak_deg": 0.025178834475030217,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 3.860003585509253e-05,
+        "lateral_peak": 0.00012793051428161561,
+        "heading_mae": 0.009038973830178876,
+        "heading_peak": 0.025178834475030217,
+        "speed_mae": 0.010170201334685755,
+        "speed_peak": 0.08797611581177373,
+        "yaw_mae": 0.0008272320600906925,
+        "yaw_peak": 0.0035193918738514185,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.25,
+        "speed_longest_s": 0.15000000000000002,
+        "any_total_s": 0.25,
+        "any_longest_s": 0.15000000000000002,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927
+        ],
+        "measured_peak_per_wheel": [
+          3.301077127456665,
+          3.3122992515563965,
+          3.3071956634521484,
+          3.355215072631836
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.41499999999999987,
+        "peak_wheel_delta": 0.856090784072876,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 0,
+        "phase": "brake",
+        "start": 7.15,
+        "end": 10.15,
+        "ds_m": -0.009367198611825112,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.002496219240128994,
+        "mean_speed": -0.003122399537275037,
+        "speed_ref": 0.0,
+        "peak_y": 0.00014872006431687623,
+        "peak_deg": 0.03959417549528385,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.000139589914761018,
+        "lateral_peak": 0.00014872006431687623,
+        "heading_mae": 0.03279185923610429,
+        "heading_peak": 0.03959417549528385,
+        "speed_mae": 0.004909195696249406,
+        "speed_peak": 0.0329410737851521,
+        "yaw_mae": 0.0007273203393803366,
+        "yaw_peak": 0.002496219240128994,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          1.1525958776474,
+          1.1751859188079834,
+          1.2272876501083374,
+          1.1690289974212646
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.38103073835372925,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 1,
+        "phase": "M3",
+        "start": 10.15,
+        "end": 15.200000000000001,
+        "ds_m": -0.11983640213066854,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0038882754743099213,
+        "mean_speed": -0.023729980619934365,
+        "speed_ref": 0.0,
+        "peak_y": 0.0001491540897404775,
+        "peak_deg": 0.07040044702053673,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.00010266507643512404,
+        "lateral_peak": 0.0001491540897404775,
+        "heading_mae": 0.0528173687493414,
+        "heading_peak": 0.07040044702053673,
+        "speed_mae": 0.024238493597773053,
+        "speed_peak": 0.055009069041966896,
+        "yaw_mae": 0.0006308902269404708,
+        "yaw_peak": 0.0038882754743099213,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645
+        ],
+        "measured_peak_per_wheel": [
+          1.511208415031433,
+          1.475632667541504,
+          1.672741174697876,
+          1.6099064350128174
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 1.2223718166351318,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 2,
+        "phase": "supplement",
+        "start": 15.200000000000001,
+        "end": 21.200000000000003,
+        "ds_m": -0.050903129437958966,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005329536739736795,
+        "mean_speed": -0.008483854906326494,
+        "speed_ref": 0.0,
+        "peak_y": 0.00010542741074459627,
+        "peak_deg": 0.07748042647596608,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 7.311750932785799e-05,
+        "lateral_peak": 0.00010542741074459627,
+        "heading_mae": 0.07454064697165443,
+        "heading_peak": 0.07748042647596608,
+        "speed_mae": 0.008694253480681539,
+        "speed_peak": 0.05156220140654533,
+        "yaw_mae": 0.0009234396283773095,
+        "yaw_peak": 0.005329536739736795,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4487043619155884,
+          1.4452277421951294,
+          1.4519425630569458,
+          1.441094994544983
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.40483009815216064,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [
+      {
+        "a": 143,
+        "first": {
+          "confirmed": 7.747,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.2907918095588684,
+            0.18921785056591034,
+            0.2888752222061157,
+            0.266682893037796
+          ],
+          "out_wheel_ms": [
+            71.5,
+            0.0,
+            76.5,
+            91.0
+          ],
+          "drift_mm": 8.41885675452903,
+          "net_mm": -9.37177177056543,
+          "first_body_exit": null,
+          "strict_confirm": 8.961,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.007808161019775044,
+          "peak_yaw": 0.0047059375792741776,
+          "max_translation_mm": 9.371783413316871
+        },
+        "M3_stop": {
+          "confirmed": 13.1035,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.25715386867523193,
+            0.24934367835521698,
+            0.15247705578804016,
+            0.18710008263587952
+          ],
+          "out_wheel_ms": [
+            22.0,
+            14.5,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.8521596639679818,
+          "net_mm": 0.6453263498445696,
+          "first_body_exit": null,
+          "strict_confirm": 13.6445,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0016690766102288518,
+          "peak_yaw": 0.005216912366449833,
+          "max_translation_mm": 0.8521596639679818
+        },
+        "extra_stop": {
+          "confirmed": 19.1005,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.15594607591629028,
+            0.14391393959522247,
+            0.11935413628816605,
+            0.16466353833675385
+          ],
+          "out_wheel_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.08479464772476286,
+          "net_mm": 0.0554910658324718,
+          "first_body_exit": null,
+          "strict_confirm": 19.1005,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0005425565362513595,
+          "peak_yaw": 0.005486003588885069,
+          "max_translation_mm": 0.08479464772476286
+        },
+        "entry": 0.3,
+        "first_reverse": 10.15,
+        "rear_mm": 14.058399200439442,
+        "rear_load": false,
+        "m3_packets": 45,
+        "extra_packets": 45,
+        "m3_stop_s": 12.4,
+        "supplement_start": 15.200000000000001,
+        "extra_zero": 18.6,
+        "brake_mm": -9.367198611825112,
+        "m3_mm": -114.55972735350333,
+        "after_m3_mm": -5.276674777165202,
+        "supplement_mm": -50.76117673691649,
+        "coast_mm": -0.14195270104247482,
+        "m3_clear": false,
+        "exit_clear": true,
+        "exit_s": 15.4425,
+        "reentry_s": null,
+        "handled": true,
+        "clearance_mm": 42.79883503913878,
+        "boundaries": {
+          "zero": {
+            "s": 0.36020436989335586,
+            "t": 7.15,
+            "gaps_mm": [
+              -137.23812699317932,
+              -137.17056512832642
+            ],
+            "load": 11.049016952514648
+          },
+          "reverse": {
+            "s": 0.35083717128153075,
+            "t": 10.15,
+            "gaps_mm": [
+              -127.89036035537721,
+              -127.78393626213075
+            ],
+            "load": 10.903304100036621
+          },
+          "M3_end": {
+            "s": 0.2362774439280274,
+            "t": 12.4,
+            "gaps_mm": [
+              -13.342571258544933,
+              -13.212215900421153
+            ],
+            "load": 10.935478210449219
+          },
+          "extra": {
+            "s": 0.2310007691508622,
+            "t": 15.200000000000001,
+            "gaps_mm": [
+              -8.095484972000133,
+              -7.905972003936778
+            ],
+            "load": 11.029657363891602
+          },
+          "extra_end": {
+            "s": 0.18023959241394572,
+            "t": 18.6,
+            "gaps_mm": [
+              42.659509181976304,
+              42.86144971847533
+            ],
+            "load": 0.0
+          },
+          "end": {
+            "s": 0.18009763971290324,
+            "t": 21.200000000000003,
+            "gaps_mm": [
+              42.79883503913878,
+              43.00602078437804
+            ],
+            "load": 0.0
+          }
+        }
+      }
+    ],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.9889858490566038,
+        0.9907311320754717,
+        0.9963207547169811,
+        0.9969103773584905
+      ],
+      "gap_ms": [
+        2.0,
+        1.5,
+        1.0,
+        1.0
+      ],
+      "both": false,
+      "tile_error": 0.0
+    },
+    "marks": [
+      {
+        "t": 6.7,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040782063214985263,
+        "mark": {
+          "sample": 134,
+          "arrival": 134,
+          "decision": 134,
+          "task": 0,
+          "front": [
+            [
+              0.40171226165337015,
+              0.07635693419026737
+            ],
+            [
+              0.40164986509838085,
+              -0.07664305308643121
+            ]
+          ],
+          "estimate": 0.3049902171042985,
+          "likelihood": 0.9999917924097869,
+          "confidence": 0.9999962233317019,
+          "rho": 0.6278626381271233,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.75,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.000403418974983061,
+        "mark": {
+          "sample": 135,
+          "arrival": 135,
+          "decision": 135,
+          "task": 0,
+          "front": [
+            [
+              0.406702452718,
+              0.07635597809758925
+            ],
+            [
+              0.4066407296165018,
+              -0.07664400945227541
+            ]
+          ],
+          "estimate": 0.30615524008640477,
+          "likelihood": 0.9999932925028551,
+          "confidence": 0.9999963288562289,
+          "rho": 0.6527035784470526,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.800000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040896982141777697,
+        "mark": {
+          "sample": 136,
+          "arrival": 136,
+          "decision": 136,
+          "task": 0,
+          "front": [
+            [
+              0.41163337091498886,
+              0.07635302239845417
+            ],
+            [
+              0.4115707985340562,
+              -0.07664696480643791
+            ]
+          ],
+          "estimate": 0.3075723240935608,
+          "likelihood": 0.9999940776774907,
+          "confidence": 0.9999956653550368,
+          "rho": 0.6755179261750764,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.8500000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004150285368371525,
+        "mark": {
+          "sample": 137,
+          "arrival": 137,
+          "decision": 137,
+          "task": 0,
+          "front": [
+            [
+              0.4163532199580453,
+              0.0763499607962007
+            ],
+            [
+              0.41628972059373215,
+              -0.07665002602677497
+            ]
+          ],
+          "estimate": 0.3085098554195912,
+          "likelihood": 0.9999758424455037,
+          "confidence": 0.9999793380801206,
+          "rho": 0.7000754211447894,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.9,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00041976469240015326,
+        "mark": {
+          "sample": 138,
+          "arrival": 138,
+          "decision": 138,
+          "task": 0,
+          "front": [
+            [
+              0.42083794541267117,
+              0.07634734860689257
+            ],
+            [
+              0.42077372141662006,
+              -0.07665263791362426
+            ]
+          ],
+          "estimate": 0.3094050938971529,
+          "likelihood": 0.9998799925239084,
+          "confidence": 0.9999084203765426,
+          "rho": 0.7233814254382641,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.95,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00042591682000905565,
+        "mark": {
+          "sample": 139,
+          "arrival": 139,
+          "decision": 139,
+          "task": 0,
+          "front": [
+            [
+              0.4250358483363113,
+              0.07634465129242456
+            ],
+            [
+              0.42497068306482016,
+              -0.07665533483008262
+            ]
+          ],
+          "estimate": 0.31009991920626934,
+          "likelihood": 0.999919345466363,
+          "confidence": 0.9999040592068829,
+          "rho": 0.7461256265863402,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.0,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004300996463194407,
+        "mark": {
+          "sample": 140,
+          "arrival": 140,
+          "decision": 140,
+          "task": 0,
+          "front": [
+            [
+              0.4288125575448012,
+              0.07634235352441195
+            ],
+            [
+              0.42874675230094317,
+              -0.07665763232418178
+            ]
+          ],
+          "estimate": 0.31086580650964557,
+          "likelihood": 0.9998558408420435,
+          "confidence": 0.9998405721809821,
+          "rho": 0.7656743403456272,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.050000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043463255005136015,
+        "mark": {
+          "sample": 141,
+          "arrival": 141,
+          "decision": 141,
+          "task": 0,
+          "front": [
+            [
+              0.4320229716523863,
+              0.07634014220509466
+            ],
+            [
+              0.4319564728743221,
+              -0.07665984334363837
+            ]
+          ],
+          "estimate": 0.3115853230416145,
+          "likelihood": 0.9998264226246514,
+          "confidence": 0.9998069059187217,
+          "rho": 0.7818467481931147,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.1000000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043945356340393524,
+        "mark": {
+          "sample": 142,
+          "arrival": 142,
+          "decision": 142,
+          "task": 0,
+          "front": [
+            [
+              0.434827012792826,
+              0.07633822417560715
+            ],
+            [
+              0.43475977639978924,
+              -0.07666176105075634
+            ]
+          ],
+          "estimate": 0.312805955944775,
+          "likelihood": 0.9997140067891704,
+          "confidence": 0.9997071951559274,
+          "rho": 0.792126225009952,
+          "evidence": "STOP",
+          "unseen": "unknown",
+          "key": "1/0/142",
+          "upper_exit_limit": 0.29848286285795744,
+          "calibrated": false
+        }
+      }
+    ],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.9889858490566038,
+        0.9907311320754717,
+        0.9963207547169811,
+        0.9969103773584905
+      ],
+      "gap_ms": [
+        2.0,
+        1.5,
+        1.0,
+        1.0
+      ],
+      "both": false,
+      "tile_error": 0.0,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724968433380127,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 30.563329696655273,
+      "gravity_z_max": -0.9968089461326599,
+      "severe": false,
+      "y_clearance": 1.699733018875122,
+      "sweep_s_min": -0.19296656690376568,
+      "sweep_s_max": 0.49295236921761076
+    }
+  },
+  {
+    "summary": {
+      "name": "S6_R2A",
+      "seconds": 112.55000000000001,
+      "done": "not_ready",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": true,
+      "cross": null,
+      "tail": false,
+      "attempts": 1,
+      "exploration": false,
+      "handled": false,
+      "first_stop": 143,
+      "rear_mm": 14.058399200439442,
+      "clearance_mm": 42.79883503913878,
+      "C": false,
+      "gap_ms": 796.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724956139922142,
+      "height_max": 0.03726278245449066,
+      "s_end": 0.3039236603001378,
+      "lat_peak": 0.3162176311016083,
+      "yaw_peak_deg": 44.00193786621094,
+      "corridor": true,
+      "path_m": 5.4383110850529865,
+      "deficit_s": 0.0,
+      "wheel_delta_max": 12.774636268615723,
+      "first_failure": "not_ready"
+    },
+    "events": [
+      {
+        "k": 134,
+        "t": 6.7,
+        "event": "hu_takeover",
+        "task": 0
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "notice_ack",
+        "task": 0,
+        "notice": [
+          "2",
+          0,
+          142
+        ],
+        "effect": 143
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "recorded",
+        "task": 0,
+        "key": "2/0/142",
+        "exit_limit": 0.29848286285795744
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "exit_target",
+        "task": 0,
+        "value": 0.25848286285795746
+      },
+      {
+        "k": 143,
+        "t": 7.15,
+        "event": "withdrawn",
+        "task": 0,
+        "old": 0
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "grant",
+        "task": 1,
+        "grant": {
+          "vehicle": "2",
+          "parent": 0,
+          "task": 1,
+          "role": "M3",
+          "first": 203,
+          "end": 502,
+          "clearance": 3.0208551894814275,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "handoff",
+        "task": 1,
+        "anchor": 143,
+        "h": 202
+      },
+      {
+        "k": 203,
+        "t": 10.15,
+        "event": "first_reverse",
+        "task": 1
+      },
+      {
+        "k": 248,
+        "t": 12.4,
+        "event": "reverse_zero",
+        "task": 1
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "M3_closed",
+        "task": 1,
+        "error": 0.049629887097279446
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "grant",
+        "task": 2,
+        "grant": {
+          "vehicle": "2",
+          "parent": 1,
+          "task": 2,
+          "role": "supplement",
+          "first": 304,
+          "end": 503,
+          "clearance": 2.9008960372605177,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "supplement_closed",
+        "task": 2,
+        "error": -0.0012794823620383422
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "retired",
+        "task": 2,
+        "exit_limit": 0.25848286285795746
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "space",
+        "task": 2,
+        "stage": -2.08,
+        "reverse": 2.2601000008578733,
+        "remaining": 158.85,
+        "estimate_s": 117.52448981342599,
+        "need_center": false
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "paths",
+        "task": 2,
+        "choice": "L",
+        "alternatives": [
+          {
+            "side": "L",
+            "score": -0.30909808841143666,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.06050688272534632,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          },
+          {
+            "side": "R",
+            "score": -0.3096404404679238,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060104995209797174,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          }
+        ]
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "grant",
+        "task": 3,
+        "grant": {
+          "vehicle": "2",
+          "parent": 2,
+          "task": 3,
+          "role": "stage",
+          "first": 424,
+          "end": 1723,
+          "clearance": 2.8499648909087654,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 1460,
+        "t": 73.0,
+        "event": "paths",
+        "task": 3,
+        "choice": "L",
+        "alternatives": [
+          {
+            "side": "L",
+            "score": -0.3094947385203542,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060140582631761585,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          },
+          {
+            "side": "R",
+            "score": -0.30911911841214834,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060639268143823255,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          }
+        ]
+      },
+      {
+        "k": 1460,
+        "t": 73.0,
+        "event": "grant",
+        "task": 4,
+        "grant": {
+          "vehicle": "2",
+          "parent": 3,
+          "task": 4,
+          "role": "change",
+          "first": 1461,
+          "end": 2360,
+          "clearance": 0.5883819333286309,
+          "direction": "signed",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 1904,
+        "t": 95.2,
+        "event": "grant",
+        "task": 5,
+        "grant": {
+          "vehicle": "2",
+          "parent": 4,
+          "task": 5,
+          "role": "trial",
+          "first": 1905,
+          "end": 2904,
+          "clearance": 7.97000423097938,
+          "direction": "positive",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 1904,
+        "t": 95.2,
+        "event": "aligned",
+        "task": 5,
+        "next_phase": "trial"
+      },
+      {
+        "k": 1905,
+        "t": 95.25,
+        "event": "return_denied",
+        "task": 5,
+        "reason": "before_return_zone"
+      },
+      {
+        "k": 1905,
+        "t": 95.25,
+        "event": "attempt",
+        "task": 5,
+        "choice": "L"
+      },
+      {
+        "k": 1921,
+        "t": 96.05000000000001,
+        "event": "hu_takeover",
+        "task": 5
+      },
+      {
+        "k": 2009,
+        "t": 100.45,
+        "event": "notice_ack",
+        "task": 5,
+        "notice": [
+          "2",
+          5,
+          2009
+        ],
+        "effect": 2010
+      },
+      {
+        "k": 2009,
+        "t": 100.45,
+        "event": "recorded",
+        "task": 5,
+        "key": "2/5/2009",
+        "exit_limit": -0.020326210755454127
+      },
+      {
+        "k": 2009,
+        "t": 100.45,
+        "event": "exit_target",
+        "task": 5,
+        "value": -0.06032621075545413
+      },
+      {
+        "k": 2010,
+        "t": 100.5,
+        "event": "withdrawn",
+        "task": 5,
+        "old": 5
+      },
+      {
+        "k": 2250,
+        "t": 112.5,
+        "event": "blocked",
+        "task": 5,
+        "reason": "not_ready"
+      }
+    ],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 7.15,
+        "ds_m": 0.39655607005581917,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0035193918738514185,
+        "mean_speed": 0.0554623874203943,
+        "speed_ref": 0.058041958041958025,
+        "peak_y": 0.00012793051428161561,
+        "peak_deg": 0.025178834475030217,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 3.860003585509253e-05,
+        "lateral_peak": 0.00012793051428161561,
+        "heading_mae": 0.009038973830178876,
+        "heading_peak": 0.025178834475030217,
+        "speed_mae": 0.010170201334685755,
+        "speed_peak": 0.08797611581177373,
+        "yaw_mae": 0.0008272320600906925,
+        "yaw_peak": 0.0035193918738514185,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.25,
+        "speed_longest_s": 0.15000000000000002,
+        "any_total_s": 0.25,
+        "any_longest_s": 0.15000000000000002,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927
+        ],
+        "measured_peak_per_wheel": [
+          3.301077127456665,
+          3.3122992515563965,
+          3.3071956634521484,
+          3.355215072631836
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.41499999999999987,
+        "peak_wheel_delta": 0.856090784072876,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 0,
+        "phase": "brake",
+        "start": 7.15,
+        "end": 10.15,
+        "ds_m": -0.009367198611825112,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.002496219240128994,
+        "mean_speed": -0.003122399537275037,
+        "speed_ref": 0.0,
+        "peak_y": 0.00014872006431687623,
+        "peak_deg": 0.03959417549528385,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.000139589914761018,
+        "lateral_peak": 0.00014872006431687623,
+        "heading_mae": 0.03279185923610429,
+        "heading_peak": 0.03959417549528385,
+        "speed_mae": 0.004909195696249406,
+        "speed_peak": 0.0329410737851521,
+        "yaw_mae": 0.0007273203393803366,
+        "yaw_peak": 0.002496219240128994,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          1.1525958776474,
+          1.1751859188079834,
+          1.2272876501083374,
+          1.1690289974212646
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.38103073835372925,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 1,
+        "phase": "M3",
+        "start": 10.15,
+        "end": 15.200000000000001,
+        "ds_m": -0.11983640213066854,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0038882754743099213,
+        "mean_speed": -0.023729980619934365,
+        "speed_ref": 0.0,
+        "peak_y": 0.0001491540897404775,
+        "peak_deg": 0.07040044702053673,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.00010266507643512404,
+        "lateral_peak": 0.0001491540897404775,
+        "heading_mae": 0.0528173687493414,
+        "heading_peak": 0.07040044702053673,
+        "speed_mae": 0.024238493597773053,
+        "speed_peak": 0.055009069041966896,
+        "yaw_mae": 0.0006308902269404708,
+        "yaw_peak": 0.0038882754743099213,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645
+        ],
+        "measured_peak_per_wheel": [
+          1.511208415031433,
+          1.475632667541504,
+          1.672741174697876,
+          1.6099064350128174
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 1.2223718166351318,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 2,
+        "phase": "supplement",
+        "start": 15.200000000000001,
+        "end": 21.200000000000003,
+        "ds_m": -0.050903129437958966,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005329536739736795,
+        "mean_speed": -0.008483854906326494,
+        "speed_ref": 0.0,
+        "peak_y": 0.00010542741074459627,
+        "peak_deg": 0.07748042647596608,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 7.311750932785799e-05,
+        "lateral_peak": 0.00010542741074459627,
+        "heading_mae": 0.07454064697165443,
+        "heading_peak": 0.07748042647596608,
+        "speed_mae": 0.008694253480681539,
+        "speed_peak": 0.05156220140654533,
+        "yaw_mae": 0.0009234396283773095,
+        "yaw_peak": 0.005329536739736795,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4487043619155884,
+          1.4452277421951294,
+          1.4519425630569458,
+          1.441094994544983
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.40483009815216064,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 3,
+        "phase": "stage",
+        "start": 21.200000000000003,
+        "end": 73.05,
+        "ds_m": -2.2614664212068085,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005085051525384188,
+        "mean_speed": -0.043615552964451465,
+        "speed_ref": 0.0,
+        "peak_y": 0.004016492515802383,
+        "peak_deg": 0.14308317980358132,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.0019946028144918492,
+        "lateral_peak": 0.004016492515802383,
+        "heading_mae": 0.11254397186123832,
+        "heading_peak": 0.14308317980358132,
+        "speed_mae": 0.04365134064798922,
+        "speed_peak": 0.051756808709886304,
+        "yaw_mae": 0.0007684328267727527,
+        "yaw_peak": 0.005085051525384188,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4698821306228638,
+          1.4671509265899658,
+          1.471287727355957,
+          1.4875755310058594
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.20695245265960693,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 4,
+        "phase": "change",
+        "start": 73.05,
+        "end": 95.25,
+        "ds_m": 1.917087685483855,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.08060372620820999,
+        "mean_speed": 0.08777582853697559,
+        "speed_ref": 0.10000000000000002,
+        "peak_y": 0.31477090716362,
+        "peak_deg": 15.034239860918396,
+        "max_ref_y": 0.32,
+        "requested_yaw": 4.4,
+        "yaw_ref_max": 0.03758281743292821,
+        "saturated_fraction": 0.03518018018018018,
+        "lateral_mae": 0.005272915674317896,
+        "lateral_peak": 0.01015744248852711,
+        "heading_mae": 0.9267623853230204,
+        "heading_peak": 4.094366575758883,
+        "speed_mae": 0.01521350818856998,
+        "speed_peak": 0.10000004753185444,
+        "yaw_mae": 0.01090729166745003,
+        "yaw_peak": 0.056291431188583374,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 4.3500000000000005,
+        "speed_longest_s": 1.6500000000000001,
+        "any_total_s": 4.3500000000000005,
+        "any_longest_s": 1.6500000000000001,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          12.733922222550627,
+          13.634512116579701,
+          12.733922222550627,
+          13.634512116579701
+        ],
+        "measured_peak_per_wheel": [
+          7.402553558349609,
+          7.449377536773682,
+          5.446096897125244,
+          11.48178768157959
+        ],
+        "saturated_per_wheel": [
+          0.0016666666666666668,
+          0.12869369369369368,
+          0.0,
+          0.01036036036036036
+        ],
+        "ds_goal_m": 2.22,
+        "peak_wheel_delta": 12.774636268615723,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 5,
+        "phase": "trial",
+        "start": 95.25,
+        "end": 100.5,
+        "ds_m": 0.504645339855948,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.3987555205821991,
+        "mean_speed": 0.09612292187732344,
+        "speed_ref": 0.11523809523809522,
+        "peak_y": 0.3162166476249695,
+        "peak_deg": 14.297828118726,
+        "max_ref_y": 0.32,
+        "requested_yaw": 0.38,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.0077106885115305656,
+        "lateral_peak": 0.041502274274826056,
+        "heading_mae": 1.8196524655787212,
+        "heading_peak": 14.297828118726,
+        "speed_mae": 0.019845479105890178,
+        "speed_peak": 0.1439771002255184,
+        "yaw_mae": 0.05034229956399074,
+        "yaw_peak": 0.3987555205821991,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.7000000000000001,
+        "heading_longest_s": 0.7000000000000001,
+        "speed_total_s": 1.05,
+        "speed_longest_s": 1.05,
+        "any_total_s": 1.05,
+        "any_longest_s": 1.05,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          4.34586983746588,
+          5.958554066308641,
+          4.34586983746588,
+          5.958554066308641
+        ],
+        "measured_peak_per_wheel": [
+          8.196698188781738,
+          5.197259426116943,
+          5.546592712402344,
+          3.6921157836914062
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.605,
+        "peak_wheel_delta": 6.30976676940918,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 5,
+        "phase": "brake",
+        "start": 100.5,
+        "end": 112.55000000000001,
+        "ds_m": -0.03644058354576024,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.2909524738788605,
+        "mean_speed": -0.003024114817075539,
+        "speed_ref": 0.0,
+        "peak_y": 0.2767654359340668,
+        "peak_deg": 43.90985988048486,
+        "max_ref_y": 0.32,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.06708212466902756,
+        "lateral_peak": 0.07059962272644044,
+        "heading_mae": 40.87467610675291,
+        "heading_peak": 43.90985988048486,
+        "speed_mae": 0.00547555838209326,
+        "speed_peak": 0.1097969010580091,
+        "yaw_mae": 0.04444176170359261,
+        "yaw_peak": 0.2909524738788605,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          5.156660556793213,
+          4.752468585968018,
+          4.795858860015869,
+          3.232356309890747
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 3.4061381816864014,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [
+      {
+        "a": 143,
+        "first": {
+          "confirmed": 7.747,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.2907918095588684,
+            0.18921785056591034,
+            0.2888752222061157,
+            0.266682893037796
+          ],
+          "out_wheel_ms": [
+            71.5,
+            0.0,
+            76.5,
+            91.0
+          ],
+          "drift_mm": 8.41885675452903,
+          "net_mm": -9.37177177056543,
+          "first_body_exit": null,
+          "strict_confirm": 8.961,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.007808161019775044,
+          "peak_yaw": 0.0047059375792741776,
+          "max_translation_mm": 9.371783413316871
+        },
+        "M3_stop": {
+          "confirmed": 13.1035,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.25715386867523193,
+            0.24934367835521698,
+            0.15247705578804016,
+            0.18710008263587952
+          ],
+          "out_wheel_ms": [
+            22.0,
+            14.5,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.8521596639679818,
+          "net_mm": 0.6453263498445696,
+          "first_body_exit": null,
+          "strict_confirm": 13.6445,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0016690766102288518,
+          "peak_yaw": 0.005216912366449833,
+          "max_translation_mm": 0.8521596639679818
+        },
+        "extra_stop": {
+          "confirmed": 19.1005,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.15594607591629028,
+            0.14391393959522247,
+            0.11935413628816605,
+            0.16466353833675385
+          ],
+          "out_wheel_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.08479464772476286,
+          "net_mm": 0.0554910658324718,
+          "first_body_exit": null,
+          "strict_confirm": 19.1005,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0005425565362513595,
+          "peak_yaw": 0.005486003588885069,
+          "max_translation_mm": 0.08479464772476286
+        },
+        "entry": 0.3,
+        "first_reverse": 10.15,
+        "rear_mm": 14.058399200439442,
+        "rear_load": false,
+        "m3_packets": 45,
+        "extra_packets": 45,
+        "m3_stop_s": 12.4,
+        "supplement_start": 15.200000000000001,
+        "extra_zero": 18.6,
+        "brake_mm": -9.367198611825112,
+        "m3_mm": -114.55972735350333,
+        "after_m3_mm": -5.276674777165202,
+        "supplement_mm": -50.76117673691649,
+        "coast_mm": -0.14195270104247482,
+        "m3_clear": false,
+        "exit_clear": true,
+        "exit_s": 15.4425,
+        "reentry_s": null,
+        "handled": true,
+        "clearance_mm": 42.79883503913878,
+        "boundaries": {
+          "zero": {
+            "s": 0.36020436989335586,
+            "t": 7.15,
+            "gaps_mm": [
+              -137.23812699317932,
+              -137.17056512832642
+            ],
+            "load": 11.049016952514648
+          },
+          "reverse": {
+            "s": 0.35083717128153075,
+            "t": 10.15,
+            "gaps_mm": [
+              -127.89036035537721,
+              -127.78393626213075
+            ],
+            "load": 10.903304100036621
+          },
+          "M3_end": {
+            "s": 0.2362774439280274,
+            "t": 12.4,
+            "gaps_mm": [
+              -13.342571258544933,
+              -13.212215900421153
+            ],
+            "load": 10.935478210449219
+          },
+          "extra": {
+            "s": 0.2310007691508622,
+            "t": 15.200000000000001,
+            "gaps_mm": [
+              -8.095484972000133,
+              -7.905972003936778
+            ],
+            "load": 11.029657363891602
+          },
+          "extra_end": {
+            "s": 0.18023959241394572,
+            "t": 18.6,
+            "gaps_mm": [
+              42.659509181976304,
+              42.86144971847533
+            ],
+            "load": 0.0
+          },
+          "end": {
+            "s": 0.18009763971290324,
+            "t": 21.200000000000003,
+            "gaps_mm": [
+              42.79883503913878,
+              43.00602078437804
+            ],
+            "load": 0.0
+          }
+        }
+      },
+      {
+        "a": 2010,
+        "first": {
+          "confirmed": 103.0735,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.18244993686676025,
+            0.08794692158699036,
+            0.23774497210979462,
+            0.16345377266407013
+          ],
+          "out_wheel_ms": [
+            0.0,
+            0.0,
+            23.5,
+            0.0
+          ],
+          "drift_mm": 4.318271205266167,
+          "net_mm": 1.5496508148371322,
+          "first_body_exit": null,
+          "strict_confirm": 104.014,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.004521587940175953,
+          "peak_yaw": 0.025818105787038803,
+          "max_translation_mm": 5.184478413855922
+        },
+        "M3_stop": null,
+        "extra_stop": null,
+        "entry": 0.3,
+        "first_reverse": null,
+        "rear_mm": -1.8816411495208851,
+        "rear_load": true,
+        "m3_packets": 0,
+        "extra_packets": 0,
+        "m3_stop_s": null,
+        "supplement_start": null,
+        "extra_zero": null,
+        "brake_mm": -36.44058354576024,
+        "m3_mm": null,
+        "after_m3_mm": null,
+        "supplement_mm": null,
+        "coast_mm": null,
+        "m3_clear": null,
+        "exit_clear": null,
+        "exit_s": null,
+        "reentry_s": null,
+        "handled": false,
+        "clearance_mm": -112.45159506797792,
+        "boundaries": {
+          "zero": {
+            "s": 0.34036424384589803,
+            "t": 100.5,
+            "gaps_mm": [
+              -134.02516841888428,
+              -95.82645893096925
+            ],
+            "load": 10.791534423828125
+          },
+          "reverse": {
+            "s": 0.3039236603001378,
+            "t": 112.55000000000001,
+            "gaps_mm": [
+              -112.45159506797792,
+              -6.34075403213502
+            ],
+            "load": 10.096590042114258
+          },
+          "M3_end": {
+            "s": 0.3039236603001378,
+            "t": 112.55000000000001,
+            "gaps_mm": [
+              -112.45159506797792,
+              -6.34075403213502
+            ],
+            "load": 10.096590042114258
+          },
+          "extra": {
+            "s": 0.3039236603001378,
+            "t": 112.55000000000001,
+            "gaps_mm": [
+              -112.45159506797792,
+              -6.34075403213502
+            ],
+            "load": 10.096590042114258
+          },
+          "extra_end": {
+            "s": 0.3039236603001378,
+            "t": 112.55000000000001,
+            "gaps_mm": [
+              -112.45159506797792,
+              -6.34075403213502
+            ],
+            "load": 10.096590042114258
+          },
+          "end": {
+            "s": 0.3039236603001378,
+            "t": 112.55000000000001,
+            "gaps_mm": [
+              -112.45159506797792,
+              -6.34075403213502
+            ],
+            "load": 10.096590042114258
+          }
+        }
+      }
+    ],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.8880231008440693,
+        0.9095957352287872,
+        0.9387694358063083,
+        0.9353665037760995
+      ],
+      "gap_ms": [
+        796.0,
+        202.5,
+        45.0,
+        198.5
+      ],
+      "both": false,
+      "tile_error": 9.5367431640625e-07
+    },
+    "marks": [
+      {
+        "t": 6.7,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040782063214985263,
+        "mark": {
+          "sample": 134,
+          "arrival": 134,
+          "decision": 134,
+          "task": 0,
+          "front": [
+            [
+              0.40171226165337015,
+              0.07635693419026737
+            ],
+            [
+              0.40164986509838085,
+              -0.07664305308643121
+            ]
+          ],
+          "estimate": 0.3049902171042985,
+          "likelihood": 0.9999917924097869,
+          "confidence": 0.9999962233317019,
+          "rho": 0.6278626381271233,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.75,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.000403418974983061,
+        "mark": {
+          "sample": 135,
+          "arrival": 135,
+          "decision": 135,
+          "task": 0,
+          "front": [
+            [
+              0.406702452718,
+              0.07635597809758925
+            ],
+            [
+              0.4066407296165018,
+              -0.07664400945227541
+            ]
+          ],
+          "estimate": 0.30615524008640477,
+          "likelihood": 0.9999932925028551,
+          "confidence": 0.9999963288562289,
+          "rho": 0.6527035784470526,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.800000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040896982141777697,
+        "mark": {
+          "sample": 136,
+          "arrival": 136,
+          "decision": 136,
+          "task": 0,
+          "front": [
+            [
+              0.41163337091498886,
+              0.07635302239845417
+            ],
+            [
+              0.4115707985340562,
+              -0.07664696480643791
+            ]
+          ],
+          "estimate": 0.3075723240935608,
+          "likelihood": 0.9999940776774907,
+          "confidence": 0.9999956653550368,
+          "rho": 0.6755179261750764,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.8500000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004150285368371525,
+        "mark": {
+          "sample": 137,
+          "arrival": 137,
+          "decision": 137,
+          "task": 0,
+          "front": [
+            [
+              0.4163532199580453,
+              0.0763499607962007
+            ],
+            [
+              0.41628972059373215,
+              -0.07665002602677497
+            ]
+          ],
+          "estimate": 0.3085098554195912,
+          "likelihood": 0.9999758424455037,
+          "confidence": 0.9999793380801206,
+          "rho": 0.7000754211447894,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.9,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00041976469240015326,
+        "mark": {
+          "sample": 138,
+          "arrival": 138,
+          "decision": 138,
+          "task": 0,
+          "front": [
+            [
+              0.42083794541267117,
+              0.07634734860689257
+            ],
+            [
+              0.42077372141662006,
+              -0.07665263791362426
+            ]
+          ],
+          "estimate": 0.3094050938971529,
+          "likelihood": 0.9998799925239084,
+          "confidence": 0.9999084203765426,
+          "rho": 0.7233814254382641,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.95,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00042591682000905565,
+        "mark": {
+          "sample": 139,
+          "arrival": 139,
+          "decision": 139,
+          "task": 0,
+          "front": [
+            [
+              0.4250358483363113,
+              0.07634465129242456
+            ],
+            [
+              0.42497068306482016,
+              -0.07665533483008262
+            ]
+          ],
+          "estimate": 0.31009991920626934,
+          "likelihood": 0.999919345466363,
+          "confidence": 0.9999040592068829,
+          "rho": 0.7461256265863402,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.0,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004300996463194407,
+        "mark": {
+          "sample": 140,
+          "arrival": 140,
+          "decision": 140,
+          "task": 0,
+          "front": [
+            [
+              0.4288125575448012,
+              0.07634235352441195
+            ],
+            [
+              0.42874675230094317,
+              -0.07665763232418178
+            ]
+          ],
+          "estimate": 0.31086580650964557,
+          "likelihood": 0.9998558408420435,
+          "confidence": 0.9998405721809821,
+          "rho": 0.7656743403456272,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.050000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043463255005136015,
+        "mark": {
+          "sample": 141,
+          "arrival": 141,
+          "decision": 141,
+          "task": 0,
+          "front": [
+            [
+              0.4320229716523863,
+              0.07634014220509466
+            ],
+            [
+              0.4319564728743221,
+              -0.07665984334363837
+            ]
+          ],
+          "estimate": 0.3115853230416145,
+          "likelihood": 0.9998264226246514,
+          "confidence": 0.9998069059187217,
+          "rho": 0.7818467481931147,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.1000000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043945356340393524,
+        "mark": {
+          "sample": 142,
+          "arrival": 142,
+          "decision": 142,
+          "task": 0,
+          "front": [
+            [
+              0.434827012792826,
+              0.07633822417560715
+            ],
+            [
+              0.43475977639978924,
+              -0.07666176105075634
+            ]
+          ],
+          "estimate": 0.312805955944775,
+          "likelihood": 0.9997140067891704,
+          "confidence": 0.9997071951559274,
+          "rho": 0.792126225009952,
+          "evidence": "STOP",
+          "unseen": "unknown",
+          "key": "2/0/142",
+          "upper_exit_limit": 0.29848286285795744,
+          "calibrated": false
+        }
+      },
+      {
+        "t": 96.05000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004473195531664403,
+        "mark": {
+          "sample": 1921,
+          "arrival": 1921,
+          "decision": 1921,
+          "task": 5,
+          "front": [
+            [
+              -0.008326210755454125,
+              0.3919978345755334
+            ],
+            [
+              -0.0076418141215180615,
+              0.2389993652980682
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.3133069614246103e-05,
+          "confidence": 7.737923213548114e-06,
+          "rho": -0.018980107727024124,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.10000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004442975899272952,
+        "mark": {
+          "sample": 1922,
+          "arrival": 1922,
+          "decision": 1922,
+          "task": 5,
+          "front": [
+            [
+              -0.00348851532621425,
+              0.39201572396771805
+            ],
+            [
+              -0.0028087422500880066,
+              0.23901723407789927
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.0001478267329739472,
+          "confidence": 4.1507232432336806e-05,
+          "rho": 0.03946087171226474,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.15,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0044192138518632995,
+        "mark": {
+          "sample": 1923,
+          "arrival": 1923,
+          "decision": 1923,
+          "task": 5,
+          "front": [
+            [
+              0.0013137179178252748,
+              0.3920338997211551
+            ],
+            [
+              0.001989855436389581,
+              0.23903539372173044
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.144776429823132e-05,
+          "confidence": 1.1967005700752625e-05,
+          "rho": -0.024523590976875967,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.2,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004388736137991873,
+        "mark": {
+          "sample": 1924,
+          "arrival": 1924,
+          "decision": 1924,
+          "task": 5,
+          "front": [
+            [
+              0.006014533284642338,
+              0.3920507857259183
+            ],
+            [
+              0.006686007758204731,
+              0.23905225919042722
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.6869422729007495e-05,
+          "confidence": 1.503205147427747e-05,
+          "rho": 0.032064362993732956,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.25,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004359198115597072,
+        "mark": {
+          "sample": 1925,
+          "arrival": 1925,
+          "decision": 1925,
+          "task": 5,
+          "front": [
+            [
+              0.010473001159405578,
+              0.39206664101560373
+            ],
+            [
+              0.011139956358772522,
+              0.23906809471282986
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.5008705396986192e-05,
+          "confidence": 1.0804190891053658e-05,
+          "rho": -0.0564053478152272,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.30000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004328345349402057,
+        "mark": {
+          "sample": 1926,
+          "arrival": 1926,
+          "decision": 1926,
+          "task": 5,
+          "front": [
+            [
+              0.014776975292990813,
+              0.39208147156733375
+            ],
+            [
+              0.015439210063663816,
+              0.23908290475996619
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.411037909748026e-05,
+          "confidence": 4.327145285868786e-05,
+          "rho": 0.04250778312945959,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.35000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.00429792472834312,
+        "mark": {
+          "sample": 1927,
+          "arrival": 1927,
+          "decision": 1927,
+          "task": 5,
+          "front": [
+            [
+              0.019077058198954427,
+              0.3920968418181982
+            ],
+            [
+              0.01973463865789832,
+              0.23909825493603115
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.8762223824680263e-05,
+          "confidence": 1.0421544692773996e-05,
+          "rho": 0.07432225360770049,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.4,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004273257080151453,
+        "mark": {
+          "sample": 1928,
+          "arrival": 1928,
+          "decision": 1928,
+          "task": 5,
+          "front": [
+            [
+              0.02330775096678824,
+              0.39211238487253386
+            ],
+            [
+              0.023961557310217412,
+              0.23911378181595266
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.866706237732039e-05,
+          "confidence": 9.580168231717343e-06,
+          "rho": 0.07742399650291178,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.45,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004245195391480432,
+        "mark": {
+          "sample": 1929,
+          "arrival": 1929,
+          "decision": 1929,
+          "task": 5,
+          "front": [
+            [
+              0.027520684221597945,
+              0.39212719080687897
+            ],
+            [
+              0.028170197165604184,
+              0.23912856946362773
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.59181731786037e-05,
+          "confidence": 1.6097091301472806e-05,
+          "rho": 0.0011017354949763858,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.5,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004216033610000302,
+        "mark": {
+          "sample": 1930,
+          "arrival": 1930,
+          "decision": 1930,
+          "task": 5,
+          "front": [
+            [
+              0.03176422198605556,
+              0.3921419719338325
+            ],
+            [
+              0.03240927321742388,
+              0.2391433317146825
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.398770873606891e-05,
+          "confidence": 1.4228458390141925e-05,
+          "rho": 0.0192903420716444,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.55000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.00418563341141393,
+        "mark": {
+          "sample": 1931,
+          "arrival": 1931,
+          "decision": 1931,
+          "task": 5,
+          "front": [
+            [
+              0.03614271606770867,
+              0.3921567474417396
+            ],
+            [
+              0.03678311610973354,
+              0.23915808768360264
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.9298925231540105e-05,
+          "confidence": 3.247179881942623e-05,
+          "rho": 0.0048586109081883155,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.60000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004158771613057837,
+        "mark": {
+          "sample": 1932,
+          "arrival": 1932,
+          "decision": 1932,
+          "task": 5,
+          "front": [
+            [
+              0.04061859468778526,
+              0.39217239025431594
+            ],
+            [
+              0.04125488491043241,
+              0.2391737133490807
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 5.012237086793851e-05,
+          "confidence": 4.777012479199589e-05,
+          "rho": -0.005633663627894359,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.65,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0041343977895688545,
+        "mark": {
+          "sample": 1933,
+          "arrival": 1933,
+          "decision": 1933,
+          "task": 5,
+          "front": [
+            [
+              0.04517331320148834,
+              0.39218864102974316
+            ],
+            [
+              0.04580587426120191,
+              0.2391899486611293
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 5.647467948257616e-05,
+          "confidence": 3.399365270227363e-05,
+          "rho": 0.03170572070194973,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.7,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004110083626277899,
+        "mark": {
+          "sample": 1934,
+          "arrival": 1934,
+          "decision": 1934,
+          "task": 5,
+          "front": [
+            [
+              0.04975608885508663,
+              0.39220433009044714
+            ],
+            [
+              0.05038492987942404,
+              0.2392056223868652
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.45436429663243e-05,
+          "confidence": 7.585040009722414e-06,
+          "rho": -0.037524782281224786,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.75,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004081685410720872,
+        "mark": {
+          "sample": 1935,
+          "arrival": 1935,
+          "decision": 1935,
+          "task": 5,
+          "front": [
+            [
+              0.054353419090498255,
+              0.3922197059122124
+            ],
+            [
+              0.054977915224301364,
+              0.239220980412361
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.2498707825547205e-05,
+          "confidence": 1.536305724830382e-05,
+          "rho": -0.004765356654769903,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.80000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.00405759844808293,
+        "mark": {
+          "sample": 1936,
+          "arrival": 1936,
+          "decision": 1936,
+          "task": 5,
+          "front": [
+            [
+              0.05893541802125117,
+              0.39223547190289487
+            ],
+            [
+              0.059556228880288706,
+              0.23923673140521198
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.1297481697210613e-05,
+          "confidence": 6.107277293196728e-06,
+          "rho": -0.0719834490955502,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.85000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004030872190105618,
+        "mark": {
+          "sample": 1937,
+          "arrival": 1937,
+          "decision": 1937,
+          "task": 5,
+          "front": [
+            [
+              0.06347740329899146,
+              0.39225079702046634
+            ],
+            [
+              0.06409412507399903,
+              0.23925203998547523
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.91788225726975e-05,
+          "confidence": 8.285642979996958e-06,
+          "rho": 0.024488333144625105,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.9,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.004004620783334958,
+        "mark": {
+          "sample": 1938,
+          "arrival": 1938,
+          "decision": 1938,
+          "task": 5,
+          "front": [
+            [
+              0.06796838984144407,
+              0.3922657710707685
+            ],
+            [
+              0.06858109518363326,
+              0.23926699789868172
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.4540010701990441e-05,
+          "confidence": 7.786189341332111e-06,
+          "rho": -0.0024235811122571976,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 96.95,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003981744628241568,
+        "mark": {
+          "sample": 1939,
+          "arrival": 1939,
+          "decision": 1939,
+          "task": 5,
+          "front": [
+            [
+              0.0723061353662944,
+              0.39228055689794966
+            ],
+            [
+              0.07291534068465941,
+              0.239281769749554
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.352604705637559e-05,
+          "confidence": 2.1215358130494972e-05,
+          "rho": 0.03379713756792278,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.0,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003953861183552557,
+        "mark": {
+          "sample": 1940,
+          "arrival": 1940,
+          "decision": 1940,
+          "task": 5,
+          "front": [
+            [
+              0.07659945718712499,
+              0.3922940943748182
+            ],
+            [
+              0.07720439637203477,
+              0.239295290299157
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 4.149022063401457e-05,
+          "confidence": 2.590201841172108e-05,
+          "rho": 0.031017764392064343,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.05000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003932083727959329,
+        "mark": {
+          "sample": 1941,
+          "arrival": 1941,
+          "decision": 1941,
+          "task": 5,
+          "front": [
+            [
+              0.08085398429472791,
+              0.392308219323516
+            ],
+            [
+              0.08145559155483294,
+              0.239309402110099
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.4677978774406672e-05,
+          "confidence": 2.178244769715117e-05,
+          "rho": 0.04102861425869893,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.10000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003907421192011103,
+        "mark": {
+          "sample": 1942,
+          "arrival": 1942,
+          "decision": 1942,
+          "task": 5,
+          "front": [
+            [
+              0.08508698757183451,
+              0.3923220931466951
+            ],
+            [
+              0.0856848214929274,
+              0.23932326114264746
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 5.514971675995101e-05,
+          "confidence": 3.136813473566926e-05,
+          "rho": 0.05481653138939896,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.15,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0038866997328603726,
+        "mark": {
+          "sample": 1943,
+          "arrival": 1943,
+          "decision": 1943,
+          "task": 5,
+          "front": [
+            [
+              0.08939236214629523,
+              0.3923365672357953
+            ],
+            [
+              0.08998702570821251,
+              0.23933772287660376
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.536612812715137e-05,
+          "confidence": 8.499382813015948e-06,
+          "rho": -0.05412098833493918,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.2,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0038614818128011033,
+        "mark": {
+          "sample": 1944,
+          "arrival": 1944,
+          "decision": 1944,
+          "task": 5,
+          "front": [
+            [
+              0.09381432041454485,
+              0.3923508454076658
+            ],
+            [
+              0.09440512566364723,
+              0.23935198610094538
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.8152495732723447e-05,
+          "confidence": 1.2010817818146312e-05,
+          "rho": 0.03224353754820017,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.25,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.00384008614187964,
+        "mark": {
+          "sample": 1945,
+          "arrival": 1945,
+          "decision": 1945,
+          "task": 5,
+          "front": [
+            [
+              0.09816852349337883,
+              0.3923650590915575
+            ],
+            [
+              0.09875605522910115,
+              0.2393661871791819
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.3148006503117167e-05,
+          "confidence": 7.248405090092809e-06,
+          "rho": -0.049670272871112114,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.30000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003811388996371369,
+        "mark": {
+          "sample": 1946,
+          "arrival": 1946,
+          "decision": 1946,
+          "task": 5,
+          "front": [
+            [
+              0.10241302254299539,
+              0.3923777589874602
+            ],
+            [
+              0.10299616364758651,
+              0.2393788702776002
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.29232464970123e-05,
+          "confidence": 1.1443979553899573e-05,
+          "rho": 0.012829113159626246,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.35000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0037900768785405596,
+        "mark": {
+          "sample": 1947,
+          "arrival": 1947,
+          "decision": 1947,
+          "task": 5,
+          "front": [
+            [
+              0.10667073146009047,
+              0.39239147235888244
+            ],
+            [
+              0.10725061183420524,
+              0.239392571255797
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 9.344222339174457e-06,
+          "confidence": 4.241737080969584e-06,
+          "rho": -0.01570855908612373,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.4,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003762208522607426,
+        "mark": {
+          "sample": 1948,
+          "arrival": 1948,
+          "decision": 1948,
+          "task": 5,
+          "front": [
+            [
+              0.1110176921550473,
+              0.39240453374564244
+            ],
+            [
+              0.11159330870110414,
+              0.23940561654165726
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.0683325741823063e-05,
+          "confidence": 6.8736707227529964e-06,
+          "rho": 0.011007387890297232,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.45,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0037429515337303924,
+        "mark": {
+          "sample": 1949,
+          "arrival": 1949,
+          "decision": 1949,
+          "task": 5,
+          "front": [
+            [
+              0.1154753468774595,
+              0.39241903054087546
+            ],
+            [
+              0.11604801712496299,
+              0.23942010228061728
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.5164170525647853e-05,
+          "confidence": 1.138923737697621e-05,
+          "rho": -0.012418303025518627,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.5,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003712975127359927,
+        "mark": {
+          "sample": 1950,
+          "arrival": 1950,
+          "decision": 1950,
+          "task": 5,
+          "front": [
+            [
+              0.11994085299794577,
+              0.39243193010696936
+            ],
+            [
+              0.12050893688714487,
+              0.23943298474885638
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.493565879472321e-05,
+          "confidence": 1.4115391090022032e-05,
+          "rho": 0.020738707804492565,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.55000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003690919161702013,
+        "mark": {
+          "sample": 1951,
+          "arrival": 1951,
+          "decision": 1951,
+          "task": 5,
+          "front": [
+            [
+              0.12457806753642725,
+              0.3924462419025852
+            ],
+            [
+              0.12514277688600395,
+              0.2394472840520479
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.4593943773099526e-05,
+          "confidence": 1.8739700694275495e-05,
+          "rho": 0.023716032797436754,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.60000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0036653719149475805,
+        "mark": {
+          "sample": 1952,
+          "arrival": 1952,
+          "decision": 1952,
+          "task": 5,
+          "front": [
+            [
+              0.1293613730870759,
+              0.39246070304594766
+            ],
+            [
+              0.12992217373433934,
+              0.23946173081856953
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 4.937485871755085e-05,
+          "confidence": 4.8396300732727934e-05,
+          "rho": 0.011917653520650773,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.65,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003647435967566197,
+        "mark": {
+          "sample": 1953,
+          "arrival": 1953,
+          "decision": 1953,
+          "task": 5,
+          "front": [
+            [
+              0.13428542496810605,
+              0.39247649314186717
+            ],
+            [
+              0.13484348143376415,
+              0.23947751088060787
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.691027124310001e-05,
+          "confidence": 3.65297232356922e-05,
+          "rho": 0.05450453145956721,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.7,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0036254538043311636,
+        "mark": {
+          "sample": 1954,
+          "arrival": 1954,
+          "decision": 1954,
+          "task": 5,
+          "front": [
+            [
+              0.13931053021812348,
+              0.39249179396541173
+            ],
+            [
+              0.13986522343504418,
+              0.2394927994738299
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.610721303026748e-05,
+          "confidence": 7.905124526468389e-06,
+          "rho": -0.02764080832807217,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.75,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003606529859155379,
+        "mark": {
+          "sample": 1955,
+          "arrival": 1955,
+          "decision": 1955,
+          "task": 5,
+          "front": [
+            [
+              0.14442084003321434,
+              0.39250786583151775
+            ],
+            [
+              0.1449726379054522,
+              0.2395088608703475
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.7701317829538744e-05,
+          "confidence": 1.1732160787239565e-05,
+          "rho": 0.03962183719220057,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.80000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0035875952376198737,
+        "mark": {
+          "sample": 1956,
+          "arrival": 1956,
+          "decision": 1956,
+          "task": 5,
+          "front": [
+            [
+              0.14949922423521114,
+              0.3925236984324052
+            ],
+            [
+              0.15004812512909602,
+              0.2395246830505777
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.0142142265225264e-05,
+          "confidence": 3.987124849358193e-06,
+          "rho": -0.04661749687368372,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.85000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0035697767254235643,
+        "mark": {
+          "sample": 1957,
+          "arrival": 1957,
+          "decision": 1957,
+          "task": 5,
+          "front": [
+            [
+              0.15453514450621078,
+              0.39253943782695677
+            ],
+            [
+              0.15508131918518706,
+              0.23954041268882054
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.3947535080481255e-05,
+          "confidence": 4.402852330915917e-06,
+          "rho": 0.040421032433910875,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.9,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0035507762108945053,
+        "mark": {
+          "sample": 1958,
+          "arrival": 1958,
+          "decision": 1958,
+          "task": 5,
+          "front": [
+            [
+              0.15953455210723919,
+              0.39255490769071777
+            ],
+            [
+              0.16007781972591698,
+              0.23955587220259944
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.1416012204983728e-05,
+          "confidence": 7.683623562293954e-06,
+          "rho": -0.0047541843555086866,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 97.95,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003533879319655413,
+        "mark": {
+          "sample": 1959,
+          "arrival": 1959,
+          "decision": 1959,
+          "task": 5,
+          "front": [
+            [
+              0.16441988066127136,
+              0.3925702111106717
+            ],
+            [
+              0.16496056307180937,
+              0.23957116646486046
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.198261948334431e-05,
+          "confidence": 7.168551877145034e-06,
+          "rho": 0.06155962957641575,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.0,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003512028748226003,
+        "mark": {
+          "sample": 1960,
+          "arrival": 1960,
+          "decision": 1960,
+          "task": 5,
+          "front": [
+            [
+              0.16927091767251232,
+              0.392584597967727
+            ],
+            [
+              0.16980825696636784,
+              0.23958554154422068
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.6116136632013163e-05,
+          "confidence": 1.5918652503218648e-05,
+          "rho": 0.02224204352562653,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.05000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0034936527615702997,
+        "mark": {
+          "sample": 1961,
+          "arrival": 1961,
+          "decision": 1961,
+          "task": 5,
+          "front": [
+            [
+              0.17414354127392687,
+              0.39259931100600076
+            ],
+            [
+              0.17467806905907265,
+              0.23960024473418684
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.0696395066492087e-05,
+          "confidence": 9.722358741619365e-06,
+          "rho": 0.03116443118904924,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.10000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003472115507456461,
+        "mark": {
+          "sample": 1962,
+          "arrival": 1962,
+          "decision": 1962,
+          "task": 5,
+          "front": [
+            [
+              0.1790984388996024,
+              0.39261407946551613
+            ],
+            [
+              0.179629671504855,
+              0.239615001716926
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 5.743028987615112e-05,
+          "confidence": 1.8700189575797284e-05,
+          "rho": 0.07945353472779927,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.15,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0034508549013185638,
+        "mark": {
+          "sample": 1963,
+          "arrival": 1963,
+          "decision": 1963,
+          "task": 5,
+          "front": [
+            [
+              0.18413521175020434,
+              0.39262910753673996
+            ],
+            [
+              0.18466319150220564,
+              0.2396300185284015
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.4482377605708388e-05,
+          "confidence": 5.637401366273448e-06,
+          "rho": -0.01662918368828306,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.2,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0034327523406871667,
+        "mark": {
+          "sample": 1964,
+          "arrival": 1964,
+          "decision": 1964,
+          "task": 5,
+          "front": [
+            [
+              0.18922322746133519,
+              0.3926445865286571
+            ],
+            [
+              0.18974843753796483,
+              0.2396454879876022
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.4628566168697904e-05,
+          "confidence": 9.783112799096975e-06,
+          "rho": 0.031474843111394424,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.25,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0034118776969431224,
+        "mark": {
+          "sample": 1965,
+          "arrival": 1965,
+          "decision": 1965,
+          "task": 5,
+          "front": [
+            [
+              0.19421680664444255,
+              0.3926595547468684
+            ],
+            [
+              0.19473882291928277,
+              0.23966044527557506
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.3339290902476975e-05,
+          "confidence": 5.477816036865955e-06,
+          "rho": -0.05470182716071663,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.30000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003394579525915188,
+        "mark": {
+          "sample": 1966,
+          "arrival": 1966,
+          "decision": 1966,
+          "task": 5,
+          "front": [
+            [
+              0.19911824436267678,
+              0.3926745291692767
+            ],
+            [
+              0.19963761403267627,
+              0.2396754106909473
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.8326417515283454e-05,
+          "confidence": 1.3748873065930869e-05,
+          "rho": 0.02817578976191383,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.35000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0033741163732320103,
+        "mark": {
+          "sample": 1967,
+          "arrival": 1967,
+          "decision": 1967,
+          "task": 5,
+          "front": [
+            [
+              0.20398717941319133,
+              0.3926884560211391
+            ],
+            [
+              0.2045034182387605,
+              0.23968932694690234
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.36003628577212e-05,
+          "confidence": 3.609214314780368e-06,
+          "rho": 0.024775166023033007,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.4,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0033597647893067848,
+        "mark": {
+          "sample": 1968,
+          "arrival": 1968,
+          "decision": 1968,
+          "task": 5,
+          "front": [
+            [
+              0.20877702079626087,
+              0.3927028518596264
+            ],
+            [
+              0.20929106384193558,
+              0.23970371539230118
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.8790768217748933e-05,
+          "confidence": 1.0364200278687263e-05,
+          "rho": 0.058696506136442644,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.45,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003341840213280034,
+        "mark": {
+          "sample": 1969,
+          "arrival": 1969,
+          "decision": 1969,
+          "task": 5,
+          "front": [
+            [
+              0.2135433184995884,
+              0.39271676486111806
+            ],
+            [
+              0.21405461910052703,
+              0.23971761920436785
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.850019257446233e-05,
+          "confidence": 2.1006092159328724e-05,
+          "rho": 0.024842977658305107,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.5,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0033256247322723904,
+        "mark": {
+          "sample": 1970,
+          "arrival": 1970,
+          "decision": 1970,
+          "task": 5,
+          "front": [
+            [
+              0.21825971676535866,
+              0.3927303917703253
+            ],
+            [
+              0.21876853641148958,
+              0.23973123784270486
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 8.325064283319712e-05,
+          "confidence": 2.9725262978864275e-05,
+          "rho": 0.079396006002686,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.55000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003303910393356978,
+        "mark": {
+          "sample": 1971,
+          "arrival": 1971,
+          "decision": 1971,
+          "task": 5,
+          "front": [
+            [
+              0.2230121164483669,
+              0.39274311980343374
+            ],
+            [
+              0.22351761381889598,
+              0.2397439548632015
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.237314436717516e-05,
+          "confidence": 3.1618321311165765e-05,
+          "rho": 0.04955799250767996,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.60000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003284092908321696,
+        "mark": {
+          "sample": 1972,
+          "arrival": 1972,
+          "decision": 1972,
+          "task": 5,
+          "front": [
+            [
+              0.22778696061605466,
+              0.39275658942734704
+            ],
+            [
+              0.22828942592782306,
+              0.23975741449947208
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.721520434510505e-05,
+          "confidence": 5.526432396347843e-05,
+          "rho": 0.014107439298816263,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.65,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0032678551470269757,
+        "mark": {
+          "sample": 1973,
+          "arrival": 1973,
+          "decision": 1973,
+          "task": 5,
+          "front": [
+            [
+              0.23260099214147814,
+              0.39277015495003387
+            ],
+            [
+              0.23310097308909963,
+              0.23977097188341745
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 9.157322909241522e-05,
+          "confidence": 6.720591527446016e-05,
+          "rho": 0.049277491785675434,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.7,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0032511831494453796,
+        "mark": {
+          "sample": 1974,
+          "arrival": 1974,
+          "decision": 1974,
+          "task": 5,
+          "front": [
+            [
+              0.237431905234953,
+              0.3927837169267976
+            ],
+            [
+              0.23792933538049504,
+              0.23978452554576346
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.7984581078852516e-05,
+          "confidence": 2.137059280024392e-05,
+          "rho": -0.012778181518326215,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.75,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0032324160942663206,
+        "mark": {
+          "sample": 1975,
+          "arrival": 1975,
+          "decision": 1975,
+          "task": 5,
+          "front": [
+            [
+              0.24229846816626546,
+              0.3927968796632899
+            ],
+            [
+              0.24279302696745306,
+              0.23979767897390014
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 4.213545326560429e-05,
+          "confidence": 2.423248796751126e-05,
+          "rho": 0.02928339642692744,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.80000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003213621652669498,
+        "mark": {
+          "sample": 1976,
+          "arrival": 1976,
+          "decision": 1976,
+          "task": 5,
+          "front": [
+            [
+              0.2471295720308552,
+              0.392810070073063
+            ],
+            [
+              0.24762125529741394,
+              0.2398108601157388
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 4.295442617601225e-05,
+          "confidence": 2.2148809579765695e-05,
+          "rho": -0.030932187121412547,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.85000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0031956290749553125,
+        "mark": {
+          "sample": 1977,
+          "arrival": 1977,
+          "decision": 1977,
+          "task": 5,
+          "front": [
+            [
+              0.25192021046833335,
+              0.39282272595647955
+            ],
+            [
+              0.2524091408846373,
+              0.23982350717727136
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 8.059324540435566e-05,
+          "confidence": 2.7771782549788928e-05,
+          "rho": 0.07771518025299752,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.9,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003179488095172776,
+        "mark": {
+          "sample": 1978,
+          "arrival": 1978,
+          "decision": 1978,
+          "task": 5,
+          "front": [
+            [
+              0.2567349230738341,
+              0.392836090181263
+            ],
+            [
+              0.25722138393277744,
+              0.2398368635301694
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 5.172498037261627e-05,
+          "confidence": 2.5641528225594464e-05,
+          "rho": 0.06319741012111178,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 98.95,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0031652740987411095,
+        "mark": {
+          "sample": 1979,
+          "arrival": 1979,
+          "decision": 1979,
+          "task": 5,
+          "front": [
+            [
+              0.26137095337026084,
+              0.39284906585476076
+            ],
+            [
+              0.2618552394986934,
+              0.23984983230457002
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.033602489673348e-05,
+          "confidence": 2.5781852224921037e-05,
+          "rho": 0.08994920449987488,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.0,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003148589568516638,
+        "mark": {
+          "sample": 1980,
+          "arrival": 1980,
+          "decision": 1980,
+          "task": 5,
+          "front": [
+            [
+              0.26588105162317294,
+              0.39286089820358144
+            ],
+            [
+              0.26636278503120175,
+              0.23986165659459963
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 6.511144425089682e-05,
+          "confidence": 3.9472933588181837e-05,
+          "rho": 0.06555633320635847,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.05000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.00313090659588634,
+        "mark": {
+          "sample": 1981,
+          "arrival": 1981,
+          "decision": 1981,
+          "task": 5,
+          "front": [
+            [
+              0.27042027259926815,
+              0.3928729221114314
+            ],
+            [
+              0.2708993005258199,
+              0.2398736720078914
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 7.250732667207339e-05,
+          "confidence": 3.971825936643464e-05,
+          "rho": 0.06851310447298169,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.10000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0031145971203487732,
+        "mark": {
+          "sample": 1982,
+          "arrival": 1982,
+          "decision": 1982,
+          "task": 5,
+          "front": [
+            [
+              0.2750354308022913,
+              0.39288534945008685
+            ],
+            [
+              0.2755119633912526,
+              0.23988609155420143
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.00010802327582747999,
+          "confidence": 5.4702692302598555e-05,
+          "rho": 0.07013088457757415,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.15,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003098596786361502,
+        "mark": {
+          "sample": 1983,
+          "arrival": 1983,
+          "decision": 1983,
+          "task": 5,
+          "front": [
+            [
+              0.2797426219907904,
+              0.3928973832663254
+            ],
+            [
+              0.28021670654046477,
+              0.2398981177653441
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.1545757210056567e-05,
+          "confidence": 1.1628435877497786e-05,
+          "rho": -0.03382342865094809,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.2,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003079884968052141,
+        "mark": {
+          "sample": 1984,
+          "arrival": 1984,
+          "decision": 1984,
+          "task": 5,
+          "front": [
+            [
+              0.2846111227340855,
+              0.39291028180235865
+            ],
+            [
+              0.2850823443892194,
+              0.23991100745717842
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 3.1168662782796226e-05,
+          "confidence": 1.5913017845443454e-05,
+          "rho": 0.0201115624146911,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.25,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003066535080199686,
+        "mark": {
+          "sample": 1985,
+          "arrival": 1985,
+          "decision": 1985,
+          "task": 5,
+          "front": [
+            [
+              0.2895952740986059,
+              0.39292368132844524
+            ],
+            [
+              0.2900644532305439,
+              0.23992440070614243
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.3675538573964797e-05,
+          "confidence": 5.8075233009034455e-06,
+          "rho": -0.025682570752502812,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.30000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0030499038815431155,
+        "mark": {
+          "sample": 1986,
+          "arrival": 1986,
+          "decision": 1986,
+          "task": 5,
+          "front": [
+            [
+              0.2946556765190113,
+              0.39293682894709875
+            ],
+            [
+              0.29512231108945425,
+              0.2399375405429442
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 2.7348451515911068e-05,
+          "confidence": 1.0584432742260634e-05,
+          "rho": 0.025615588991590152,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.35000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.003033355587937439,
+        "mark": {
+          "sample": 1987,
+          "arrival": 1987,
+          "decision": 1987,
+          "task": 5,
+          "front": [
+            [
+              0.29970734273702415,
+              0.3929498636996598
+            ],
+            [
+              0.3001714454302573,
+              0.23995056759444844
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 1.2298121213920528e-05,
+          "confidence": 2.8764008130614306e-06,
+          "rho": 0.019198081755119986,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.4,
+        "task": 5,
+        "demand": 0.1,
+        "heading": 0.0006269381380473254,
+        "mark": {
+          "sample": 1988,
+          "arrival": 1988,
+          "decision": 1988,
+          "task": 5,
+          "front": [
+            [
+              0.30445418243959194,
+              0.3925799238091596
+            ],
+            [
+              0.30455010396842946,
+              0.23957995387759298
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 4.386600492166936e-05,
+          "confidence": 2.1439262056799593e-05,
+          "rho": 0.033164078605780814,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.45,
+        "task": 5,
+        "demand": 0.1,
+        "heading": -0.005079409254474491,
+        "mark": {
+          "sample": 1989,
+          "arrival": 1989,
+          "decision": 1989,
+          "task": 5,
+          "front": [
+            [
+              0.3086872934562035,
+              0.39168072836053375
+            ],
+            [
+              0.30791014718205956,
+              0.23868270208676584
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.003934412436651101,
+          "confidence": 0.001112426806999426,
+          "rho": 0.05978923373608215,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.5,
+        "task": 5,
+        "demand": 0.1,
+        "heading": -0.013174434517109276,
+        "mark": {
+          "sample": 1990,
+          "arrival": 1990,
+          "decision": 1990,
+          "task": 5,
+          "front": [
+            [
+              0.31258050304070617,
+              0.39038761259176014
+            ],
+            [
+              0.3105648728681545,
+              0.23740089017766464
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.015537507009780502,
+          "confidence": 0.0017665983093174006,
+          "rho": -0.007038583972086579,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.55000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": -0.023412675107397765,
+        "mark": {
+          "sample": 1991,
+          "arrival": 1991,
+          "decision": 1991,
+          "task": 5,
+          "front": [
+            [
+              0.31630264414134285,
+              0.388731031148748
+            ],
+            [
+              0.31272083210122054,
+              0.23577296296498323
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.032883396747125836,
+          "confidence": 0.007298130298964748,
+          "rho": 0.077786157490023,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.60000000000001,
+        "task": 5,
+        "demand": 0.1,
+        "heading": -0.03559932072431204,
+        "mark": {
+          "sample": 1992,
+          "arrival": 1992,
+          "decision": 1992,
+          "task": 5,
+          "front": [
+            [
+              0.31996571316962763,
+              0.3867333070025075
+            ],
+            [
+              0.314520167469463,
+              0.23383024610434425
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.0342526476248397,
+          "confidence": 0.012705067950882639,
+          "rho": 0.08386417095493189,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.65,
+        "task": 5,
+        "demand": 0.1,
+        "heading": -0.04954091574979273,
+        "mark": {
+          "sample": 1993,
+          "arrival": 1993,
+          "decision": 1993,
+          "task": 5,
+          "front": [
+            [
+              0.32363263799393355,
+              0.3844166881078857
+            ],
+            [
+              0.3160559780075794,
+              0.23160440383907704
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.09734466626976897,
+          "confidence": 0.015551167832357337,
+          "rho": 0.11408487955481485,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.7,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.06485404466933896,
+        "mark": {
+          "sample": 1994,
+          "arrival": 1994,
+          "decision": 1994,
+          "task": 5,
+          "front": [
+            [
+              0.32727333235083944,
+              0.38183379973941456
+            ],
+            [
+              0.31735761792250383,
+              0.2291554495800822
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.07007950872629894,
+          "confidence": 0.025174100949401125,
+          "rho": 0.1531210165135764,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.75,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.08192870906680491,
+        "mark": {
+          "sample": 1995,
+          "arrival": 1995,
+          "decision": 1995,
+          "task": 5,
+          "front": [
+            [
+              0.3312807536179205,
+              0.37888867078479493
+            ],
+            [
+              0.31875967966984536,
+              0.22640187559522174
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.11953342065707433,
+          "confidence": 0.029034381652716643,
+          "rho": 0.13647685900114348,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.80000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.10115089492578723,
+        "mark": {
+          "sample": 1996,
+          "arrival": 1996,
+          "decision": 1996,
+          "task": 5,
+          "front": [
+            [
+              0.33645737673130915,
+              0.3754268076651446
+            ],
+            [
+              0.3210076669165415,
+              0.22320885055548068
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.16843935782412342,
+          "confidence": 0.05810677663302851,
+          "rho": 0.14839329652784833,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.85000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.12004639406003975,
+        "mark": {
+          "sample": 1997,
+          "arrival": 1997,
+          "decision": 1997,
+          "task": 5,
+          "front": [
+            [
+              0.3424208832432497,
+              0.3718214567120192
+            ],
+            [
+              0.32409786830296994,
+              0.21992258534195835
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.24824032358571962,
+          "confidence": 0.029085911784902187,
+          "rho": 0.1538966741948209,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.9,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.13871743748435286,
+        "mark": {
+          "sample": 1998,
+          "arrival": 1998,
+          "decision": 1998,
+          "task": 5,
+          "front": [
+            [
+              0.349063078874047,
+              0.36804419641131053
+            ],
+            [
+              0.3279073119699294,
+              0.21651389077346578
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.18056949215520685,
+          "confidence": 0.04279843475283855,
+          "rho": 0.23477210616757638,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 99.95,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.15690858302511637,
+        "mark": {
+          "sample": 1999,
+          "arrival": 1999,
+          "decision": 1999,
+          "task": 5,
+          "front": [
+            [
+              0.356127489067182,
+              0.3641437551009654
+            ],
+            [
+              0.3322188646596788,
+              0.21302334721724858
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.25609209822844825,
+          "confidence": 0.04443392459804577,
+          "rho": 0.17851413176584158,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.0,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.17415135916412963,
+        "mark": {
+          "sample": 2000,
+          "arrival": 2000,
+          "decision": 2000,
+          "task": 5,
+          "front": [
+            [
+              0.36349337228173784,
+              0.3602059595449475
+            ],
+            [
+              0.3369826957174149,
+              0.20952024679121006
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.24967795878465746,
+          "confidence": 0.06002820800262709,
+          "rho": 0.30303686973856575,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.05000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.1900852461553367,
+        "mark": {
+          "sample": 2001,
+          "arrival": 2001,
+          "decision": 2001,
+          "task": 5,
+          "front": [
+            [
+              0.37102272725571833,
+              0.35630881099848766
+            ],
+            [
+              0.34211450848022745,
+              0.20606462679414528
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.3263932276796466,
+          "confidence": 0.05891754944193301,
+          "rho": 0.22995507746955995,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.10000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.20461299753323556,
+        "mark": {
+          "sample": 2002,
+          "arrival": 2002,
+          "decision": 2002,
+          "task": 5,
+          "front": [
+            [
+              0.37867356414922904,
+              0.352482966649578
+            ],
+            [
+              0.34758576256418305,
+              0.2026745937440264
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.4276516108310355,
+          "confidence": 0.0646337529145882,
+          "rho": 0.3372565014568125,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.15,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.21654850004780027,
+        "mark": {
+          "sample": 2003,
+          "arrival": 2003,
+          "decision": 2003,
+          "task": 5,
+          "front": [
+            [
+              0.38629129448346533,
+              0.3489592802690093
+            ],
+            [
+              0.3534177114385292,
+              0.19953261752842716
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.3578464713037204,
+          "confidence": 0.09070011310203932,
+          "rho": 0.4119879960303642,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.2,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.22564791856848357,
+        "mark": {
+          "sample": 2004,
+          "arrival": 2004,
+          "decision": 2004,
+          "task": 5,
+          "front": [
+            [
+              0.3939101110996877,
+              0.3457952868495497
+            ],
+            [
+              0.35967821202328926,
+              0.19667393664903926
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.6117192482873804,
+          "confidence": 0.09948868051164897,
+          "rho": 0.3381071021756387,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.25,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.23296929923502274,
+        "mark": {
+          "sample": 2005,
+          "arrival": 2005,
+          "decision": 2005,
+          "task": 5,
+          "front": [
+            [
+              0.4012884350763854,
+              0.3428997291935279
+            ],
+            [
+              0.3659656890388459,
+              0.19403299814737546
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.5061405121211288,
+          "confidence": 0.09950672104729541,
+          "rho": 0.5160902784761435,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.30000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.2382497171226512,
+        "mark": {
+          "sample": 2006,
+          "arrival": 2006,
+          "decision": 2006,
+          "task": 5,
+          "front": [
+            [
+              0.4083215131758752,
+              0.3403614325629224
+            ],
+            [
+              0.3722131846894734,
+              0.19168329491680403
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.6965838109877543,
+          "confidence": 0.10424276868560729,
+          "rho": 0.48042441521518275,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.35000000000001,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.24311439083615674,
+        "mark": {
+          "sample": 2007,
+          "arrival": 2007,
+          "decision": 2007,
+          "task": 5,
+          "front": [
+            [
+              0.41529891466008273,
+              0.33786393762838685
+            ],
+            [
+              0.37846774565026664,
+              0.18936321376021725
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.7133398022335561,
+          "confidence": 0.13416654838413994,
+          "rho": 0.5781883529050192,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.4,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.24685943220207884,
+        "mark": {
+          "sample": 2008,
+          "arrival": 2008,
+          "decision": 2008,
+          "task": 5,
+          "front": [
+            [
+              0.42187987452356196,
+              0.33561002605582657
+            ],
+            [
+              0.38449282374443766,
+              0.1872482775016956
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.7023162271201185,
+          "confidence": 0.14932053921321617,
+          "rho": 0.5876294155536551,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 100.45,
+        "task": 5,
+        "demand": 0.2,
+        "heading": -0.24954417655599542,
+        "mark": {
+          "sample": 2009,
+          "arrival": 2009,
+          "decision": 2009,
+          "task": 5,
+          "front": [
+            [
+              0.4280288538777574,
+              0.33361204977961656
+            ],
+            [
+              0.39024362495045034,
+              0.18535121046285363
+            ]
+          ],
+          "estimate": null,
+          "likelihood": 0.6351096297483912,
+          "confidence": 0.16477701594043634,
+          "rho": 0.6486605876504111,
+          "evidence": "STOP",
+          "unseen": "unknown",
+          "key": "2/5/2009",
+          "upper_exit_limit": -0.020326210755454127,
+          "calibrated": false
+        }
+      }
+    ],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.8880231008440693,
+        0.9095957352287872,
+        0.9387694358063083,
+        0.9353665037760995
+      ],
+      "gap_ms": [
+        796.0,
+        202.5,
+        45.0,
+        198.5
+      ],
+      "both": false,
+      "tile_error": 9.5367431640625e-07,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724956139922142,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 30.563329696655273,
+      "gravity_z_max": -0.9968089461326599,
+      "severe": false,
+      "y_clearance": 1.3800297975540161,
+      "sweep_s_min": -2.21165680089026,
+      "sweep_s_max": 0.5044380946967526
+    }
+  }
+]

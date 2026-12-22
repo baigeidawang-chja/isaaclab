@@ -1,0 +1,14 @@
+{
+  "S6_noSide": {
+    "k": 423,
+    "reason": "replan"
+  },
+  "S6_R2A": {
+    "k": 2250,
+    "reason": "not_ready"
+  },
+  "S6_B1": {
+    "k": 3599,
+    "reason": "timeout"
+  }
+}

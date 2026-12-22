@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "code": -15,
+  "elapsed": 52.233534737999435,
+  "at": "2026-12-22T16:52:26.672062+08:00",
+  "error": "Traceback (most recent call last):\n  File \"/home/chja/IsaacLab/scripts/user/cobra_r2a/run.py\", line 86, in launch\n    proc.wait(6)\n  File \"/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/subprocess.py\", line 1209, in wait\n    return self._wait(timeout=timeout)\n  File \"/home/chja/miniconda3/envs/env_isaaclab/lib/python3.10/subprocess.py\", line 1953, in _wait\n    time.sleep(delay)\n  File \"/home/chja/IsaacLab/scripts/user/cobra_r2a/run.py\", line 126, in <lambda>\n    signal.signal(signal.SIGTERM,lambda *_:sys.exit(1))\nSystemExit: 1\n",
+  "launch": "dbb6db82e4e14ac7a8f97b191aff7fd98b9f14ca949c5df4c7d29af4f815b26f",
+  "done": null
+}

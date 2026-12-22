@@ -1,0 +1,14 @@
+{
+  "S5_noSide": {
+    "k": 423,
+    "reason": "replan"
+  },
+  "S5_R2A": {
+    "k": 1581,
+    "reason": "arc_stop"
+  },
+  "S5_B1": {
+    "k": 3599,
+    "reason": "timeout"
+  }
+}

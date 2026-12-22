@@ -1,0 +1,50 @@
+{
+  "sha256": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+  "collision": {
+    "/CobraFlex/base_link/collision": {
+      "axis": null,
+      "radius": null,
+      "height": null,
+      "physxCollision:contactOffset": 0.0010000000474974513,
+      "physxCollision:restOffset": 0.0,
+      "geometry": "Cube",
+      "matrix": "(0.2, 0.118, 0.055)"
+    },
+    "/CobraFlex/wheel_FL/collision": {
+      "axis": "Y",
+      "radius": 0.03725,
+      "height": 0.02,
+      "physxCollision:contactOffset": 0.0010000000474974513,
+      "physxCollision:restOffset": 0.0,
+      "geometry": "Cylinder",
+      "matrix": "None"
+    },
+    "/CobraFlex/wheel_FR/collision": {
+      "axis": "Y",
+      "radius": 0.03725,
+      "height": 0.02,
+      "physxCollision:contactOffset": 0.0010000000474974513,
+      "physxCollision:restOffset": 0.0,
+      "geometry": "Cylinder",
+      "matrix": "None"
+    },
+    "/CobraFlex/wheel_RL/collision": {
+      "axis": "Y",
+      "radius": 0.03725,
+      "height": 0.02,
+      "physxCollision:contactOffset": 0.0010000000474974513,
+      "physxCollision:restOffset": 0.0,
+      "geometry": "Cylinder",
+      "matrix": "None"
+    },
+    "/CobraFlex/wheel_RR/collision": {
+      "axis": "Y",
+      "radius": 0.03725,
+      "height": 0.02,
+      "physxCollision:contactOffset": 0.0010000000474974513,
+      "physxCollision:restOffset": 0.0,
+      "geometry": "Cylinder",
+      "matrix": "None"
+    }
+  }
+}

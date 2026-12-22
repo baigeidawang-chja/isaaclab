@@ -1,0 +1,18 @@
+{
+  "lead_L": {
+    "k": 1646,
+    "reason": "alignment_failed"
+  },
+  "pose_L": {
+    "k": 2052,
+    "reason": "alignment_failed"
+  },
+  "pose_R": {
+    "k": 2052,
+    "reason": "alignment_failed"
+  },
+  "lead_R": {
+    "k": 2430,
+    "reason": "alignment_failed"
+  }
+}

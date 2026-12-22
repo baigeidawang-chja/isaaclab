@@ -217,3 +217,82 @@ def timeline(tag,i,folder):
     axes[-1].set_xlabel("Interval start (s)   |   50 ms intervals, positions at end   |   red dots: STOP sent")
     f.suptitle(f"{ID}   /   {tag}   /   {case['name']}   /   {case['offset']*1000:+.2f} mm   /   V2, 8%")
     save(f,folder,tag+"_"+case["scene"]+"_timeline")
+
+
+def wrong_side(tag,i,folder):
+    o,d=load_slot(ROOT/tag,i)
+    from evidence import side_stop
+    proof=list(side_stop(tag,i,o,d))
+    if not proof:
+        return
+    x=d["raw"]
+    s,_,h=pose(x)
+    t0=proof[0]["send_s"]
+    k0=round(t0/DT)-1
+    subset=slice(k0-3000,None)
+    time=(1+np.arange(len(x))[subset])*DT-t0
+    dx=1000*(s[subset]-s[k0])
+    dw=1000*(x[subset,5]-x[k0,5])
+    layout=read(ROOT/tag/"filters.json")["layouts"][i]
+    risk=[j for j,r in enumerate(layout) if r[-1]=="O070"]
+    entry=min(layout[j][1] for j in risk)
+    f,ax=plt.subplots(4,1,figsize=(11,8),sharex=True,layout="constrained")
+    ax[0].plot(time,np.rad2deg(h[subset]),color=COL[0],label="signed heading")
+    ax[0].axhspan(-5,5,alpha=.12,color=COL[2])
+    ax[1].plot(time,dx,color=COL[0],label="body")
+    ax[1].plot(time,dw-dx,color=COL[2],label="RL relative to body")
+    ax[1].plot(time,dw,color=COL[1],label="RL total")
+    for j,name in enumerate(["RL","RR"]):
+        ax[2].plot(time,1000*(entry-x[subset,5+j]),color=COL[1-j],label=name)
+        force=d["tiles"][subset,2+j,:][:,risk].sum(axis=1)
+        ax[3].plot(time,force,color=COL[1-j],label=name,lw=.7)
+    ax[2].axhline(0,c="black",ls=":",lw=1)
+    stop=read(ROOT/tag/"analysis.json")[i]["stops"][1]["first"]["confirmed"]
+    for b,label in zip(ax,["Heading (deg)","Travel (mm)","Entry margin (mm)","Risk tile Z (N)"]):
+        b.axvline(0,c="black",lw=.85)
+        if stop is not None:
+            b.axvline(stop-t0,c="black",lw=.85,ls="--")
+        b.legend(loc="upper left",bbox_to_anchor=(1,1))
+        b.set(xlim=(time[0],time[-1]),ylabel=label)
+    ax[-1].set_xlabel(f"Time since second zero packet at {t0:.2f} s (s)   |   dashed: first body confirmation if reached")
+    f.suptitle(f"{ID}   /   {tag} S6    |   Left-side trial, raw 0.5 ms endpoints")
+    save(f,folder,tag+"_second_stop")
+
+
+def shift_comparison(folder):
+    """Match by the first tick of the change ticket, not by world position."""
+    fig,axes=plt.subplots(4,1,figsize=(11,8),sharex=True,layout="constrained")
+    rows=[]
+    for j,tag in enumerate(("demo","s5trim_full")):
+        o,d=load_slot(ROOT/tag,2)
+        start=next(k for r,k,_ in blocks(o) if r=="change")
+        if j==0:
+            last=next(k for k,row in enumerate(o) if any(e["event"]=="safety_cancel" for e in row["events"]))
+            n=last-start
+            count=o[last]["arc_guard"]
+        r=o[start:start+n+1]
+        p=np.array([v["p"] for v in r])
+        psi=np.array([v["ref_psi"] for v in r[:-1]])
+        v=np.diff(p,axis=0)/.05
+        projected=v[:,0]*np.cos(psi)+v[:,1]*np.sin(psi)
+        x=d["raw"][start*100:(start+n)*100].reshape(n,100,43)
+        sat=(abs(x[:,:,28]-x[:,:,32])>1e-6).mean(1)
+        load=(x[:,:,19]>.01).mean(1)
+        t=(np.arange(n)+1)*.05
+        counter=[v["arc_guard"] for v in r[1:]]
+        for k in range(n):
+            rows.append(dict(tag=tag,decision_k=start+k+1,elapsed_s=t[k],
+                in_trigger_window=k>=n-count,along=v[k,0],projected=projected[k],FR_clipped=sat[k],
+                FL_supported=load[k],off_counter=counter[k]))
+        for i,z in enumerate((projected,sat,load,counter)):
+            axes[i].plot(t,z,color=COL[1-j],lw=1.3,label=tag)
+    for a,name in zip(axes,("Path speed (m/s)","FR clipped fraction","FL load fraction","Guard (ticks)")):
+        a.set(xlim=(0,t[-1]+.05),ylabel=name)
+        a.axvspan((n-count)*.05,n*.05,color="#bb6338",alpha=.11)
+        a.legend(loc="upper left",bbox_to_anchor=(1,1))
+    axes[0].axhline(.07,color="black",ls=":")
+    axes[3].axhline(40,color="black",ls=":")
+    axes[-1].set_xlabel("Time since change authority became effective (s); shaded = final 41 intervals")
+    fig.suptitle(ID+"   /   S5   /   0 mm development vs +11.30 mm demonstration   /   50 ms bins")
+    save(fig,folder,"shift_diagnosis")
+    write_table(folder/"shift_diagnosis.csv",rows)

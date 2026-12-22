@@ -1,0 +1,10 @@
+{
+  "solid_A2_0.15_L": {
+    "k": 699,
+    "reason": "bench_end"
+  },
+  "solid_A2_0.15_R": {
+    "k": 699,
+    "reason": "bench_end"
+  }
+}

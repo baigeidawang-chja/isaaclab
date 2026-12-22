@@ -1,5 +1,5 @@
 """Offline handoff/prefix and support diagnostics. No authority to run a simulator."""
-from campaign import ROOT, DATA, REF, PACK, read, batches
+from campaign import ROOT, DATA, REF, PACK, read, batches, sha, REPO, store, ID, identity
 from measure import DT, load_slot, np, verified, write_table, pose, parking
 
 
@@ -93,9 +93,86 @@ def authority(tag,i,o,d):
     return list(grants.values())
 
 
+def side_stop(tag,i,o,d):
+    """Decompose rear center motion after the wrong-side stop, per wheel.
+
+    Wheel-center shift minus vehicle translation also includes any roll,
+    pitch and definition-of-origin effects. Do not call this a yaw force.
+    """
+    notices=[r["k"]+1 for r in o if any(e["event"]=="notice_ack" for e in r["events"])]
+    if len(notices)<2:
+        return
+    k=notices[1]
+    x=d["raw"]
+    s,y,h=pose(x)
+    layout=read(ROOT/tag/"filters.json")["layouts"][i]
+    oil=[j for j,v in enumerate(layout) if v[-1]=="O070"]
+    entry=min(layout[j][1] for j in oil)
+    b=k*100-1
+    trial=next(v["k"] for v in o if v["phase"]=="trial")*100
+    def first(mask):
+        return (trial+np.argmax(mask)+1)*DT if mask.any() else None
+    for j,side in enumerate(("RL","RR"),2):
+        a=x[:,3+j].astype(float)
+        loads=d["tiles"][:,j,oil].sum(axis=1)
+        peak=b+np.argmax(a[b:])
+        ds=s[peak]-s[b]
+        yield dict(tag=tag,slot=i,wheel=side,send_s=k*.05,yaw_send_deg=np.rad2deg(h[b]),
+              entry_margin_at_send_mm=1000*(entry-a[b]),peak_after_send_s=(peak+1)*DT,
+              min_margin_after_send_mm=1000*(entry-a[peak]),body_progress_to_peak_mm=1000*ds,
+              wheel_relative_change_mm=1000*(a[peak]-a[b]-ds),yaw_peak_position_deg=np.rad2deg(h[peak]),
+              first_cross_s=first(a[trial:]>=entry),first_load_s=first(loads[trial:]>.01),
+              max_risk_Fz_N=loads[trial:].max(),end_heading_deg=np.rad2deg(h[-1]),
+              end_ready=o[-1].get("ready"),end_room=o[-1].get("room"),end_status=o[-1]["done"])
+
+
+def restart_table():
+    folders=sorted((p for p in batches() if (p/"exit.json").exists()),
+                   key=lambda p:read(p/"launch.json")["start"])
+    for n,old in enumerate(folders):
+        if read(old/"exit.json")["ok"]:
+            continue
+        spec=read(old/"launch.json")
+        new=next((f for f in folders[n+1:] if read(f/"exit.json")["ok"] and
+                  read(f/"launch.json")["cases"]==spec["cases"]),None)
+        if new is None:
+            continue
+        for i in range(len(spec["cases"])):
+            _,before=load_slot(old,i)
+            _,after=load_slot(new,i)
+            yield dict(interrupted=old.name,restarted=new.name,slot=i,physics_rows=len(before["raw"]),
+                       equal_prefix=all(np.array_equal(v,after[k][:len(v)]) for k,v in before.items()),
+                       identical_driver=all(read(new/"launch.json")["sources"].get(k)==v
+                                for k,v in spec["sources"].items() if "/r2a_mobility/" in k))
+
+
+def manifest():
+    """Pin raw data separately from ongoing progress/coordination files."""
+    frozen=read(ROOT/"frozen.json")
+    assert all(sha(REPO/p)==v for p,v in frozen["runtime"].items())
+    record={}
+    for folder in batches():
+        spec=read(folder/"launch.json")
+        assert spec["models"]==identity()
+        assert all(sha(ROOT/"sources"/v)==v for v in spec["sources"].values())
+        if spec["stage"]=="formal":
+            assert all(spec["sources"][p]==v for p,v in frozen["runtime"].items())
+            for t in ("s5trim_full","s6mirror"):
+                dev=read(ROOT/t/"launch.json")
+                for a in dev["cases"]:
+                    other=next(c for c in spec["cases"] if c["name"]==a["name"])
+                    assert other==dict(a,offset=.01130)
+                for p,v in frozen["runtime"].items():
+                    if "/r2a_mobility/" in p or p.endswith("cobra_r2a/sim.py"):
+                        assert dev["sources"][p]==v
+        record.update({str(p.relative_to(ROOT)):sha(p) for p in folder.rglob("*") if p.is_file()})
+    store(PACK/"raw_sha256.json",dict(id=ID,files=record))
+
+
 def audit():
     grants=[]
     support=[]
+    wrong_side=[]
     for f in batches():
         if not read(f/"exit.json")["ok"]:
             continue
@@ -103,6 +180,8 @@ def audit():
         for i,c,o,d in verified(f.name):
             if stage in ("task","regression","formal"):
                 grants.extend(authority(f.name,i,o,d))
+                if c["scene"]=="S6" and c["method"]=="R2A":
+                    wrong_side.extend(side_stop(f.name,i,o,d))
             x=d["raw"]
             mask=(x[:,19:23]<=.01).all(axis=1)
             start,end=np.where(np.diff(np.r_[0,mask,0]))[0].reshape(-1,2).T
@@ -113,8 +192,13 @@ def audit():
                 support.append(dict(batch=f.name,slot=i,name=c["name"],phase=o[a//100]["phase"],
                     first_s=(a+1)*DT,last_s=b*DT,gap_ms=(b-a)*.5,s=pos[0][0],y=pos[1][0],
                     front_left_s=x[a,3],front_right_s=x[a,4],rear_left_s=x[a,5],rear_right_s=x[a,6]))
-    for name,rows in (("tickets",grants),("severe_intervals",support),("prefix",list(compare_all()))):
+    for name,rows in (("tickets",grants),("severe_intervals",support),("second_stop",wrong_side),
+                      ("interruptions",list(restart_table())),
+                      ("prefix",list(compare_all()))):
+        if not rows:
+            continue
         write_table(PACK/(name+".csv"),[{k:v if v is not None else "NA" for k,v in r.items()} for r in rows])
+    manifest()
 
 
 if __name__=="__main__":

@@ -1,0 +1,21 @@
+test_actual (__main__.Check) ... ok
+test_actual_qualification (__main__.Check) ... ok
+test_arcs (__main__.Check) ... ok
+test_feed (__main__.Check) ... ok
+test_first_branch (__main__.Check) ... ok
+test_frozen_demo (__main__.Check) ... ok
+test_gate (__main__.Check) ... ok
+test_hold_exit (__main__.Check) ... ok
+test_memory (__main__.Check) ... ok
+test_mirror (__main__.Check) ... ok
+test_next (__main__.Check) ... ok
+test_permit (__main__.Check) ... ok
+test_severe (__main__.Check) ... ok
+test_signed_roundtrip (__main__.Check) ... ok
+test_transfer (__main__.Check) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.500s
+
+OK
+

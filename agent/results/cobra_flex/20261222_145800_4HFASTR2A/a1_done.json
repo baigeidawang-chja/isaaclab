@@ -1,0 +1,18 @@
+{
+  "A1_0.09_L": {
+    "k": 699,
+    "reason": "bench_end"
+  },
+  "A1_0.09_R": {
+    "k": 699,
+    "reason": "bench_end"
+  },
+  "A1_0.15_L": {
+    "k": 699,
+    "reason": "bench_end"
+  },
+  "A1_0.15_R": {
+    "k": 699,
+    "reason": "bench_end"
+  }
+}

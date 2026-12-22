@@ -1,0 +1,7 @@
+batch,scene,offset_m,B1,B1_cross_s,B1_task,noSide,noSide_task,R2A,R2A_task,R2A_arrival,R2A_attempts,R2A_chain,R2A_first_handled,R2A_all_handled,B1_loss_R2A_arrival,noSide_loss_R2A_arrival,clean_triplet,all_C,R2A_strict
+s5base,S5,0.0,timeout,NA,False,replan,False,arc_stop,False,False,0,False,True,True,False,False,True,False,False
+s5domain,S5,0.0,timeout,NA,False,replan,False,hold_lost,False,False,1,False,True,False,False,False,False,False,False
+s5trim_full,S5,0.0,timeout,NA,False,replan,False,end_of_route,True,True,1,True,True,True,True,True,True,False,False
+s6mirror,S6,0.0,timeout,NA,False,replan,False,not_ready,False,False,1,False,True,False,False,False,True,False,False
+demo,S5,0.0113,timeout,NA,False,replan,False,arc_stop,False,False,0,False,True,True,False,False,True,False,False
+demo,S6,0.0113,end_of_route,33.7465,False,replan,False,arc_stop,False,False,0,False,True,True,False,False,True,False,False

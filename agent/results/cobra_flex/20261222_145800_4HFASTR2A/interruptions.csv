@@ -1,0 +1,11 @@
+interrupted,restarted,slot,physics_rows,equal_prefix,identical_driver
+arc,arc_resume,0,80000,True,True
+arc,arc_resume,1,80000,True,True
+arc,arc_resume,2,80000,True,True
+arc,arc_resume,3,80000,True,True
+s5trim,s5trim_full,0,10000,True,True
+s5trim,s5trim_full,1,10000,True,True
+s5trim,s5trim_full,2,10000,True,True
+s5trim_resume,s5trim_full,0,30000,True,True
+s5trim_resume,s5trim_full,1,30000,True,True
+s5trim_resume,s5trim_full,2,30000,True,True

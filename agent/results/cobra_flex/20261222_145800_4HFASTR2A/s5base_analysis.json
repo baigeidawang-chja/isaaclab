@@ -1,0 +1,2096 @@
+[
+  {
+    "summary": {
+      "name": "S5_B1",
+      "seconds": 180.0,
+      "done": "timeout",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": false,
+      "cross": null,
+      "tail": false,
+      "attempts": 0,
+      "exploration": false,
+      "handled": null,
+      "first_stop": null,
+      "rear_mm": null,
+      "clearance_mm": null,
+      "C": false,
+      "gap_ms": 31.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724975138902664,
+      "height_max": 0.037270598113536835,
+      "s_end": 0.37737003998572405,
+      "lat_peak": 0.06790255755186081,
+      "yaw_peak_deg": 7.60139799118042,
+      "corridor": true,
+      "path_m": 1.020209916854598,
+      "deficit_s": 172.55,
+      "wheel_delta_max": 9.457586288452148,
+      "first_failure": "tracking"
+    },
+    "events": [],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 180.0,
+        "ds_m": 0.41372174014818736,
+        "low_first_s": 7.45,
+        "low_confirm_s": 8.450000000000001,
+        "low_time_s": 172.55,
+        "peak_abs_yaw": 0.4955585300922394,
+        "mean_speed": 0.0022984541119343742,
+        "speed_ref": 0.19419444444444445,
+        "peak_y": 0.06787711381912231,
+        "peak_deg": 7.569060288050824,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 6.944444444444445e-06,
+        "lateral_mae": 0.043853784912316895,
+        "lateral_peak": 0.06787711381912231,
+        "heading_mae": 0.09013260424706011,
+        "heading_peak": 7.569060288050824,
+        "speed_mae": 0.19220282867077548,
+        "speed_peak": 0.2985919313418904,
+        "yaw_mae": 0.010392272527725734,
+        "yaw_peak": 0.4955585300922394,
+        "lateral_total_s": 1.5,
+        "lateral_longest_s": 1.5,
+        "heading_total_s": 1.1,
+        "heading_longest_s": 1.1,
+        "speed_total_s": 172.65,
+        "speed_longest_s": 172.55,
+        "any_total_s": 172.65,
+        "any_longest_s": 172.55,
+        "tracking": false,
+        "requested_peak_per_wheel": [
+          8.052949168701836,
+          8.052949168701836,
+          8.052949168701836,
+          8.052949168701836
+        ],
+        "measured_peak_per_wheel": [
+          8.853318214416504,
+          8.970985412597656,
+          9.162915229797363,
+          9.587606430053711
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          2.777777777777778e-05
+        ],
+        "ds_goal_m": 34.955000000000005,
+        "peak_wheel_delta": 9.457586288452148,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.9956361111111112,
+        0.9924138888888889,
+        0.9967555555555555,
+        0.9973527777777778
+      ],
+      "gap_ms": [
+        6.0,
+        31.0,
+        3.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0
+    },
+    "marks": [],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.9956361111111112,
+        0.9924138888888889,
+        0.9967555555555555,
+        0.9973527777777778
+      ],
+      "gap_ms": [
+        6.0,
+        31.0,
+        3.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724975138902664,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 56.00910568237305,
+      "gravity_z_max": -0.9968088865280151,
+      "severe": false,
+      "y_clearance": 1.6282669305801392,
+      "sweep_s_min": -0.19296656690376568,
+      "sweep_s_max": 0.5602732022636678
+    }
+  },
+  {
+    "summary": {
+      "name": "S5_noSide",
+      "seconds": 21.200000000000003,
+      "done": "replan",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": true,
+      "cross": null,
+      "tail": false,
+      "attempts": 0,
+      "exploration": false,
+      "handled": true,
+      "first_stop": 143,
+      "rear_mm": 14.058399200439442,
+      "clearance_mm": 42.79883503913878,
+      "C": false,
+      "gap_ms": 2.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724968433380127,
+      "height_max": 0.03726278245449066,
+      "s_end": 0.18009763971290324,
+      "lat_peak": 0.00014921562978997827,
+      "yaw_peak_deg": 0.07786446809768677,
+      "corridor": true,
+      "path_m": 0.6391681680751906,
+      "deficit_s": 0.0,
+      "wheel_delta_max": 1.2223718166351318,
+      "first_failure": "no_turn_permission"
+    },
+    "events": [
+      {
+        "k": 134,
+        "t": 6.7,
+        "event": "hu_takeover",
+        "task": 0
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "notice_ack",
+        "task": 0,
+        "notice": [
+          "1",
+          0,
+          142
+        ],
+        "effect": 143
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "recorded",
+        "task": 0,
+        "key": "1/0/142",
+        "exit_limit": 0.29848286285795744
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "exit_target",
+        "task": 0,
+        "value": 0.25848286285795746
+      },
+      {
+        "k": 143,
+        "t": 7.15,
+        "event": "withdrawn",
+        "task": 0,
+        "old": 0
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "grant",
+        "task": 1,
+        "grant": {
+          "vehicle": "1",
+          "parent": 0,
+          "task": 1,
+          "role": "M3",
+          "first": 203,
+          "end": 502,
+          "clearance": 3.0208551894814275,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "handoff",
+        "task": 1,
+        "anchor": 143,
+        "h": 202
+      },
+      {
+        "k": 203,
+        "t": 10.15,
+        "event": "first_reverse",
+        "task": 1
+      },
+      {
+        "k": 248,
+        "t": 12.4,
+        "event": "reverse_zero",
+        "task": 1
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "M3_closed",
+        "task": 1,
+        "error": 0.049629887097279446
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "grant",
+        "task": 2,
+        "grant": {
+          "vehicle": "1",
+          "parent": 1,
+          "task": 2,
+          "role": "supplement",
+          "first": 304,
+          "end": 503,
+          "clearance": 2.9008960372605177,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "supplement_closed",
+        "task": 2,
+        "error": -0.0012794823620383422
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "retired",
+        "task": 2,
+        "exit_limit": 0.25848286285795746
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "request_replan",
+        "task": 2
+      }
+    ],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 7.15,
+        "ds_m": 0.39655607005581917,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0035193918738514185,
+        "mean_speed": 0.0554623874203943,
+        "speed_ref": 0.058041958041958025,
+        "peak_y": 0.00012793051428161561,
+        "peak_deg": 0.025178834475030217,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 3.860003585509253e-05,
+        "lateral_peak": 0.00012793051428161561,
+        "heading_mae": 0.009038973830178876,
+        "heading_peak": 0.025178834475030217,
+        "speed_mae": 0.010170201334685755,
+        "speed_peak": 0.08797611581177373,
+        "yaw_mae": 0.0008272320600906925,
+        "yaw_peak": 0.0035193918738514185,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.25,
+        "speed_longest_s": 0.15000000000000002,
+        "any_total_s": 0.25,
+        "any_longest_s": 0.15000000000000002,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927
+        ],
+        "measured_peak_per_wheel": [
+          3.301077127456665,
+          3.3122992515563965,
+          3.3071956634521484,
+          3.355215072631836
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.41499999999999987,
+        "peak_wheel_delta": 0.856090784072876,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 0,
+        "phase": "brake",
+        "start": 7.15,
+        "end": 10.15,
+        "ds_m": -0.009367198611825112,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.002496219240128994,
+        "mean_speed": -0.003122399537275037,
+        "speed_ref": 0.0,
+        "peak_y": 0.00014872006431687623,
+        "peak_deg": 0.03959417549528385,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.000139589914761018,
+        "lateral_peak": 0.00014872006431687623,
+        "heading_mae": 0.03279185923610429,
+        "heading_peak": 0.03959417549528385,
+        "speed_mae": 0.004909195696249406,
+        "speed_peak": 0.0329410737851521,
+        "yaw_mae": 0.0007273203393803366,
+        "yaw_peak": 0.002496219240128994,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          1.1525958776474,
+          1.1751859188079834,
+          1.2272876501083374,
+          1.1690289974212646
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.38103073835372925,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 1,
+        "phase": "M3",
+        "start": 10.15,
+        "end": 15.200000000000001,
+        "ds_m": -0.11983640213066854,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0038882754743099213,
+        "mean_speed": -0.023729980619934365,
+        "speed_ref": 0.0,
+        "peak_y": 0.0001491540897404775,
+        "peak_deg": 0.07040044702053673,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.00010266507643512404,
+        "lateral_peak": 0.0001491540897404775,
+        "heading_mae": 0.0528173687493414,
+        "heading_peak": 0.07040044702053673,
+        "speed_mae": 0.024238493597773053,
+        "speed_peak": 0.055009069041966896,
+        "yaw_mae": 0.0006308902269404708,
+        "yaw_peak": 0.0038882754743099213,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645
+        ],
+        "measured_peak_per_wheel": [
+          1.511208415031433,
+          1.475632667541504,
+          1.672741174697876,
+          1.6099064350128174
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 1.2223718166351318,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 2,
+        "phase": "supplement",
+        "start": 15.200000000000001,
+        "end": 21.200000000000003,
+        "ds_m": -0.050903129437958966,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005329536739736795,
+        "mean_speed": -0.008483854906326494,
+        "speed_ref": 0.0,
+        "peak_y": 0.00010542741074459627,
+        "peak_deg": 0.07748042647596608,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 7.311750932785799e-05,
+        "lateral_peak": 0.00010542741074459627,
+        "heading_mae": 0.07454064697165443,
+        "heading_peak": 0.07748042647596608,
+        "speed_mae": 0.008694253480681539,
+        "speed_peak": 0.05156220140654533,
+        "yaw_mae": 0.0009234396283773095,
+        "yaw_peak": 0.005329536739736795,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4487043619155884,
+          1.4452277421951294,
+          1.4519425630569458,
+          1.441094994544983
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.40483009815216064,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [
+      {
+        "a": 143,
+        "first": {
+          "confirmed": 7.747,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.2907918095588684,
+            0.18921785056591034,
+            0.2888752222061157,
+            0.266682893037796
+          ],
+          "out_wheel_ms": [
+            71.5,
+            0.0,
+            76.5,
+            91.0
+          ],
+          "drift_mm": 8.41885675452903,
+          "net_mm": -9.37177177056543,
+          "first_body_exit": null,
+          "strict_confirm": 8.961,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.007808161019775044,
+          "peak_yaw": 0.0047059375792741776,
+          "max_translation_mm": 9.371783413316871
+        },
+        "M3_stop": {
+          "confirmed": 13.1035,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.25715386867523193,
+            0.24934367835521698,
+            0.15247705578804016,
+            0.18710008263587952
+          ],
+          "out_wheel_ms": [
+            22.0,
+            14.5,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.8521596639679818,
+          "net_mm": 0.6453263498445696,
+          "first_body_exit": null,
+          "strict_confirm": 13.6445,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0016690766102288518,
+          "peak_yaw": 0.005216912366449833,
+          "max_translation_mm": 0.8521596639679818
+        },
+        "extra_stop": {
+          "confirmed": 19.1005,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.15594607591629028,
+            0.14391393959522247,
+            0.11935413628816605,
+            0.16466353833675385
+          ],
+          "out_wheel_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.08479464772476286,
+          "net_mm": 0.0554910658324718,
+          "first_body_exit": null,
+          "strict_confirm": 19.1005,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0005425565362513595,
+          "peak_yaw": 0.005486003588885069,
+          "max_translation_mm": 0.08479464772476286
+        },
+        "entry": 0.3,
+        "first_reverse": 10.15,
+        "rear_mm": 14.058399200439442,
+        "rear_load": false,
+        "m3_packets": 45,
+        "extra_packets": 45,
+        "m3_stop_s": 12.4,
+        "supplement_start": 15.200000000000001,
+        "extra_zero": 18.6,
+        "brake_mm": -9.367198611825112,
+        "m3_mm": -114.55972735350333,
+        "after_m3_mm": -5.276674777165202,
+        "supplement_mm": -50.76117673691649,
+        "coast_mm": -0.14195270104247482,
+        "m3_clear": false,
+        "exit_clear": true,
+        "exit_s": 15.4425,
+        "reentry_s": null,
+        "handled": true,
+        "clearance_mm": 42.79883503913878,
+        "boundaries": {
+          "zero": {
+            "s": 0.36020436989335586,
+            "t": 7.15,
+            "gaps_mm": [
+              -137.23812699317932,
+              -137.17056512832642
+            ],
+            "load": 11.049016952514648
+          },
+          "reverse": {
+            "s": 0.35083717128153075,
+            "t": 10.15,
+            "gaps_mm": [
+              -127.89036035537721,
+              -127.78393626213075
+            ],
+            "load": 10.903304100036621
+          },
+          "M3_end": {
+            "s": 0.2362774439280274,
+            "t": 12.4,
+            "gaps_mm": [
+              -13.342571258544933,
+              -13.212215900421153
+            ],
+            "load": 10.935478210449219
+          },
+          "extra": {
+            "s": 0.2310007691508622,
+            "t": 15.200000000000001,
+            "gaps_mm": [
+              -8.095484972000133,
+              -7.905972003936778
+            ],
+            "load": 11.029657363891602
+          },
+          "extra_end": {
+            "s": 0.18023959241394572,
+            "t": 18.6,
+            "gaps_mm": [
+              42.659509181976304,
+              42.86144971847533
+            ],
+            "load": 0.0
+          },
+          "end": {
+            "s": 0.18009763971290324,
+            "t": 21.200000000000003,
+            "gaps_mm": [
+              42.79883503913878,
+              43.00602078437804
+            ],
+            "load": 0.0
+          }
+        }
+      }
+    ],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.9889858490566038,
+        0.9907311320754717,
+        0.9963207547169811,
+        0.9969103773584905
+      ],
+      "gap_ms": [
+        2.0,
+        1.5,
+        1.0,
+        1.0
+      ],
+      "both": false,
+      "tile_error": 0.0
+    },
+    "marks": [
+      {
+        "t": 6.7,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040782063214985263,
+        "mark": {
+          "sample": 134,
+          "arrival": 134,
+          "decision": 134,
+          "task": 0,
+          "front": [
+            [
+              0.40171226165337015,
+              0.07635693419026737
+            ],
+            [
+              0.40164986509838085,
+              -0.07664305308643121
+            ]
+          ],
+          "estimate": 0.3049902171042985,
+          "likelihood": 0.9999917924097869,
+          "confidence": 0.9999962233317019,
+          "rho": 0.6278626381271233,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.75,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.000403418974983061,
+        "mark": {
+          "sample": 135,
+          "arrival": 135,
+          "decision": 135,
+          "task": 0,
+          "front": [
+            [
+              0.406702452718,
+              0.07635597809758925
+            ],
+            [
+              0.4066407296165018,
+              -0.07664400945227541
+            ]
+          ],
+          "estimate": 0.30615524008640477,
+          "likelihood": 0.9999932925028551,
+          "confidence": 0.9999963288562289,
+          "rho": 0.6527035784470526,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.800000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040896982141777697,
+        "mark": {
+          "sample": 136,
+          "arrival": 136,
+          "decision": 136,
+          "task": 0,
+          "front": [
+            [
+              0.41163337091498886,
+              0.07635302239845417
+            ],
+            [
+              0.4115707985340562,
+              -0.07664696480643791
+            ]
+          ],
+          "estimate": 0.3075723240935608,
+          "likelihood": 0.9999940776774907,
+          "confidence": 0.9999956653550368,
+          "rho": 0.6755179261750764,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.8500000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004150285368371525,
+        "mark": {
+          "sample": 137,
+          "arrival": 137,
+          "decision": 137,
+          "task": 0,
+          "front": [
+            [
+              0.4163532199580453,
+              0.0763499607962007
+            ],
+            [
+              0.41628972059373215,
+              -0.07665002602677497
+            ]
+          ],
+          "estimate": 0.3085098554195912,
+          "likelihood": 0.9999758424455037,
+          "confidence": 0.9999793380801206,
+          "rho": 0.7000754211447894,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.9,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00041976469240015326,
+        "mark": {
+          "sample": 138,
+          "arrival": 138,
+          "decision": 138,
+          "task": 0,
+          "front": [
+            [
+              0.42083794541267117,
+              0.07634734860689257
+            ],
+            [
+              0.42077372141662006,
+              -0.07665263791362426
+            ]
+          ],
+          "estimate": 0.3094050938971529,
+          "likelihood": 0.9998799925239084,
+          "confidence": 0.9999084203765426,
+          "rho": 0.7233814254382641,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.95,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00042591682000905565,
+        "mark": {
+          "sample": 139,
+          "arrival": 139,
+          "decision": 139,
+          "task": 0,
+          "front": [
+            [
+              0.4250358483363113,
+              0.07634465129242456
+            ],
+            [
+              0.42497068306482016,
+              -0.07665533483008262
+            ]
+          ],
+          "estimate": 0.31009991920626934,
+          "likelihood": 0.999919345466363,
+          "confidence": 0.9999040592068829,
+          "rho": 0.7461256265863402,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.0,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004300996463194407,
+        "mark": {
+          "sample": 140,
+          "arrival": 140,
+          "decision": 140,
+          "task": 0,
+          "front": [
+            [
+              0.4288125575448012,
+              0.07634235352441195
+            ],
+            [
+              0.42874675230094317,
+              -0.07665763232418178
+            ]
+          ],
+          "estimate": 0.31086580650964557,
+          "likelihood": 0.9998558408420435,
+          "confidence": 0.9998405721809821,
+          "rho": 0.7656743403456272,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.050000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043463255005136015,
+        "mark": {
+          "sample": 141,
+          "arrival": 141,
+          "decision": 141,
+          "task": 0,
+          "front": [
+            [
+              0.4320229716523863,
+              0.07634014220509466
+            ],
+            [
+              0.4319564728743221,
+              -0.07665984334363837
+            ]
+          ],
+          "estimate": 0.3115853230416145,
+          "likelihood": 0.9998264226246514,
+          "confidence": 0.9998069059187217,
+          "rho": 0.7818467481931147,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.1000000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043945356340393524,
+        "mark": {
+          "sample": 142,
+          "arrival": 142,
+          "decision": 142,
+          "task": 0,
+          "front": [
+            [
+              0.434827012792826,
+              0.07633822417560715
+            ],
+            [
+              0.43475977639978924,
+              -0.07666176105075634
+            ]
+          ],
+          "estimate": 0.312805955944775,
+          "likelihood": 0.9997140067891704,
+          "confidence": 0.9997071951559274,
+          "rho": 0.792126225009952,
+          "evidence": "STOP",
+          "unseen": "unknown",
+          "key": "1/0/142",
+          "upper_exit_limit": 0.29848286285795744,
+          "calibrated": false
+        }
+      }
+    ],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.9889858490566038,
+        0.9907311320754717,
+        0.9963207547169811,
+        0.9969103773584905
+      ],
+      "gap_ms": [
+        2.0,
+        1.5,
+        1.0,
+        1.0
+      ],
+      "both": false,
+      "tile_error": 0.0,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724968433380127,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 30.563329696655273,
+      "gravity_z_max": -0.9968089461326599,
+      "severe": false,
+      "y_clearance": 1.699733018875122,
+      "sweep_s_min": -0.19296656690376568,
+      "sweep_s_max": 0.49295236921761076
+    }
+  },
+  {
+    "summary": {
+      "name": "S5_R2A",
+      "seconds": 79.10000000000001,
+      "done": "arc_stop",
+      "case_status": "FAIL",
+      "task": false,
+      "original_goal": false,
+      "tracking": true,
+      "cross": null,
+      "tail": false,
+      "attempts": 0,
+      "exploration": false,
+      "handled": true,
+      "first_stop": 143,
+      "rear_mm": 14.058399200439442,
+      "clearance_mm": 42.79883503913878,
+      "C": false,
+      "gap_ms": 71.0,
+      "all_off_ms": 0.0,
+      "max_horizontal_gravity": 0.07982387393712997,
+      "invalid": false,
+      "unloaded_displacement_mm": 0.0,
+      "height_min": 0.03724968433380127,
+      "height_max": 0.03726278245449066,
+      "s_end": -2.0813692591890622,
+      "lat_peak": 0.004016597755253315,
+      "yaw_peak_deg": 0.14482364058494568,
+      "corridor": true,
+      "path_m": 2.902705126369596,
+      "deficit_s": 0.0,
+      "wheel_delta_max": 1.2223718166351318,
+      "first_failure": "no_turn_permission"
+    },
+    "events": [
+      {
+        "k": 134,
+        "t": 6.7,
+        "event": "hu_takeover",
+        "task": 0
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "notice_ack",
+        "task": 0,
+        "notice": [
+          "2",
+          0,
+          142
+        ],
+        "effect": 143
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "recorded",
+        "task": 0,
+        "key": "2/0/142",
+        "exit_limit": 0.29848286285795744
+      },
+      {
+        "k": 142,
+        "t": 7.1000000000000005,
+        "event": "exit_target",
+        "task": 0,
+        "value": 0.25848286285795746
+      },
+      {
+        "k": 143,
+        "t": 7.15,
+        "event": "withdrawn",
+        "task": 0,
+        "old": 0
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "grant",
+        "task": 1,
+        "grant": {
+          "vehicle": "2",
+          "parent": 0,
+          "task": 1,
+          "role": "M3",
+          "first": 203,
+          "end": 502,
+          "clearance": 3.0208551894814275,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 202,
+        "t": 10.100000000000001,
+        "event": "handoff",
+        "task": 1,
+        "anchor": 143,
+        "h": 202
+      },
+      {
+        "k": 203,
+        "t": 10.15,
+        "event": "first_reverse",
+        "task": 1
+      },
+      {
+        "k": 248,
+        "t": 12.4,
+        "event": "reverse_zero",
+        "task": 1
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "M3_closed",
+        "task": 1,
+        "error": 0.049629887097279446
+      },
+      {
+        "k": 303,
+        "t": 15.15,
+        "event": "grant",
+        "task": 2,
+        "grant": {
+          "vehicle": "2",
+          "parent": 1,
+          "task": 2,
+          "role": "supplement",
+          "first": 304,
+          "end": 503,
+          "clearance": 2.9008960372605177,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "supplement_closed",
+        "task": 2,
+        "error": -0.0012794823620383422
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "retired",
+        "task": 2,
+        "exit_limit": 0.25848286285795746
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "space",
+        "task": 2,
+        "stage": -2.08,
+        "reverse": 2.2601000008578733,
+        "remaining": 158.85,
+        "estimate_s": 117.52448981342599,
+        "need_center": false
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "paths",
+        "task": 2,
+        "choice": "L",
+        "alternatives": [
+          {
+            "side": "L",
+            "score": -0.30909808841143666,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.06050688272534632,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          },
+          {
+            "side": "R",
+            "score": -0.3096404404679238,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060104995209797174,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          }
+        ]
+      },
+      {
+        "k": 423,
+        "t": 21.150000000000002,
+        "event": "grant",
+        "task": 3,
+        "grant": {
+          "vehicle": "2",
+          "parent": 2,
+          "task": 3,
+          "role": "stage",
+          "first": 424,
+          "end": 1723,
+          "clearance": 2.8499648909087654,
+          "direction": "negative",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 1460,
+        "t": 73.0,
+        "event": "paths",
+        "task": 3,
+        "choice": "L",
+        "alternatives": [
+          {
+            "side": "L",
+            "score": -0.3094947385203542,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060140582631761585,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          },
+          {
+            "side": "R",
+            "score": -0.30911911841214834,
+            "reason": null,
+            "risk": 0.0,
+            "extra": 0.060639268143823255,
+            "uncertainty": 0.0,
+            "unseen": "unknown"
+          }
+        ]
+      },
+      {
+        "k": 1460,
+        "t": 73.0,
+        "event": "grant",
+        "task": 4,
+        "grant": {
+          "vehicle": "2",
+          "parent": 3,
+          "task": 4,
+          "role": "change",
+          "first": 1461,
+          "end": 2360,
+          "clearance": 0.5883819333286309,
+          "direction": "signed",
+          "corridor": [
+            -2.8,
+            7.8,
+            1.8
+          ]
+        }
+      },
+      {
+        "k": 1461,
+        "t": 73.05,
+        "event": "arc_cancel",
+        "task": 4,
+        "at": 1461,
+        "effect": 1462
+      },
+      {
+        "k": 1581,
+        "t": 79.05000000000001,
+        "event": "blocked",
+        "task": 4,
+        "reason": "arc_stop"
+      }
+    ],
+    "parts": [
+      {
+        "task": 0,
+        "phase": "forward",
+        "start": 0.0,
+        "end": 7.15,
+        "ds_m": 0.39655607005581917,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0035193918738514185,
+        "mean_speed": 0.0554623874203943,
+        "speed_ref": 0.058041958041958025,
+        "peak_y": 0.00012793051428161561,
+        "peak_deg": 0.025178834475030217,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 3.860003585509253e-05,
+        "lateral_peak": 0.00012793051428161561,
+        "heading_mae": 0.009038973830178876,
+        "heading_peak": 0.025178834475030217,
+        "speed_mae": 0.010170201334685755,
+        "speed_peak": 0.08797611581177373,
+        "yaw_mae": 0.0008272320600906925,
+        "yaw_peak": 0.0035193918738514185,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.25,
+        "speed_longest_s": 0.15000000000000002,
+        "any_total_s": 0.25,
+        "any_longest_s": 0.15000000000000002,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927,
+          3.1415926535897927
+        ],
+        "measured_peak_per_wheel": [
+          3.301077127456665,
+          3.3122992515563965,
+          3.3071956634521484,
+          3.355215072631836
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.41499999999999987,
+        "peak_wheel_delta": 0.856090784072876,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 0,
+        "phase": "brake",
+        "start": 7.15,
+        "end": 10.15,
+        "ds_m": -0.009367198611825112,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.002496219240128994,
+        "mean_speed": -0.003122399537275037,
+        "speed_ref": 0.0,
+        "peak_y": 0.00014872006431687623,
+        "peak_deg": 0.03959417549528385,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.000139589914761018,
+        "lateral_peak": 0.00014872006431687623,
+        "heading_mae": 0.03279185923610429,
+        "heading_peak": 0.03959417549528385,
+        "speed_mae": 0.004909195696249406,
+        "speed_peak": 0.0329410737851521,
+        "yaw_mae": 0.0007273203393803366,
+        "yaw_peak": 0.002496219240128994,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          1.1525958776474,
+          1.1751859188079834,
+          1.2272876501083374,
+          1.1690289974212646
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.38103073835372925,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 1,
+        "phase": "M3",
+        "start": 10.15,
+        "end": 15.200000000000001,
+        "ds_m": -0.11983640213066854,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.0038882754743099213,
+        "mean_speed": -0.023729980619934365,
+        "speed_ref": 0.0,
+        "peak_y": 0.0001491540897404775,
+        "peak_deg": 0.07040044702053673,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.00010266507643512404,
+        "lateral_peak": 0.0001491540897404775,
+        "heading_mae": 0.0528173687493414,
+        "heading_peak": 0.07040044702053673,
+        "speed_mae": 0.024238493597773053,
+        "speed_peak": 0.055009069041966896,
+        "yaw_mae": 0.0006308902269404708,
+        "yaw_peak": 0.0038882754743099213,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645,
+          1.340412865531645
+        ],
+        "measured_peak_per_wheel": [
+          1.511208415031433,
+          1.475632667541504,
+          1.672741174697876,
+          1.6099064350128174
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 1.2223718166351318,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 2,
+        "phase": "supplement",
+        "start": 15.200000000000001,
+        "end": 21.200000000000003,
+        "ds_m": -0.050903129437958966,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005329536739736795,
+        "mean_speed": -0.008483854906326494,
+        "speed_ref": 0.0,
+        "peak_y": 0.00010542741074459627,
+        "peak_deg": 0.07748042647596608,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 7.311750932785799e-05,
+        "lateral_peak": 0.00010542741074459627,
+        "heading_mae": 0.07454064697165443,
+        "heading_peak": 0.07748042647596608,
+        "speed_mae": 0.008694253480681539,
+        "speed_peak": 0.05156220140654533,
+        "yaw_mae": 0.0009234396283773095,
+        "yaw_peak": 0.005329536739736795,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4487043619155884,
+          1.4452277421951294,
+          1.4519425630569458,
+          1.441094994544983
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.40483009815216064,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 3,
+        "phase": "stage",
+        "start": 21.200000000000003,
+        "end": 73.05,
+        "ds_m": -2.2614664212068085,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.005085051525384188,
+        "mean_speed": -0.043615552964451465,
+        "speed_ref": 0.0,
+        "peak_y": 0.004016492515802383,
+        "peak_deg": 0.14308317980358132,
+        "max_ref_y": 0.0,
+        "requested_yaw": 0.0,
+        "yaw_ref_max": 0.0,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.0019946028144918492,
+        "lateral_peak": 0.004016492515802383,
+        "heading_mae": 0.11254397186123832,
+        "heading_peak": 0.14308317980358132,
+        "speed_mae": 0.04365134064798922,
+        "speed_peak": 0.051756808709886304,
+        "yaw_mae": 0.0007684328267727527,
+        "yaw_peak": 0.005085051525384188,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.0,
+        "speed_longest_s": 0.0,
+        "any_total_s": 0.0,
+        "any_longest_s": 0.0,
+        "tracking": null,
+        "requested_peak_per_wheel": [
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713,
+          1.319468914507713
+        ],
+        "measured_peak_per_wheel": [
+          1.4698821306228638,
+          1.4671509265899658,
+          1.471287727355957,
+          1.4875755310058594
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.0,
+        "peak_wheel_delta": 0.20695245265960693,
+        "above_half_recovered": null,
+        "recovery_s": null
+      },
+      {
+        "task": 4,
+        "phase": "change",
+        "start": 73.05,
+        "end": 79.10000000000001,
+        "ds_m": -4.776951572083021e-07,
+        "low_first_s": null,
+        "low_confirm_s": null,
+        "low_time_s": 0.0,
+        "peak_abs_yaw": 0.003597597125917673,
+        "mean_speed": -7.895787722451275e-08,
+        "speed_ref": 0.0008264462809917356,
+        "peak_y": 0.003992942627519369,
+        "peak_deg": 0.14434793138967578,
+        "max_ref_y": 0.003992942627519369,
+        "requested_yaw": 4.350764283723369,
+        "yaw_ref_max": 0.03758281743292821,
+        "saturated_fraction": 0.0,
+        "lateral_mae": 0.003949056756644209,
+        "lateral_peak": 0.003992510959506035,
+        "heading_mae": 0.14402543253571318,
+        "heading_peak": 0.14434793138967578,
+        "speed_mae": 0.0008265429160054089,
+        "speed_peak": 0.09999997623406856,
+        "yaw_mae": 0.0010582906851008655,
+        "yaw_peak": 0.03815996053534684,
+        "lateral_total_s": 0.0,
+        "lateral_longest_s": 0.0,
+        "heading_total_s": 0.0,
+        "heading_longest_s": 0.0,
+        "speed_total_s": 0.05,
+        "speed_longest_s": 0.05,
+        "any_total_s": 0.05,
+        "any_longest_s": 0.05,
+        "tracking": true,
+        "requested_peak_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "measured_peak_per_wheel": [
+          0.05577285587787628,
+          0.05683033913373947,
+          0.08202911913394928,
+          0.06897994875907898
+        ],
+        "saturated_per_wheel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ds_goal_m": 0.005000000000000001,
+        "peak_wheel_delta": 0.09671519696712494,
+        "above_half_recovered": null,
+        "recovery_s": null
+      }
+    ],
+    "stops": [
+      {
+        "a": 143,
+        "first": {
+          "confirmed": 7.747,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.2907918095588684,
+            0.18921785056591034,
+            0.2888752222061157,
+            0.266682893037796
+          ],
+          "out_wheel_ms": [
+            71.5,
+            0.0,
+            76.5,
+            91.0
+          ],
+          "drift_mm": 8.41885675452903,
+          "net_mm": -9.37177177056543,
+          "first_body_exit": null,
+          "strict_confirm": 8.961,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.007808161019775044,
+          "peak_yaw": 0.0047059375792741776,
+          "max_translation_mm": 9.371783413316871
+        },
+        "M3_stop": {
+          "confirmed": 13.1035,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.25715386867523193,
+            0.24934367835521698,
+            0.15247705578804016,
+            0.18710008263587952
+          ],
+          "out_wheel_ms": [
+            22.0,
+            14.5,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.8521596639679818,
+          "net_mm": 0.6453263498445696,
+          "first_body_exit": null,
+          "strict_confirm": 13.6445,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0016690766102288518,
+          "peak_yaw": 0.005216912366449833,
+          "max_translation_mm": 0.8521596639679818
+        },
+        "extra_stop": {
+          "confirmed": 19.1005,
+          "complete": true,
+          "okay": true,
+          "peak_wheel": [
+            0.15594607591629028,
+            0.14391393959522247,
+            0.11935413628816605,
+            0.16466353833675385
+          ],
+          "out_wheel_ms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "drift_mm": 0.08479464772476286,
+          "net_mm": 0.0554910658324718,
+          "first_body_exit": null,
+          "strict_confirm": 19.1005,
+          "speed_out_ms": 0.0,
+          "yaw_out_ms": 0.0,
+          "peak_speed": 0.0005425565362513595,
+          "peak_yaw": 0.005486003588885069,
+          "max_translation_mm": 0.08479464772476286
+        },
+        "entry": 0.3,
+        "first_reverse": 10.15,
+        "rear_mm": 14.058399200439442,
+        "rear_load": false,
+        "m3_packets": 45,
+        "extra_packets": 45,
+        "m3_stop_s": 12.4,
+        "supplement_start": 15.200000000000001,
+        "extra_zero": 18.6,
+        "brake_mm": -9.367198611825112,
+        "m3_mm": -114.55972735350333,
+        "after_m3_mm": -5.276674777165202,
+        "supplement_mm": -50.76117673691649,
+        "coast_mm": -0.14195270104247482,
+        "m3_clear": false,
+        "exit_clear": true,
+        "exit_s": 15.4425,
+        "reentry_s": null,
+        "handled": true,
+        "clearance_mm": 42.79883503913878,
+        "boundaries": {
+          "zero": {
+            "s": 0.36020436989335586,
+            "t": 7.15,
+            "gaps_mm": [
+              -137.23812699317932,
+              -137.17056512832642
+            ],
+            "load": 11.049016952514648
+          },
+          "reverse": {
+            "s": 0.35083717128153075,
+            "t": 10.15,
+            "gaps_mm": [
+              -127.89036035537721,
+              -127.78393626213075
+            ],
+            "load": 10.903304100036621
+          },
+          "M3_end": {
+            "s": 0.2362774439280274,
+            "t": 12.4,
+            "gaps_mm": [
+              -13.342571258544933,
+              -13.212215900421153
+            ],
+            "load": 10.935478210449219
+          },
+          "extra": {
+            "s": 0.2310007691508622,
+            "t": 15.200000000000001,
+            "gaps_mm": [
+              -8.095484972000133,
+              -7.905972003936778
+            ],
+            "load": 11.029657363891602
+          },
+          "extra_end": {
+            "s": 0.18023959241394572,
+            "t": 18.6,
+            "gaps_mm": [
+              42.659509181976304,
+              42.86144971847533
+            ],
+            "load": 0.0
+          },
+          "end": {
+            "s": 0.18009763971290324,
+            "t": 21.200000000000003,
+            "gaps_mm": [
+              42.79883503913878,
+              43.00602078437804
+            ],
+            "load": 0.0
+          }
+        }
+      }
+    ],
+    "contact": {
+      "C": false,
+      "load_fraction": [
+        0.8954424778761062,
+        0.9044879898862199,
+        0.9311441213653603,
+        0.9312705436156764
+      ],
+      "gap_ms": [
+        71.0,
+        15.5,
+        3.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0
+    },
+    "marks": [
+      {
+        "t": 6.7,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040782063214985263,
+        "mark": {
+          "sample": 134,
+          "arrival": 134,
+          "decision": 134,
+          "task": 0,
+          "front": [
+            [
+              0.40171226165337015,
+              0.07635693419026737
+            ],
+            [
+              0.40164986509838085,
+              -0.07664305308643121
+            ]
+          ],
+          "estimate": 0.3049902171042985,
+          "likelihood": 0.9999917924097869,
+          "confidence": 0.9999962233317019,
+          "rho": 0.6278626381271233,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.75,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.000403418974983061,
+        "mark": {
+          "sample": 135,
+          "arrival": 135,
+          "decision": 135,
+          "task": 0,
+          "front": [
+            [
+              0.406702452718,
+              0.07635597809758925
+            ],
+            [
+              0.4066407296165018,
+              -0.07664400945227541
+            ]
+          ],
+          "estimate": 0.30615524008640477,
+          "likelihood": 0.9999932925028551,
+          "confidence": 0.9999963288562289,
+          "rho": 0.6527035784470526,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.800000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00040896982141777697,
+        "mark": {
+          "sample": 136,
+          "arrival": 136,
+          "decision": 136,
+          "task": 0,
+          "front": [
+            [
+              0.41163337091498886,
+              0.07635302239845417
+            ],
+            [
+              0.4115707985340562,
+              -0.07664696480643791
+            ]
+          ],
+          "estimate": 0.3075723240935608,
+          "likelihood": 0.9999940776774907,
+          "confidence": 0.9999956653550368,
+          "rho": 0.6755179261750764,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.8500000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004150285368371525,
+        "mark": {
+          "sample": 137,
+          "arrival": 137,
+          "decision": 137,
+          "task": 0,
+          "front": [
+            [
+              0.4163532199580453,
+              0.0763499607962007
+            ],
+            [
+              0.41628972059373215,
+              -0.07665002602677497
+            ]
+          ],
+          "estimate": 0.3085098554195912,
+          "likelihood": 0.9999758424455037,
+          "confidence": 0.9999793380801206,
+          "rho": 0.7000754211447894,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.9,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00041976469240015326,
+        "mark": {
+          "sample": 138,
+          "arrival": 138,
+          "decision": 138,
+          "task": 0,
+          "front": [
+            [
+              0.42083794541267117,
+              0.07634734860689257
+            ],
+            [
+              0.42077372141662006,
+              -0.07665263791362426
+            ]
+          ],
+          "estimate": 0.3094050938971529,
+          "likelihood": 0.9998799925239084,
+          "confidence": 0.9999084203765426,
+          "rho": 0.7233814254382641,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 6.95,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00042591682000905565,
+        "mark": {
+          "sample": 139,
+          "arrival": 139,
+          "decision": 139,
+          "task": 0,
+          "front": [
+            [
+              0.4250358483363113,
+              0.07634465129242456
+            ],
+            [
+              0.42497068306482016,
+              -0.07665533483008262
+            ]
+          ],
+          "estimate": 0.31009991920626934,
+          "likelihood": 0.999919345466363,
+          "confidence": 0.9999040592068829,
+          "rho": 0.7461256265863402,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.0,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.0004300996463194407,
+        "mark": {
+          "sample": 140,
+          "arrival": 140,
+          "decision": 140,
+          "task": 0,
+          "front": [
+            [
+              0.4288125575448012,
+              0.07634235352441195
+            ],
+            [
+              0.42874675230094317,
+              -0.07665763232418178
+            ]
+          ],
+          "estimate": 0.31086580650964557,
+          "likelihood": 0.9998558408420435,
+          "confidence": 0.9998405721809821,
+          "rho": 0.7656743403456272,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.050000000000001,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043463255005136015,
+        "mark": {
+          "sample": 141,
+          "arrival": 141,
+          "decision": 141,
+          "task": 0,
+          "front": [
+            [
+              0.4320229716523863,
+              0.07634014220509466
+            ],
+            [
+              0.4319564728743221,
+              -0.07665984334363837
+            ]
+          ],
+          "estimate": 0.3115853230416145,
+          "likelihood": 0.9998264226246514,
+          "confidence": 0.9998069059187217,
+          "rho": 0.7818467481931147,
+          "evidence": "anomaly",
+          "unseen": "unknown"
+        }
+      },
+      {
+        "t": 7.1000000000000005,
+        "task": 0,
+        "demand": 0.1,
+        "heading": -0.00043945356340393524,
+        "mark": {
+          "sample": 142,
+          "arrival": 142,
+          "decision": 142,
+          "task": 0,
+          "front": [
+            [
+              0.434827012792826,
+              0.07633822417560715
+            ],
+            [
+              0.43475977639978924,
+              -0.07666176105075634
+            ]
+          ],
+          "estimate": 0.312805955944775,
+          "likelihood": 0.9997140067891704,
+          "confidence": 0.9997071951559274,
+          "rho": 0.792126225009952,
+          "evidence": "STOP",
+          "unseen": "unknown",
+          "key": "2/0/142",
+          "upper_exit_limit": 0.29848286285795744,
+          "calibrated": false
+        }
+      }
+    ],
+    "screen": {
+      "C": false,
+      "load_fraction": [
+        0.8954424778761062,
+        0.9044879898862199,
+        0.9311441213653603,
+        0.9312705436156764
+      ],
+      "gap_ms": [
+        71.0,
+        15.5,
+        3.5,
+        3.0
+      ],
+      "both": false,
+      "tile_error": 0.0,
+      "unsupported_ms": 0.0,
+      "wheel_height_min_m": 0.03724968433380127,
+      "bounds_failure": false,
+      "min_Fz_N": 0.0,
+      "peak_Fz_N": 30.563329696655273,
+      "gravity_z_max": -0.9968089461326599,
+      "severe": false,
+      "y_clearance": 1.6956654787063599,
+      "sweep_s_min": -2.21165680089026,
+      "sweep_s_max": 0.49295236921761076
+    }
+  }
+]

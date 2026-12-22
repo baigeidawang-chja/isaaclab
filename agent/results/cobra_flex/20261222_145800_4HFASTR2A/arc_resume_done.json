@@ -1,0 +1,18 @@
+{
+  "arc_L": {
+    "k": 1638,
+    "reason": "alignment_failed"
+  },
+  "arc_R": {
+    "k": 1643,
+    "reason": "alignment_failed"
+  },
+  "diagonal_L": {
+    "k": 1666,
+    "reason": "alignment_failed"
+  },
+  "diagonal_R": {
+    "k": 2398,
+    "reason": "alignment_failed"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "measured": true,
+  "model": "A2",
+  "label": "V2",
+  "source": "response",
+  "launch": "3f7d0f5f6f4a510eacc0277e99977da2cf0b48841190740015301f41c63e2d07",
+  "end": "6e11c29b82e2a5b7b171db1591078edf6f3dd1ea4f1ad00c264ac056bb6b061c",
+  "motion_code": {
+    "scripts/user/cobra_r2a/sim.py": "0758730bc1f510bace9e8250255eb59ce4a25332632d6262babd3d5392a936c6",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/r2a_mobility/driver.py": "df871cc14568a0a8549d2c29a53a91bfb113e0d15679350e2133f2d5d3b2d32b",
+    "source/isaaclab_tasks/isaaclab_tasks/user/traction_protective_control/cobra_flex/r2a_mobility/fleet.py": "b35180cbf20d8d7f34b7144bbfd5eca86041881a125d81d9b8a11bc55e5d64b9"
+  },
+  "evidence": "bf3219d5bd44df9c38ecb9ddf9c930526623050a08c5aab0c30fb6a8281e9b89",
+  "models": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6/frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0"
+  },
+  "grade": 8,
+  "offset": 0,
+  "strict_C": false,
+  "slots": [
+    2,
+    3
+  ],
+  "reservation_m": 2.0,
+  "track": {
+    "stage_s": -2.08,
+    "tangent": 0.3,
+    "approach": 0.1,
+    "multiplier": 9,
+    "damping": 0.25,
+    "cap": 4.4,
+    "lead": 1,
+    "inverse": true,
+    "name": "diagonal",
+    "decision": "Second and last intervention. Paired with both previous paths. No new controller sweep. Only promote a measured, dual-hand passing pair.",
+    "reason": "arc_resume: terminal L bias +0.020 rad persists with R-L submitted torque near -0.18 Nm but only -0.1 command. R return lost +0.095 Nm at handover, then overshot by 115 mm. Only change: navigation differential response. Continuous causal bias estimate bounded at 0.18; yaw inverse 0.179*tanh(q/.018)+0.83*clip(q,+/-.065) from actual loaded turn (~0.18 Nm, 3-5 rad/s at 0.05-0.07 body yaw); 0.83=0.012*4.15/0.06. Transition width below reliable .03 rad/s onset. No low-level parameter change.",
+    "arc_length": 1.9
+  },
+  "grade_percent": 8
+}

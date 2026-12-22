@@ -1,0 +1,121 @@
+{
+  "id": "20261222_145800_4HFASTR2A",
+  "at": "2026-12-22T14:59:53.891274+08:00",
+  "start": 1797922680.0,
+  "start_mono": 62091.843828830744,
+  "deadline": 1797965880.0,
+  "head": "7f6b55060e99ff044aa0979c4a00d4d9858d3e3c",
+  "status": "## main...origin/main\n M .vscode/browse.vc.db-shm\n m WheeledLab\n m tdmpc2/tdmpc2\n?? scripts/user/cobra_r2a/\n?? scripts/user/cobra_r2b/\n",
+  "space": {
+    "used": 0,
+    "free": 196971327488
+  },
+  "models": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6/frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0"
+  },
+  "historical": {
+    "registration.json": "caa54904e8dcc99648a91fba0f7c0f5b9029450940cf68bed5efaca105cade5c",
+    "frozen.json": "2888c18fe9d0e2bfba9a1d5e260359c0d850ef4a096e7417667d8ccdfea94e63",
+    "turning.csv": "33bed748a7dc60d1854f2ce4bca57a7b41c2165f52f872f4a2b2d063ccecbe4c",
+    "turn_qualification.json": "1f150b31c1cc1e5220685702144da94c9f29462123cf0b7eb970d6af853f6765",
+    "six_cases.csv": "55c179734082173b92727b944416e007c7d134900396a6732817589eff17620f",
+    "six_retreat.csv": "55f45d1bf77f25af8fc5d025643620ff966ffb942048d65424bd323c75632f17",
+    "phase_status.csv": "886cf3d3d653d1933fec2133b231598e43a5b6e97d9ef6642eff32b741ec7790"
+  },
+  "candidates": {
+    "A0": [
+      0.08,
+      0.0
+    ],
+    "A1": [
+      0.08,
+      8.0
+    ],
+    "A2": [
+      0.125,
+      8.0
+    ]
+  },
+  "bench": {
+    "pairs": [
+      [
+        0.09,
+        0.72
+      ],
+      [
+        0.15,
+        1.2
+      ]
+    ],
+    "clock": [
+      0,
+      3,
+      4,
+      15,
+      16,
+      27,
+      30,
+      35
+    ],
+    "max_nominal_m": 4.05,
+    "stop_guard_m": 0.5,
+    "guard_s": [
+      -2.1,
+      7.1
+    ],
+    "guard_abs_y": 1.21,
+    "angle_limit_deg": 65,
+    "rule": "10s+ steady stimulus; shorten on attitude guard; cancel at workspace guard; 5s zero"
+  },
+  "gate": {
+    "grade": 0.08,
+    "shift": 0.32,
+    "parallel_min": 0.6,
+    "heading_deg": 5,
+    "y": 0.05,
+    "speed": [
+      0.19,
+      0.21
+    ],
+    "mandatory_hold_s": 2.0,
+    "max_shift_m": 0.02,
+    "confirm_s": 0.5,
+    "stop_m_s": 0.01,
+    "yaw_rad_s": 0.05,
+    "fz_N": 0.01,
+    "contact_min": 0.95,
+    "gap_s": 0.002,
+    "axles": 1.0,
+    "tile_residual": 0.0001,
+    "unsupported_s": 0.01
+  },
+  "limits": {
+    "space_gib": 8,
+    "reserve_gib": 9,
+    "seconds": 43200,
+    "model_corrections": 2,
+    "control_corrections": 2
+  },
+  "timings": {
+    "dt": 0.0005,
+    "servo": 0.001,
+    "policy": 0.05,
+    "settle": 1
+  },
+  "seed": 42,
+  "goals": {
+    "S1": 2.3,
+    "S2": 2.3,
+    "S4": 2.3,
+    "S5": 5.6,
+    "S6": 5.6
+  },
+  "offsets": [
+    0,
+    0.0113
+  ]
+}

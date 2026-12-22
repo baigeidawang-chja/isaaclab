@@ -1,0 +1,26 @@
+{
+  "S4_R2A": {
+    "k": 423,
+    "reason": "replan"
+  },
+  "S1_B1": {
+    "k": 599,
+    "reason": "end_of_route"
+  },
+  "S1_R2A": {
+    "k": 599,
+    "reason": "end_of_route"
+  },
+  "S2_B1": {
+    "k": 599,
+    "reason": "end_of_route"
+  },
+  "S2_R2A": {
+    "k": 599,
+    "reason": "end_of_route"
+  },
+  "S4_B1": {
+    "k": 1499,
+    "reason": "timeout"
+  }
+}

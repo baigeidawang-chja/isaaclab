@@ -15,8 +15,7 @@ def harvest():
     phases=[]
     outcomes=[]
     marks=[]
-    receipts=[]
-    for folder in sorted(batches(),key=lambda f:f.stat().st_ctime):
+    for folder in sorted(batches(),key=lambda f:read(f/"launch.json")["start"]):
         spec=read(folder/"launch.json")
         stage=spec["stage"]
         tag=folder.name
@@ -52,6 +51,9 @@ def harvest():
                 if failure=="no_turn_permission":
                     failure=("replan_no_side" if c["method"]=="noSide" else q["done"])
                 tasks.append({**base,**q,"r2a_failure":failure,"learning":"unchanged HU/Y/M3",
+                              "offset_m":c["offset"],"first_handled":a["stops"][0]["handled"] if a["stops"] else None,
+                              "latest_handled":a["stops"][-1]["handled"] if a["stops"] else None,
+                              "severe":a["screen"]["severe"],
                               "strict_physical":bool(q["case_status"]=="PASS" and q["C"] and not a["screen"]["severe"])})
                 phases.extend({**base,**q} for q in a["parts"])
                 events.extend({**base,**q} for q in a["events"])
@@ -61,18 +63,38 @@ def harvest():
                 stops=outcomes,marks=marks,contact=contacts,phases=phases)
 
 
+def decisions(rows):
+    for batch in dict.fromkeys(v["batch"] for v in rows["task_results"]):
+        group=[v for v in rows["task_results"] if v["batch"]==batch]
+        for scene in dict.fromkeys(v["name"].split("_")[0] for v in group):
+            data={r["name"].split("_")[1]:r for r in group if r["name"].startswith(scene+"_")}
+            if "noSide" not in data:
+                continue
+            b,n,r=(data[role] for role in ("B1","noSide","R2A"))
+            gain=not b["original_goal"] and r["original_goal"]
+            yield dict(batch=batch,scene=scene,offset_m=b["offset_m"],B1=b["done"],B1_cross_s=b["cross"],
+                B1_task=b["task"],noSide=n["done"],noSide_task=n["task"],R2A=r["done"],R2A_task=r["task"],
+                R2A_arrival=r["original_goal"],R2A_attempts=r["attempts"],R2A_chain=r["exploration"],
+                R2A_first_handled=r["first_handled"],R2A_all_handled=r["handled"],
+                B1_loss_R2A_arrival=gain,noSide_loss_R2A_arrival=not n["original_goal"] and r["original_goal"],
+                clean_triplet=not any(x["severe"] for x in data.values()),
+                all_C=all(x["C"] for x in data.values()),R2A_strict=r["strict_physical"])
+
+
 def deliver(folder):
     rows=harvest()
+    rows["contrasts"]=list(decisions(rows))
+    folder.mkdir(exist_ok=True,parents=True)
     for name,data in rows.items():
         if data:
             write_table(folder/(name+".csv"),[{k:"NA" if v is None else v for k,v in q.items()} for q in data])
     shutil.copyfile(REG,folder/"registration.json")
     shutil.copyfile(ROOT/"collision_shapes.json",folder/"collision_shapes.json")
-    for f in ("qualification.json","regression.json","frozen.json","tests.log"):
+    for f in ("qualification.json","regression.json","frozen.json","tests.txt","S5_pass.json"):
         if (ROOT/f).exists():
             shutil.copyfile(ROOT/f,folder/f)
     for d in batches():
-        for f in ("launch.json","exit.json","analysis.json","runtime.json","done.json"):
+        for f in ("launch.json","exit.json","analysis.json","runtime.json","done.json","pose.json","surface.json"):
             if (d/f).exists():
                 shutil.copyfile(d/f,folder/(d.name+"_"+f))
     return rows
