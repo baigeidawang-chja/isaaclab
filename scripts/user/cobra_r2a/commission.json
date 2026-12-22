@@ -1,0 +1,9 @@
+{
+  "model": "A2",
+  "reason": "Only A2 established opposite yaw. 0.15 L reversed after 6.728 s. Approximately 0.15 Nm stored R-L bias at release; late turn R-L submitted ~0.18 Nm. 0.18/(0.012*0.159/0.03725)=3.51 rad/s feed authority. Curve peak demand about 0.06 rad/s, within late observed rates. Same bounded command allocation in both arms.",
+  "decision": "Select only a complete measured pair. One controlled factor: cancellation of estimated differential integral (0 vs 1) from delivered encoder and previous command. Failures retain measured workspace and first blocking phase. Never select on the public demonstration.",
+  "paths": {
+    "pose":{"stage_s":-2.08,"length":1.70,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":0},
+    "lead":{"stage_s":-2.08,"length":1.70,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":1}
+  }
+}

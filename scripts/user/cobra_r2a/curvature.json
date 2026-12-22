@@ -1,0 +1,9 @@
+{
+  "model": "A2",
+  "reason": "pair: lead L and R reached +.325/-.327 but peak heading errors 10.86/9.50 deg and union durations 15.15/15.55 s, before the first seam. Sustained yaw ~0.03-0.05 in the turn. Change only reference geometry, not feedback: replace peak-curvature quintic by a pair of exact tangent arcs. 1.90 m still leaves 0.34 m to align within the 2.24 m corridor.",
+  "decision": "Compare two geometries, blended arcs with brief tangent versus longer diagonal. Require all original gates. No selection of just one hand or a support-outage success.",
+  "paths": {
+    "arc":{"stage_s":-2.08,"length":1.90,"tangent":0.06,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":1},
+    "diagonal":{"stage_s":-2.08,"length":1.90,"tangent":0.30,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":1}
+  }
+}

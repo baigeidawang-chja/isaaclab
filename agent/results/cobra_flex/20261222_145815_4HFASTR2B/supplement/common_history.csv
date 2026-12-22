@@ -1,0 +1,10 @@
+name,source,same_observation_0_148,same_raw_0_148,stop,end,passage,lateral_s,prefix,wire_k,rx_k,imu_k,encoder_k,physical_s,delay,original_units,changed_units,first_proposal_change
+test1_SR_N_B1,test1_SR_N_B1,True,True,NA,irreversible_tracking_failure,False,2.0500000000000003,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_L_B1,test1_SR_N_B1,True,True,NA,goal_tail,True,0.0,True,149,150,150,151,7.4625,1,522,394,NA
+test1_SR_T_B1,test1_SR_N_B1,True,True,NA,goal_tail,True,0.0,True,149,150,150,150,7.4505,1,522,265,NA
+test1_SR_N_Y0,test1_SR_N_Y0,True,True,137,replan,False,0.0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_L_Y0,test1_SR_N_Y0,True,True,137,replan,False,0.0,False,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_T_Y0,test1_SR_N_Y0,True,True,137,replan,False,0.0,False,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_N_YP,test1_SR_N_YP,True,True,137,replan,False,0.0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_L_YP,test1_SR_N_YP,True,True,137,replan,False,0.0,False,NA,NA,NA,NA,NA,NA,NA,NA,NA
+test1_SR_T_YP,test1_SR_N_YP,True,True,137,replan,False,0.0,False,NA,NA,NA,NA,NA,NA,NA,NA,NA

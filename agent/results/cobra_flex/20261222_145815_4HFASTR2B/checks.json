@@ -1,0 +1,20 @@
+{
+  "python": "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+  "stdout": "",
+  "stderr": "test_boundary (test_p2.Tests) ... ok\ntest_false_start (test_p2.Tests) ... ok\ntest_history_exclusion (test_p2.Tests) ... ok\ntest_input (test_p2.Tests) ... ok\ntest_no_future (test_p2.Tests) ... ok\ntest_prefix (test_p2.Tests) ... ok\ntest_probe (test_p2.Tests) ... ok\ntest_second_episode_cannot_rescue_first_alarm (test_p2.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.010s\n\nOK\n",
+  "code": 0,
+  "command": [
+    "/home/chja/miniconda3/envs/env_isaaclab/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "/home/chja/IsaacLab/scripts/user/cobra_r2b",
+    "-p",
+    "test_p2.py",
+    "-v"
+  ],
+  "post_sha256": "d108a3a405d24e1621141f4668489bfbc2612a5108cc144cbebd9a75cd2850f7",
+  "time": "2026-12-22T16:23:10.215467+08:00"
+}

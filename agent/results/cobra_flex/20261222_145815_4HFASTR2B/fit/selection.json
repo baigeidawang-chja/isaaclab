@@ -1,0 +1,86 @@
+{
+  "options": [
+    {
+      "kind": "GRU",
+      "t": 0.25,
+      "harm": 0,
+      "net": -2,
+      "used": 7,
+      "delay_s": 0.0
+    },
+    {
+      "kind": "GRU",
+      "t": 0.5,
+      "harm": 0,
+      "net": -2,
+      "used": 4,
+      "delay_s": 0.0
+    },
+    {
+      "kind": "GRU",
+      "t": 0.75,
+      "harm": 0,
+      "net": 0,
+      "used": 0,
+      "delay_s": 0
+    },
+    {
+      "kind": "GRU",
+      "t": 1.01,
+      "harm": 0,
+      "net": 0,
+      "used": 0,
+      "delay_s": 0
+    },
+    {
+      "kind": "MLP",
+      "t": 0.25,
+      "harm": 0,
+      "net": -2,
+      "used": 20,
+      "delay_s": 0.0
+    },
+    {
+      "kind": "MLP",
+      "t": 0.5,
+      "harm": 0,
+      "net": -2,
+      "used": 12,
+      "delay_s": 0.0
+    },
+    {
+      "kind": "MLP",
+      "t": 0.75,
+      "harm": 0,
+      "net": -2,
+      "used": 4,
+      "delay_s": 0.0
+    },
+    {
+      "kind": "MLP",
+      "t": 1.01,
+      "harm": 0,
+      "net": 0,
+      "used": 0,
+      "delay_s": 0
+    }
+  ],
+  "choice": {
+    "GRU": {
+      "kind": "GRU",
+      "t": 1.01,
+      "harm": 0,
+      "net": 0,
+      "used": 0,
+      "delay_s": 0
+    },
+    "MLP": {
+      "kind": "MLP",
+      "t": 1.01,
+      "harm": 0,
+      "net": 0,
+      "used": 0,
+      "delay_s": 0
+    }
+  }
+}

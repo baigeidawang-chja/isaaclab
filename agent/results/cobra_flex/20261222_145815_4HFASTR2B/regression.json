@@ -1,0 +1,282 @@
+{
+  "batches": {
+    "corpus": {
+      "start": "2026-12-22T15:30:49.602087+08:00",
+      "end": "2026-12-22T15:35:06.262099+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "pair",
+        "corpus",
+        "--manifest",
+        "corpus",
+        "--reason",
+        "complete training and validation natural corpus; identical Y opportunities and positive S4 baseline"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/corpus"
+      ],
+      "seconds": 256.6583945799939,
+      "n": 127,
+      "exit": 0,
+      "index_sha256": "ca0af761e80dd78de53ad1f17ed85b605f708d8b13e29ec1d5a7f528b0192a08"
+    },
+    "first": {
+      "start": "2026-12-22T15:23:22.105765+08:00",
+      "end": "2026-12-22T15:27:40.476035+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "action",
+        "first",
+        "--manifest",
+        "first",
+        "--reason",
+        "first observed unilateral misstop at reserve0 S3 N; within-condition actions and matched .15 plans"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/first"
+      ],
+      "seconds": 258.36875844599854,
+      "n": 118,
+      "exit": 0,
+      "index_sha256": "e3b969232797e0cc7fc6d6c4b986cf145e54aaadf9e2a5f5cc09d83591ad1e5a"
+    },
+    "heldLF": {
+      "start": "2026-12-22T16:05:22.402078+08:00",
+      "end": "2026-12-22T16:08:39.347928+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "test",
+        "heldLF"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/heldLF"
+      ],
+      "seconds": 196.94453880201036,
+      "n": 90,
+      "exit": 0,
+      "index_sha256": "e4380f3c83ee4750632f75ad096cce6e0dfde492b647fae2267d68b4f3a8bd1a"
+    },
+    "heldNE": {
+      "start": "2026-12-22T15:54:01.429430+08:00",
+      "end": "2026-12-22T15:56:55.758285+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "test",
+        "heldNE"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/heldNE"
+      ],
+      "seconds": 174.3275422719962,
+      "n": 90,
+      "exit": 0,
+      "index_sha256": "d1bede9888d7a45aa5dfe7cc3c335b11ebd48bc6990099bd731c1d8b7cef13c1"
+    },
+    "heldT": {
+      "start": "2026-12-22T16:17:11.126562+08:00",
+      "end": "2026-12-22T16:19:35.346165+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "test",
+        "heldT"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/heldT"
+      ],
+      "seconds": 144.2186970779876,
+      "n": 45,
+      "exit": 0,
+      "index_sha256": "9f3bb3c7727f6d8ff3a9e5678b450d91ac839ce159ba3521793edcfc535855ea"
+    },
+    "pilot": {
+      "start": "2026-12-22T15:00:33.948039+08:00",
+      "end": "2026-12-22T15:07:33.278328+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "collect",
+        "pilot",
+        "--indices",
+        "0",
+        "1",
+        "--roads",
+        "S3",
+        "SR",
+        "S4"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/pilot"
+      ],
+      "seconds": 419.3295944480051,
+      "n": 24,
+      "exit": 0,
+      "index_sha256": "1f730796e5798190abc1d530af70801f59ab25fb9b808cf1bed150a01332e91b"
+    },
+    "screen": {
+      "start": "2026-12-22T15:10:35.008450+08:00",
+      "end": "2026-12-22T15:14:05.228612+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "collect",
+        "screen",
+        "--indices",
+        "2",
+        "3",
+        "4",
+        "5",
+        "--roads",
+        "S3",
+        "SR",
+        "S4"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/screen"
+      ],
+      "seconds": 210.2187537629943,
+      "n": 48,
+      "exit": 0,
+      "index_sha256": "9937d1d43c46c462fca84ca46e3781e749adef93267c0bc82c14e2e914d7b485"
+    },
+    "search": {
+      "start": "2026-12-22T15:17:02.921391+08:00",
+      "end": "2026-12-22T15:20:21.160553+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "collect",
+        "search",
+        "--manifest",
+        "search",
+        "--reason",
+        "zero false stops across 24 unilateral comparisons; reserve in registered order; first common eligible action control"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/search"
+      ],
+      "seconds": 198.23770979200344,
+      "n": 58,
+      "exit": 0,
+      "index_sha256": "2a492f3b41cda307df2bb4a5c39e782a7f6cec0910d057ab47da262a47d1574d"
+    },
+    "validation": {
+      "start": "2026-12-22T15:44:31.761724+08:00",
+      "end": "2026-12-22T15:50:53.981559+08:00",
+      "args": [
+        "scripts/user/cobra_r2b/run.py",
+        "pair",
+        "validation",
+        "--manifest",
+        "validation",
+        "--reason",
+        "registered .5 development GRU selector; matched Y and fixed probe for validation, unchanged task splits"
+      ],
+      "command": [
+        "./isaaclab.sh",
+        "-p",
+        "scripts/user/cobra_r2b/sim.py",
+        "--headless",
+        "--out",
+        "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4hfast_r2/B/20261222_145815_4HFASTR2B/batches/validation"
+      ],
+      "seconds": 382.21799083299993,
+      "n": 154,
+      "exit": 0,
+      "index_sha256": "af2ead7a62489ecca600c48f1068ad54f12348f4fecfcbcfeee7674c0268b41b"
+    }
+  },
+  "scored": 754,
+  "rescored": 754,
+  "test": 225,
+  "online": {
+    "MLP": {
+      "n": 1305,
+      "max_abs": 2.682209014892578e-07
+    },
+    "GRU": {
+      "n": 1305,
+      "max_abs": 2.384185791015625e-07
+    },
+    "GRU_no_ref": {
+      "n": 1305,
+      "max_abs": 5.364418029785156e-07
+    }
+  },
+  "split": {
+    "train": [
+      -5550,
+      -3750,
+      -1700,
+      -8000,
+      -2600,
+      -3150
+    ],
+    "val": [
+      12700,
+      13200,
+      14550
+    ],
+    "test": [
+      9650,
+      7350,
+      9250
+    ],
+    "reserve": [
+      -11700,
+      -8400,
+      -13950,
+      250,
+      4800,
+      3550
+    ]
+  },
+  "models": {
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_4g1r6/20261221_101620_4G1R6/frozenY/policy.pt": "475482113ada85e1de72e26fcc4f222dae682fe7b5ee1b68896b2f3c946e0f3e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261218_150713_4F2AR2/fit_5_02/M3_42.pt": "78732a2cdb277bb8b5321f33c7f9584d439c53e42811f11b3e02df4aa55b03e5",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_first_brake/20261217_191041_4F1R7/fit_01/HU-Robust.pt": "6cbd9ada0ce8b082fda3932c0af79c0b44caca6e26fb0533349c4c5894938da4",
+    "/home/chja/myproject/CobraFlex_5Body.usd": "fda779b30b56dd9aefeb8cf51d2e3593f88ba716c94fffb8a661a42c7f72be6e",
+    "/media/chja/CE54D158C95990271/IsaacLabTrainingData/cobra_flex_ground_stop/20261210_node1_kp_x2_r1/G01_kp_x2/config.json": "de65c80801dd269b232c2094300aa3fbe545377ab0e4f2f6e8914c3b4857b4c0"
+  },
+  "disk": {
+    "bytes": 4797633024,
+    "free": 191523467264
+  },
+  "seal_sha256": "aa38f7718ddbcc7ab3587f2916090396cda9355d920da31d852148f067749263"
+}

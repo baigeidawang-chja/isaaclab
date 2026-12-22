@@ -1,0 +1,9 @@
+{
+  "model": "A2",
+  "reason": "arc_resume: terminal L bias +0.020 rad persists with R-L submitted torque near -0.18 Nm but only -0.1 command. R return lost +0.095 Nm at handover, then overshot by 115 mm. Only change: navigation differential response. Continuous causal bias estimate bounded at 0.18; yaw inverse 0.179*tanh(q/.018)+0.83*clip(q,+/-.065) from actual loaded turn (~0.18 Nm, 3-5 rad/s at 0.05-0.07 body yaw); 0.83=0.012*4.15/0.06. Transition width below reliable .03 rad/s onset. No low-level parameter change.",
+  "decision": "Second and last intervention. Paired with both previous paths. No new controller sweep. Only promote a measured, dual-hand passing pair.",
+  "paths": {
+    "arc":{"stage_s":-2.08,"length":1.90,"tangent":0.06,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":1,"inverse":true},
+    "diagonal":{"stage_s":-2.08,"length":1.90,"tangent":0.30,"approach":0.10,"multiplier":9,"damping":0.25,"cap":4.4,"lead":1,"inverse":true}
+  }
+}

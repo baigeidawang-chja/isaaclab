@@ -1,0 +1,42 @@
+{
+  "kind": "MLP",
+  "encoder_sha256": "732656f5186c93c852a5ee3aeb78f660ac9857f11a39594d20a89d305a135b61",
+  "factor": 0.8,
+  "threshold": 0.5,
+  "mean": [
+    0.6142882154641771,
+    0.45837893838975824,
+    0.8772893258118595
+  ],
+  "scale": [
+    0.31051699198084104,
+    0.3128124557209445,
+    0.09052913066881718
+  ],
+  "coefs": [
+    0.9393620992955042,
+    0.1312924377250102,
+    1.0186005737866146
+  ],
+  "bias": -0.8672996872281447,
+  "objective": [
+    0.73165535725772,
+    0.6636262387903882,
+    0.5552945561028423,
+    0.5414098255147628,
+    0.5406480283912285,
+    0.5406347102638539,
+    0.5405997510147258,
+    0.5405997478707827,
+    0.5405997467561023
+  ],
+  "independent_histories": 19,
+  "rescue_histories": 1,
+  "clean_rescues": 0,
+  "inputs": [
+    "B1 shortage forecast on Y history",
+    "B1 tracking forecast on Y history",
+    "current Y MOVE"
+  ],
+  "scheme": "L2 logistic, class mass balanced, prefix balanced, loss x2; development threshold .5"
+}

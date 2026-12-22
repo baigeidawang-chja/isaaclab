@@ -1,0 +1,43 @@
+{
+  "kind": "GRU",
+  "encoder_sha256": "213953d1a378b6b9673962088e060b6fa338f859478d74dace2c3589de080fe4",
+  "factor": 0.8,
+  "threshold": 0.5,
+  "mean": [
+    0.42520781390761075,
+    0.3797836862504482,
+    0.8772893258118595
+  ],
+  "scale": [
+    0.35335091595326135,
+    0.3384381545545461,
+    0.09052913066881718
+  ],
+  "coefs": [
+    -0.6415482965999181,
+    -0.70379455793796,
+    0.4982402017037519
+  ],
+  "bias": -1.119292826444616,
+  "objective": [
+    0.73165535725772,
+    0.611398354426931,
+    0.5702974693246761,
+    0.5402920872349378,
+    0.5281183798842362,
+    0.5273560545420476,
+    0.5272741620639559,
+    0.5272732035253724,
+    0.5272729579438609,
+    0.5272729536429736
+  ],
+  "independent_histories": 19,
+  "rescue_histories": 1,
+  "clean_rescues": 0,
+  "inputs": [
+    "B1 shortage forecast on Y history",
+    "B1 tracking forecast on Y history",
+    "current Y MOVE"
+  ],
+  "scheme": "L2 logistic, class mass balanced, prefix balanced, loss x2; development threshold .5"
+}
