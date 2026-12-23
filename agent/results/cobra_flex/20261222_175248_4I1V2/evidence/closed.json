@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-23T04:35:30.809862+08:00",
+ "id": "20261222_175248_4I1V2",
+ "seconds_from_start": 38562.80987352875,
+ "frozen_model": "C24",
+ "archive": {
+  "used": 7710232064,
+  "free": 183186841600
+ },
+ "final_runs": {
+  "historic": "b34d5b5b6f2742cd4acf34cbaa0c7ba37e2c4472490d2484011ebad699bb36c9",
+  "test_core": "9e8372499577f40c5ab4321dc909c8b4a6e999c1c9f037461f2cbc682b806eb2",
+  "test_long1": "5ef1a546c7dd8f27f044b6bb4b46fad38cce14910c69a095f5fcb4463d5969cf",
+  "test_long2": "3a949eb9ec366aa2c6e2706cafd0a3ba3c4492ce0f764e8b75add55acbf2b36b",
+  "test_t": "8c49ec7471a8c998144d0e4e0030b98500c8213702ca7a5185ad7e3356150c56"
+ },
+ "tests": "19 unit tests passed; 66 independent replay checks; 89 comparisons",
+ "freeze": "7461a0e594d46cddce2a39205beef08ba9d5cc44dc4cd9ce9515f631cb7c13f6",
+ "report_sha256": "09cdc90a4a504e6d3d6a2208508826282c0a564342c3bbb8f0b0ce55069baf85",
+ "worktree": "No git staging or commit. No extra launches."
+}

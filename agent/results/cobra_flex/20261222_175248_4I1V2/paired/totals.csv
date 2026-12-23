@@ -1,0 +1,14 @@
+group,clock,scope,base,total,both,won,lost,neither,new_loss,prefix,all_fields,clean,clean_both,clean_won,clean_lost,clean_neither,strict,eligible,false_stop
+test,N,core,C0,15,10,2,2,1,0,15,15,6,3,2,0,1,0,0,0
+test,N,core,B1,15,10,2,2,1,0,15,15,6,3,2,0,1,0,12,2
+test,N,core,old,15,11,1,2,1,0,15,15,6,5,0,0,1,0,0,0
+test,N,long,C0,6,0,0,0,6,0,6,6,6,0,0,0,6,0,0,0
+test,N,long,single,6,0,0,0,6,0,6,6,6,0,0,0,6,0,0,0
+test,N,long,B1,6,0,0,0,6,0,6,6,6,0,0,0,6,0,0,0
+test,N,long,old,6,0,0,0,6,0,6,6,6,0,0,0,6,0,0,0
+demo,N,long,C0,2,0,0,0,2,0,2,2,2,0,0,0,2,0,0,0
+demo,N,long,single,2,0,0,0,2,0,2,2,2,0,0,0,2,0,0,0
+demo,N,long,B1,2,0,0,0,2,0,2,2,2,0,0,0,2,0,0,0
+demo,N,long,old,2,0,0,0,2,0,2,2,2,0,0,0,2,0,0,0
+test,T,core,C0,6,1,2,2,1,0,6,6,3,0,2,0,1,0,0,0
+test,T,core,B1,6,1,2,2,1,0,6,6,3,0,2,0,1,0,3,2

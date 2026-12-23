@@ -1,0 +1,11 @@
+tag,slot,road,clock,method,proposal,wire,rx,physics_step,prefix,new_rx,new_after_change,stop_decision,ack,b1_first_load,b1_rear_cross,first_load,first_cross,rear_mm,reentry_s,b1_arrives,b1_severe,handled,decision_after_new_evidence,end,C,severe
+opportunity,1,S4,N,D0,133,134,135,13400,True,0,0,133,134,7.3740000000000006,7.3735,,,52.20355391502379,,False,False,False,False,hold_lost,False,False
+opportunity,2,S4,N,D2,133,134,135,13400,True,4,1,135,136,7.3740000000000006,7.3735,,,52.671092748641954,16.7135,False,False,False,False,replan,False,False
+opportunity,3,S4,N,D4,133,134,135,13400,True,9,6,137,138,7.3740000000000006,7.3735,,,50.87665021419524,,False,False,True,True,replan,False,False
+opportunity,5,S2,N,D4,136,137,138,13700,True,9,5,140,141,7.348,7.3475,,,34.86667871475218,,True,True,True,True,replan,False,True
+opportunity,7,S3,N,D4,132,133,134,13300,True,8,5,136,137,7.3305,7.3305,,,51.68995559215544,,True,True,False,False,hold_lost,False,True
+clocks,1,S4,E,D0,86,87,88,8700,True,0,0,86,87,5.8205,5.82,,,,,False,False,False,False,replan,True,False
+clocks,2,S4,E,D4,86,87,88,8700,True,8,5,90,91,5.8205,5.82,,,,,False,False,False,False,replan,True,False
+clocks,4,S4,L,D0,133,134,135,13400,True,0,0,133,134,7.3740000000000006,7.3735,,,52.20355391502379,,False,False,False,False,hold_lost,False,False
+clocks,5,S4,L,D4,133,134,135,13400,True,9,6,137,138,7.3740000000000006,7.3735,,,50.87665021419524,,False,False,True,True,replan,False,False
+clocks,7,S2,L,D4,136,137,138,13700,True,9,5,140,141,7.348,7.3475,,,34.86667871475218,,False,True,True,True,replan,False,True

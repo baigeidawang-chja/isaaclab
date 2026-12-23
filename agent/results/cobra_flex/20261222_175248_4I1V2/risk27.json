@@ -1,0 +1,46 @@
+[
+ {
+  "version": "C27",
+  "scene": "S5",
+  "rear_any": false,
+  "RL_load": null,
+  "RR_load": null,
+  "RL_cross": null,
+  "RR_cross": null,
+  "repeat_wire": true,
+  "repeat_com": true
+ },
+ {
+  "version": "C27",
+  "scene": "S6",
+  "rear_any": true,
+  "RL_load": 99.5755,
+  "RR_load": 99.741,
+  "RL_cross": 99.58500000000001,
+  "RR_cross": 99.7535,
+  "repeat_wire": true,
+  "repeat_com": true
+ },
+ {
+  "version": "C24",
+  "scene": "S5",
+  "rear_any": false,
+  "RL_load": null,
+  "RR_load": null,
+  "RL_cross": null,
+  "RR_cross": null,
+  "repeat_wire": true,
+  "repeat_com": true
+ },
+ {
+  "version": "C24",
+  "scene": "S6",
+  "rear_any": false,
+  "RL_load": null,
+  "RR_load": null,
+  "RL_cross": null,
+  "RR_cross": null,
+  "repeat_wire": true,
+  "repeat_com": true
+ }
+]

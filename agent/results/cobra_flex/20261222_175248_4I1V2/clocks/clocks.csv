@@ -1,0 +1,9 @@
+road,offset,contrast,method,reference_tick,common_plan,wire_tick,received_tick,raw_step,observation_tick,identical_prior,common_body_steps
+S4,-0.01095,N:E,B1,85,85,85,86,8500,85,True,8500
+S4,-0.01095,N:E,D0,85,85,85,86,8500,85,True,8500
+S4,-0.01095,N:E,D4,85,85,85,86,8500,85,True,8500
+S4,-0.01095,N:L,B1,149,149,149,150,14924,149,True,14900
+S4,-0.01095,N:L,D0,149,149,,,,149,True,14900
+S4,-0.01095,N:L,D4,149,149,,,,149,True,14900
+S2,-0.01095,N:L,B1,149,149,149,150,14924,149,True,14900
+S2,-0.01095,N:L,D4,149,149,,,,149,True,14900

@@ -1,0 +1,132 @@
+{
+ "failed": "t13",
+ "restart": "t13r",
+ "cases_equal": true,
+ "finished_vehicles": {
+  "11": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "119": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "13": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "14": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "148": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "15": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "30": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "39": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "56": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "67": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "72": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "81": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "84": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  },
+  "95": {
+   "obs": true,
+   "wire": true,
+   "rx": true,
+   "end": true,
+   "radius": true
+  }
+ },
+ "rejected_endpoints": [
+  [
+   75,
+   "75_t5_S4_E_C",
+   379,
+   true
+  ],
+  [
+   119,
+   "119_d0_S4_E_panel",
+   359,
+   true
+  ],
+  [
+   103,
+   "103_t7_S4_E_C",
+   390,
+   true
+  ],
+  [
+   144,
+   "144_p0_S4_F_panel",
+   406,
+   true
+  ]
+ ],
+ "precheck_failed": "Initial replay-failure CLI compared checkpoint before its assignment; corrected before any restart."
+}
